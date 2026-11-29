@@ -1,19 +1,19 @@
 {
   "date": "Sonntag, 29. November 2026",
-  "stand": "16:43",
+  "stand": "21:38",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "58.905 $",
-      "change": "−0,2 % in 24 h (Stand 29.11., ca. 14:10 MEZ · Coinbase-Kurs laut The Company Chronicle; 24-h-Spanne 58.200–59.653 $; TokenPost um 13:21 MEZ: 58.969 $ (−0,58 %))",
-      "dir": "down"
+      "value": "60.275 $",
+      "change": "+1,7 % in 24 h (Stand 29.11., 21:35 MEZ · CoinGecko; TokenPost um 17:33 MEZ: 60.062 $ auf Binance (+1,06 % in 24 h); am frühen Nachmittag rund 58.905 $)",
+      "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.634 $",
-      "change": "−0,4 % in 24 h (Stand 29.11., ca. 14:10 MEZ · Coinbase-Kurs laut The Company Chronicle; −2,9 % in 7 Tagen)",
-      "dir": "down"
+      "value": "1.665 $",
+      "change": "+1,2 % in 24 h (Stand 29.11., 21:35 MEZ · CoinGecko; gegen 14:10 MEZ noch 1.634 $ (The Company Chronicle))",
+      "dir": "up"
     },
     {
       "label": "US-Leitzins (Fed)",
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Bund und Parteien: Im Rentenstreit verlangt die Union laut Handelsblatt eine grundlegende Überarbeitung des Entwurfs von Arbeitsminister Schweitzer; aus dem Kanzleramt ist von einem „Foulspiel“ die Rede, SPD-Chef Klingbeil verteidigt die Pläne. CSU und SPD fordern dennoch eine Einigung noch in diesem Jahr. Der BSW-Parteitag stimmte gegen eine Abgrenzung von der AfD, die Jusos fordern eine Frau an der SPD-Spitze.",
-    "Welt: Netanjahu und Eisenkot haben über eine Einheitsregierung gesprochen; die gemeinsame Erklärung spricht von erheblichen Differenzen, eine Einigung gibt es nicht. Spanien wählt bis 20 Uhr, die Beteiligung lag um 14 Uhr bei 45,5 % (2023: 40,5 %). Irans Revolutionsgarden melden zwei Öltanker mit Minentreffern in der Straße von Hormus; in Odessa wurden bei einem russischen Angriff eine Frau getötet und fünf Menschen verletzt. Die Schweiz lehnt die Mehrwertsteuererhöhung für die 13. AHV-Rente ab.",
-    "Krypto und Berlin: Bitcoin lag gegen 14:10 Uhr MEZ bei rund 58.905 $ (−0,2 % in 24 h), Ether bei 1.634 $ (−0,4 %); der Fear-and-Greed-Index steht bei 11, das Handelsvolumen ist fast halbiert. Die OPEC+ hat sich laut Bloomberg grundsätzlich darauf verständigt, die Förderquoten im ersten Quartal 2027 nicht zu ändern. In Berlin fahren bis Montag, 01:30 Uhr, ab Baumschulenweg Richtung Südosten keine S-Bahnen; bis 20 Uhr läuft ein Aufzug vom Hermannplatz zum Oranienplatz."
+    "Welt: Spanien zählt aus: Nach gut einem Viertel der Stimmen (26,29 %) kämen PP und Vox laut eldiario.es zusammen mit den zwei Sitzen der UPN auf 181 Mandate und damit über die absolute Mehrheit von 176; es ist ein Zwischenstand, die Beteiligung lag um 18 Uhr bei 68,15 %. In Israel sind die Gespräche zwischen Netanjahu und Eisenkot über eine Einheitsregierung ohne Einigung beendet, ein weiteres Treffen wurde abgesagt. Bei russischen Angriffen auf die Ukraine starben seit Samstagabend mindestens drei Zivilisten.",
+    "Bund: Unionsfraktionschef Thorsten Frei beziffert im „Bericht aus Berlin“ die Lücke im Rentenentwurf von Arbeitsminister Schweitzer auf etwa zehn Milliarden Euro und verlangt Nachbesserungen, hält eine zeitnahe Einigung aber für möglich. SPD-Chef Klingbeil nennt den Entwurf einen klugen Kompromiss. Josef Schuster ist für eine vierte Amtszeit zum Präsidenten des Zentralrats der Juden gewählt worden.",
+    "Krypto und Berlin: Bitcoin steht um 21:35 Uhr MEZ bei rund 60.275 $ (+1,7 % in 24 h), Ether bei 1.665 $ (+1,2 %). Die OPEC+ hat die Entscheidung über neue Förder-Basiswerte auf den 6. Juni 2027 vertagt und lässt die Quoten im ersten Quartal im Grundsatz unverändert. In Berlin fahren bis Montag, 01:30 Uhr, ab Baumschulenweg Richtung Südosten keine S-Bahnen, ab 04:00 Uhr ist Zeuthen–Grünau gesperrt; der Handel meldet einen schleppenden Start ins Weihnachtsgeschäft."
   ],
   "sections": [
     {
@@ -40,22 +40,29 @@
       "items": [
         {
           "tag": "Rente · Koalition",
-          "title": "Rentenstreit: Union will Schweitzers Entwurf grundlegend überarbeiten – Kanzleramt spricht von „Foulspiel“",
-          "text": "Der Streit über den am Freitag ohne Abstimmung mit Kanzleramt und Union vorgelegten Rentenentwurf von Arbeitsminister Alexander Schweitzer (SPD) hält an. Unionsfraktionsvize Johannes Winkel (CDU) verlangt laut Handelsblatt eine grundlegende Überarbeitung, weil die Empfehlungen der Kommission nur einseitig umgesetzt seien; Gitta Connemann von der Mittelstandsunion nennt den Entwurf Stückwerk, aus dem Kanzleramt ist von einem „Foulspiel“ die Rede. SPD-Chef Lars Klingbeil verteidigt die Pläne als umfassende und gerechte Reform. CSU-Fraktionschef Klaus Holetschek und SPD-Politiker Ralf Stegner fordern beide eine Einigung noch 2026; Kanzler Merz will wesentliche Teile vor Weihnachten im Kabinett haben.",
-          "source": "Handelsblatt (15:22 Uhr), 29.11.",
-          "url": "https://www.handelsblatt.com/politik/deutschland/alterssicherung-union-will-gesetzesentwurf-zur-rente-grundlegend-ueberarbeiten/100273537.html"
+          "title": "Rentenstreit: Frei sieht Zehn-Milliarden-Lücke in Schweitzers Entwurf – Einigung laut Union weiter „zeitnah“ möglich",
+          "text": "Unionsfraktionschef Thorsten Frei (CDU) hat im „Bericht aus Berlin“ den Rentenentwurf von Arbeitsminister Alexander Schweitzer (SPD) kritisiert: Es ergebe sich eine Lücke von etwa zehn Milliarden Euro, der Nachhaltigkeitsfaktor fehle und die Kapitalrente stehe nur in Eckpunkten statt im Gesetz; auch das unabgestimmte Vorgehen sei nicht in Ordnung. Zugleich sieht Frei einen Korridor für eine baldige Einigung. SPD-Chef Lars Klingbeil und Schweitzer nennen den Entwurf einen klugen Kompromiss, der viele Punkte der Union aufnehme. CSU-Politiker Alexander Hoffmann verlangt einen abgestimmten Regierungsentwurf, Arbeitgeber-Hauptgeschäftsführer Steffen Kampeter fordert das Ende der abschlagsfreien Frührente. Kanzler Merz will wesentliche Teile vor Weihnachten im Kabinett haben.",
+          "source": "tagesschau (19:44 Uhr), 29.11.",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html"
         },
         {
           "tag": "Rente · Unternehmen",
           "title": "Was der Rentenentwurf vorsieht: Frührente erst ab 64, höhere Abschläge, Kapitalrente ab 2028",
-          "text": "Die abschlagsfreie Rente nach 45 Beitragsjahren soll im Grundsatz bleiben, Zeiten mit Arbeitslosigkeit, Krankengeld oder Minijob sollen aber nicht mehr zählen; laut Schweitzer verlören rund 27 % der bisher Berechtigten ihren Anspruch. Die Altersgrenze für die Frührente soll auf 64 steigen, der Abschlag je Monat von 0,3 auf 0,4 %. Für die Kapitalrente sollen Arbeitgeber und Beschäftigte ab 2028 zunächst 0,5 % des Bruttolohns einzahlen, ab 2031 dann 2 %; Minijobber sollen sich laut dpa-AFX ab 2028 nicht mehr von der Rentenversicherung befreien lassen können, wer ab 2027 gründet, soll ab 2030 pflichtversichert sein.",
+          "text": "Die abschlagsfreie Rente nach 45 Beitragsjahren soll im Grundsatz bleiben, Zeiten mit Arbeitslosigkeit, Krankengeld oder Minijob sollen aber nicht mehr zählen; laut Schweitzer verlören rund 27 % der bisher Berechtigten ihren Anspruch. Die Altersgrenze für die Frührente soll auf 64 steigen, der Abschlag je Monat von 0,3 auf 0,4 %. Für die Kapitalrente sollen Arbeitgeber und Beschäftigte ab 2028 zunächst 0,5 % des Bruttolohns einzahlen, ab 2031 dann 2 %; Minijobber sollen sich laut dpa ab 2028 nicht mehr von der Rentenversicherung befreien lassen können, wer ab 2027 gründet, soll ab 2030 pflichtversichert sein.",
           "source": "Handelsblatt (15:22 Uhr), 29.11.",
           "url": "https://www.handelsblatt.com/politik/deutschland/alterssicherung-union-will-gesetzesentwurf-zur-rente-grundlegend-ueberarbeiten/100273537.html"
         },
         {
+          "tag": "Gesellschaft",
+          "title": "Josef Schuster bleibt Präsident des Zentralrats der Juden",
+          "text": "Die Ratsversammlung des Zentralrats der Juden hat Josef Schuster in Frankfurt ohne Gegenkandidatur für eine vierte Amtszeit von vier Jahren wiedergewählt. Schuster sagte, er wolle angesichts des zunehmenden Antisemitismus nicht hinwerfen, sondern auf Kontinuität setzen; Vorwürfe von AfD-Chefin Alice Weidel wies er zurück.",
+          "source": "tagesschau (17:56 Uhr), 29.11.",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html"
+        },
+        {
           "tag": "Parteien · BSW · SPD",
           "title": "BSW-Parteitag stimmt gegen Abgrenzung von der AfD, 30 Austritte – Jusos wollen Frau an der SPD-Spitze",
-          "text": "Auf dem Bundesparteitag des BSW setzte sich Sahra Wagenknecht mit ihrem „Magdeburger Weg“ gegen Forderungen nach klarer Abgrenzung von der AfD durch; laut tagesschau traten 30 Mitglieder aus, darunter Mitgründer Ernst. Beim Juso-Bundeskongress forderte der SPD-Nachwuchs, Regierungsamt und Parteivorsitz zu trennen und eine Frau an die Spitze zu wählen; bislang kandidiert nur Hubertus Heil, der dort um Unterstützung warb.",
+          "text": "Auf dem Bundesparteitag des BSW setzte sich Sahra Wagenknecht mit ihrem „Magdeburger Weg“ gegen Forderungen nach klarer Abgrenzung von der AfD durch; laut tagesschau traten 30 Mitglieder aus, darunter Mitgründer Ernst. Beim Juso-Bundeskongress forderte der SPD-Nachwuchs, Regierungsamt und Parteivorsitz zu trennen und eine Frau an die Spitze zu wählen; bislang kandidiert nur Hubertus Heil.",
           "source": "tagesschau (BSW-Parteitag), 28.11.",
           "url": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html"
         }
@@ -74,24 +81,24 @@
         },
         {
           "tag": "Polizei",
-          "title": "Raubversuch mit Axt in Supermarkt in Prenzlauer Berg – Schüsse auf Tür eines Pflegedienstes in Wilmersdorf",
-          "text": "Drei Maskierte überfielen am Samstag gegen 21:30 Uhr einen Supermarkt an der Eldenaer Straße; einer bedrohte die 63-jährige Kassiererin mit einer Axt und schlug auf die Kasse ein, ein anderer zeigte eine mutmaßliche Schusswaffe. Die Täter flohen ohne Beute, verletzt wurde niemand. In der Blissestraße in Wilmersdorf wurden an der Tür eines Pflegedienstes vier Einschusslöcher und vier Patronenhülsen gefunden; eine Anwohnerin hatte am Freitag gegen 21:30 Uhr Knallgeräusche gehört. In Friedrichshain nahmen Zivilkräfte in der Nacht einen 31-Jährigen fest, der sich einer Kontrolle mit dem Auto entzogen hatte; sichergestellt wurden mutmaßliche Drogen, Bargeld, eine Machete und ein Messer.",
-          "source": "news.de nach Polizeimeldung (Raub, 12:51 Uhr), 29.11.",
-          "url": "https://www.news.de/lokales/860227912/polizei-einsatz-berlin-pankow-raubueberfall-heute-am-29-11-2026/1/"
+          "title": "Drei 15-Jährige am Mauerpark mit Schreckschusswaffen beraubt – Axt-Überfall auf Supermarkt, Schüsse auf Pflegedienst-Tür",
+          "text": "Am Samstag gegen 20 Uhr wurden drei 15-Jährige nahe dem Mauerpark von sechs Personen verfolgt und in der Eberswalder Straße mit zwei mutmaßlichen Schreckschusswaffen bedroht; die Täter erbeuteten zwei Jacken, ein Basecap und etwas Bargeld und entkamen unerkannt. Gegen 21:30 Uhr überfielen drei Maskierte mit Axt und mutmaßlicher Schusswaffe einen Supermarkt an der Eldenaer Straße in Prenzlauer Berg und flohen ohne Beute. In der Blissestraße in Wilmersdorf wurden an der Tür eines Pflegedienstes vier Einschusslöcher gefunden; in Friedrichshain nahmen Zivilkräfte einen 31-Jährigen mit mutmaßlichen Drogen, Bargeld, Machete und Messer fest.",
+          "source": "Polizei Berlin (Mauerpark, 13:22 Uhr), 29.11.",
+          "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1745128.php"
         },
         {
           "tag": "Demos · Sonntag",
-          "title": "Heute: Aufzug vom Hermannplatz zum Oranienplatz bis 20 Uhr – stiller Marsch nach Mitte war bis 16 Uhr angemeldet",
-          "text": "Von 15:30 bis 20 Uhr ist ein Aufzug vom Hermannplatz über Kottbusser Damm und Adalbertstraße zum Oranienplatz angemeldet. Der stille Marsch gegen Antisemitismus vom Innsbrucker Platz zum Leipziger Platz war von 14 bis 16 Uhr angemeldet. Hinzu kommen laut Versammlungsliste Kundgebungen am Pariser Platz; die Sophienstraße in Mitte bleibt wegen des Weihnachtsmarkts bis 22 Uhr für Autos gesperrt, rund um die Uber Arena ist es wegen einer Veranstaltung voller.",
-          "source": "Polizei Berlin, Versammlungsbehörde (Liste, abgerufen 29.11.)",
-          "url": "https://www.berlin.de/polizei/service/versammlungsbehoerde/versammlungen-aufzuege/"
+          "title": "Rund 60 Menschen bei Solidaritätsmarsch für Karoline Preisler von Schöneberg nach Mitte",
+          "text": "Etwa 60 Menschen sind nach Polizeiangaben vom Innsbrucker Platz zum Potsdamer Platz gezogen, um sich mit der FDP-Politikerin Karoline Preisler zu solidarisieren. Sie war am 21. November am Rande einer propalästinensischen Demonstration in Schöneberg nach Polizeiangaben von einer 25-jährigen Teilnehmerin getreten worden und zu Boden gegangen; die Ermittlungen laufen. Der Aufzug vom Hermannplatz zum Oranienplatz war bis 20 Uhr angemeldet, die Sophienstraße in Mitte bleibt wegen des Weihnachtsmarkts bis 22 Uhr für Autos gesperrt.",
+          "source": "dpa via Tagesspiegel (16:54 Uhr), 29.11.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-solidaritatsdemonstration-fur-karoline-preisler-in-berlin-16343326.html"
         },
         {
-          "tag": "Feuerwehr · Wetter",
-          "title": "Wohnungsbrand in Charlottenburg mit zwei Verletzten – Dauerfrost zum ersten Advent",
-          "text": "In Charlottenburg schlugen nachts Flammen aus einer Wohnung; zwei Verletzte kamen ins Krankenhaus, nach dem Abstellen von Strom und Gas schickte die BVG einen Kältebus. Zum ersten Advent herrscht in Berlin und Brandenburg Dauerfrost. Die Kältehilfe erreicht laut dpa trotz rund 1.000 Plätzen viele Obdachlose nicht.",
-          "source": "dpa via Tagesspiegel (Brand, abgerufen 29.11.)",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-zwei-verletzte-nach-brand-in-charlottenburger-wohnung-16337644.html"
+          "tag": "Wirtschaft · Handel",
+          "title": "Weihnachtsgeschäft in Berlin und Brandenburg läuft schleppend an – nur Süßwaren legen deutlich zu",
+          "text": "Die Umsätze in der Woche vor dem ersten Advent waren laut Handelsverband Berlin-Brandenburg in allen Branchen nicht zufriedenstellend; Black Friday und Black Week brachten kaum zusätzliche Käufer. Die Geschäfte waren am Wochenende gut besucht, die Kaufzurückhaltung aber deutlich; nur Weihnachtssüßigkeiten verkaufen sich deutlich besser. Die Händler wollen wenigstens den Vorjahresumsatz erreichen; bundesweit rechnet der HDE für November und Dezember mit 129,2 Milliarden Euro, nominal zwei Prozent mehr.",
+          "source": "dpa via Tagesspiegel (17:39 Uhr), 29.11.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-weihnachtsgeschaft-in-berlin-lauft-schleppend-an--nur-ein-bereich-brummt-16343632.html"
         }
       ]
     },
@@ -100,37 +107,37 @@
       "title": "Welt",
       "items": [
         {
-          "tag": "Israel · Regierung",
-          "title": "Netanjahu und Eisenkot sprechen über Einheitsregierung – gemeinsame Erklärung nennt erhebliche Differenzen",
-          "text": "Israels Premier Benjamin Netanjahu und Oppositionspolitiker Gadi Eisenkot trafen sich am Sonntag im Militärhauptquartier in Tel Aviv. In einer gemeinsamen Erklärung von Likud und Eisenkots Partei heißt es, das Gespräch sei sachlich verlaufen und beide Seiten wollten die erheblichen Differenzen überbrücken; eine Einigung gibt es nicht. Netanjahu hat laut Al Jazeera nicht gesagt, wann er das Amt in einer Rotation übergeben würde. Das Portal VINnews berichtet unter Berufung auf israelische Medien, das Treffen habe zwei Stunden gedauert und weitere Gespräche seien nicht zu erwarten; CBS/AP und Al Jazeera bestätigen das nicht. Eisenkots Frist zur Regierungsbildung läuft am 6. Dezember ab.",
-          "source": "Al Jazeera (13:26 Uhr), 29.11.",
-          "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government"
+          "tag": "Spanien · Wahl",
+          "title": "Spanien zählt aus: PP und Vox im Zwischenstand über der absoluten Mehrheit",
+          "text": "Nach Auszählung von 26,29 % der Stimmen kämen die konservative PP und die rechte Vox laut eldiario.es zusammen mit den zwei Sitzen der UPN auf 181 der 350 Mandate; die absolute Mehrheit liegt bei 176. Die Nachwahlbefragung von Sigma Dos für RTVE sieht die PP von Alberto Núñez Feijóo bei 129 bis 134 Sitzen, die PSOE von Regierungschef Pedro Sánchez bei 119 bis 124 und Vox bei 44 bis 48. Die Beteiligung lag um 18 Uhr bei 68,15 %; der Zwischenstand kann sich im Lauf der Nacht noch verschieben.",
+          "source": "eldiario.es (Liveticker, 21:32 Uhr), 29.11.",
+          "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html"
         },
         {
-          "tag": "Spanien · Wahl",
-          "title": "Spanien wählt: Beteiligung um 14 Uhr bei 45,5 % und damit höher als 2023",
-          "text": "Bei der vorgezogenen Parlamentswahl in Spanien hatten bis 14 Uhr nach Angaben des Innenministeriums 45,5 % der Berechtigten abgestimmt, nach 40,5 % zum selben Zeitpunkt bei der Wahl 2023. Die Wahllokale schließen um 20 Uhr, danach veröffentlicht das Innenministerium die vorläufige Auszählung; für eine Mehrheit sind 176 der 350 Sitze nötig.",
-          "source": "Reuters via MarketScreener (14:09 Uhr), 29.11.",
-          "url": "https://www.marketscreener.com/news/spanish-voter-turnout-at-45-5-so-far-higher-than-in-2023-election-ce7851ded88afe2c"
+          "tag": "Israel · Regierung",
+          "title": "Israel: Gespräche zwischen Netanjahu und Eisenkot ohne Einigung beendet – weiteres Treffen abgesagt",
+          "text": "Das rund zweistündige Gespräch zwischen dem geschäftsführenden Premier Benjamin Netanjahu und Oppositionsführer Gadi Eisenkot über eine Einheitsregierung ist ohne Ergebnis geblieben; ein geplantes weiteres Treffen der Verhandlungsteams wurde abgesagt. Laut tagesschau bot Netanjahu eine Rotation an, wollte Eisenkots Amtsantritt aber aus Sicherheitsgründen auf unbestimmte Zeit verschieben, was dieser ablehnte. Eisenkot setzt nun auf eine Regierung mit den Parteien seines Blocks und verhandelt mit Naftali Bennett; seine Frist läuft bis kommenden Sonntag und kann um 14 Tage verlängert werden.",
+          "source": "tagesschau (16:44 Uhr), 29.11.",
+          "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html"
         },
         {
           "tag": "Ukraine · Russland",
-          "title": "Russische Angriffe auf Odessa, Charkiw und Saporischschja: zwei Tote, mindestens 19 Verletzte",
-          "text": "In Odessa wurden nach Angaben von Militärgouverneur Oleh Kiper eine Frau getötet und fünf Menschen verletzt; getroffen wurden ein Wohnhaus, ein Spielzeuglager und ein landwirtschaftlicher Betrieb. In Charkiw gab es neun Verletzte, in Saporischschja starb laut Präsident Selenskyj eine Frau bei einem Gleitbombenangriff, fünf Menschen wurden verletzt. Die ukrainische Luftwaffe meldet 140 russische Drohnen in der Nacht, von denen 101 abgewehrt worden seien. Selenskyj schlug erneut eine Waffenruhe entlang der Frontlinie vor, der Kreml lehnt das ab; Russland will 1.017 ukrainische Drohnen abgefangen haben, was sich nicht überprüfen lässt.",
-          "source": "dpa-AFX via ariva.de (15:05 Uhr), 29.11.",
-          "url": "https://www.ariva.de/news/roundup-russlands-militaer-trifft-wohnhaus-in-odessa-tote-12223806"
+          "title": "Mindestens drei Zivilisten bei russischen Angriffen getötet – Moskau meldet 542 Drohnen Richtung Hauptstadtregion",
+          "text": "Seit Samstagabend starben nach ukrainischen Angaben je eine Frau in Odessa und Saporischschja sowie ein Mensch in Krementschuk; in Charkiw wurden neun Menschen verletzt. Die ukrainische Flugabwehr meldet 140 russische Drohnen, von denen 101 abgewehrt worden seien. Russland will in der Nacht 1.017 ukrainische Drohnen abgefangen haben, davon laut Moskaus Bürgermeister 542 mit Kurs auf die Hauptstadtregion; aus Belgorod werden ein Toter und sechs Verletzte gemeldet. Präsident Selenskyj schlug erneut eine Waffenruhe entlang der Front vor, der Kreml lehnt das ab.",
+          "source": "tagesschau (15:22 Uhr), 29.11.",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html"
         },
         {
           "tag": "Iran · Golf",
           "title": "Irans Revolutionsgarden: Zwei Öltanker in der Straße von Hormus auf Minen gelaufen",
-          "text": "Die Marine der Revolutionsgarden meldete am Sonntag laut der Agentur Tasnim, zwei Öltanker seien auf Seeminen gelaufen: einer mit mehr als zwei Millionen Barrel Rohöl nördlich des omanischen Hafens Chasab, ein zweiter beim Verlassen der Meerenge in deren östlichem Teil. In der Nacht hatte die Marine der Armee zunächst von einem brennenden Tanker gesprochen. Angaben zu den Besatzungen liegen nicht vor, eine unabhängige Bestätigung gibt es nicht.",
-          "source": "Middle East Eye (Liveblog, 11:07 Uhr MEZ), 29.11.",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-two-tankers-hit-naval-mines-strait-hormuz"
+          "text": "Die Marine der Revolutionsgarden meldete am Sonntag, zwei Öltanker seien auf Seeminen gelaufen und in Brand geraten: ein Supertanker mit mehr als zwei Millionen Barrel Rohöl nördlich des omanischen Hafens Chasab, ein zweiter beim Verlassen der Meerenge in deren östlichem Teil. Die Garden warnten Schiffe laut Anadolu davor, sich auf Zusagen des US-Regionalkommandos zu verlassen. Angaben zu den Besatzungen liegen nicht vor, eine unabhängige Bestätigung gibt es nicht.",
+          "source": "Anadolu, 29.11.",
+          "url": "https://www.aa.com.tr/en/energy/general/iran-says-2-violating-oil-tankers-hit-sea-mines-catch-fire-in-strait-of-hormuz/61295"
         },
         {
           "tag": "Schweiz · Abstimmungen",
-          "title": "Schweiz lehnt höhere Mehrwertsteuer für die 13. AHV-Rente ab – Ja zu Feuerwerksinitiative und Kriegsmaterialgesetz",
-          "text": "Die Schweizer Stimmberechtigten haben die Erhöhung der Mehrwertsteuer zur Finanzierung der 13. AHV-Rente laut swissinfo deutlicher abgelehnt, als es Umfragen erwarten ließen. Auch die Fairness-Initiative der Mitte zur Besteuerung scheiterte. Angenommen wurden die Feuerwerksinitiative und die Lockerung des Kriegsmaterialgesetzes, letztere mit unerwartet klarem Ja.",
+          "title": "Schweiz lehnt höhere Mehrwertsteuer für die 13. AHV-Rente ab – Ja zu Böllerverbot und gelockerten Waffenexporten",
+          "text": "Die Schweizer Stimmberechtigten haben die Erhöhung der Mehrwertsteuer zur Finanzierung der 13. AHV-Rente laut swissinfo deutlicher abgelehnt, als es Umfragen erwarten ließen. Angenommen wurden mit deutlicher Mehrheit das Verbot von lautem Feuerwerk für Privatpersonen und die Lockerung der Regeln für Rüstungsexporte; die Ukraine profitiert davon laut tagesschau nicht.",
           "source": "SWI swissinfo.ch, 29.11.",
           "url": "https://www.swissinfo.ch/ger/abstimmungen/resultate-der-abstimmung-vom-29-november-2026-in-der-schweiz/92358185"
         }
@@ -142,11 +149,11 @@
       "items": [
         {
           "tag": "Markt",
-          "title": "Bitcoin knapp unter 59.000 $, Ether bei 1.634 $ – Handelsvolumen fast halbiert",
-          "text": "Bitcoin notierte gegen 14:10 Uhr MEZ auf Coinbase bei rund 58.905 $ (−0,2 % in 24 h, −2,0 % in sieben Tagen; Spanne 58.200 bis 59.653 $), Ether bei 1.634 $ (−0,4 %, −2,9 % in sieben Tagen). TokenPost nennt für 13:21 Uhr MEZ 58.969 $ (−0,58 %) und ein 24-Stunden-Volumen von 14,07 Mrd. $, 47 % weniger als am Vortag. Der Fear-and-Greed-Index liegt bei 11 nach 10 am Samstag und bleibt im Bereich „extreme Angst“; die Bitcoin-Dominanz beträgt 58,5 %, auf die Börsen flossen netto 4.104 Bitcoin.",
-          "source": "The Company Chronicle (14:25 Uhr MEZ), 29.11.",
-          "url": "https://thecompanychronicle.com/story/crypto-prices-today-november-29-2026",
-          "impact": "Die Kurse bewegen sich bei dünnem Wochenendhandel in enger Spanne knapp über dem Samstagstief von rund 58.930 $. Mit dem Wochenschluss in der Nacht zum Montag entscheidet sich, ob die Serie von sieben Verlustwochen endet."
+          "title": "Bitcoin wieder über 60.000 $, Ether bei 1.665 $ – Anstieg am Nachmittag",
+          "text": "Bitcoin notierte um 21:35 Uhr MEZ laut CoinGecko bei rund 60.275 $ (+1,7 % in 24 h), Ether bei 1.665 $ (+1,2 %). Laut TokenPost stieg Bitcoin auf Binance binnen vier Stunden um 2,26 % von 58.733 $ auf 60.062 $ um 17:33 Uhr MEZ; in der Stunde davor wurden Short-Positionen im Wert von 280.000 $ liquidiert. Am frühen Nachmittag hatte der Kurs noch bei rund 58.905 $ gelegen, der Fear-and-Greed-Index stand bei 11 („extreme Angst“).",
+          "source": "CoinGecko (21:35 Uhr MEZ), 29.11.",
+          "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
+          "impact": "Der Kurs hat sich bei dünnem Wochenendhandel von den Tiefs um 58.200 bis 58.900 $ gelöst; die geringen Liquidationen sprechen für eine Bewegung ohne großen Hebel. Mit dem Wochenschluss in der Nacht zum Montag entscheidet sich, ob die Serie von sieben Verlustwochen endet."
         },
         {
           "tag": "ETF-Flüsse",
@@ -158,11 +165,11 @@
         },
         {
           "tag": "Öl · OPEC+",
-          "title": "OPEC+ verständigt sich laut Bloomberg grundsätzlich auf unveränderte Förderquoten im ersten Quartal 2027",
-          "text": "Die OPEC+-Länder haben sich nach einem Bloomberg-Bericht vom Sonntag im Grundsatz darauf geeinigt, ihre Förderquoten im ersten Quartal 2027 nicht zu verändern. Eine Erklärung von sieben Mitgliedsländern nach deren Treffen nannte keine neuen Förderziele für 2027; die geltenden Quoten laufen Ende 2026 aus. Brent hatte am 25. November laut Admirals bei 94,61 $ geschlossen.",
-          "source": "Finwire nach Bloomberg, 29.11.",
-          "url": "https://finwire.io/news/economy-news/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027-bloomberg",
-          "impact": "Ein hoher Ölpreis hält den Inflationsdruck aufrecht und stützt die Erwartung steigender Leitzinsen, was als Gegenwind für Risikoanlagen wie Kryptowerte gilt. Wie der Ölmarkt reagiert, zeigt sich erst mit Handelsbeginn in der Nacht zum Montag."
+          "title": "OPEC+ vertagt Entscheidung über Förder-Basiswerte auf Juni 2027 – Quoten im ersten Quartal im Grundsatz unverändert",
+          "text": "Die OPEC+-Minister haben am Sonntag per Videokonferenz die Entscheidung über neue Kapazitäts-Basiswerte, auf denen die Länderquoten beruhen, auf den 6. Juni 2027 verschoben, „oder früher, wenn die Marktlage es erlaubt“; neue Förderziele wurden nicht bekannt gegeben. Im Grundsatz sollen die geltenden Quoten in den ersten drei Monaten 2027 weiterlaufen, wie Bloomberg unter Berufung auf Delegierte berichtet. Brent hatte am Freitag bei 95,44 $ je Barrel geschlossen.",
+          "source": "MLQ.ai, 29.11.",
+          "url": "https://mlq.ai/news/opec-puts-off-2027-quota-baselines-until-june-as-capacity-row-drags-on/",
+          "impact": "Ein hoher Ölpreis hält den Inflationsdruck aufrecht und stützt die Erwartung steigender Leitzinsen, was als Gegenwind für Risikoanlagen wie Kryptowerte gilt. Wie der Ölmarkt auf die Vertagung und die Tankermeldungen aus der Straße von Hormus reagiert, zeigt sich mit Handelsbeginn in der Nacht zum Montag."
         },
         {
           "tag": "Notenbanken · Nasdaq",
@@ -174,22 +181,22 @@
         },
         {
           "tag": "Termin",
-          "title": "So 29.11.: Auszählung in Spanien ab 20 Uhr, Bitcoin-Wochenschluss",
-          "text": "Die Wahllokale in Spanien schließen um 20 Uhr, danach veröffentlicht das Innenministerium die vorläufige Auszählung. Bei Bitcoin entscheidet der Wochenschluss in der Nacht zum Montag, ob die Serie von sieben Verlustwochen endet.",
+          "title": "So 29.11.: Endergebnis in Spanien, Bitcoin-Wochenschluss",
+          "text": "Das Innenministerium in Madrid veröffentlicht die vorläufige Auszählung laufend; das Ergebnis wird im Lauf der Nacht erwartet. Bei Bitcoin entscheidet der Wochenschluss in der Nacht zum Montag, ob die Serie von sieben Verlustwochen endet.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "Mo 30.11.: Deutsche Inflationsrate, Lagarde im EU-Parlament, BGH-Urteil zu Impfschäden, Strategy verlässt die MSCI-Indizes, S-Bahn-Sperrung Zeuthen–Grünau",
-          "text": "Um 14:00 Uhr kommt die erste Schätzung der deutschen Verbraucherpreise für November (Prognose +2,8 % zum Vorjahr), um 17:30 Uhr spricht EZB-Präsidentin Lagarde im Wirtschaftsausschuss des EU-Parlaments. Der Bundesgerichtshof entscheidet, ob Bund oder Länder für mögliche Fehler bei Corona-Impfungen haften. Die US-Krypto-ETFs handeln ab 15:30 Uhr MEZ wieder; der Index-Ausschluss von Strategy wird nach US-Börsenschluss wirksam, zugleich ist Monatsschluss an den Märkten. In Berlin fahren ab 04:00 Uhr bis 4. Dezember keine S-Bahnen zwischen Zeuthen und Grünau.",
+          "title": "Mo 30.11.: Deutsche Inflationsrate, Lagarde im EU-Parlament, BGH-Urteil zu Impfschäden, Knesset-Sitzung, Strategy verlässt die MSCI-Indizes, S-Bahn-Sperrung Zeuthen–Grünau",
+          "text": "Um 14:00 Uhr kommt die erste Schätzung der deutschen Verbraucherpreise für November (Prognose +2,8 % zum Vorjahr), um 17:30 Uhr spricht EZB-Präsidentin Lagarde im Wirtschaftsausschuss des EU-Parlaments. Der Bundesgerichtshof entscheidet, ob Bund oder Länder für mögliche Fehler bei Corona-Impfungen haften. Für die Knesset-Sitzung in Israel gilt laut tagesschau strikte Anwesenheitspflicht. Die US-Krypto-ETFs handeln ab 15:30 Uhr MEZ wieder; der Index-Ausschluss von Strategy wird nach US-Börsenschluss wirksam, zugleich ist Monatsschluss an den Märkten. In Berlin fahren ab 04:00 Uhr bis 4. Dezember keine S-Bahnen zwischen Zeuthen und Grünau.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "Mi 2.12.: Kabinett könnte über Spritpreisdeckel entscheiden",
-          "text": "Der Entwurf ist in der Regierungsabstimmung; die Regelung soll laut tagesschau ab Januar gelten.",
+          "text": "Der Entwurf ist in der Regierungsabstimmung; die Preisobergrenze soll laut tagesschau ab dem 4. Januar den zu Silvester auslaufenden Tankrabatt ersetzen.",
           "source": "",
           "url": ""
         },
@@ -203,7 +210,7 @@
         {
           "tag": "Termin",
           "title": "So 6.12.: Frist für die Regierungsbildung in Israel",
-          "text": "Das Mandat von Gadi Eisenkot zur Regierungsbildung läuft laut Al Jazeera am 6. Dezember ab; eine Verlängerung um 14 Tage will er nicht beantragen.",
+          "text": "Gadi Eisenkot hat laut tagesschau zunächst bis Sonntag Zeit, eine Regierung zu bilden; die Frist kann um 14 Tage verlängert werden.",
           "source": "",
           "url": ""
         },

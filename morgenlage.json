@@ -1,24 +1,24 @@
 {
   "date": "Montag, 30. November 2026",
-  "stand": "11:41",
+  "stand": "16:44",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "59.979 $",
-      "change": "24-h-Wert nicht belegt (Stand 30.11., 10:00 MEZ · TokenPost (letzter belegter Kurs mit Zeitstempel); um 07:00 MEZ laut CoinCodex 60.107 $ (+0,89 % in 24 h))",
-      "dir": "warn"
+      "value": "59.556 $",
+      "change": "−0,1 % in 24 h (Stand 30.11., 14:05 MEZ · Coinbase via The Company Chronicle; danach laut CoinDesk unter 59.000 $, Yahoo-Ticker gegen 16:00 MEZ 59.016 $ (−1,5 %))",
+      "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.669 $",
-      "change": "24-h-Wert nicht belegt (Stand 30.11., 10:00 MEZ · TokenPost (letzter belegter Kurs mit Zeitstempel); um 07:00 MEZ laut CoinCodex 1.672,53 $ (+1,31 % in 24 h))",
-      "dir": "warn"
+      "value": "1.656 $",
+      "change": "+0,2 % in 24 h (Stand 30.11., 14:05 MEZ · Coinbase via The Company Chronicle; 7 Tage −3,8 %)",
+      "dir": "up"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "3,75–4,00 %",
-      "change": "Erhöhung am 9.12. erwartet (Markt preist einen Viertelpunkt auf 4,00–4,25 % zu 98,9 % ein (TokenPost, 30.11.) · Entscheid 9.12., 20:00 MEZ)",
+      "change": "Erhöhung am 9.12. erwartet (Viertelpunkt auf 4,00–4,25 % gilt als nahezu sicher (finanzen.net; TokenPost: 98,9 %, 30.11.) · Entscheid 9.12., 20:00 MEZ)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Welt: In Spanien kommen PP (132 Sitze plus 2 des Bündnisses UPN-PP) und Vox (52) laut Innenministerium zusammen auf 186 Mandate, zehn über der absoluten Mehrheit; Feijóo will mit Vox koalieren, Sánchez räumte die Niederlage ein, Merz, Macron und Trump gratulierten. Am Golf meldet Iran drei durch Minen getroffene Tanker; Außenminister Araghtschi nennt eine Öffnung der Straße von Hormus binnen zwei Tagen weiter möglich, wenn die USA Teherans Forderungen erfüllen.",
-    "Bund: Die Inflation ist im November in sieben gemeldeten Bundesländern gesunken (NRW und Hessen je 2,5 %, Bayern 2,6 %); die bundesweite Zahl kommt um 14:00 Uhr (Oktober: 2,8 %). Der Einzelhandelsumsatz stieg im Oktober real nur um 0,5 % statt erwarteter 1,5 %, die Importpreise lagen 12,2 % über dem Vorjahr. Im Rentenstreit wackelt der Kabinettsbeschluss vor Weihnachten; Kanzler Merz ist heute zur Papstaudienz in Rom.",
-    "Krypto und Berlin: Bitcoin ist wieder knapp unter 60.000 $ gefallen (59.979 $ um 10:00 Uhr MEZ, Ether 1.669 $); die US-Bitcoin-ETFs steuern mit 5,78 Mrd. $ auf einen Rekord-Monatsabfluss zu und handeln ab 15:30 Uhr MEZ wieder. Der DAX lag im frühen Handel 0,2 % im Plus bei 25.499 Punkten. In Berlin fahren bis Freitag keine S-Bahnen zwischen Zeuthen und Grünau, die Charlottenstraße in Mitte ist voll gesperrt, die A10 zwischen Erkner und Freienbrink ab 22:00 Uhr."
+    "Bund: Die Inflation ist im November laut Schnellschätzung des Statistischen Bundesamts auf 2,6 % gefallen (Oktober 2,8 %), die Kernrate stieg leicht auf 2,2 %; Energie kostete 9,6 % mehr als vor einem Jahr. Im Rentenstreit gibt es keine Einigung: Ein Regierungssprecher nennt keinen Termin, die SPD-Rentenexpertin Klose bezweifelt einen Gesetzgebungsstart vor Weihnachten. Kanzler Merz war rund 20 Minuten in Privataudienz bei Papst Leo XIV.",
+    "Welt: In Spanien will Wahlsieger Feijóo (PP) mit Vox koalieren, beide kommen zusammen auf 186 der 350 Sitze. Russland griff die Ukraine in der Nacht mit 139 Drohnen an; US-Präsident Trump nennt Kiews Bereitschaft zu einer Waffenruhe an der Frontlinie einen Fortschritt. In der Straße von Hormus wurden laut Al Jazeera binnen zwei Monaten mindestens sechs Schiffe mehrfach getroffen; die USA melden die Zerstörung eines iranischen Minenleger-Boots.",
+    "Krypto und Berlin: Bitcoin notierte um 14:05 Uhr MEZ bei 59.556 $ (−0,1 % in 24 h, Ether 1.656 $) und rutschte danach laut CoinDesk unter 59.000 $; der November bringt fast 25 % Verlust. Der Chicago-Einkaufsmanagerindex stieg überraschend auf 57,4, die US-Rendite für zehn Jahre auf 4,98 %, die Wall Street eröffnete fester. In Berlin ist die A10 ab 22:00 Uhr zwischen Erkner und Freienbrink gesperrt, am Dienstag ab 18:00 Uhr der Sachsendamm Richtung Dominicusstraße; auf dem Ostring fahren die S-Bahnen ab 22:00 Uhr nur im Pendelverkehr."
   ],
   "sections": [
     {
@@ -39,32 +39,32 @@
       "title": "Deutschland",
       "items": [
         {
+          "tag": "Konjunktur · Inflation",
+          "title": "Inflation fällt im November auf 2,6 % – Kernrate steigt leicht auf 2,2 %, Energie 9,6 % teurer als vor einem Jahr",
+          "text": "Die Verbraucherpreise lagen im November nach der Schnellschätzung des Statistischen Bundesamts voraussichtlich 2,6 % über dem Vorjahr, nach 2,8 % im Oktober und 3,3 % im September; gegenüber dem Vormonat sanken sie um 0,5 %. Die Kernrate ohne Energie und Nahrungsmittel stieg von 2,1 auf 2,2 %, Energie verteuerte sich um 9,6 % (Oktober: 12,7 %). Die Zahl liegt unter den Erwartungen: Eine Dow-Jones-Umfrage hatte unveränderte 2,8 % ergeben, eine Reuters-Umfrage 2,7 %. Der Tankrabatt läuft zum Jahreswechsel aus; der Sachverständigenrat erwartet laut aktiencheck Preisdruck bei Energie bis in die erste Jahreshälfte 2027.",
+          "source": "Destatis (Pressemitteilung), 30.11.",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+        },
+        {
           "tag": "Rente · Koalition",
-          "title": "Rentenstreit: Kabinettsbeschluss vor Weihnachten wackelt – Union und SPD bleiben bei ihren Positionen, Merz heute in Rom",
-          "text": "Die Koalition startet ohne Annäherung in die Woche: Unionsfraktionschef Thorsten Frei (CDU) hatte den Entwurf von Arbeitsminister Alexander Schweitzer (SPD) am Sonntag als „nicht akzeptabel“ bezeichnet und die Lücke auf etwa zehn Milliarden Euro beziffert, SPD-Chef Lars Klingbeil spricht von einem klugen Kompromiss, Schweitzer von einer guten Grundlage für eine Einigung. JU-Chef Johannes Winkel verlangt eine substanzielle Reform; laut Tagesspiegel hat CSU-Chef Markus Söder Übergangsfristen und Ausnahmen ins Gespräch gebracht. Die Koalition hat im Bundestag nur zwölf Stimmen Mehrheit. Kanzler Merz will den Kompromiss vor Weihnachten im Kabinett haben, dessen letzte Sitzung am 16. Dezember ist; er reist heute zu einer Audienz bei Papst Leo XIV. nach Rom. Ein Termin für einen Koalitionsausschuss zur Rente ist nicht bekannt.",
-          "source": "aktiencheck (07:15 Uhr), 30.11.",
-          "url": "https://aktiencheck.de/artikel/rentenstreit-der-koalition-kabinettsbeschluss-vor-weihnachten-wackelt-was"
+          "title": "Rentenstreit ohne Einigung: Regierungssprecher nennt keinen Termin – SPD-Expertin bezweifelt Gesetzgebung vor Weihnachten",
+          "text": "Ein Regierungssprecher sagte am Montag laut dpa, der beste Tag für eine Einigung wäre heute, es gehe aber um einen guten Kompromiss. SPD-Rentenexpertin Annika Klose stellte infrage, ob das Gesetzgebungsverfahren noch vor Weihnachten beginnen kann; zuletzt war nur noch von Eckpunkten bis Weihnachten die Rede. Arbeitsminister Alexander Schweitzer (SPD) will die abschlagsfreie Rente nach 45 Beitragsjahren erhalten, Zeiten mit Arbeitslosengeld, Krankengeld, Übergangsgeld oder Minijob aber nicht mehr anrechnen, wodurch nach seinen Angaben 27 % der bisher Berechtigten herausfielen. Die Union lehnt den Entwurf ab; drei CDU-Abgeordnete schlagen vor, die Regelung auf Menschen mit kleinem Einkommen zu begrenzen, was die SPD zurückweist. Die Koalition hat im Bundestag zwölf Stimmen Mehrheit.",
+          "source": "dpa via ad-hoc-news (15:12 Uhr), 30.11.",
+          "url": "https://www.ad-hoc-news.de/politik/rente-mit-63-schweitzer-schliesst-27-prozent-der-berechtigten-aus/70569648"
         },
         {
-          "tag": "Rente · Unternehmen",
-          "title": "Was der Rentenentwurf vorsieht: engere Regeln für die Rente nach 45 Jahren, Kapitalrente, Beitragssatz 21,9 % ab 2031",
-          "text": "Die abschlagsfreie Rente nach 45 Beitragsjahren soll bleiben, Zeiten mit Arbeitslosigkeit, Krankengeld, Minijob oder freiwilligen Beiträgen sollen aber nicht mehr zählen; laut Schweitzer verlören rund 27 % der bisher Berechtigten ihren Anspruch. Die Altersgrenze für die Frührente soll auf 64 steigen, der Abschlag je Monat von 0,3 auf 0,4 %. Bei der Altersteilzeit soll das Blockmodell ab 2030 entfallen und das Mindestalter von 55 auf 58 Jahre steigen. Für die Kapitalrente sollen Arbeitgeber und Beschäftigte ab 2028 zunächst 0,5 % des Bruttolohns einzahlen, ab 2031 dann 2 %; der Beitragssatz läge laut Entwurf 2031 bei 21,9 % statt heute 18,6 %.",
-          "source": "t-online (aktualisiert 06:25 Uhr), 30.11.",
-          "url": "https://www.t-online.de/nachrichten/deutschland/id_101551962/drama-um-die-rente-mit-63-das-ist-nicht-akzeptabel-.html"
-        },
-        {
-          "tag": "Konjunktur · Heute",
-          "title": "Inflation sinkt in den Bundesländern – Einzelhandel enttäuscht, Importpreise 12,2 % über Vorjahr; Bundeszahl um 14:00 Uhr",
-          "text": "Die Jahresteuerung ging im November in den bislang gemeldeten Ländern zurück: in Nordrhein-Westfalen von 2,7 auf 2,5 %, in Hessen von 2,9 auf 2,5 %, in Bayern von 2,8 auf 2,6 %, in Baden-Württemberg von 2,6 auf 2,5 %, in Sachsen von 2,8 auf 2,7 %, in Brandenburg von 2,9 auf 2,7 % und in Niedersachsen von 2,9 auf 2,8 %; Berlin ist laut dts die Ausnahme. Die bundesweite Schätzung kommt um 14:00 Uhr; der Dow-Jones-Konsens lag vorab bei unveränderten 2,8 %, eine Reuters-Umfrage bei 2,7 %. Der Einzelhandelsumsatz stieg im Oktober real um 0,5 % zum Vormonat (erwartet +1,5 %), der September wurde auf −1,8 % revidiert. Die Importpreise lagen im Oktober 12,2 % über dem Vorjahr (erwartet 11,7 %, September 10,4 %).",
-          "source": "Dow Jones via finanznachrichten.de (10:51 Uhr), 30.11.",
-          "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70258263-tabelle-bundeslaender-melden-deutliche-verbraucherpreisrueckgaenge-015.htm"
+          "tag": "Kanzler · Rom",
+          "title": "Merz rund 20 Minuten in Privataudienz bei Papst Leo XIV. – Ukraine, KI und Demokratie als Themen, danach Termin bei Meloni",
+          "text": "Kanzler Friedrich Merz ist am Montag im Vatikan erstmals von Papst Leo XIV. unter vier Augen empfangen worden; das Gespräch dauerte laut KNA rund 20 Minuten. Nach Merz’ Angaben ging es um den Krieg in der Ukraine und Wege zum Frieden, um künstliche Intelligenz und um den Zustand der Demokratie; er erneuerte die Einladung an den Papst nach Deutschland. Anschließend war ein Treffen mit Italiens Regierungschefin Giorgia Meloni im Palazzo Chigi angesetzt, bei dem es laut dpa-Vorbericht um den Streit über den EU-Finanzrahmen 2028 bis 2034 gehen dürfte; Ergebnisse lagen in diesem Lauf nicht vor.",
+          "source": "KNA via katholisch.de (13:47 Uhr), 30.11.",
+          "url": "https://www.katholisch.de/papst-und-vatikan/bundeskanzler-merz-von-papst-leo-xiv-in-privataudienz-empfangen"
         },
         {
           "tag": "Börse · Unternehmen",
-          "title": "DAX im frühen Handel 0,2 % fester bei 25.499 Punkten – Chipwerte gefragt, adidas schwächer; Spritpreisdeckel soll ab 4. Januar gelten",
-          "text": "Der DAX legte am Montagvormittag um 0,2 % auf 25.499 Punkte zu, der MDAX um 0,5 % auf 29.847 (dpa-AFX, 10:07 Uhr); am Freitag hatte der DAX bei 25.441 geschlossen. Gestützt wurde der Markt von einem Kurssprung in Südkorea nach der Ausweitung eines Stabilisierungsfonds und günstigeren Bewertungen nach dem schwachen November, belastet von Zinssorgen, dem starken Dollar und der Unsicherheit um den Rechenzentrenausbau in den USA. Infineon gewann 2,8 %, Siemens Energy 2,4 %, adidas verlor über 1 %. Für Unternehmen weiter wichtig: Die Koalition will laut dpa ab dem 4. Januar eine Preisobergrenze an der Zapfsäule einführen, die den auslaufenden Tankrabatt ablöst.",
-          "source": "dpa-AFX via finanzen.net (10:07 Uhr), 30.11.",
-          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-eroeffnung-dax-erholt-sich-etwas-weiter-16092910"
+          "title": "DAX am Nachmittag nur knapp im Plus bei 25.494 Punkten – Chipwerte gefragt, MTU, adidas und Puma schwächer",
+          "text": "Der DAX lag um 15:41 Uhr auf Xetra 0,21 % im Plus bei 25.494,47 Punkten (finanzen.ch); kurz nach 16:00 Uhr zeigte dieselbe Seite ihn nahezu unverändert bei rund 25.440. Am Mittag hatte er laut dpa-AFX 0,2 % höher bei 25.480 gestanden, der MDAX war auf 29.683 Punkte ins Minus gedreht. Gestützt wurde der Markt von günstigeren Bewertungen nach dem schwachen November und einem Kurssprung in Südkorea, gebremst von Zinssorgen und der Unsicherheit um den Ausbau der US-Rechenzentren. Infineon und Siemens Energy gewannen je rund 3 %, MTU verlor nach dem Kapitalmarkttag mehr als 2 %, adidas und Puma je mehr als 1 %.",
+          "source": "finanzen.ch (15:41 Uhr), 30.11.",
+          "url": "https://www.finanzen.ch/nachrichten/aktien/dax-aktuell-dax-nachmittags-in-der-gewinnzone-1036808992"
         }
       ]
     },
@@ -73,30 +73,30 @@
       "title": "Berlin",
       "items": [
         {
-          "tag": "Verkehr · Montag",
-          "title": "Keine S-Bahnen zwischen Zeuthen und Grünau, Charlottenstraße voll gesperrt – A10 ab 22:00 Uhr zwischen Erkner und Freienbrink dicht",
-          "text": "Seit 04:00 Uhr und bis Freitag, 4. Dezember, fahren auf der S46 und S8 keine Züge zwischen Zeuthen und Grünau, es gibt barrierefreie Ersatzbusse. Die Charlottenstraße in Mitte ist seit 06:00 Uhr bis Freitag zwischen Behrenstraße und Französischer Straße wegen Kranarbeiten voll gesperrt. Die A10 wird von Montag, 22:00 Uhr, bis voraussichtlich Dienstag, 04:00 Uhr, zwischen Erkner und Freienbrink in beiden Richtungen gesperrt; die S7 fährt in den Nächten zu Dienstag und Mittwoch von 21:30 bis 01:30 Uhr nicht zwischen Wannsee und Potsdam Hauptbahnhof. Neue Engstellen gibt es unter anderem in der Oberspreestraße in Köpenick (rund zwei Wochen), am Hultschiner Damm in Mahlsdorf (bis Mitte Januar) und in der Falkenseer Chaussee (bis Ende März 2027). Von 17:30 bis 19:00 Uhr zieht ein Fahrradkorso vom Savignyplatz über die Kantstraße.",
-          "source": "Berliner Kurier (19:09 Uhr), 29.11.",
-          "url": "https://www.berliner-kurier.de/article/verkehr-berlin-montag-baustellen-koepenick-mahlsdorf-mitte-s-bahn-zeuthen-10647783"
+          "tag": "Verkehr · Heute und Dienstag",
+          "title": "A10 ab 22:00 Uhr gesperrt – Dienstag Sachsendamm abends dicht, Pendelverkehr auf dem Ostring der S-Bahn",
+          "text": "Die A10 ist von Montag, 22:00 Uhr, bis voraussichtlich Dienstag, 04:00 Uhr, zwischen Erkner und Freienbrink in beiden Richtungen gesperrt; bis 19:00 Uhr zieht ein Fahrradkorso vom Savignyplatz über die Kantstraße. Bis Freitag fahren keine S-Bahnen zwischen Zeuthen und Grünau (S46, S8, Ersatzbusse), die Charlottenstraße in Mitte bleibt zwischen Behrenstraße und Französischer Straße voll gesperrt. Für Dienstag meldet die Verkehrsinformationszentrale: Der Sachsendamm in Schöneberg ist von 18:00 bis 06:00 Uhr Richtung Dominicusstraße gesperrt, die Zufahrt zur A100 ist dort nicht möglich; an der Greifswalder Straße/Erich-Weinert-Straße kann von 07:00 Uhr bis Mittwoch, 07:00 Uhr, nicht links abgebogen werden; An der Wuhlheide ist Richtung Köpenick bis Ende Januar 2027 nur ein Fahrstreifen frei. Auf S41, S42, S8 und S85 gibt es von 22:00 bis 01:30 Uhr Pendelverkehr im 10-Minuten-Takt zwischen Treptower Park und Ostkreuz.",
+          "source": "Verkehrsinformationszentrale Berlin (Vorschau für 1.12.)",
+          "url": "https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/"
         },
         {
           "tag": "Polizei",
-          "title": "Drei 15-Jährige am Mauerpark mit Schreckschusswaffen beraubt – Axt-Überfall auf Supermarkt, Schüsse auf Pflegedienst-Tür",
-          "text": "Am Samstag gegen 20 Uhr wurden drei 15-Jährige nahe dem Mauerpark von sechs Personen verfolgt und in der Eberswalder Straße mit zwei mutmaßlichen Schreckschusswaffen bedroht; die Täter erbeuteten zwei Jacken, ein Basecap und etwas Bargeld und entkamen unerkannt. Gegen 21:30 Uhr überfielen drei Maskierte mit Axt und mutmaßlicher Schusswaffe einen Supermarkt an der Eldenaer Straße in Prenzlauer Berg und flohen ohne Beute. In der Blissestraße in Wilmersdorf wurden an der Tür eines Pflegedienstes vier Einschusslöcher gefunden; in Friedrichshain nahmen Zivilkräfte einen 31-Jährigen mit mutmaßlichen Drogen, Bargeld, Machete und Messer fest. Bis zum späten Montagvormittag hat die Polizei keine neuen Pressemeldungen veröffentlicht.",
-          "source": "Polizei Berlin (Mauerpark, 13:22 Uhr), 29.11.",
-          "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1745128.php"
+          "title": "Juwelier in Mitte beraubt, Durchsuchungen bei mutmaßlichen Drogenhändlern – Fahndung mit Videobildern nach Raubversuch in der S7",
+          "text": "Die Polizei sucht nach einem Raub bei einem Juwelier in Mitte zwei Männer. In Berlin und Brandenburg gab es am Montag Durchsuchungen bei mutmaßlichen Drogenhändlern; in Steglitz-Zehlendorf brannte ein Transporter, in Treptow-Köpenick setzten Einsatzkräfte nach einer Unfallflucht ein Distanzelektroimpulsgerät ein, in Tempelhof-Schöneberg wurden zwei Sprayer vorläufig festgenommen. Mit Videoaufnahmen fahndet die Polizei nach zwei Männern, die am 27. Januar am S-Bahnhof Mehrower Allee und in der S7 von einem 16-Jährigen Bargeld gefordert und ihn mit einer Schusswaffe bedroht haben sollen; der Jugendliche blieb unverletzt. Nähere Angaben zu den Fällen vom Montag lagen in diesem Lauf nur als Kurzmeldungen vor.",
+          "source": "news.de (Überblick, Stand 13:00 Uhr), 30.11.",
+          "url": "https://www.news.de/lokales/856995302/berlin-news-heute-aktuell-am-30-11-2026-lokal-nachrichten-zu-polizei-news/1/"
         },
         {
           "tag": "Senat · Stadt",
-          "title": "Senat vergibt Auftrag für Abriss der Brücken am Breitenbachplatz – Pergamonmuseum startet Ticketvorverkauf am 1. Dezember",
-          "text": "Der Senat hat laut Tagesspiegel den Auftrag für den Abriss der Brücken am Breitenbachplatz vergeben, ein Termin ist geplant. Für das sanierte Pergamonmuseum beginnt am Dienstag, 1. Dezember, der Ticketvorverkauf; der Pergamonaltar soll ab Juni 2027 wieder öffentlich zu sehen sein. Bei der S-Bahn gab es bis zum späten Montagvormittag laut S-Bahn-Meldungen keine neue Störung durch Polizeieinsätze; die Störung in Schönholz vom Sonntag war um 16:00 Uhr beendet.",
-          "source": "Tagesspiegel (Breitenbachplatz), abgerufen 30.11.",
-          "url": "https://www.tagesspiegel.de/berlin/auftrag-vergeben-termin-geplant-brucken-am-breitenbachplatz-werden-bald-abgerissen-16326407.html"
+          "title": "Radfahrer verklagen den Senat: Verwaltungsgericht verhandelt am Donnerstag – Koalitionsverhandlungen gehen in die heiße Phase",
+          "text": "Das Verwaltungsgericht Berlin verhandelt am Donnerstag, 3. Dezember, ab 09:30 Uhr zwei Klagen auf sichere Radwege: für den Nordteil der Schönhauser Allee, wo die Radwege auf dem Gehweg laut Kläger nur 1,50 bis 1,60 Meter breit sind, und für die Treskowallee in Karlshorst zwischen Rheinsteinstraße und Waldowallee. Beklagt ist die Verkehrsverwaltung von Senatorin Ute Bonde (CDU), unterstützt werden die Klagen vom Verein Changing Cities; eine Entscheidung könnte laut Berliner Zeitung noch am selben Tag fallen. Die Koalitionsverhandlungen von Linken, Grünen und SPD gehen laut dem Tagesüberblick von news.de in die heiße Phase. Am Dienstag startet der Ticketvorverkauf für das sanierte Pergamonmuseum; der ICE Berlin–Paris fährt ab Mitte Dezember wieder ohne Umstieg.",
+          "source": "Berliner Zeitung (12:07 Uhr), 30.11.",
+          "url": "https://www.berliner-zeitung.de/article/fahren-sie-doch-woanders-radfahrer-verklagen-berliner-senat-jetzt-entscheidet-das-gericht-10650121"
         },
         {
           "tag": "Wirtschaft · Handel",
           "title": "Weihnachtsgeschäft in Berlin und Brandenburg läuft schleppend an – Inflation in Berlin sinkt anders als in anderen Ländern nicht",
-          "text": "Die Umsätze in der Woche vor dem ersten Advent waren laut Handelsverband Berlin-Brandenburg in allen Branchen nicht zufriedenstellend; Black Friday und Black Week brachten kaum zusätzliche Käufer. Die Geschäfte waren am Wochenende gut besucht, die Kaufzurückhaltung aber deutlich; nur Weihnachtssüßigkeiten verkaufen sich deutlich besser. Die Händler wollen wenigstens den Vorjahresumsatz erreichen; bundesweit rechnet der HDE für November und Dezember mit 129,2 Milliarden Euro, nominal zwei Prozent mehr. Bei den am Montag gemeldeten Verbraucherpreisen ist Berlin laut dts die Ausnahme: Anders als in den übrigen Ländern ging die Inflationsrate im November hier nicht zurück; in Brandenburg sank sie von 2,9 auf 2,7 %.",
+          "text": "Die Umsätze in der Woche vor dem ersten Advent waren laut Handelsverband Berlin-Brandenburg in allen Branchen nicht zufriedenstellend; Black Friday und Black Week brachten kaum zusätzliche Käufer. Die Geschäfte waren am Wochenende gut besucht, die Kaufzurückhaltung aber deutlich; nur Weihnachtssüßigkeiten verkaufen sich deutlich besser. Die Händler wollen wenigstens den Vorjahresumsatz erreichen. Bei den am Montag gemeldeten Verbraucherpreisen ist Berlin laut dts die Ausnahme: Anders als in den übrigen Ländern ging die Inflationsrate im November hier nicht zurück; in Brandenburg sank sie von 2,9 auf 2,7 %, bundesweit auf 2,6 %.",
           "source": "dpa via Tagesspiegel (17:39 Uhr), 29.11.",
           "url": "https://www.tagesspiegel.de/berlin/dpa-weihnachtsgeschaft-in-berlin-lauft-schleppend-an--nur-ein-bereich-brummt-16343632.html"
         }
@@ -108,38 +108,38 @@
       "items": [
         {
           "tag": "Spanien · Wahl",
-          "title": "Spanien: PP und Vox mit 186 Sitzen – Feijóo will mit Vox koalieren, Glückwünsche von Merz, Macron und Trump",
-          "text": "Nach Zahlen des Innenministeriums kommt die konservative PP von Alberto Núñez Feijóo auf 132 der 350 Sitze, dazu zwei Mandate des Bündnisses UPN-PP in Navarra; die rechte Vox erreicht 52, die PSOE von Regierungschef Pedro Sánchez 116, fünf weniger als bisher. PP und Vox liegen mit 186 Mandaten zehn über der absoluten Mehrheit, die Wahlbeteiligung war mit fast 80 % die höchste seit der Rückkehr zur Demokratie. Feijóo will laut dpa eine Koalition mit Vox bilden, muss sich mit deren Chef Santiago Abascal aber noch auf die Details einigen; Sánchez räumte die Niederlage ein. Kanzler Merz, Frankreichs Präsident Macron, Italiens Regierungschefin Meloni, EU-Ratspräsident Costa und Kommissionschefin von der Leyen gratulierten; US-Präsident Trump sprach von großartigen Neuigkeiten.",
+          "title": "Spanien: PP und Vox mit 186 Sitzen – Feijóo will mit Vox koalieren, Sánchez spricht von „trauriger Nacht“",
+          "text": "Nach Zahlen des Innenministeriums kommt die konservative PP von Alberto Núñez Feijóo auf 132 der 350 Sitze, dazu zwei Mandate des Bündnisses UPN-PP in Navarra; die rechte Vox erreicht 52, die PSOE von Regierungschef Pedro Sánchez 116. PP und Vox liegen mit 186 Mandaten zehn über der absoluten Mehrheit, die Wahlbeteiligung lag bei fast 80 %. Feijóo sagte, die Wähler hätten einen radikalen Wandel verlangt, und will eine Koalition mit Vox bilden; die Details muss er mit deren Chef Santiago Abascal noch aushandeln. Sánchez räumte die Niederlage ein und sprach von einer traurigen Nacht für das Land. Merz, Macron, Meloni und die EU-Spitzen gratulierten; die europäischen Märkte reagierten laut Reuters stabil.",
           "source": "dpa-AFX via ad-hoc-news (11:01 Uhr), 30.11.",
           "url": "https://www.ad-hoc-news.de/wirtschaft/roundup-2-spaniens-rechte-feiert-ende-der-aera-von-sozialist-s-nchez/70568804"
         },
         {
           "tag": "Iran · Golf",
-          "title": "Straße von Hormus: Iran meldet drei durch Minen getroffene Tanker – Araghtschi hält Öffnung binnen zwei Tagen für möglich",
-          "text": "Die Revolutionsgarden meldeten am Sonntag drei Öltanker, die nach Minentreffern explodiert seien, den dritten zwei Kilometer vor der Insel Ghanam; Irans Marine macht die Nutzung nicht genehmigter Routen verantwortlich, eine unabhängige Bestätigung gibt es nicht. Außenminister Abbas Araghtschi sagte, der Vorschlag, die Meerenge binnen zwei Tagen zu öffnen, liege weiter auf dem Tisch, falls die USA Teherans Forderungen erfüllen; neue Entwicklungen in den Gesprächen gebe es nicht. Das US-Kommando Centcom teilte in der Nacht mit, es habe ein unbemanntes iranisches Boot zerstört, bevor es Minen legen konnte, und weist die Darstellung einer geschlossenen Meerenge zurück. Laut NPR geben die Huthi an, zwei saudische Gasanlagen getroffen zu haben; Irans Außenamtssprecher nannte den tödlichen Drohnenangriff auf Kuwait vom Donnerstag am Montag eine mögliche Aktion unter falscher Flagge.",
-          "source": "Al Jazeera, 30.11.",
-          "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
-        },
-        {
-          "tag": "Israel · Regierung",
-          "title": "Israel: Gespräche zwischen Netanjahu und Eisenkot ohne Einigung beendet – weiteres Treffen abgesagt",
-          "text": "Das rund zweistündige Gespräch zwischen dem geschäftsführenden Premier Benjamin Netanjahu und Oppositionsführer Gadi Eisenkot über eine Einheitsregierung ist ohne Ergebnis geblieben; ein geplantes weiteres Treffen der Verhandlungsteams wurde abgesagt. Laut tagesschau bot Netanjahu eine Rotation an, wollte Eisenkots Amtsantritt aber aus Sicherheitsgründen auf unbestimmte Zeit verschieben, was dieser ablehnte. Eisenkot setzt nun auf eine Regierung mit den Parteien seines Blocks und verhandelt mit Naftali Bennett; seine Frist läuft bis kommenden Sonntag und kann um 14 Tage verlängert werden.",
-          "source": "tagesschau (16:44 Uhr), 29.11.",
-          "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html"
+          "title": "Straße von Hormus: Mindestens sechs Schiffe in zwei Monaten mehrfach getroffen – USA melden Zerstörung eines Minenleger-Boots",
+          "text": "Nach einer Auswertung von Al Jazeera wurden in den vergangenen zwei Monaten mindestens sechs Schiffe mehr als einmal angegriffen (Angabe der EOS Risk Group); Lloyd’s List zählt für Oktober und November mehr als 50 Angriffe, der Ölverkehr durch die Meerenge ist zuletzt um 40 % gesunken. Die Revolutionsgarden hatten am Sonntag weitere Tanker gemeldet, die auf Minen gelaufen seien. Das US-Kommando Centcom teilte in der Nacht mit, es habe ein unbemanntes iranisches Boot zerstört, bevor es Minen legen konnte. Außenminister Abbas Araghtschi sagte, der Vorschlag, die Meerenge binnen zwei Tagen zu öffnen, liege weiter auf dem Tisch, falls die USA Teherans Forderungen erfüllen. Irans Außenamtssprecher wies die Verantwortung für den Drohnenangriff auf Kuwait zurück, bei dem zwei italienische Vertragsarbeiter starben.",
+          "source": "Al Jazeera (Analyse), 30.11.",
+          "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz"
         },
         {
           "tag": "Ukraine · Russland",
-          "title": "Ukraine: Fünf Verletzte bei nächtlichem Angriff auf Saporischschja – am Sonntag Tote in Winnyzja und Odessa",
-          "text": "Bei einem russischen Angriff auf Saporischschja wurden in der Nacht zum Montag nach ukrainischen Angaben fünf Menschen verletzt, darunter zwei Kinder. Am Sonntag starben nach ukrainischen Angaben zwei Menschen in Winnyzja und mindestens einer in Odessa, zuvor waren Tote aus Saporischschja und Krementschuk gemeldet worden; russische Drohnen trafen zudem erneut eine Tabakfabrik in Priluky. Die Ukraine meldete einen Angriff auf eine Chemieanlage im russischen Togliatti; Moskaus Bürgermeister sprach von 542 ukrainischen Drohnen mit Kurs auf die Hauptstadtregion. Präsident Selenskyj hatte erneut eine Waffenruhe entlang der Front vorgeschlagen, der Kreml lehnt das ab.",
-          "source": "ZDFheute (Liveblog, Eintrag 04:32 Uhr), 30.11.",
-          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"
+          "title": "Ukraine: Russland greift mit 139 Drohnen an – Trump nennt Kiews Bereitschaft zur Waffenruhe an der Front einen „Fortschritt“",
+          "text": "Russland hat die Ukraine in der Nacht zum Montag nach ukrainischen Angaben mit 139 Drohnen angegriffen; 104 wurden abgefangen oder gestört, Einschläge gab es an 22 Orten. In Saporischschja wurden fünf Menschen verletzt, darunter zwei Kinder. US-Präsident Donald Trump nannte die Bereitschaft der Ukraine zu einer Waffenruhe entlang der aktuellen Kontaktlinie einen Fortschritt; zu einer G20-Einladung für Präsident Selenskyj sagte er, man werde sehen. Kremlsprecher Dmitri Peskow äußerte die Hoffnung auf eine weitere Runde trilateraler Gespräche vor Jahresende. Der Krieg war auch Thema der Audienz von Kanzler Merz beim Papst.",
+          "source": "BuzzFeed/Ippen via Yahoo Nachrichten (14:07 Uhr MEZ), 30.11.",
+          "url": "https://de.nachrichten.yahoo.com/ukraine-krieg-trump-sieht-fortschritt-130748324.html"
         },
         {
-          "tag": "Schweiz · Abstimmungen",
-          "title": "Schweiz lehnt höhere Mehrwertsteuer für die 13. AHV-Rente ab – Ja zu Böllerverbot und gelockerten Waffenexporten",
-          "text": "Die Schweizer Stimmberechtigten haben die Erhöhung der Mehrwertsteuer zur Finanzierung der 13. AHV-Rente laut swissinfo deutlicher abgelehnt, als es Umfragen erwarten ließen. Angenommen wurden mit deutlicher Mehrheit das Verbot von lautem Feuerwerk für Privatpersonen und die Lockerung der Regeln für Rüstungsexporte; die Ukraine profitiert davon laut tagesschau nicht.",
-          "source": "SWI swissinfo.ch, 29.11.",
-          "url": "https://www.swissinfo.ch/ger/abstimmungen/resultate-der-abstimmung-vom-29-november-2026-in-der-schweiz/92358185"
+          "tag": "Israel · Regierung",
+          "title": "Israel: Eisenkot sieht Gespräche mit dem Likud in der Sackgasse und appelliert an Bennett – Frist läuft bis Sonntag",
+          "text": "Oppositionsführer Gadi Eisenkot bezeichnete die Gespräche mit dem Likud des geschäftsführenden Premiers Benjamin Netanjahu laut Times of Israel als festgefahren und rief Naftali Bennett auf, sich einer Regierung seines Blocks anzuschließen. Bennett hält sich nach einem Bericht der Jerusalem Post die Option einer Einheitsregierung mit Netanjahu offen und verlangt von Eisenkot einen Plan zur Wehrpflicht für Ultraorthodoxe. Eisenkots Frist zur Regierungsbildung läuft bis kommenden Sonntag und kann um 14 Tage verlängert werden. Israel hat laut ZDFheute zudem einem internationalen Truppeneinsatz im Gazastreifen zugestimmt.",
+          "source": "Times of Israel (Liveblog), 30.11.",
+          "url": "https://www.timesofisrael.com/liveblog-november-30-2026/"
+        },
+        {
+          "tag": "Den Haag · Brüssel",
+          "title": "Duterte-Prozess vor dem Internationalen Strafgerichtshof beginnt – EU-Handelsminister beraten über neue US-Zölle",
+          "text": "Vor dem Internationalen Strafgerichtshof in Den Haag beginnt am Montag laut ZDFheute der Prozess gegen den früheren philippinischen Präsidenten Rodrigo Duterte. In Brüssel beraten die Handelsminister der EU über neue US-Zölle; Ergebnisse lagen in diesem Lauf nicht vor. In der Schweiz hatten die Stimmberechtigten am Sonntag eine höhere Mehrwertsteuer für die 13. AHV-Rente abgelehnt und ein Verbot von lautem Feuerwerk für Privatpersonen angenommen.",
+          "source": "ZDFheute (06:57 Uhr), 30.11.",
+          "url": "https://www.zdfheute.de/briefing/merz-papst-rente-ferber-zdfheute-update-100.html"
         }
       ]
     },
@@ -149,68 +149,68 @@
       "items": [
         {
           "tag": "Markt",
-          "title": "Bitcoin fällt wieder knapp unter 60.000 $ – Erholung aus dem asiatischen Handel verpufft, WLFI-Token bricht ein",
-          "text": "Bitcoin notierte um 10:00 Uhr MEZ bei 59.979 $, Ether bei 1.669 $ (TokenPost); Cointelegraph nannte kurz darauf rund 59.640 $. Am frühen Morgen hatte Bitcoin noch über 60.400 $ gelegen, um 07:00 Uhr MEZ bei 60.107 $ (+0,89 % in 24 h, CoinCodex). Im November hat Bitcoin damit rund 23 % verloren und liegt unter den gleitenden Durchschnitten der letzten 50, 100 und 200 Tage. Der Fear-and-Greed-Index stand laut KuCoin bei 19 nach 12. Der Token WLFI von World Liberty Financial verlor über das Wochenende mehr als 50 %, der zugehörige Stablecoin USD1 fiel kurzzeitig auf etwa 0,94 $ und erholte sich wieder auf knapp 1 $.",
-          "source": "TokenPost (10:17 Uhr MEZ), 30.11.",
-          "url": "https://www.tokenpost.com/news/investing/64919",
-          "impact": "Die Marke von 60.000 $ ist umkämpft: Die Erholung vom Morgen hat nicht gehalten, das Sonntagstief lag bei rund 58.300 $. Eine belegte 24-Stunden-Veränderung zum Kurs von 10:00 Uhr lag in diesem Lauf nicht vor. Die nächsten Impulse kommen mit der deutschen Inflationszahl um 14:00 Uhr und dem US-ETF-Handel ab 15:30 Uhr MEZ."
+          "title": "Bitcoin rutscht unter 59.000 $ – November mit fast 25 % Verlust, „Death Cross“ rückt näher",
+          "text": "Bitcoin notierte um 14:05 Uhr MEZ auf Coinbase bei 59.556 $ (−0,1 % in 24 h, Tagesspanne 58.695 bis 60.928 $), Ether bei 1.656 $ (+0,2 %). Danach fiel Bitcoin laut CoinDesk unter 59.000 $; der Yahoo-Finance-Ticker zeigte gegen 16:00 Uhr MEZ 59.016 $ (−1,5 %). Für den November zeichnet sich damit ein Verlust von fast 25 % ab. Der 50-Tage-Durchschnitt (72.836 $) nähert sich dem 200-Tage-Durchschnitt (71.498 $) von oben, das Verhältnis von Put- zu Call-Optionen liegt laut Glassnode bei knapp 0,85. Der Miner MARA und die Firma Silvia finanzierten eine Übernahme beziehungsweise Aktienrückkäufe teils mit Bitcoin-Verkäufen.",
+          "source": "The Company Chronicle (Coinbase-Kurse 14:05 Uhr MEZ), 30.11.",
+          "url": "https://thecompanychronicle.com/story/crypto-prices-today-november-30-2026",
+          "impact": "Die Marke von 60.000 $ hat nicht gehalten, obwohl die US-Aktienmärkte fester eröffneten; das Tief des Ausverkaufs vom 21. November lag bei rund 55.000 $. Verkäufe aus Unternehmensbeständen kommen zu den ETF-Abflüssen hinzu. Heute ist Monatsschluss, die nächsten größeren Impulse kommen mit den US-Daten ab Dienstag."
         },
         {
           "tag": "ETF-Flüsse",
-          "title": "Bitcoin-ETFs vor Rekord-Monatsabfluss von 5,78 Mrd. $ – Fondsvermögen seit Ende Oktober um 27 % geschrumpft",
-          "text": "Aus den US-Spot-Bitcoin-ETFs flossen am Freitag netto 389 Mio. $ ab, es war der achte Handelstag in Folge. Der November summiert sich vor dem letzten Handelstag auf 5,78 Mrd. $ und liegt rund 28 % über dem bisherigen Rekord von 4,51 Mrd. $ aus dem Juni. Das Nettovermögen der Fonds sank auf 71,34 Mrd. $ nach 98,14 Mrd. $ Ende Oktober. Die Ether-ETFs verzeichneten laut TokenPost mit 287 Mio. $ in der vergangenen Woche die neunte Abflusswoche in Folge.",
-          "source": "Cointelegraph (10:09 Uhr MEZ), 30.11.",
-          "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session",
-          "impact": "Die institutionelle Nachfrage über ETFs bleibt negativ. Die US-Fonds handeln heute ab 15:30 Uhr MEZ wieder, es ist der letzte Handelstag des Monats; ob die Serie einen neunten Tag erreicht, zeigen die Daten am Dienstagmorgen. Nach US-Börsenschluss scheiden zudem Strategy und Metaplanet aus den MSCI-Indizes aus."
+          "title": "Bitcoin-ETFs vor Rekord-Monatsabfluss von 5,78 Mrd. $ – Strategy verlässt nach US-Börsenschluss die MSCI-Indizes",
+          "text": "Aus den US-Spot-Bitcoin-ETFs flossen am Freitag netto 389 Mio. $ ab, davon 327 Mio. $ aus dem iShares-Fonds IBIT von BlackRock; es war der achte Handelstag in Folge. Der November summiert sich vor dem letzten Handelstag auf 5,78 Mrd. $ und übertrifft den bisherigen Rekord von 4,51 Mrd. $ aus dem Juni. Das Nettovermögen der Fonds liegt bei 71,34 Mrd. $. Die Ether-ETFs verzeichneten laut TokenPost die neunte Abflusswoche in Folge. Mit dem Indexwechsel nach US-Börsenschluss scheidet Strategy aus den MSCI-Indizes aus.",
+          "source": "finanzen.net (10:15 Uhr), 30.11.",
+          "url": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-schwaechster-monat-seit-2022-droht-bitcoin-bei-59-400-dollar-strategy-fliegt-heute-abend-aus-den-msci-indizes-00-16092931",
+          "impact": "Die institutionelle Nachfrage über ETFs bleibt negativ. Ob die Abflussserie am heutigen letzten Handelstag des Monats einen neunten Tag erreicht, zeigen die Daten am Dienstagmorgen. Der MSCI-Ausschluss kann zum Handelsschluss Umschichtungen indexgebundener Fonds bei Strategy auslösen."
         },
         {
-          "tag": "Öl · OPEC+",
-          "title": "Brent nach OPEC+-Vertagung unter 96 $ – Förderziele bleiben bis Ende des ersten Quartals 2027 unverändert",
-          "text": "Die OPEC+ hat die Entscheidung über neue Förder-Basiswerte auf den 6. Juni 2027 verschoben und lässt die geltenden Förderziele bis Ende des ersten Quartals 2027 unverändert. Der Januar-Kontrakt für Brent notierte im asiatischen Handel am Montag unter 96 $ je Barrel; am Freitag hatte Brent bei 95,44 $ und WTI bei 83,08 $ geschlossen. Gold lag am Sonntagabend laut ABC News bei 3.651 $ je Unze, die Rendite zehnjähriger US-Staatsanleihen bei 4,94 %.",
-          "source": "FinScans nach CoinDesk (05:15 Uhr MEZ), 30.11.",
-          "url": "https://finscans.com/news/2026/11/30/bitcoin-reclaims-60400-as-ai-stock-rebound-lifts-asian",
-          "impact": "Der Ölpreis hat auf die Vertagung und die Meldungen aus der Straße von Hormus bislang ohne großen Sprung reagiert. Ein Brent-Preis nahe 96 $ hält den Inflationsdruck aber hoch und stützt die Erwartung steigender Leitzinsen, was als Gegenwind für Risikoanlagen wie Kryptowerte gilt."
+          "tag": "US-Märkte · Daten",
+          "title": "Chicago-Einkaufsmanagerindex überrascht mit 57,4 – US-Renditen steigen, Wall Street eröffnet fester",
+          "text": "Der Chicago-Einkaufsmanagerindex stieg im November auf 57,4 nach 55,3; erwartet worden waren rund 55. Die Rendite zehnjähriger US-Staatsanleihen legte laut CoinDesk um 4,3 Basispunkte auf 4,977 % zu, die zweijähriger auf 4,764 %. Die US-Börsen eröffneten im Plus: Kurz nach Handelsbeginn lagen der S&P 500 bei 7.332 Punkten (+0,47 %), der Dow Jones bei 50.915 (+0,28 %) und der Nasdaq Composite bei 24.319 (+0,79 %). Der Dollar-Index notierte am Morgen über 104, der Euro nahe 1,09 $; Gold lag bei rund 3.651 $ je Unze, US-Rohöl bei 83,91 $ (+1,0 %).",
+          "source": "Newsquawk (16:05 Uhr MEZ), 30.11.",
+          "url": "https://newsquawk.com/headlines/us-chicago-pmi-nov-574-vs-exp-55-prev-553",
+          "impact": "Robuste Konjunkturdaten und steigende Renditen stützen die Erwartung einer Fed-Erhöhung am 9. Dezember und den Dollar; beides gilt als Gegenwind für Kryptowerte. Die Erholung der Technologieaktien hat sich am Montag bislang nicht auf Bitcoin übertragen."
         },
         {
-          "tag": "Notenbanken · Daten",
-          "title": "Fed-Erhöhung am 9. Dezember zu 98,9 % eingepreist – sinkende deutsche Länderinflation vor EZB-Entscheid am 17. Dezember",
-          "text": "Der Markt preist eine Fed-Erhöhung um 25 Basispunkte auf 4,00–4,25 % am 9. Dezember laut TokenPost zu 98,9 % ein; die Kern-PCE-Rate lag im Oktober bei 3,3 % (erwartet 3,2 %). In Deutschland ist die Inflation im November in den gemeldeten Bundesländern gesunken, die Bundeszahl folgt um 14:00 Uhr; für die EZB erwartet eine Reuters-Umfrage laut aktiencheck am 17. Dezember dennoch eine Erhöhung des Einlagensatzes von 2,50 auf 2,75 %. Heute folgen um 15:30 Uhr die Anhörung von EZB-Präsidentin Christine Lagarde im Europäischen Parlament und um 15:45 Uhr der Chicago-Einkaufsmanagerindex. Am Dienstag kommt die Inflation im Euroraum (erwartet 3,9 % nach 4,0 %), am Freitag der US-Arbeitsmarktbericht, für den rund 90.000 neue Stellen nach 165.000 erwartet werden.",
-          "source": "TokenPost (10:17 Uhr MEZ), 30.11.",
-          "url": "https://www.tokenpost.com/news/investing/64919",
-          "impact": "Steigende Leitzinsen gelten als Gegenwind für zinslose Anlagen wie Bitcoin; ein Viertelpunkt der Fed ist nahezu vollständig eingepreist. Ein schwacher Arbeitsmarktbericht am Freitag wäre die letzte große Zahl, die diese Erwartung vor dem Entscheid noch verschieben könnte; am 10. Dezember folgen die US-Verbraucherpreise."
+          "tag": "Notenbanken",
+          "title": "Lagarde sieht Aufwärtsrisiken für die Inflation – deutsche Teuerung fällt auf 2,6 %, Fed-Erhöhung gilt als nahezu sicher",
+          "text": "EZB-Präsidentin Christine Lagarde verwies vor dem Wirtschaftsausschuss des Europäischen Parlaments auf eine Inflation im Euroraum von 4,0 % im Oktober (Energie 21,0 %, Kernrate 2,6 %) und sieht die Risiken für die Inflation nach oben, für das Wachstum nach unten gerichtet; die EZB entscheide von Sitzung zu Sitzung nach Datenlage, neue Projektionen kommen am 17. Dezember. In Deutschland fiel die Inflation im November auf 2,6 %, die Kernrate stieg auf 2,2 %. Eine Fed-Erhöhung um 25 Basispunkte am 9. Dezember gilt am Markt als nahezu sicher; TokenPost nannte am Vormittag eine eingepreiste Wahrscheinlichkeit von 98,9 %. Laut Reuters ist Pablo Hernández de Cos als nächster EZB-Präsident bestätigt.",
+          "source": "EZB (Lagarde, Anhörung im EU-Parlament), 30.11.",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+          "impact": "Steigende Leitzinsen gelten als Gegenwind für zinslose Anlagen wie Bitcoin; der Fed-Schritt ist weitgehend eingepreist. Die niedrigere deutsche Rate ändert am Bild im Euroraum zunächst wenig, dort kommt die Schnellschätzung am Dienstag um 11:00 Uhr (erwartet 3,9 %). Der US-Arbeitsmarktbericht am Freitag ist die letzte große Zahl vor dem Fed-Entscheid."
         },
         {
           "tag": "Termin",
-          "title": "Mo 30.11.: Deutsche Inflationsrate, Lagarde im EU-Parlament, Chicago PMI, Strategy und Metaplanet verlassen die MSCI-Indizes, Sperrung der A10",
-          "text": "Um 14:00 Uhr kommt die erste Schätzung der deutschen Verbraucherpreise für November (Oktober: 2,8 %); die Länderzahlen vom Vormittag zeigen einen Rückgang. Um 15:30 Uhr stellt sich EZB-Präsidentin Lagarde laut aktiencheck dem Europäischen Parlament, um 15:45 Uhr folgt der Chicago-Einkaufsmanagerindex (Prognose 54,2 bis 55), um 16:30 Uhr der Dallas-Fed-Index. Die US-Krypto-ETFs handeln ab 15:30 Uhr MEZ wieder; der Index-Ausschluss von Strategy und Metaplanet wird nach US-Börsenschluss wirksam, zugleich ist Monatsschluss. Kanzler Merz ist zur Papstaudienz in Rom. In Berlin zieht von 17:30 bis 19:00 Uhr ein Fahrradkorso über die Kantstraße; die A10 ist zwischen Erkner und Freienbrink von 22:00 bis voraussichtlich 04:00 Uhr gesperrt.",
+          "title": "Mo 30.11.: Zweite Lagarde-Rede, Monatsschluss, Strategy verlässt die MSCI-Indizes, Sperrung der A10",
+          "text": "Um 17:30 Uhr spricht EZB-Präsidentin Lagarde laut XTB-Kalender ein zweites Mal. Nach US-Börsenschluss (22:00 Uhr MEZ) wird der Index-Ausschluss von Strategy wirksam, zugleich ist Monatsschluss. In Berlin zieht bis 19:00 Uhr ein Fahrradkorso über die Kantstraße; die A10 ist zwischen Erkner und Freienbrink von 22:00 bis voraussichtlich 04:00 Uhr gesperrt.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "Di 1.12.: Inflation im Euroraum, US-ISM-Index, Ticketvorverkauf Pergamonmuseum",
-          "text": "Um 11:00 Uhr kommt die Schnellschätzung der Verbraucherpreise im Euroraum (erwartet 3,9 % nach 4,0 %), um 16:00 Uhr folgen der ISM-Index für die US-Industrie und die JOLTS-Stellenzahlen. In Berlin beginnt der Ticketvorverkauf für das sanierte Pergamonmuseum.",
+          "text": "Um 11:00 Uhr kommt die Schnellschätzung der Verbraucherpreise im Euroraum (erwartet 3,9 % nach 4,0 %), um 16:00 Uhr der ISM-Index für die US-Industrie (erwartet 55,2 nach 55,5). In Berlin beginnt der Ticketvorverkauf für das sanierte Pergamonmuseum; der Sachsendamm ist ab 18:00 Uhr Richtung Dominicusstraße gesperrt, auf dem Ostring fahren die S-Bahnen ab 22:00 Uhr im Pendelverkehr.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "Mi 2.12.: Kabinett könnte über Spritpreisdeckel entscheiden",
-          "text": "Die Preisobergrenze soll ab dem 4. Januar den zu Silvester auslaufenden Tankrabatt ersetzen. Am Abend legen Salesforce und Snowflake Zahlen vor.",
+          "title": "Mi 2.12.: ADP-Arbeitsmarktdaten, Kabinett könnte über Spritpreisdeckel entscheiden",
+          "text": "Um 14:15 Uhr kommen die ADP-Beschäftigungszahlen für November (erwartet +80.000 nach +86.000). Die Preisobergrenze an der Zapfsäule soll ab dem 4. Januar den zu Silvester auslaufenden Tankrabatt ersetzen. Am Abend legen Salesforce und Snowflake Zahlen vor.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "Do 3.12.: Index-Überprüfung der Deutschen Börse, Nvidia-Chef vor dem US-Senat",
-          "text": "Um 16:00 Uhr kommt der ISM-Index für US-Dienstleister; zur selben Zeit wird Jensen Huang im Bankenausschuss des US-Senats zu Exportkontrollen für KI-Chips angehört. Um 22:05 Uhr gibt die Deutsche Börse das Ergebnis der Überprüfung von DAX, MDAX, SDAX und TecDAX bekannt.",
+          "title": "Do 3.12.: Radweg-Klagen vor dem Verwaltungsgericht Berlin, Index-Überprüfung der Deutschen Börse, Nvidia-Chef vor dem US-Senat",
+          "text": "Um 09:30 Uhr verhandelt das Verwaltungsgericht Berlin über Radwege an Schönhauser Allee und Treskowallee. Um 16:00 Uhr kommt der ISM-Index für US-Dienstleister (erwartet 54,5); zur selben Zeit wird Jensen Huang im Bankenausschuss des US-Senats zu Exportkontrollen für KI-Chips angehört. Um 22:05 Uhr gibt die Deutsche Börse das Ergebnis der Überprüfung von DAX, MDAX, SDAX und TecDAX bekannt.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "Fr 4.12.: US-Arbeitsmarktbericht",
-          "text": "Die Zahlen für November kommen um 14:30 Uhr MEZ; erwartet werden laut aktiencheck rund 90.000 neue Stellen nach 165.000 im Oktober. Es sind die letzten großen Arbeitsmarktdaten vor der Fed-Sitzung. In Berlin endet die S-Bahn-Sperrung zwischen Zeuthen und Grünau.",
+          "text": "Die Zahlen für November kommen um 14:30 Uhr MEZ; erwartet werden rund 90.000 neue Stellen nach 165.000 im Oktober und eine Arbeitslosenquote von unverändert 4,1 %. Es sind die letzten großen Arbeitsmarktdaten vor der Fed-Sitzung. In Berlin endet die S-Bahn-Sperrung zwischen Zeuthen und Grünau.",
           "source": "",
           "url": ""
         },
@@ -231,7 +231,7 @@
         {
           "tag": "Termin",
           "title": "14.–18.12.: G20-Gipfel in Florida, Räumungstermin in der Rigaer Straße 94, letzte Kabinettssitzung, Zinsentscheid der EZB, EU-Gipfel",
-          "text": "Am 14. und 15. Dezember tagen die G20 in Florida. In Berlin-Friedrichshain sollen am 15. Dezember mehrere Wohnungen des früher besetzten Hauses geräumt werden; Mitte Dezember startet zudem der Ethereum-Test „Glamsterdam“ im Testnetz Hoodi (je nach Quelle am 15. oder 16. Dezember). Am 16. Dezember tagt das Bundeskabinett zum letzten Mal in diesem Jahr. Die EZB entscheidet am 17. Dezember über die Zinsen (Einlagensatz derzeit 2,50 %); ab demselben Tag verhandeln die EU-Staats- und Regierungschefs erneut über den Finanzrahmen. Am 18. Dezember ist großer Verfallstag an den Terminbörsen.",
+          "text": "Am 14. und 15. Dezember tagen die G20 in Florida. In Berlin-Friedrichshain sollen am 15. Dezember mehrere Wohnungen des früher besetzten Hauses geräumt werden. Am 16. Dezember tagt das Bundeskabinett zum letzten Mal in diesem Jahr. Die EZB entscheidet am 17. Dezember über die Zinsen (Einlagensatz derzeit 2,50 %) und legt neue Projektionen vor; ab demselben Tag verhandeln die EU-Staats- und Regierungschefs erneut über den Finanzrahmen. Am 18. Dezember ist großer Verfallstag an den Terminbörsen.",
           "source": "",
           "url": ""
         }

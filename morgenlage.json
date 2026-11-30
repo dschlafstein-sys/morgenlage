@@ -1,24 +1,24 @@
 {
   "date": "Montag, 30. November 2026",
-  "stand": "01:43",
+  "stand": "06:44",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "60.006 $",
-      "change": "+1,4 % in 24 h (Stand 30.11., 01:40 MEZ · CoinGecko; am 29.11. um 21:35 MEZ: 60.275 $, am Sonntagmittag laut crypto.news rund 58.500 $)",
+      "value": "60.183 $",
+      "change": "+1,7 % in 24 h (Stand 30.11., 03:37 MEZ · CoinGecko laut CryptoTicker (letzter belegter Kurs mit Zeitstempel); um 05:15 MEZ laut FinScans knapp über 60.400 $, Sonntagstief rund 58.300 $)",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.658 $",
-      "change": "+1,0 % in 24 h (Stand 30.11., 01:40 MEZ · CoinGecko; am 29.11. um 21:35 MEZ: 1.665 $)",
+      "value": "1.664 $",
+      "change": "+1,4 % in 24 h (Stand 30.11., 03:37 MEZ · CoinGecko laut CryptoTicker (letzter belegter Kurs mit Zeitstempel); um 01:40 MEZ: 1.658 $)",
       "dir": "up"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "3,75–4,00 %",
-      "change": "Erhöhung am 9.12. erwartet (Markt preist einen Viertelpunkt auf 4,00–4,25 % zu 94,4 % (CME FedWatch, Stand 25.11.) bis 97 % (MarketIntelLabs, 27.11.) ein · aktiencheck)",
+      "change": "Erhöhung am 9.12. erwartet (Markt preist einen Viertelpunkt auf 4,00–4,25 % laut CME FedWatch zu 98,4 % ein (Der Aktionär, 29.11.) · Entscheid 9.12., 20:00 MEZ)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Welt: Spanien hat gewählt: Nach Auszählung von 99,44 % der Stimmen (Stand 01:01 Uhr) kommt die konservative PP laut eldiario.es auf 132 Sitze, die PSOE auf 116 und Vox auf 52; PP und Vox haben zusammen mit den zwei Sitzen der UPN 186 Mandate und damit die absolute Mehrheit von 176 klar übertroffen. Regierungschef Sánchez gratulierte Wahlsieger Feijóo, ließ einen Rücktritt aber offen. In Israel sind die Gespräche zwischen Netanjahu und Eisenkot über eine Einheitsregierung ohne Einigung beendet.",
-    "Bund: Unionsfraktionschef Thorsten Frei beziffert im „Bericht aus Berlin“ die Lücke im Rentenentwurf von Arbeitsminister Schweitzer auf etwa zehn Milliarden Euro und verlangt Nachbesserungen, hält eine zeitnahe Einigung aber für möglich. SPD-Chef Klingbeil nennt den Entwurf einen klugen Kompromiss. Am Montag um 14:00 Uhr kommt die erste Schätzung der deutschen Inflationsrate für November.",
-    "Krypto und Berlin: Bitcoin steht um 01:40 Uhr MEZ bei rund 60.006 $ (+1,4 % in 24 h), Ether bei 1.658 $ (+1,0 %). Die OPEC+ hat die Entscheidung über neue Förder-Basiswerte auf den 6. Juni 2027 vertagt; die US-Krypto-ETFs handeln ab 15:30 Uhr MEZ wieder. In Berlin fahren ab 04:00 Uhr bis Freitag keine S-Bahnen zwischen Zeuthen und Grünau, die Charlottenstraße in Mitte ist ab 06:00 Uhr voll gesperrt."
+    "Welt: Spanien: Nach Auszählung von 99,67 % der Stimmen kommt die konservative PP auf 132 Sitze, die PSOE auf 116 und Vox auf 52; der rechte Block liegt mit 186 bis 187 Mandaten klar über der absoluten Mehrheit von 176, die Wahlbeteiligung erreichte 79,52 %. Feijóo erklärte sich zum Sieger, Sánchez räumte die Niederlage ein. In der Straße von Hormus hat das US-Militär nach eigenen Angaben in der Nacht ein unbemanntes iranisches Boot beim Versuch des Minenlegens zerstört.",
+    "Bund: Der Rentenstreit der Koalition geht in die neue Woche: Unionsfraktionschef Frei nennt Schweitzers Entwurf „nicht akzeptabel“, SPD-Chef Klingbeil spricht von einem klugen Kompromiss; die letzte Kabinettssitzung des Jahres ist am 16. Dezember. Heute um 14:00 Uhr kommt die erste Schätzung der deutschen Inflationsrate für November (Oktober: 2,8 %), um 08:00 Uhr Einzelhandelsumsatz und Importpreise.",
+    "Krypto und Berlin: Bitcoin hat sich im asiatischen Handel auf knapp über 60.400 $ erholt (05:15 Uhr MEZ, Sonntagstief rund 58.300 $); letzter Kurs mit Zeitstempel: 60.183 $ (+1,7 % in 24 h), Ether 1.664 $ (+1,4 %, 03:37 Uhr MEZ). Brent notiert nach der OPEC+-Vertagung unter 96 $, die US-Krypto-ETFs handeln ab 15:30 Uhr MEZ wieder. In Berlin fahren bis Freitag keine S-Bahnen zwischen Zeuthen und Grünau, die Charlottenstraße in Mitte ist voll gesperrt, die A10 zwischen Erkner und Freienbrink ab 22:00 Uhr."
   ],
   "sections": [
     {
@@ -40,31 +40,31 @@
       "items": [
         {
           "tag": "Rente · Koalition",
-          "title": "Rentenstreit: Frei sieht Zehn-Milliarden-Lücke in Schweitzers Entwurf – Einigung laut Union weiter „zeitnah“ möglich",
-          "text": "Unionsfraktionschef Thorsten Frei (CDU) hat im „Bericht aus Berlin“ den Rentenentwurf von Arbeitsminister Alexander Schweitzer (SPD) kritisiert: Es ergebe sich eine Lücke von etwa zehn Milliarden Euro, der Nachhaltigkeitsfaktor fehle und die Kapitalrente stehe nur in Eckpunkten statt im Gesetz; auch das unabgestimmte Vorgehen sei nicht in Ordnung. Zugleich sieht Frei einen Korridor für eine baldige Einigung. SPD-Chef Lars Klingbeil und Schweitzer nennen den Entwurf einen klugen Kompromiss, der viele Punkte der Union aufnehme. CSU-Politiker Alexander Hoffmann verlangt einen abgestimmten Regierungsentwurf, Arbeitgeber-Hauptgeschäftsführer Steffen Kampeter fordert das Ende der abschlagsfreien Frührente. Kanzler Merz will wesentliche Teile vor Weihnachten im Kabinett haben.",
-          "source": "tagesschau (19:44 Uhr), 29.11.",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html"
+          "title": "Rentenstreit: Frei nennt Schweitzers Entwurf „nicht akzeptabel“ – Klingbeil und Miersch verteidigen den Kompromiss",
+          "text": "Unionsfraktionschef Thorsten Frei (CDU) lehnt den 288 Seiten starken Referentenentwurf von Arbeitsminister Alexander Schweitzer (SPD) ab; im „Bericht aus Berlin“ bezifferte er die Lücke auf etwa zehn Milliarden Euro, hält eine baldige Einigung aber für möglich. Johannes Winkel (CDU) hält das Gesamtkonzept für nicht mehr mittragbar, CSU-Landesgruppenchef Alexander Hoffmann will Ausnahmen nur für Härtefälle. SPD-Chef Lars Klingbeil spricht von einem klugen Kompromiss, Fraktionschef Matthias Miersch verlangt Zugeständnisse von allen Seiten; Schweitzer wies die Kritik zurück. Eine Verhandlungsrunde mit Kanzleramtschefin Nina Warken und Innenminister Alexander Dobrindt war laut t-online in der Nacht zum Freitag gescheitert. Kanzler Merz will wesentliche Teile vor Weihnachten im Kabinett haben, dessen letzte Sitzung des Jahres am 16. Dezember ist.",
+          "source": "t-online (aktualisiert 06:25 Uhr), 30.11.",
+          "url": "https://www.t-online.de/nachrichten/deutschland/id_101551962/drama-um-die-rente-mit-63-das-ist-nicht-akzeptabel-.html"
         },
         {
           "tag": "Rente · Unternehmen",
-          "title": "Was der Rentenentwurf vorsieht: Frührente erst ab 64, höhere Abschläge, Kapitalrente ab 2028",
-          "text": "Die abschlagsfreie Rente nach 45 Beitragsjahren soll im Grundsatz bleiben, Zeiten mit Arbeitslosigkeit, Krankengeld oder Minijob sollen aber nicht mehr zählen; laut Schweitzer verlören rund 27 % der bisher Berechtigten ihren Anspruch. Die Altersgrenze für die Frührente soll auf 64 steigen, der Abschlag je Monat von 0,3 auf 0,4 %. Für die Kapitalrente sollen Arbeitgeber und Beschäftigte ab 2028 zunächst 0,5 % des Bruttolohns einzahlen, ab 2031 dann 2 %; Minijobber sollen sich laut dpa ab 2028 nicht mehr von der Rentenversicherung befreien lassen können, wer ab 2027 gründet, soll ab 2030 pflichtversichert sein.",
-          "source": "Handelsblatt (15:22 Uhr), 29.11.",
-          "url": "https://www.handelsblatt.com/politik/deutschland/alterssicherung-union-will-gesetzesentwurf-zur-rente-grundlegend-ueberarbeiten/100273537.html"
+          "title": "Was der Rentenentwurf vorsieht: engere Regeln für die Rente nach 45 Jahren, Kapitalrente, Beitragssatz 21,9 % ab 2031",
+          "text": "Die abschlagsfreie Rente nach 45 Beitragsjahren soll bleiben, Zeiten mit Arbeitslosigkeit, Krankengeld, Minijob oder freiwilligen Beiträgen sollen aber nicht mehr zählen; laut Schweitzer verlören rund 27 % der bisher Berechtigten ihren Anspruch. Die Altersgrenze für die Frührente soll auf 64 steigen, der Abschlag je Monat von 0,3 auf 0,4 %. Bei der Altersteilzeit soll das Blockmodell ab 2030 entfallen und das Mindestalter von 55 auf 58 Jahre steigen. Für die Kapitalrente sollen Arbeitgeber und Beschäftigte ab 2028 zunächst 0,5 % des Bruttolohns einzahlen, ab 2031 dann 2 %; der Beitragssatz läge laut Entwurf 2031 bei 21,9 % statt heute 18,6 %.",
+          "source": "t-online (aktualisiert 06:25 Uhr), 30.11.",
+          "url": "https://www.t-online.de/nachrichten/deutschland/id_101551962/drama-um-die-rente-mit-63-das-ist-nicht-akzeptabel-.html"
         },
         {
-          "tag": "Gesellschaft",
-          "title": "Josef Schuster bleibt Präsident des Zentralrats der Juden",
-          "text": "Die Ratsversammlung des Zentralrats der Juden hat Josef Schuster in Frankfurt ohne Gegenkandidatur für eine vierte Amtszeit von vier Jahren wiedergewählt. Schuster sagte, er wolle angesichts des zunehmenden Antisemitismus nicht hinwerfen, sondern auf Kontinuität setzen; Vorwürfe von AfD-Chefin Alice Weidel wies er zurück.",
-          "source": "tagesschau (17:56 Uhr), 29.11.",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html"
+          "tag": "Konjunktur · Heute",
+          "title": "Inflationsrate für November kommt um 14:00 Uhr – vorher Einzelhandel, Importpreise und Länderzahlen",
+          "text": "Das Statistische Bundesamt veröffentlicht um 14:00 Uhr die erste Schätzung der Verbraucherpreise für November; im Oktober lag die Rate bei 2,8 %, eine belastbare Konsensprognose gab es laut aktiencheck vorab nicht. Um 08:00 Uhr kommen Einzelhandelsumsatz (Prognose real +1,5 % zum Vormonat nach −2,0 %) und Importpreise für Oktober (erwartet +11,7 % zum Vorjahr nach +10,4 %), um 10:00 Uhr die Inflationszahlen aus den Bundesländern. Der Sachverständigenrat rechnet laut dpa bis ins erste Halbjahr 2027 mit energiebedingtem Preisdruck. Der DAX schloss am Freitag bei 25.441 Punkten, auf Wochensicht 2,6 % höher.",
+          "source": "aktiencheck (05:34 Uhr), 30.11.",
+          "url": "https://aktiencheck.de/artikel/inflation-deutschland-heute-um-14-uhr-kommt-die-zahl-auf-die-ezb-und-dax-warten"
         },
         {
-          "tag": "Parteien · BSW · SPD",
-          "title": "BSW-Parteitag stimmt gegen Abgrenzung von der AfD, 30 Austritte – Jusos wollen Frau an der SPD-Spitze",
-          "text": "Auf dem Bundesparteitag des BSW setzte sich Sahra Wagenknecht mit ihrem „Magdeburger Weg“ gegen Forderungen nach klarer Abgrenzung von der AfD durch; laut tagesschau traten 30 Mitglieder aus, darunter Mitgründer Ernst. Beim Juso-Bundeskongress forderte der SPD-Nachwuchs, Regierungsamt und Parteivorsitz zu trennen und eine Frau an die Spitze zu wählen; bislang kandidiert nur Hubertus Heil.",
-          "source": "tagesschau (BSW-Parteitag), 28.11.",
-          "url": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html"
+          "tag": "Wirtschaft · Unternehmen",
+          "title": "Spritpreisdeckel soll ab 4. Januar gelten – Nahles: Beschäftigung wächst nicht mehr – Indien erhebt Zollvorwürfe gegen VW",
+          "text": "Die Koalition hat sich laut dpa auf eine Preisobergrenze an der Zapfsäule verständigt, die ab dem 4. Januar den auslaufenden Tankrabatt ablösen soll. Die Chefin der Bundesagentur für Arbeit, Andrea Nahles, sagte dem Tagesspiegel, die Zahl der sozialversicherungspflichtig Beschäftigten wachse erstmals nicht mehr; sie will ausgewanderte Fachkräfte zur Rückkehr bewegen. Indien wirft Volkswagen vor, Einfuhrzölle von rund 1,4 Milliarden Dollar nicht gezahlt zu haben; der Konzern weist das zurück.",
+          "source": "dpa via Tagesspiegel (Spritpreisdeckel), abgerufen 30.11.",
+          "url": "https://www.tagesspiegel.de/politik/dpa-die-wichtigsten-fragen-und-antworten-zum-spritpreisdeckel-16342288.html"
         }
       ]
     },
@@ -74,10 +74,10 @@
       "items": [
         {
           "tag": "Verkehr · Montag",
-          "title": "Ab 04:00 Uhr keine S-Bahnen zwischen Zeuthen und Grünau – Charlottenstraße ab 06:00 Uhr voll gesperrt",
-          "text": "Von Montag, 04:00 Uhr, bis Freitag, 4. Dezember, fahren keine S-Bahnen zwischen Zeuthen und Grünau (S46, S8), es gibt Ersatzbusse. Die Charlottenstraße in Mitte ist ab Montag, 06:00 Uhr, bis Freitag zwischen Behrenstraße und Französischer Straße voll gesperrt. Die Wochenendsperrung der S-Bahn zwischen Baumschulenweg und Altglienicke, Spindlersfeld sowie Zeuthen sollte laut Vorschau am Montag um 01:30 Uhr enden.",
-          "source": "Verkehrsinformationszentrale Berlin (Vorschau, Stand 27.11.)",
-          "url": "https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/"
+          "title": "Keine S-Bahnen zwischen Zeuthen und Grünau, Charlottenstraße voll gesperrt – A10 ab 22:00 Uhr zwischen Erkner und Freienbrink dicht",
+          "text": "Seit 04:00 Uhr und bis Freitag, 4. Dezember, fahren auf der S46 und S8 keine Züge zwischen Zeuthen und Grünau, es gibt barrierefreie Ersatzbusse. Die Charlottenstraße in Mitte ist seit 06:00 Uhr bis Freitag zwischen Behrenstraße und Französischer Straße wegen Kranarbeiten voll gesperrt. Die A10 wird von Montag, 22:00 Uhr, bis voraussichtlich Dienstag, 04:00 Uhr, zwischen Erkner und Freienbrink in beiden Richtungen gesperrt; die S7 fährt in den Nächten zu Dienstag und Mittwoch von 21:30 bis 01:30 Uhr nicht zwischen Wannsee und Potsdam Hauptbahnhof. Neue Engstellen gibt es unter anderem in der Oberspreestraße in Köpenick (rund zwei Wochen), am Hultschiner Damm in Mahlsdorf (bis Mitte Januar) und in der Falkenseer Chaussee (bis Ende März 2027). Von 17:30 bis 19:00 Uhr zieht ein Fahrradkorso vom Savignyplatz über die Kantstraße.",
+          "source": "Berliner Kurier (19:09 Uhr), 29.11.",
+          "url": "https://www.berliner-kurier.de/article/verkehr-berlin-montag-baustellen-koepenick-mahlsdorf-mitte-s-bahn-zeuthen-10647783"
         },
         {
           "tag": "Polizei",
@@ -87,11 +87,11 @@
           "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1745128.php"
         },
         {
-          "tag": "Demos · Sonntag",
-          "title": "Rund 60 Menschen bei Solidaritätsmarsch für Karoline Preisler von Schöneberg nach Mitte",
-          "text": "Etwa 60 Menschen sind nach Polizeiangaben vom Innsbrucker Platz zum Potsdamer Platz gezogen, um sich mit der FDP-Politikerin Karoline Preisler zu solidarisieren. Sie war am 21. November am Rande einer propalästinensischen Demonstration in Schöneberg nach Polizeiangaben von einer 25-jährigen Teilnehmerin getreten worden und zu Boden gegangen; die Ermittlungen laufen.",
-          "source": "dpa via Tagesspiegel (16:54 Uhr), 29.11.",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-solidaritatsdemonstration-fur-karoline-preisler-in-berlin-16343326.html"
+          "tag": "Senat · Stadt",
+          "title": "Senat vergibt Auftrag für Abriss der Brücken am Breitenbachplatz – Pergamonmuseum startet Ticketvorverkauf am 1. Dezember",
+          "text": "Der Senat hat laut Tagesspiegel den Auftrag für den Abriss der Brücken am Breitenbachplatz vergeben, ein Termin ist geplant. Für das sanierte Pergamonmuseum beginnt am Dienstag, 1. Dezember, der Ticketvorverkauf; der Pergamonaltar soll ab Juni 2027 wieder öffentlich zu sehen sein. Bei der S-Bahn gab es am Montagmorgen laut S-Bahn-Meldungen keine neue Störung durch Polizeieinsätze; die Störung in Schönholz vom Sonntag war um 16:00 Uhr beendet.",
+          "source": "Tagesspiegel (Breitenbachplatz), abgerufen 30.11.",
+          "url": "https://www.tagesspiegel.de/berlin/auftrag-vergeben-termin-geplant-brucken-am-breitenbachplatz-werden-bald-abgerissen-16326407.html"
         },
         {
           "tag": "Wirtschaft · Handel",
@@ -108,10 +108,17 @@
       "items": [
         {
           "tag": "Spanien · Wahl",
-          "title": "Spanien: PP gewinnt die Wahl, mit Vox klare absolute Mehrheit – Sánchez räumt Niederlage ein",
-          "text": "Nach Auszählung von 99,44 % der Stimmen (Stand 01:01 Uhr) kommt die konservative PP von Alberto Núñez Feijóo laut eldiario.es auf 132 der 350 Sitze und 32,54 % der Stimmen, die PSOE von Regierungschef Pedro Sánchez auf 116 Sitze und die rechte Vox auf 52. Zusammen mit den zwei Abgeordneten der UPN haben PP und Vox 186 Mandate, die absolute Mehrheit liegt bei 176; die ERC erhält 11 Sitze, das linke Bündnis Frente Amplio 10, EH Bildu 7 und Junts 5. Sánchez räumte ein, dass es für eine erneute linke Regierung nicht reicht, gratulierte Feijóo telefonisch und ließ offen, ob er zurücktritt. Feijóo beanspruchte die Regierungsbildung für sich, Vox-Chef Santiago Abascal sprach von einer erfüllten Mission.",
-          "source": "eldiario.es (Liveticker, 01:01 Uhr), 30.11.",
-          "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html"
+          "title": "Spanien: PP gewinnt die Wahl, rechter Block mit klarer absoluter Mehrheit – Feijóo erklärt sich zum Sieger",
+          "text": "Nach Auszählung von 99,67 % der Stimmen (Stand 02:10 Uhr MEZ) kommt die konservative PP von Alberto Núñez Feijóo laut Catalan News auf 132 der 350 Sitze, die PSOE von Regierungschef Pedro Sánchez auf 116 und die rechte Vox auf 52. Der rechte Block einschließlich der UPN wird dort mit 187 Mandaten angegeben, eldiario.es hatte bei 99,44 % 186 gezählt; die absolute Mehrheit liegt bei 176. Die Wahlbeteiligung lag bei 79,52 % und damit 12,93 Punkte über der von 2023. Feijóo erklärte sich zum Sieger und kündigte einen entschiedenen Wandel an, Sánchez räumte die Niederlage ein. Die Zahlen sind vorläufig; die amtliche Auszählung beginnt am 4. Dezember, danach stimmt der Kongress über Feijóo ab.",
+          "source": "CryptoTicker mit Catalan News und Al Jazeera (03:45 Uhr MEZ), 30.11.",
+          "url": "https://cryptoticker.io/en/crypto-news-feijoo-spain-election-187-seats/"
+        },
+        {
+          "tag": "Iran · Golf",
+          "title": "Straße von Hormus: US-Militär meldet Zerstörung eines iranischen Minenleger-Boots – Iran hält Meerenge für geschlossen",
+          "text": "Das US-Regionalkommando Centcom teilte in der Nacht zum Montag mit, es habe ein unbemanntes iranisches Boot der Revolutionsgarden zerstört, bevor es Seeminen in der Straße von Hormus legen konnte. Am Sonntag hatte die Marine der Revolutionsgarden gemeldet, zwei Öltanker seien auf Minen gelaufen und in Brand geraten, einer nördlich des omanischen Hafens Chasab, einer im Osten der Meerenge; eine unabhängige Bestätigung gibt es nicht. Irans Armeechef Amir Hatami sagte, die Meerenge bleibe für die Schifffahrt geschlossen, bis die USA Irans Bedingungen akzeptieren; Centcom weist das zurück und spricht von Schiffsverkehr unter US-Schutz.",
+          "source": "ABC News (Liveblog, Eintrag 04:06 Uhr MEZ), 30.11.",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
         },
         {
           "tag": "Israel · Regierung",
@@ -123,16 +130,9 @@
         {
           "tag": "Ukraine · Russland",
           "title": "Mindestens drei Zivilisten bei russischen Angriffen getötet – Moskau meldet 542 Drohnen Richtung Hauptstadtregion",
-          "text": "Seit Samstagabend starben nach ukrainischen Angaben je eine Frau in Odessa und Saporischschja sowie ein Mensch in Krementschuk; in Charkiw wurden neun Menschen verletzt. Die ukrainische Flugabwehr meldet 140 russische Drohnen, von denen 101 abgewehrt worden seien. Russland will in der Nacht 1.017 ukrainische Drohnen abgefangen haben, davon laut Moskaus Bürgermeister 542 mit Kurs auf die Hauptstadtregion; aus Belgorod werden ein Toter und sechs Verletzte gemeldet. Präsident Selenskyj schlug erneut eine Waffenruhe entlang der Front vor, der Kreml lehnt das ab.",
+          "text": "Seit Samstagabend starben nach ukrainischen Angaben je eine Frau in Odessa und Saporischschja sowie ein Mensch in Krementschuk; in Charkiw wurden neun Menschen verletzt. Die ukrainische Flugabwehr meldet 140 russische Drohnen, von denen 101 abgewehrt worden seien. Russland will in der Nacht zum Sonntag 1.017 ukrainische Drohnen abgefangen haben, davon laut Moskaus Bürgermeister 542 mit Kurs auf die Hauptstadtregion; aus Belgorod werden ein Toter und sechs Verletzte gemeldet. Präsident Selenskyj schlug erneut eine Waffenruhe entlang der Front vor, der Kreml lehnt das ab.",
           "source": "tagesschau (15:22 Uhr), 29.11.",
           "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html"
-        },
-        {
-          "tag": "Iran · Golf",
-          "title": "Irans Revolutionsgarden: Zwei Öltanker in der Straße von Hormus auf Minen gelaufen",
-          "text": "Die Marine der Revolutionsgarden meldete am Sonntag, zwei Öltanker seien auf Seeminen gelaufen und in Brand geraten: ein Supertanker mit mehr als zwei Millionen Barrel Rohöl nördlich des omanischen Hafens Chasab, ein zweiter beim Verlassen der Meerenge in deren östlichem Teil. Die Garden warnten Schiffe laut Anadolu davor, sich auf Zusagen des US-Regionalkommandos zu verlassen. Angaben zu den Besatzungen liegen nicht vor, eine unabhängige Bestätigung gibt es nicht.",
-          "source": "Anadolu, 29.11.",
-          "url": "https://www.aa.com.tr/en/energy/general/iran-says-2-violating-oil-tankers-hit-sea-mines-catch-fire-in-strait-of-hormuz/61295"
         },
         {
           "tag": "Schweiz · Abstimmungen",
@@ -149,54 +149,68 @@
       "items": [
         {
           "tag": "Markt",
-          "title": "Bitcoin zum Wochenstart um 60.000 $, Ether bei 1.658 $ – WLFI verliert binnen einer Woche über 65 %",
-          "text": "Bitcoin notierte um 01:40 Uhr MEZ laut CoinGecko bei rund 60.006 $ (+1,4 % in 24 h), Ether bei 1.658 $ (+1,0 %); um 21:35 Uhr waren es 60.275 $ und 1.665 $. Am Sonntagmittag war Bitcoin laut crypto.news noch in Richtung 58.500 $ gefallen, die gesamte Marktkapitalisierung lag bei 2,01 Billionen $. Der Token WLFI hat in sieben Tagen mehr als 65 % verloren; Binance schloss einen Teil der WLFI-Terminpositionen automatisch und prüft den Vorgang nach Beschwerden von Händlern.",
-          "source": "CoinGecko (01:40 Uhr MEZ), 30.11.",
-          "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
-          "impact": "Bitcoin hält nach der Erholung vom Sonntagstief den Bereich um 60.000 $. Der Einbruch bei WLFI betrifft einen einzelnen Token, zeigt aber, wie dünn die Liquidität am Markt derzeit ist. Die nächsten Impulse kommen mit dem US-ETF-Handel ab 15:30 Uhr MEZ und dem Monatsschluss."
+          "title": "Bitcoin erholt sich in Asien auf über 60.400 $ – US-Futures im Plus, Südkoreas Börse fast 4 % fester",
+          "text": "Bitcoin stieg am Montagmorgen im asiatischen Handel um rund 2 % auf knapp über 60.400 $, nach einem Sonntagstief von etwa 58.300 $ (FinScans nach CoinDesk, 05:15 Uhr MEZ). Der letzte Kurs mit Zeitstempel: 60.183 $ (+1,7 % in 24 h) und Ether 1.664 $ (+1,4 %) um 03:37 Uhr MEZ laut CoinGecko-Daten bei CryptoTicker; der Fear-and-Greed-Index stieg dort von 11 auf 19. Als Gründe nennt FinScans die Erholung der KI-Aktien und mehr Risikofreude: Die Futures auf den Nasdaq 100 lagen 1 % im Plus, die auf den S&P 500 0,5 %, südkoreanische Aktien legten nach der Ausweitung eines Stabilisierungsfonds fast 4 % zu. Unter den großen Kryptowerten führte Zcash mit rund +7 % auf etwa 770 $.",
+          "source": "FinScans nach CoinDesk (05:15 Uhr MEZ), 30.11.",
+          "url": "https://finscans.com/news/2026/11/30/bitcoin-reclaims-60400-as-ai-stock-rebound-lifts-asian",
+          "impact": "Bitcoin läuft derzeit mit den Aktienmärkten: Die Erholung der Tech-Werte stützt, der Bereich um 60.000 $ hält. Ein aktueller CoinGecko-Abruf war in diesem Lauf nicht möglich, die Kacheln zeigen den letzten belegten Kurs. Die nächsten Impulse kommen mit dem US-ETF-Handel ab 15:30 Uhr MEZ und dem Monatsschluss."
         },
         {
           "tag": "ETF-Flüsse",
           "title": "Bitcoin-ETFs: achter Abflusstag in Folge – November mit Rekordabfluss von rund 5,8 Mrd. $",
-          "text": "Aus den US-Spot-Bitcoin-ETFs flossen am Freitag netto rund 389 Mio. $ ab; es war der achte Handelstag in Folge mit Abflüssen. Der November summiert sich auf rund 5,8 Mrd. $ und liegt über dem bisherigen Rekord von 4,51 Mrd. $ aus dem Juni. Die Ether-ETFs verloren am Freitag rund 69 Mio. $. In der verkürzten Thanksgiving-Woche summierten sich die Abflüsse der Bitcoin-ETFs laut crypto.news auf 1,64 Mrd. $, rund 82 % davon aus BlackRocks IBIT.",
-          "source": "KuCoin Insight, 29.11.",
-          "url": "https://www.kucoin.com/news/insight/BTC/6b0c0a9cfe5fdf0007d5e591",
-          "impact": "Die institutionelle Nachfrage über ETFs bleibt negativ. Die US-Fonds handeln erst am Montag ab 15:30 Uhr MEZ wieder, es ist zugleich der letzte Handelstag des Monats; ob die Serie einen neunten Tag erreicht, zeigen die Daten am Dienstagmorgen."
+          "text": "Aus den US-Spot-Bitcoin-ETFs flossen am Freitag laut Farside-Daten netto rund 389 Mio. $ ab, davon 327,2 Mio. $ aus BlackRocks IBIT; es war der achte Handelstag in Folge mit Abflüssen. Der November summiert sich auf rund 5,78 Mrd. $ und liegt über dem bisherigen Rekord von 4,51 Mrd. $ aus dem Juni. In der verkürzten Thanksgiving-Woche betrugen die Abflüsse 1,64 Mrd. $; die Ether-ETFs verloren am Freitag rund 69 Mio. $.",
+          "source": "crypto.news (09:03 Uhr MEZ), 29.11.",
+          "url": "https://crypto.news/bitcoin-price-etf-outflows-market-bottom",
+          "impact": "Die institutionelle Nachfrage über ETFs bleibt negativ. Die US-Fonds handeln heute ab 15:30 Uhr MEZ wieder, es ist zugleich der letzte Handelstag des Monats; ob die Serie einen neunten Tag erreicht, zeigen die Daten am Dienstagmorgen. Nach US-Börsenschluss scheidet zudem Strategy aus den MSCI-Indizes aus."
         },
         {
           "tag": "Öl · OPEC+",
-          "title": "OPEC+ vertagt Entscheidung über Förder-Basiswerte auf Juni 2027 – Quoten im ersten Quartal im Grundsatz unverändert",
-          "text": "Die OPEC+-Minister haben am Sonntag per Videokonferenz die Entscheidung über neue Kapazitäts-Basiswerte, auf denen die Länderquoten beruhen, auf den 6. Juni 2027 verschoben, „oder früher, wenn die Marktlage es erlaubt“; neue Förderziele wurden nicht bekannt gegeben. Im Grundsatz sollen die geltenden Quoten in den ersten drei Monaten 2027 weiterlaufen, wie Bloomberg unter Berufung auf Delegierte berichtet. Brent hatte am Freitag bei 95,44 $ je Barrel geschlossen.",
-          "source": "MLQ.ai, 29.11.",
-          "url": "https://mlq.ai/news/opec-puts-off-2027-quota-baselines-until-june-as-capacity-row-drags-on/",
-          "impact": "Ein hoher Ölpreis hält den Inflationsdruck aufrecht und stützt die Erwartung steigender Leitzinsen, was als Gegenwind für Risikoanlagen wie Kryptowerte gilt. Wie der Ölmarkt zum Wochenstart auf die Vertagung und die Tankermeldungen aus der Straße von Hormus reagiert, war bis 01:40 Uhr noch nicht durch Kursmeldungen belegt."
+          "title": "Brent nach OPEC+-Vertagung unter 96 $ – Förderziele bleiben bis Ende des ersten Quartals 2027 unverändert",
+          "text": "Die OPEC+ hat die Entscheidung über neue Förder-Basiswerte auf den 6. Juni 2027 verschoben und lässt die geltenden Förderziele bis Ende des ersten Quartals 2027 unverändert. Der Januar-Kontrakt für Brent notierte im asiatischen Handel am Montag unter 96 $ je Barrel; am Freitag hatte Brent bei 95,44 $ und WTI bei 83,08 $ geschlossen. Gold lag am Sonntagabend laut ABC News bei 3.651 $ je Unze, die Rendite zehnjähriger US-Staatsanleihen bei 4,94 %.",
+          "source": "FinScans nach CoinDesk (05:15 Uhr MEZ), 30.11.",
+          "url": "https://finscans.com/news/2026/11/30/bitcoin-reclaims-60400-as-ai-stock-rebound-lifts-asian",
+          "impact": "Der Ölpreis hat auf die Vertagung und die Meldungen aus der Straße von Hormus bislang ohne großen Sprung reagiert. Ein Brent-Preis nahe 96 $ hält den Inflationsdruck aber hoch und stützt die Erwartung steigender Leitzinsen, was als Gegenwind für Risikoanlagen wie Kryptowerte gilt."
         },
         {
-          "tag": "Notenbanken · Nasdaq",
-          "title": "Fed-Erhöhung am 9. Dezember zu 94 bis 97 % eingepreist – S&P 500 schloss am Freitag 1,6 % fester",
-          "text": "Nach der Kern-PCE-Rate von 3,3 % im Oktober (erwartet 3,2 %) preist der Markt eine Fed-Erhöhung um 25 Basispunkte am 9. Dezember zu 94,4 % (CME FedWatch, Stand 25.11.) bis 97 % (MarketIntelLabs, 27.11.) ein. Der S&P 500 schloss am Freitag laut TokenPost 1,6 % höher bei 7.297,49 Punkten, der Nasdaq Composite laut Coinpaper 2,31 % höher bei 24.129,50. Auf Wochensicht gewann der S&P 500 laut ABC News 5,6 % und der Nasdaq 6,7 %; die Rendite zehnjähriger US-Staatsanleihen lag bei 4,94 %. EZB-Präsidentin Christine Lagarde spricht am Montag um 17:30 Uhr im Wirtschaftsausschuss des Europäischen Parlaments, um 14:00 Uhr kommen die deutschen Verbraucherpreise.",
-          "source": "aktiencheck, 27.11.",
-          "url": "https://aktiencheck.de/artikel/bitcoin-kurs-core-pce-bei-33-prozent-fed-zinserhoehung-im-dezember-zu-ueber-90",
-          "impact": "Steigende Leitzinsen gelten als Gegenwind für zinslose Anlagen wie Bitcoin; ein Viertelpunkt der Fed ist weitgehend eingepreist. Die nächsten Wegmarken sind der US-Arbeitsmarktbericht am 4. Dezember, der Fed-Entscheid am 9. und die US-Verbraucherpreise am 10. Dezember."
+          "tag": "Notenbanken · Daten",
+          "title": "Fed-Erhöhung am 9. Dezember zu 98,4 % eingepreist – Woche mit Euro-Inflation und US-Arbeitsmarktbericht",
+          "text": "Der Markt preist eine Fed-Erhöhung um 25 Basispunkte am 9. Dezember laut CME FedWatch zu 98,4 % ein (Der Aktionär, 29.11.); die Kern-PCE-Rate lag im Oktober bei 3,3 % (erwartet 3,2 %). Der offizielle chinesische Einkaufsmanagerindex für die Industrie lag im November bei 49,4 nach 49,3. Heute folgen um 14:00 Uhr die deutschen Verbraucherpreise, um 15:30 Uhr die Anhörung von EZB-Präsidentin Christine Lagarde im Europäischen Parlament und um 15:45 Uhr der Chicago-Einkaufsmanagerindex. Am Dienstag kommt die Inflation im Euroraum (erwartet 3,9 % nach 4,0 %), am Freitag der US-Arbeitsmarktbericht, für den rund 90.000 neue Stellen nach 165.000 erwartet werden. S&P 500 und Nasdaq hatten am Freitag 1,6 % und 2,3 % fester geschlossen.",
+          "source": "Der Aktionär (Wochenradar, 16:34 Uhr), 29.11.",
+          "url": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/der-aktionaer-wochenradar-30-november-bis-6-dezember-2026-20454014.html",
+          "impact": "Steigende Leitzinsen gelten als Gegenwind für zinslose Anlagen wie Bitcoin; ein Viertelpunkt der Fed ist nahezu vollständig eingepreist. Ein schwacher Arbeitsmarktbericht am Freitag wäre die letzte große Zahl, die diese Erwartung vor dem Entscheid noch verschieben könnte; am 10. Dezember folgen die US-Verbraucherpreise."
         },
         {
           "tag": "Termin",
-          "title": "Mo 30.11.: Deutsche Inflationsrate, Lagarde im EU-Parlament, BGH-Urteil zu Impfschäden, Knesset-Sitzung, Strategy verlässt die MSCI-Indizes, S-Bahn-Sperrung Zeuthen–Grünau",
-          "text": "Um 14:00 Uhr kommt die erste Schätzung der deutschen Verbraucherpreise für November (Prognose +2,8 % zum Vorjahr), um 17:30 Uhr spricht EZB-Präsidentin Lagarde im Wirtschaftsausschuss des EU-Parlaments. Der Bundesgerichtshof entscheidet, ob Bund oder Länder für mögliche Fehler bei Corona-Impfungen haften. Für die Knesset-Sitzung in Israel gilt laut tagesschau strikte Anwesenheitspflicht. Die US-Krypto-ETFs handeln ab 15:30 Uhr MEZ wieder; der Index-Ausschluss von Strategy wird nach US-Börsenschluss wirksam, zugleich ist Monatsschluss an den Märkten. In Berlin fahren ab 04:00 Uhr bis 4. Dezember keine S-Bahnen zwischen Zeuthen und Grünau.",
+          "title": "Mo 30.11.: Deutsche Inflationsrate, Lagarde im EU-Parlament, Chicago PMI, Strategy verlässt die MSCI-Indizes, Sperrung der A10",
+          "text": "Um 08:00 Uhr kommen Einzelhandelsumsatz und Importpreise, um 10:00 Uhr die Inflationszahlen der Länder, um 14:00 Uhr die erste Schätzung der deutschen Verbraucherpreise für November (Oktober: 2,8 %). Um 15:30 Uhr stellt sich EZB-Präsidentin Lagarde laut aktiencheck dem Europäischen Parlament, um 15:45 Uhr folgt der Chicago-Einkaufsmanagerindex (Prognose 54,2 bis 55), um 16:30 Uhr der Dallas-Fed-Index. Die US-Krypto-ETFs handeln ab 15:30 Uhr MEZ wieder; der Index-Ausschluss von Strategy wird nach US-Börsenschluss wirksam, zugleich ist Monatsschluss. In Berlin ist die A10 zwischen Erkner und Freienbrink von 22:00 bis voraussichtlich 04:00 Uhr gesperrt.",
+          "source": "",
+          "url": ""
+        },
+        {
+          "tag": "Termin",
+          "title": "Di 1.12.: Inflation im Euroraum, US-ISM-Index, Ticketvorverkauf Pergamonmuseum",
+          "text": "Um 11:00 Uhr kommt die Schnellschätzung der Verbraucherpreise im Euroraum (erwartet 3,9 % nach 4,0 %), um 16:00 Uhr folgen der ISM-Index für die US-Industrie und die JOLTS-Stellenzahlen. In Berlin beginnt der Ticketvorverkauf für das sanierte Pergamonmuseum.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "Mi 2.12.: Kabinett könnte über Spritpreisdeckel entscheiden",
-          "text": "Der Entwurf ist in der Regierungsabstimmung; die Preisobergrenze soll laut tagesschau ab dem 4. Januar den zu Silvester auslaufenden Tankrabatt ersetzen.",
+          "text": "Die Preisobergrenze soll ab dem 4. Januar den zu Silvester auslaufenden Tankrabatt ersetzen. Am Abend legen Salesforce und Snowflake Zahlen vor.",
+          "source": "",
+          "url": ""
+        },
+        {
+          "tag": "Termin",
+          "title": "Do 3.12.: Index-Überprüfung der Deutschen Börse, Nvidia-Chef vor dem US-Senat",
+          "text": "Um 16:00 Uhr kommt der ISM-Index für US-Dienstleister; zur selben Zeit wird Jensen Huang im Bankenausschuss des US-Senats zu Exportkontrollen für KI-Chips angehört. Um 22:05 Uhr gibt die Deutsche Börse das Ergebnis der Überprüfung von DAX, MDAX, SDAX und TecDAX bekannt.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "Fr 4.12.: US-Arbeitsmarktbericht",
-          "text": "Die Zahlen für November sind die letzten großen Arbeitsmarktdaten vor der Fed-Sitzung am 8. und 9. Dezember.",
+          "text": "Die Zahlen für November kommen um 14:30 Uhr MEZ; erwartet werden laut aktiencheck rund 90.000 neue Stellen nach 165.000 im Oktober. Es sind die letzten großen Arbeitsmarktdaten vor der Fed-Sitzung. In Berlin endet die S-Bahn-Sperrung zwischen Zeuthen und Grünau.",
           "source": "",
           "url": ""
         },
@@ -210,14 +224,14 @@
         {
           "tag": "Termin",
           "title": "8.–10.12.: Zinsentscheid der Fed, US-Verbraucherpreise, Ministerpräsidentenwahl in Sachsen-Anhalt",
-          "text": "Die Fed entscheidet am 9. Dezember um 20 Uhr MEZ; der Markt erwartet eine Erhöhung um einen Viertelpunkt. Am 10. Dezember folgen die US-Verbraucherpreise für November. Am 8. Dezember will sich Ulrich Siegmund (AfD) im Magdeburger Landtag zur Wahl stellen, Gegenkandidatin ist Eva von Angern (Linke).",
+          "text": "Die Fed entscheidet am 9. Dezember um 20:00 Uhr MEZ, die Pressekonferenz von Fed-Chef Kevin Warsh beginnt um 20:30 Uhr; der Markt erwartet eine Erhöhung um einen Viertelpunkt. Am 10. Dezember um 14:30 Uhr folgen die US-Verbraucherpreise für November. Am 8. Dezember will sich Ulrich Siegmund (AfD) im Magdeburger Landtag zur Wahl stellen, Gegenkandidatin ist Eva von Angern (Linke).",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "14.–17.12.: G20-Gipfel in Florida, Räumungstermin in der Rigaer Straße 94, Glamsterdam-Test, Zinsentscheid der EZB, EU-Gipfel",
-          "text": "Am 14. und 15. Dezember tagen die G20 in Florida. In Berlin-Friedrichshain sollen am 15. Dezember mehrere Wohnungen des früher besetzten Hauses geräumt werden; am selben Tag startet der Ethereum-Test „Glamsterdam“ im Testnetz Hoodi. Die EZB entscheidet am 17. Dezember über die Zinsen; erwartet wird eine Erhöhung um einen Viertelpunkt. Ebenfalls ab 17. Dezember verhandeln die EU-Staats- und Regierungschefs erneut über den Finanzrahmen.",
+          "title": "14.–18.12.: G20-Gipfel in Florida, Räumungstermin in der Rigaer Straße 94, letzte Kabinettssitzung, Zinsentscheid der EZB, EU-Gipfel",
+          "text": "Am 14. und 15. Dezember tagen die G20 in Florida. In Berlin-Friedrichshain sollen am 15. Dezember mehrere Wohnungen des früher besetzten Hauses geräumt werden; am selben Tag startet der Ethereum-Test „Glamsterdam“ im Testnetz Hoodi. Am 16. Dezember tagt das Bundeskabinett zum letzten Mal in diesem Jahr. Die EZB entscheidet am 17. Dezember über die Zinsen (Einlagensatz derzeit 2,50 %); ab demselben Tag verhandeln die EU-Staats- und Regierungschefs erneut über den Finanzrahmen. Am 18. Dezember ist großer Verfallstag an den Terminbörsen.",
           "source": "",
           "url": ""
         }

@@ -1,18 +1,18 @@
 {
-  "date": "Sonntag, 29. November 2026",
-  "stand": "21:38",
+  "date": "Montag, 30. November 2026",
+  "stand": "01:43",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "60.275 $",
-      "change": "+1,7 % in 24 h (Stand 29.11., 21:35 MEZ · CoinGecko; TokenPost um 17:33 MEZ: 60.062 $ auf Binance (+1,06 % in 24 h); am frühen Nachmittag rund 58.905 $)",
+      "value": "60.006 $",
+      "change": "+1,4 % in 24 h (Stand 30.11., 01:40 MEZ · CoinGecko; am 29.11. um 21:35 MEZ: 60.275 $, am Sonntagmittag laut crypto.news rund 58.500 $)",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.665 $",
-      "change": "+1,2 % in 24 h (Stand 29.11., 21:35 MEZ · CoinGecko; gegen 14:10 MEZ noch 1.634 $ (The Company Chronicle))",
+      "value": "1.658 $",
+      "change": "+1,0 % in 24 h (Stand 30.11., 01:40 MEZ · CoinGecko; am 29.11. um 21:35 MEZ: 1.665 $)",
       "dir": "up"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Welt: Spanien zählt aus: Nach gut einem Viertel der Stimmen (26,29 %) kämen PP und Vox laut eldiario.es zusammen mit den zwei Sitzen der UPN auf 181 Mandate und damit über die absolute Mehrheit von 176; es ist ein Zwischenstand, die Beteiligung lag um 18 Uhr bei 68,15 %. In Israel sind die Gespräche zwischen Netanjahu und Eisenkot über eine Einheitsregierung ohne Einigung beendet, ein weiteres Treffen wurde abgesagt. Bei russischen Angriffen auf die Ukraine starben seit Samstagabend mindestens drei Zivilisten.",
-    "Bund: Unionsfraktionschef Thorsten Frei beziffert im „Bericht aus Berlin“ die Lücke im Rentenentwurf von Arbeitsminister Schweitzer auf etwa zehn Milliarden Euro und verlangt Nachbesserungen, hält eine zeitnahe Einigung aber für möglich. SPD-Chef Klingbeil nennt den Entwurf einen klugen Kompromiss. Josef Schuster ist für eine vierte Amtszeit zum Präsidenten des Zentralrats der Juden gewählt worden.",
-    "Krypto und Berlin: Bitcoin steht um 21:35 Uhr MEZ bei rund 60.275 $ (+1,7 % in 24 h), Ether bei 1.665 $ (+1,2 %). Die OPEC+ hat die Entscheidung über neue Förder-Basiswerte auf den 6. Juni 2027 vertagt und lässt die Quoten im ersten Quartal im Grundsatz unverändert. In Berlin fahren bis Montag, 01:30 Uhr, ab Baumschulenweg Richtung Südosten keine S-Bahnen, ab 04:00 Uhr ist Zeuthen–Grünau gesperrt; der Handel meldet einen schleppenden Start ins Weihnachtsgeschäft."
+    "Welt: Spanien hat gewählt: Nach Auszählung von 99,44 % der Stimmen (Stand 01:01 Uhr) kommt die konservative PP laut eldiario.es auf 132 Sitze, die PSOE auf 116 und Vox auf 52; PP und Vox haben zusammen mit den zwei Sitzen der UPN 186 Mandate und damit die absolute Mehrheit von 176 klar übertroffen. Regierungschef Sánchez gratulierte Wahlsieger Feijóo, ließ einen Rücktritt aber offen. In Israel sind die Gespräche zwischen Netanjahu und Eisenkot über eine Einheitsregierung ohne Einigung beendet.",
+    "Bund: Unionsfraktionschef Thorsten Frei beziffert im „Bericht aus Berlin“ die Lücke im Rentenentwurf von Arbeitsminister Schweitzer auf etwa zehn Milliarden Euro und verlangt Nachbesserungen, hält eine zeitnahe Einigung aber für möglich. SPD-Chef Klingbeil nennt den Entwurf einen klugen Kompromiss. Am Montag um 14:00 Uhr kommt die erste Schätzung der deutschen Inflationsrate für November.",
+    "Krypto und Berlin: Bitcoin steht um 01:40 Uhr MEZ bei rund 60.006 $ (+1,4 % in 24 h), Ether bei 1.658 $ (+1,0 %). Die OPEC+ hat die Entscheidung über neue Förder-Basiswerte auf den 6. Juni 2027 vertagt; die US-Krypto-ETFs handeln ab 15:30 Uhr MEZ wieder. In Berlin fahren ab 04:00 Uhr bis Freitag keine S-Bahnen zwischen Zeuthen und Grünau, die Charlottenstraße in Mitte ist ab 06:00 Uhr voll gesperrt."
   ],
   "sections": [
     {
@@ -73,9 +73,9 @@
       "title": "Berlin",
       "items": [
         {
-          "tag": "Verkehr · S-Bahn",
-          "title": "S-Bahn im Südosten bis Montagfrüh gesperrt – ab Montag keine Züge zwischen Zeuthen und Grünau, Charlottenstraße dicht",
-          "text": "Bis Montag, 01:30 Uhr, fahren zwischen Baumschulenweg und Altglienicke, Spindlersfeld sowie Zeuthen keine S-Bahnen; der Teltower Damm an der Bahnunterführung in Zehlendorf ist bis Sonntag gegen 23 Uhr für Autos gesperrt. Ab Montag, 04:00 Uhr, bis Freitag, 4. Dezember, fahren keine S-Bahnen zwischen Zeuthen und Grünau (S46, S8), es gibt Ersatzbusse. Die Charlottenstraße in Mitte ist ab Montag, 06:00 Uhr, bis Freitag zwischen Behrenstraße und Französischer Straße voll gesperrt.",
+          "tag": "Verkehr · Montag",
+          "title": "Ab 04:00 Uhr keine S-Bahnen zwischen Zeuthen und Grünau – Charlottenstraße ab 06:00 Uhr voll gesperrt",
+          "text": "Von Montag, 04:00 Uhr, bis Freitag, 4. Dezember, fahren keine S-Bahnen zwischen Zeuthen und Grünau (S46, S8), es gibt Ersatzbusse. Die Charlottenstraße in Mitte ist ab Montag, 06:00 Uhr, bis Freitag zwischen Behrenstraße und Französischer Straße voll gesperrt. Die Wochenendsperrung der S-Bahn zwischen Baumschulenweg und Altglienicke, Spindlersfeld sowie Zeuthen sollte laut Vorschau am Montag um 01:30 Uhr enden.",
           "source": "Verkehrsinformationszentrale Berlin (Vorschau, Stand 27.11.)",
           "url": "https://viz.berlin.de/aktuelle-meldungen/viz-verkehrsvorschau/"
         },
@@ -89,7 +89,7 @@
         {
           "tag": "Demos · Sonntag",
           "title": "Rund 60 Menschen bei Solidaritätsmarsch für Karoline Preisler von Schöneberg nach Mitte",
-          "text": "Etwa 60 Menschen sind nach Polizeiangaben vom Innsbrucker Platz zum Potsdamer Platz gezogen, um sich mit der FDP-Politikerin Karoline Preisler zu solidarisieren. Sie war am 21. November am Rande einer propalästinensischen Demonstration in Schöneberg nach Polizeiangaben von einer 25-jährigen Teilnehmerin getreten worden und zu Boden gegangen; die Ermittlungen laufen. Der Aufzug vom Hermannplatz zum Oranienplatz war bis 20 Uhr angemeldet, die Sophienstraße in Mitte bleibt wegen des Weihnachtsmarkts bis 22 Uhr für Autos gesperrt.",
+          "text": "Etwa 60 Menschen sind nach Polizeiangaben vom Innsbrucker Platz zum Potsdamer Platz gezogen, um sich mit der FDP-Politikerin Karoline Preisler zu solidarisieren. Sie war am 21. November am Rande einer propalästinensischen Demonstration in Schöneberg nach Polizeiangaben von einer 25-jährigen Teilnehmerin getreten worden und zu Boden gegangen; die Ermittlungen laufen.",
           "source": "dpa via Tagesspiegel (16:54 Uhr), 29.11.",
           "url": "https://www.tagesspiegel.de/berlin/dpa-solidaritatsdemonstration-fur-karoline-preisler-in-berlin-16343326.html"
         },
@@ -108,9 +108,9 @@
       "items": [
         {
           "tag": "Spanien · Wahl",
-          "title": "Spanien zählt aus: PP und Vox im Zwischenstand über der absoluten Mehrheit",
-          "text": "Nach Auszählung von 26,29 % der Stimmen kämen die konservative PP und die rechte Vox laut eldiario.es zusammen mit den zwei Sitzen der UPN auf 181 der 350 Mandate; die absolute Mehrheit liegt bei 176. Die Nachwahlbefragung von Sigma Dos für RTVE sieht die PP von Alberto Núñez Feijóo bei 129 bis 134 Sitzen, die PSOE von Regierungschef Pedro Sánchez bei 119 bis 124 und Vox bei 44 bis 48. Die Beteiligung lag um 18 Uhr bei 68,15 %; der Zwischenstand kann sich im Lauf der Nacht noch verschieben.",
-          "source": "eldiario.es (Liveticker, 21:32 Uhr), 29.11.",
+          "title": "Spanien: PP gewinnt die Wahl, mit Vox klare absolute Mehrheit – Sánchez räumt Niederlage ein",
+          "text": "Nach Auszählung von 99,44 % der Stimmen (Stand 01:01 Uhr) kommt die konservative PP von Alberto Núñez Feijóo laut eldiario.es auf 132 der 350 Sitze und 32,54 % der Stimmen, die PSOE von Regierungschef Pedro Sánchez auf 116 Sitze und die rechte Vox auf 52. Zusammen mit den zwei Abgeordneten der UPN haben PP und Vox 186 Mandate, die absolute Mehrheit liegt bei 176; die ERC erhält 11 Sitze, das linke Bündnis Frente Amplio 10, EH Bildu 7 und Junts 5. Sánchez räumte ein, dass es für eine erneute linke Regierung nicht reicht, gratulierte Feijóo telefonisch und ließ offen, ob er zurücktritt. Feijóo beanspruchte die Regierungsbildung für sich, Vox-Chef Santiago Abascal sprach von einer erfüllten Mission.",
+          "source": "eldiario.es (Liveticker, 01:01 Uhr), 30.11.",
           "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html"
         },
         {
@@ -149,16 +149,16 @@
       "items": [
         {
           "tag": "Markt",
-          "title": "Bitcoin wieder über 60.000 $, Ether bei 1.665 $ – Anstieg am Nachmittag",
-          "text": "Bitcoin notierte um 21:35 Uhr MEZ laut CoinGecko bei rund 60.275 $ (+1,7 % in 24 h), Ether bei 1.665 $ (+1,2 %). Laut TokenPost stieg Bitcoin auf Binance binnen vier Stunden um 2,26 % von 58.733 $ auf 60.062 $ um 17:33 Uhr MEZ; in der Stunde davor wurden Short-Positionen im Wert von 280.000 $ liquidiert. Am frühen Nachmittag hatte der Kurs noch bei rund 58.905 $ gelegen, der Fear-and-Greed-Index stand bei 11 („extreme Angst“).",
-          "source": "CoinGecko (21:35 Uhr MEZ), 29.11.",
+          "title": "Bitcoin zum Wochenstart um 60.000 $, Ether bei 1.658 $ – WLFI verliert binnen einer Woche über 65 %",
+          "text": "Bitcoin notierte um 01:40 Uhr MEZ laut CoinGecko bei rund 60.006 $ (+1,4 % in 24 h), Ether bei 1.658 $ (+1,0 %); um 21:35 Uhr waren es 60.275 $ und 1.665 $. Am Sonntagmittag war Bitcoin laut crypto.news noch in Richtung 58.500 $ gefallen, die gesamte Marktkapitalisierung lag bei 2,01 Billionen $. Der Token WLFI hat in sieben Tagen mehr als 65 % verloren; Binance schloss einen Teil der WLFI-Terminpositionen automatisch und prüft den Vorgang nach Beschwerden von Händlern.",
+          "source": "CoinGecko (01:40 Uhr MEZ), 30.11.",
           "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum&vs_currencies=usd&include_24hr_change=true&include_last_updated_at=true",
-          "impact": "Der Kurs hat sich bei dünnem Wochenendhandel von den Tiefs um 58.200 bis 58.900 $ gelöst; die geringen Liquidationen sprechen für eine Bewegung ohne großen Hebel. Mit dem Wochenschluss in der Nacht zum Montag entscheidet sich, ob die Serie von sieben Verlustwochen endet."
+          "impact": "Bitcoin hält nach der Erholung vom Sonntagstief den Bereich um 60.000 $. Der Einbruch bei WLFI betrifft einen einzelnen Token, zeigt aber, wie dünn die Liquidität am Markt derzeit ist. Die nächsten Impulse kommen mit dem US-ETF-Handel ab 15:30 Uhr MEZ und dem Monatsschluss."
         },
         {
           "tag": "ETF-Flüsse",
           "title": "Bitcoin-ETFs: achter Abflusstag in Folge – November mit Rekordabfluss von rund 5,8 Mrd. $",
-          "text": "Aus den US-Spot-Bitcoin-ETFs flossen am Freitag netto rund 389 Mio. $ ab; es war der achte Handelstag in Folge mit Abflüssen. Der November summiert sich auf rund 5,8 Mrd. $ und liegt über dem bisherigen Rekord von 4,51 Mrd. $ aus dem Juni. Die Ether-ETFs verloren am Freitag rund 69 Mio. $.",
+          "text": "Aus den US-Spot-Bitcoin-ETFs flossen am Freitag netto rund 389 Mio. $ ab; es war der achte Handelstag in Folge mit Abflüssen. Der November summiert sich auf rund 5,8 Mrd. $ und liegt über dem bisherigen Rekord von 4,51 Mrd. $ aus dem Juni. Die Ether-ETFs verloren am Freitag rund 69 Mio. $. In der verkürzten Thanksgiving-Woche summierten sich die Abflüsse der Bitcoin-ETFs laut crypto.news auf 1,64 Mrd. $, rund 82 % davon aus BlackRocks IBIT.",
           "source": "KuCoin Insight, 29.11.",
           "url": "https://www.kucoin.com/news/insight/BTC/6b0c0a9cfe5fdf0007d5e591",
           "impact": "Die institutionelle Nachfrage über ETFs bleibt negativ. Die US-Fonds handeln erst am Montag ab 15:30 Uhr MEZ wieder, es ist zugleich der letzte Handelstag des Monats; ob die Serie einen neunten Tag erreicht, zeigen die Daten am Dienstagmorgen."
@@ -169,22 +169,15 @@
           "text": "Die OPEC+-Minister haben am Sonntag per Videokonferenz die Entscheidung über neue Kapazitäts-Basiswerte, auf denen die Länderquoten beruhen, auf den 6. Juni 2027 verschoben, „oder früher, wenn die Marktlage es erlaubt“; neue Förderziele wurden nicht bekannt gegeben. Im Grundsatz sollen die geltenden Quoten in den ersten drei Monaten 2027 weiterlaufen, wie Bloomberg unter Berufung auf Delegierte berichtet. Brent hatte am Freitag bei 95,44 $ je Barrel geschlossen.",
           "source": "MLQ.ai, 29.11.",
           "url": "https://mlq.ai/news/opec-puts-off-2027-quota-baselines-until-june-as-capacity-row-drags-on/",
-          "impact": "Ein hoher Ölpreis hält den Inflationsdruck aufrecht und stützt die Erwartung steigender Leitzinsen, was als Gegenwind für Risikoanlagen wie Kryptowerte gilt. Wie der Ölmarkt auf die Vertagung und die Tankermeldungen aus der Straße von Hormus reagiert, zeigt sich mit Handelsbeginn in der Nacht zum Montag."
+          "impact": "Ein hoher Ölpreis hält den Inflationsdruck aufrecht und stützt die Erwartung steigender Leitzinsen, was als Gegenwind für Risikoanlagen wie Kryptowerte gilt. Wie der Ölmarkt zum Wochenstart auf die Vertagung und die Tankermeldungen aus der Straße von Hormus reagiert, war bis 01:40 Uhr noch nicht durch Kursmeldungen belegt."
         },
         {
           "tag": "Notenbanken · Nasdaq",
           "title": "Fed-Erhöhung am 9. Dezember zu 94 bis 97 % eingepreist – S&P 500 schloss am Freitag 1,6 % fester",
-          "text": "Nach der Kern-PCE-Rate von 3,3 % im Oktober (erwartet 3,2 %) preist der Markt eine Fed-Erhöhung um 25 Basispunkte am 9. Dezember zu 94,4 % (CME FedWatch, Stand 25.11.) bis 97 % (MarketIntelLabs, 27.11.) ein. Der S&P 500 schloss am Freitag laut TokenPost 1,6 % höher bei 7.297,49 Punkten, der Nasdaq Composite laut Coinpaper 2,31 % höher bei 24.129,50. EZB-Präsidentin Christine Lagarde spricht am Montag um 17:30 Uhr im Wirtschaftsausschuss des Europäischen Parlaments, um 14:00 Uhr kommen die deutschen Verbraucherpreise.",
+          "text": "Nach der Kern-PCE-Rate von 3,3 % im Oktober (erwartet 3,2 %) preist der Markt eine Fed-Erhöhung um 25 Basispunkte am 9. Dezember zu 94,4 % (CME FedWatch, Stand 25.11.) bis 97 % (MarketIntelLabs, 27.11.) ein. Der S&P 500 schloss am Freitag laut TokenPost 1,6 % höher bei 7.297,49 Punkten, der Nasdaq Composite laut Coinpaper 2,31 % höher bei 24.129,50. Auf Wochensicht gewann der S&P 500 laut ABC News 5,6 % und der Nasdaq 6,7 %; die Rendite zehnjähriger US-Staatsanleihen lag bei 4,94 %. EZB-Präsidentin Christine Lagarde spricht am Montag um 17:30 Uhr im Wirtschaftsausschuss des Europäischen Parlaments, um 14:00 Uhr kommen die deutschen Verbraucherpreise.",
           "source": "aktiencheck, 27.11.",
           "url": "https://aktiencheck.de/artikel/bitcoin-kurs-core-pce-bei-33-prozent-fed-zinserhoehung-im-dezember-zu-ueber-90",
           "impact": "Steigende Leitzinsen gelten als Gegenwind für zinslose Anlagen wie Bitcoin; ein Viertelpunkt der Fed ist weitgehend eingepreist. Die nächsten Wegmarken sind der US-Arbeitsmarktbericht am 4. Dezember, der Fed-Entscheid am 9. und die US-Verbraucherpreise am 10. Dezember."
-        },
-        {
-          "tag": "Termin",
-          "title": "So 29.11.: Endergebnis in Spanien, Bitcoin-Wochenschluss",
-          "text": "Das Innenministerium in Madrid veröffentlicht die vorläufige Auszählung laufend; das Ergebnis wird im Lauf der Nacht erwartet. Bei Bitcoin entscheidet der Wochenschluss in der Nacht zum Montag, ob die Serie von sieben Verlustwochen endet.",
-          "source": "",
-          "url": ""
         },
         {
           "tag": "Termin",

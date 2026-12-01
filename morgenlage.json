@@ -1,37 +1,37 @@
 {
  "date": "Dienstag, 1. Dezember 2026",
- "stand": "06:43",
+ "stand": "11:46",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "60.440 $",
-   "change": "+0,6 % in 24 h (Stand 1.12., ca. 06:40 MEZ · CoinGecko; 24-h-Spanne 57.848–60.629 $)",
+   "value": "60.737 $",
+   "change": "+1,9 % zum Vortag (Stand 1.12., 09:41 MEZ · finanzen.net; Vortageskurs 59.607 $, Nachttief rund 57.800 $)",
    "dir": "up"
   },
   {
    "label": "Ether",
-   "value": "1.697 $",
-   "change": "+1,4 % in 24 h (Stand 1.12., ca. 06:40 MEZ · CoinGecko; 24-h-Spanne 1.619–1.705 $)",
+   "value": "1.698 $",
+   "change": "+2,0 % zum Vortag (Stand 1.12., 09:41 MEZ · finanzen.net; Vortageskurs 1.665 $)",
    "dir": "up"
   },
   {
    "label": "US-Leitzins (Fed)",
    "value": "3,75–4,00 %",
-   "change": "Erhöhung am 9.12. erwartet (Viertelpunkt auf 4,00–4,25 % zu rund 98 % eingepreist (Bitcoin Magazine, 30.11.) · Entscheid 9.12., 20:00 MEZ)",
+   "change": "Erhöhung am 9.12. erwartet (Viertelpunkt auf 4,00–4,25 % laut CME FedWatch zu 99,6 % eingepreist (The Block, 1.12.) · Entscheid 9.12., 20:00 MEZ)",
    "dir": "warn"
   },
   {
-   "label": "US-PCE-Inflation",
-   "value": "3,8 %",
-   "change": "Kernrate 3,3 % (erwartet 3,2 %) (Oktober zum Vorjahr, veröffentlicht 25.11., 14:30 MEZ · aktiencheck/Yahoo Finance; September 3,6 %, Kernrate 3,1 %)",
+   "label": "Inflation Euroraum",
+   "value": "3,7 %",
+   "change": "nach 4,0 % im Oktober (November zum Vorjahr, Eurostat-Schnellschätzung vom 1.12., 11:00 MEZ · aktiencheck; erwartet 3,8–3,9 %; US-PCE Oktober 3,8 %, Kernrate 3,3 %)",
    "dir": "warn"
   }
  ],
  "brief": [
-  "Bund: Die mehrstündige Rentenrunde im Kanzleramt vom Montagabend blieb ohne bekannt gewordenes Ergebnis, der Zeitplan für das Gesetz vor Weihnachten gilt als gefährdet. Der DAX geht nach 25.373,68 Punkten (November rund −1,7 %) in den Dezember; Asiens Börsen sind uneinheitlich, um 11:00 Uhr kommt die Inflationsschätzung für den Euroraum (erwartet 3,9 %).",
-  "Welt: Kim Jong Un ist im Sonderzug zu seinem ersten Staatsbesuch nach Peking unterwegs. Die USA haben laut AP Netanjahus Bitte um grünes Licht für neue Angriffe auf den Iran abgelehnt; die Straße von Hormus bleibt faktisch geschlossen, Brent notierte um 03:46 Uhr MEZ bei 91,21 $. Estland hält seine Grenzübergänge nach Russland seit Montagabend für mindestens sechs Monate geschlossen.",
-  "Krypto und Berlin: Bitcoin stand gegen 06:40 Uhr MEZ bei 60.440 $ (+0,6 % in 24 h, CoinGecko), Ether bei 1.697 $ (+1,4 %); aus den US-Bitcoin-ETFs flossen am Montag 423 Mio. $ ab, der neunte Tag in Folge. In Berlin werben SPD-Mitglieder in einem offenen Brief für Rot-Grün-Rot, ab heute sind Glinka- und Jägerstraße in Mitte Einbahnstraßen."
+  "Bund: Im Rentenstreit meldet die Bild nach Gesprächen bis 02:40 Uhr einen Durchbruch: Die abschlagsfreie Rente nach 45 Beitragsjahren soll nur noch ein statt zwei Jahre früher möglich sein; dpa zufolge steht die letzte Einigung noch aus. Die Inflation im Euroraum sank im November auf 3,7 % (erwartet 3,8 bis 3,9 %), der DAX lag am Vormittag 0,6 % im Plus bei rund 25.527 Punkten.",
+  "Welt: Xi Jinping hat Kim Jong Un in Peking zu dessen erstem Staatsbesuch empfangen, Inhalte der Gespräche sind noch nicht bekannt. Die Straße von Hormus bleibt faktisch geschlossen, Brent kostete um 09:20 Uhr MEZ 92,35 $ (gut +2 %). Estlands Grenze zu Russland ist für mindestens sechs Monate zu, Russland griff ukrainische Energieanlagen in sechs Regionen an.",
+  "Krypto und Berlin: Bitcoin stand um 09:41 Uhr MEZ bei 60.737 $ (+1,9 % zum Vortag, finanzen.net), Ether bei 1.698 $ (+2,0 %); in der Nacht war Bitcoin nach einer Anthropic-Mitteilung zu einem Quantenangriff kurz auf 57.800 $ gefallen, die US-Bitcoin-ETFs verloren im November rekordhohe 6,2 Mrd. $. In Berlin störte am Morgen eine Signalreparatur am Hackeschen Markt die S3, S5, S7 und S9; Glinka- und Jägerstraße in Mitte sind seit heute Einbahnstraßen."
  ],
  "sections": [
   {
@@ -39,18 +39,25 @@
    "title": "Deutschland",
    "items": [
     {
-     "tag": "Börse · Ausblick",
-     "title": "DAX geht nach 25.373,68 Punkten in den Dezember – Asiens Börsen uneinheitlich, Euro-Inflation um 11:00 Uhr",
-     "text": "In Asien schloss sich am Dienstagmorgen nur ein Teil der Märkte den Gewinnen der Wall Street an: Der Nikkei stieg laut Reuters um 0,7 % auf 60.498 Punkte, der südkoreanische Kospi um 2,85 % auf 5.372, während der Hang Seng 1,1 % und der Shanghai Composite 0,6 % nachgaben. Der DAX hatte am Montag 0,27 % tiefer bei 25.373,68 Punkten geschlossen und den November mit rund 1,7 % Minus beendet. Heute stehen um 09:55 Uhr der endgültige Einkaufsmanagerindex der deutschen Industrie und um 11:00 Uhr die Schnellschätzung der Inflation im Euroraum an (erwartet 3,9 % nach 4,0 %).",
-     "source": "Reuters via Handelsblatt (05:49 Uhr), 1.12.",
-     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-hang-seng-asiens-boersen-trotz-wall-street-gewinnen-uneinheitlich/100273952.html"
+     "tag": "Rente · Koalition",
+     "title": "Rentenstreit: Bild meldet Durchbruch in der Nacht – abschlagsfreie Rente nach 45 Jahren nur noch ein Jahr früher; dpa: finale Einigung nicht bestätigt",
+     "text": "Nach Gesprächen im Kanzleramt bis 02:40 Uhr haben sich die Unterhändler von Union und SPD laut einem Bericht der Bild auf einen Kompromiss verständigt: Wer 45 Beitragsjahre hat, soll künftig höchstens 12 statt bisher bis zu 24 Monate vor der Regelaltersgrenze ohne Abschläge in Rente gehen können; für die Jahrgänge ab 1964 wäre das faktisch frühestens mit 66. Die Bild beziffert die Entlastung in einer Modellrechnung auf bis zu 6,5 Mrd. Euro je Rentenjahrgang. Offiziell bestätigt ist das nicht: dpa meldet unter Berufung auf Regierungskreise, eine letzte Einigung über die Änderungen am Gesetzentwurf stehe noch aus. Die Ressortabstimmung soll den Berichten zufolge Ende der Woche beginnen, ein Kabinettsbeschluss vor Weihnachten gilt als möglich; die Fraktionen müssen noch zustimmen. Ob Zeiten im Minijob und in Arbeitslosigkeit weiter angerechnet werden, ist nicht belegt.",
+     "source": "Ippen-Medien via Costa Nachrichten (Stand 11:24 Uhr), 1.12.",
+     "url": "https://www.costanachrichten.com/verbraucher/konsum/rentenreform-koalition-plant-einschnitte-bei-rente-mit-63-zr-94616727.html"
     },
     {
      "tag": "Konjunktur · Inflation",
-     "title": "Inflation fällt im November auf 2,6 % – Kernrate steigt auf 2,2 %, Commerzbank erwartet nach Ende des Tankrabatts wieder mehr als 3 %",
-     "text": "Die Verbraucherpreise lagen im November nach der Schnellschätzung des Statistischen Bundesamts voraussichtlich 2,6 % über dem Vorjahr, nach 2,8 % im Oktober; gegenüber dem Vormonat sanken sie um 0,5 %. Die Kernrate ohne Energie und Nahrungsmittel stieg von 2,1 auf 2,2 %, Energie verteuerte sich um 9,6 % (Oktober: 12,7 %). Der Rückgang geht laut dpa-AFX vor allem auf den Tankrabatt zurück; Commerzbank-Chefvolkswirt Jörg Krämer rechnet damit, dass die Rate nach dessen Auslaufen zum Jahreswechsel wieder über 3 % steigt.",
-     "source": "Destatis (Pressemitteilung), 30.11.",
-     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+     "title": "Inflation im Euroraum sinkt im November auf 3,7 % – stärker als erwartet; Deutschland bei 2,6 %",
+     "text": "Nach der Schnellschätzung von Eurostat von 11:00 Uhr lagen die Verbraucherpreise im Euroraum im November 3,7 % über dem Vorjahr, nach 4,0 % im Oktober; Analysten hatten je nach Umfrage 3,8 bis 3,9 % erwartet. Der Wert der Kernrate war in den ausgewerteten Quellen noch nicht belegt. In Deutschland war die Rate laut Destatis von 2,8 auf 2,6 % gefallen, die Kernrate stieg dort auf 2,2 %. Für den EZB-Entscheid am 17. Dezember war laut aktiencheck vor der Veröffentlichung eine Anhebung des Einlagensatzes von 2,50 auf 2,75 % zu rund 95 % eingepreist.",
+     "source": "aktiencheck (11:13 Uhr), 1.12.",
+     "url": "https://aktiencheck.de/artikel/eurozone-inflation-sinkt-auf-37-prozent-reicht-das-fuer-die-ezb-erhoehung-am-17"
+    },
+    {
+     "tag": "Börse",
+     "title": "DAX startet mit Plus in den Dezember: am Vormittag +0,6 % auf rund 25.527 Punkte – Gerresheimer und Nordex gefragt, Lufthansa schwach",
+     "text": "Der DAX notierte um 10:46 Uhr bei 25.527,11 Punkten, 0,60 % über dem Montagsschluss von 25.373,68; der MDAX lag am Vormittag 0,4 % höher bei 29.798 Punkten. Gerresheimer gewann mehr als 8 %, nachdem der Verkauf des Geschäfts mit Kunststoff-Primärverpackungen an Apax früher als erwartet abgeschlossen wurde. Nordex stieg nach einer Kurszielanhebung der Bank of America um 4,5 %, Siemens Energy um 2,7 %; Lufthansa verlor nach einer Abstufung durch JPMorgan fast 3 %. Brent kostete um 09:20 Uhr 92,35 $ je Barrel, gut 2 % mehr als am Vortag. Marktbeobachter der Consorsbank nennen das Kursniveau fragil.",
+     "source": "dpa-AFX via ariva (10:23 Uhr), 1.12.",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-dax-steigt-wieder-etwas-12225877"
     },
     {
      "tag": "Kanzler · Rom",
@@ -58,13 +65,6 @@
      "text": "Kanzler Friedrich Merz sagte nach dem Treffen mit Italiens Regierungschefin Giorgia Meloni in Rom, die Bundesregierung werde alles für eine Einigung über den EU-Haushalt 2028 bis 2034 beim Gipfel Mitte Dezember tun, auch wenn das schwierig werde; 2027 werde es wegen der Wahlen in Frankreich, Italien und Polen eher schwerer. Merz will ein kleineres Volumen und verweist auf Deutschlands Rolle als größter Nettozahler, Meloni lehnt Kürzungen bei den Regionalhilfen ab. Zuvor war Merz in Privataudienz bei Papst Leo XIV.; Themen waren nach seinen Angaben der Krieg in der Ukraine und künstliche Intelligenz, er lud den Papst nach Deutschland ein.",
      "source": "Reuters via onvista (15:21 Uhr), 30.11.",
      "url": "https://www.onvista.de/news/2026/11-30-merz-einigung-ueber-eu-finanzrahmen-noch-2026-moeglich-aber-schwierig-0-20-26583200"
-    },
-    {
-     "tag": "Rente · Koalition",
-     "title": "Rentenstreit: Mehrstündige Runde im Kanzleramt endet ohne bekannt gewordenes Ergebnis",
-     "text": "Am Montagabend berieten Arbeitsminister Alexander Schweitzer und Finanzstaatssekretär Björn Böhning (beide SPD) mit Kanzleramtsministerin Nina Warken (CDU) und Innenminister Alexander Dobrindt (CSU) über mehrere Stunden im Kanzleramt über Kompromisslinien; Details oder Zwischenergebnisse wurden laut dpa zunächst nicht bekannt. Strittig sind vor allem die abschlagsfreie Rente nach 45 Beitragsjahren, die Regeln für Minijobs und die Generationengerechtigkeit. Der Zeitplan von Kanzler Merz, das Gesetzgebungsverfahren noch vor Weihnachten zu beginnen, gilt wegen des Streits als gefährdet. Schweitzer will Zeiten der Arbeitslosigkeit und im Minijob nicht mehr anrechnen, wodurch nach seinen Angaben rund 27 % der bisher Berechtigten herausfielen.",
-     "source": "dpa via news.de (00:04 Uhr), 1.12.",
-     "url": "https://www.news.de/politik/860232265/stillschweigen-ueber-rentengespraeche-im-kanzleramt-zukunft-der-altersversorgung-news-der-dpa-aktuell-zu-rente-bundesregierung-und-koalition/1/"
     }
    ]
   },
@@ -74,15 +74,15 @@
    "items": [
     {
      "tag": "S-Bahn · Störung",
-     "title": "Weichenreparatur in Neukölln: Kein S-Bahn-Verkehr zwischen Baumschulenweg und Neukölln – Ringbahn im Dezember mehrfach unterbrochen",
-     "text": "Wegen einer Weichenreparatur fuhren am Montagnachmittag (Stand 16:07 Uhr) keine S-Bahnen zwischen Baumschulenweg und Neukölln, zwischen Treptower Park und Neukölln pendelten Züge im 10-Minuten-Takt; betroffen waren S41, S42, S46, S47, S8, S85 und S9. Die Dauer der Reparatur war nicht bekannt, ein Ende der Störung war in diesem Lauf nicht belegt. Geplant sind zudem Unterbrechungen der Ringbahn mit Ersatzbussen: Wedding–Schönhauser Allee am Mittwoch, 2.12., von 21:30 bis 01:30 Uhr, Schöneweide–Neukölln und Halensee–Westend von Freitag, 4.12., 21:45 Uhr bis Montag, 7.12., 01:30 Uhr sowie Westend–Beusselstraße vom 7. bis 11.12. jeweils von 22:00 bis 01:30 Uhr.",
-     "source": "Berliner Zeitung (16:30 Uhr), 30.11.",
-     "url": "https://www.berliner-zeitung.de/article/s-bahn-berlin-stoerung-neukoelln-ringbahn-zugausfaelle-10652108"
+     "title": "Signalstörung am Hackeschen Markt: Verspätungen und Ausfälle auf S3, S5, S7 und S9 – Ringbahn im Dezember mehrfach unterbrochen",
+     "text": "Am Dienstagmorgen wurde laut Verkehrsinformationszentrale am Hackeschen Markt ein Signal repariert; auf den Linien S3, S5, S7 und S9 kam es zu Verspätungen und Ausfällen. Die S3 fuhr wegen einer technischen Störung an einem Zug zudem nur zwischen Erkner und Ostbahnhof sowie zwischen Charlottenburg und Spandau. Ein Ende der Störung war in diesem Lauf nicht belegt. Geplant sind außerdem Unterbrechungen der Ringbahn mit Ersatzbussen: Wedding–Schönhauser Allee am Mittwoch, 2.12., von 21:30 bis 01:30 Uhr, Schöneweide–Neukölln und Halensee–Westend von Freitag, 4.12., 21:45 Uhr bis Montag, 7.12., 01:30 Uhr sowie Westend–Beusselstraße vom 7. bis 11.12. jeweils von 22:00 bis 01:30 Uhr.",
+     "source": "t-online (08:05 Uhr), 1.12.",
+     "url": "https://berlin.t-online.de/region/berlin/id_101554276/s-bahn-berlin-signalstoerung-am-dienstag-verspaetungen-und-ausfaelle.html"
     },
     {
      "tag": "Verkehr · Dienstag",
-     "title": "Ab heute Einbahnstraßen in Mitte bis 2029 – A10-Sperrung war bis 04:00 Uhr angesetzt, Sachsendamm nachts dicht",
-     "text": "Ab Dienstag sind Glinkastraße und Jägerstraße in Mitte für Autos bis Ende 2029 Einbahnstraßen; an der Greifswalder Straße/Erich-Weinert-Straße kann von 07:00 Uhr bis Mittwoch, 07:00 Uhr, nicht links abgebogen werden. Die nächtliche Sperrung der A10 zwischen Erkner und Freienbrink war bis voraussichtlich 04:00 Uhr angesetzt; eine Bestätigung der Freigabe lag in diesem Lauf nicht vor. An der Wuhlheide ist Richtung Köpenick bis Ende Januar 2027 nur ein Fahrstreifen frei, auf der Bernauer Straße an der Ackerstraße bis etwa 19. Dezember je einer pro Richtung. Der Sachsendamm ist nachts von 18:00 bis 06:00 Uhr Richtung Dominicusstraße gesperrt, die Auffahrt zur A100 ist dort nicht erreichbar. Auf S41, S42, S8 und S85 gilt am Dienstag von 22:00 bis 01:30 Uhr ein 10-Minuten-Takt zwischen Treptower Park und Ostkreuz.",
+     "title": "Seit heute Einbahnstraßen in Mitte bis 2029 – Sachsendamm nachts gesperrt, zweiter Zugang am U-Bahnhof Hermannplatz soll Freitag öffnen",
+     "text": "Seit Dienstag sind Glinkastraße und Jägerstraße in Mitte für Autos bis Ende 2029 Einbahnstraßen; an der Greifswalder Straße/Erich-Weinert-Straße kann bis Mittwoch, 07:00 Uhr, nicht links abgebogen werden. An der Wuhlheide ist Richtung Köpenick bis Ende Januar 2027 nur ein Fahrstreifen frei, auf der Bernauer Straße an der Ackerstraße bis etwa 19. Dezember je einer pro Richtung. Der Sachsendamm ist nachts von 18:00 bis 06:00 Uhr Richtung Dominicusstraße gesperrt, die Auffahrt zur A100 ist dort nicht erreichbar. Auf S41, S42, S8 und S85 gilt am Dienstag von 22:00 bis 01:30 Uhr ein 10-Minuten-Takt zwischen Treptower Park und Ostkreuz. Laut Tagesspiegel soll am Freitag der seit August 2020 gesperrte zweite Zugang zum U-Bahnhof Hermannplatz (U8) wieder öffnen.",
      "source": "Berliner Kurier (19:04 Uhr), 30.11.",
      "url": "https://www.berliner-kurier.de/article/verkehr-berlin-dienstag-baustellen-mitte-gesundbrunnen-s-bahn-ostkreuz-10651855"
     },
@@ -107,32 +107,25 @@
    "title": "Welt",
    "items": [
     {
-     "tag": "EU · USA · Handel",
-     "title": "EU-Handelsminister protestieren bei US-Handelsbeauftragtem gegen neue Zölle und Chip-Exportvorgaben",
-     "text": "Die 27 Handelsminister der EU trugen am Montag in Brüssel per Videoschalte dem US-Handelsbeauftragten Jamieson Greer ihre Einwände vor. Handelskommissar Maroš Šefčovič äußerte ernste Sorge über den MATCH Act, der Ländern den Zugang zu US-Chipausrüstung beschränken würde, wenn sie die US-Exportkontrollen gegen China nicht übernehmen; Kontrollen unter Verbündeten müssten vereinbart, nicht auferlegt werden. Betroffen wäre vor allem ASML. Das Weiße Haus hatte vergangene Woche neue Zölle von 15 % auf EU-Waren mit Verweis auf Überkapazitäten angekündigt; Šefčovič wies diese Begründung zurück, Frankreichs Handelsminister Nicolas Forissier schloss keine Option aus.",
-     "source": "Euronews (17:57 Uhr), 30.11.",
-     "url": "https://euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe"
-    },
-    {
      "tag": "Nordkorea · China",
-     "title": "Kim Jong Un im Sonderzug auf dem Weg nach Peking – erster Staatsbesuch eines nordkoreanischen Machthabers in China seit 1982",
-     "text": "Nordkoreas Machthaber Kim Jong Un hat Pjöngjang laut der Staatsagentur KCNA am Montagabend in seinem gepanzerten Sonderzug verlassen, begleitet von Außenministerin Choe Son Hui; der Zug überquerte nach einem Bericht von Fuji News Network gegen Mitternacht Ortszeit die Grenze bei Dandong. Es ist Kims siebte China-Reise und sein erster offizieller Staatsbesuch. Nach Einschätzung des südkoreanischen Geheimdienstes, über die Yonhap berichtet, geht es um engere Wirtschaftskooperation und um Abstimmung vor einem möglichen Treffen von Xi Jinping und Donald Trump am Rande des G20-Gipfels am 14. und 15. Dezember.",
-     "source": "dpa via nordbayern.de (01:33 Uhr), 1.12.",
-     "url": "https://www.nordbayern.de/schlagzeilen/kim-im-sonderzug-auf-dem-weg-nach-peking-1.15377101"
-    },
-    {
-     "tag": "Russland · Estland · Ukraine",
-     "title": "Estland schließt Grenze zu Russland für mindestens sechs Monate – Kreml hofft auf neue Ukraine-Gesprächsrunde vor Jahresende",
-     "text": "Estland hat am Montag um 18:00 Uhr MEZ seine Straßen- und Fußgängerübergänge nach Russland geschlossen, darunter die Freundschaftsbrücke in Narva, bis dahin einer der wenigen offenen Landübergänge zwischen EU und Russland. Die Schließung gilt für mindestens sechs Monate und folgt auf einen mutmaßlichen Sabotageversuch gegen ein estnisches Rüstungsunternehmen, den Tallinn Moskau zuschreibt; laut Reuters gab es in diesem Jahr rund 760.000 Grenzübertritte. In der Ukraine hat Präsident Selenskyj eine Waffenruhe entlang der Kontaktlinie vorgeschlagen; Kremlsprecher Peskow erwartet laut RIA Nowosti noch vor Jahresende eine weitere Runde mit den USA und der Ukraine, eine Zustimmung Moskaus zur Waffenruhe ist nicht belegt.",
-     "source": "Reuters (Estland), 30.11.",
-     "url": "https://www.reuters.com/world/europe/families-divided-estonia-shuts-border-with-russia-2026-11-30/"
+     "title": "Xi empfängt Kim Jong Un in Peking – erster Staatsbesuch eines nordkoreanischen Machthabers in China seit 1982",
+     "text": "Chinas Staatschef Xi Jinping hat Nordkoreas Machthaber Kim Jong Un am Dienstag mit einer Zeremonie in der Großen Halle des Volkes empfangen; anschließend kamen beide laut Xinhua zu Gesprächen zusammen, über deren Inhalt zunächst nichts bekannt wurde. Geplant ist ein Staatsbankett. Kim war im gepanzerten Sonderzug angereist, begleitet laut KCNA von Außenministerin Choe Son Hui, dem Parteifunktionär Jo Yong Won und seiner Ehefrau Ri Sol Ju. Nach Einschätzung des südkoreanischen Geheimdienstes geht es um engere Wirtschaftskooperation und um Abstimmung vor einem möglichen Treffen von Xi und Donald Trump am Rande des G20-Gipfels in Miami am 14. und 15. Dezember.",
+     "source": "dpa-AFX via ariva (10:49 Uhr), 1.12.",
+     "url": "https://www.ariva.de/news/roundup-xi-empfaengt-nordkoreas-machthaber-kim-in-peking-12225938"
     },
     {
      "tag": "Iran · Golf",
      "title": "Straße von Hormus bleibt faktisch geschlossen: Tanker und Schlepper von Geschossen getroffen – Brent bei 91,21 $",
-     "text": "Die britische Seefahrtsbehörde UKMTO meldete laut dem Lagebericht von Straits vom Dienstag, dass ein Tanker und ein Schlepper in der Meerenge von nicht identifizierten Geschossen getroffen wurden; der Iran beansprucht Angriffe auf insgesamt vier Tanker. Das US-Militär erklärte, es habe ein unbemanntes iranisches Boot beim Minenlegen zerstört. Die Meerenge ist für die Handelsschifffahrt faktisch geschlossen: IMF PortWatch zählte zuletzt am 22. November eine einzige Durchfahrt, vor der Krise waren es im Schnitt 85 am Tag. Teherans Angebot, die Meerenge binnen zwei Tagen zu öffnen, falls die USA die Bedingungen erfüllen, liegt weiter auf dem Tisch; unterzeichnet ist nichts. Irans Sicherheitsratssekretär Mohsen Resai drohte bei CNN mit hohen wirtschaftlichen Kosten für die USA bei neuen Angriffen. Brent notierte um 03:46 Uhr MEZ bei 91,21 $ (+0,85 %).",
-     "source": "Straits (Lagebericht, 04:01 Uhr MEZ), 1.12.",
-     "url": "https://straits.live/briefs/2026-12-01"
+     "text": "Die britische Seefahrtsbehörde UKMTO meldete laut dem Lagebericht von Straits vom Dienstag, dass ein Tanker und ein Schlepper in der Meerenge von nicht identifizierten Geschossen getroffen wurden; der Iran beansprucht Angriffe auf insgesamt vier Tanker. Das US-Militär erklärte, es habe ein unbemanntes iranisches Boot beim Minenlegen zerstört. Die Meerenge ist für die Handelsschifffahrt faktisch geschlossen: IMF PortWatch zählte zuletzt am 22. November eine einzige Durchfahrt, vor der Krise waren es im Schnitt 85 am Tag. Teherans Angebot, die Meerenge binnen zwei Tagen zu öffnen, falls die USA die Bedingungen erfüllen, liegt weiter auf dem Tisch; unterzeichnet ist nichts. Irans Sicherheitsratssekretär Mohsen Resai drohte bei CNN mit hohen wirtschaftlichen Kosten für die USA bei neuen Angriffen. Brent kostete laut Handelsblatt um 09:20 Uhr MEZ 92,35 $ je Barrel, gut 2 % mehr als am Vortag.",
+     "source": "Handelsblatt (Brent, 09:20 Uhr), 1.12.",
+     "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-eroeffnet-den-dezember-im-plus-mdax-titel-gefragt/100273989.html"
+    },
+    {
+     "tag": "Russland · Estland · Ukraine",
+     "title": "Estlands Grenze zu Russland für mindestens sechs Monate geschlossen – russische Angriffe auf ukrainische Energieanlagen in sechs Regionen",
+     "text": "Estland hält seit Montag, 18:00 Uhr MEZ, alle Straßen- und Fußgängerübergänge nach Russland für mindestens sechs Monate geschlossen; Anlass ist ein mutmaßlicher Anschlag auf ein estnisches Rüstungsunternehmen, den Tallinn Moskau zuschreibt und den Russland bestreitet. Der Bahngüterverkehr ist vorerst ausgenommen. In der Ukraine trafen russische Angriffe nach Behördenangaben Energieanlagen in sechs Regionen, in neun Regionen fiel der Strom aus; laut Vize-Energieminister Nekrasow gab es binnen einer Woche 79 Angriffe auf Energie- und Treibstoffinfrastruktur. Polen aktivierte seine Luftverteidigung. Merz und Meloni kritisierten in Rom ukrainische Angriffe auf russische Schiffe im Mittelmeer und warnten vor einer räumlichen Ausweitung des Kriegs. Eine russische Zustimmung zu Selenskyjs Vorschlag einer Waffenruhe entlang der Front ist weiter nicht belegt.",
+     "source": "Reuters (Estland), 30.11.",
+     "url": "https://www.reuters.com/world/europe/families-divided-estonia-shuts-border-with-russia-2026-11-30/"
     },
     {
      "tag": "Israel · Regierung",
@@ -140,6 +133,13 @@
      "text": "Der geschäftsführende Premier Benjamin Netanjahu hat die USA nach einem AP-Bericht um grünes Licht für neue Angriffe auf den Iran gebeten und eine Absage erhalten; zwei Quellen bestätigten das am Montag. Oppositionsführer Gadi Eisenkot, der mit der Regierungsbildung beauftragt ist, nannte die Gespräche mit dem Likud festgefahren: Die Partei verweigere inhaltliche Verhandlungen und eine staatliche Untersuchung des Versagens vom 7. Oktober 2023. Er deutete zugleich eine mögliche Zusammenarbeit mit einer ultraorthodoxen Partei an. US-Präsident Trump beriet am Montag mit dem Friedensrat über die Umsetzung des Gaza-Plans. Eisenkots Frist läuft bis Sonntag und kann um 14 Tage verlängert werden.",
      "source": "Handelsblatt (Liveblog, Stand 01:02 Uhr), 1.12.",
      "url": "https://www.handelsblatt.com/politik/international/iran-krieg-huthi-miliz-haben-saudi-arabien-friedensangebot-gemacht/100136895.html"
+    },
+    {
+     "tag": "EU · USA · Handel",
+     "title": "EU-Handelsminister protestieren bei US-Handelsbeauftragtem gegen neue Zölle und Chip-Exportvorgaben",
+     "text": "Die 27 Handelsminister der EU trugen am Montag in Brüssel per Videoschalte dem US-Handelsbeauftragten Jamieson Greer ihre Einwände vor. Handelskommissar Maroš Šefčovič äußerte ernste Sorge über den MATCH Act, der Ländern den Zugang zu US-Chipausrüstung beschränken würde, wenn sie die US-Exportkontrollen gegen China nicht übernehmen; Kontrollen unter Verbündeten müssten vereinbart, nicht auferlegt werden. Betroffen wäre vor allem ASML. Das Weiße Haus hatte vergangene Woche neue Zölle von 15 % auf EU-Waren mit Verweis auf Überkapazitäten angekündigt; Šefčovič wies diese Begründung zurück, Frankreichs Handelsminister Nicolas Forissier schloss keine Option aus.",
+     "source": "Euronews (17:57 Uhr), 30.11.",
+     "url": "https://euronews.com/2026/11/30/eu-tells-washington-not-to-impose-its-china-chip-restrictions-on-europe"
     }
    ]
   },
@@ -149,19 +149,27 @@
    "items": [
     {
      "tag": "Markt",
-     "title": "Bitcoin am Morgen wieder knapp über 60.000 $ – November mit rund 24 % Verlust der schwächste Monat seit Juni 2022",
-     "text": "CoinGecko zeigte Bitcoin beim Abruf gegen 06:40 Uhr MEZ bei 60.440 $ (+0,6 % in 24 Stunden, Spanne 57.848 bis 60.629 $) und Ether bei 1.697 $ (+1,4 %, Spanne 1.619 bis 1.705 $). Um 01:00 Uhr MEZ hatte KuCoin noch 59.605 $ genannt; in der Nacht zuvor war der Kurs kurz unter 58.000 $ gefallen. Auf Monatssicht steht ein Minus von 23,6 % gegenüber dem Oktober-Schluss von 77.589 $ (Bitfinex-Daten laut NewsBTC), dazu kommen acht Wochenverluste in Folge. Der Fear-and-Greed-Index lag laut KuCoin bei 12 nach 19 am Vortag; das offene Volumen der Bitcoin-Futures sank laut CryptoQuant von 25,96 Mrd. $ Ende Oktober auf 19,71 Mrd. $ am 28. November.",
-     "source": "CoinGecko (Abruf ca. 06:40 Uhr MEZ), 1.12.",
-     "url": "https://www.coingecko.com/en/coins/bitcoin",
-     "impact": "Bitcoin hat die Marke von 60.000 $ am Morgen zurückerobert, KuCoin beschreibt die Zone von 58.000 bis 60.000 $ aber weiter als Konsolidierung ohne klares Trendsignal. Das Jahrestief vom 21. November liegt bei rund 55.500 $. Die nächsten größeren Impulse kommen mit dem ISM-Index heute um 16:00 Uhr und dem US-Arbeitsmarktbericht am Freitag."
+     "title": "Bitcoin am Vormittag bei rund 60.700 $ – Nachttief bei 57.800 $ nach Anthropic-Mitteilung zu Quantenangriff, November rund 22 % im Minus",
+     "text": "Bitcoin notierte laut finanzen.net um 09:41 Uhr MEZ bei 60.737 $ und damit 1,9 % über dem Vortageskurs von 59.607 $; Ether lag bei 1.698 $ (+2,0 %). CoinGecko war in diesem Lauf nicht abrufbar. In der Nacht zum Dienstag war Bitcoin zeitweise auf rund 57.800 $ gefallen, nachdem Anthropic laut CoinDesk mitgeteilt hatte, sein KI-Modell habe einen schnelleren theoretischen Quantenangriff auf bestimmte gitterbasierte Verschlüsselungsverfahren gefunden. Betroffen sind die NIST-Standards ML-KEM und ML-DSA, nicht die von Bitcoin genutzten Verfahren; Anthropic und externe Kryptografen sehen keine praktischen Folgen für heutige Systeme. Im November verlor Bitcoin laut The Block rund 22 %, der Fear-and-Greed-Index stand am Dienstag bei 12.",
+     "source": "finanzen.net (10:15 Uhr, Kurse 09:41 Uhr MEZ), 1.12.",
+     "url": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-startet-mit-plus-in-den-dezember-60-700-dollar-trotz-etf-rekordabfluessen-und-msci-rauswurf-von-strategy-00-16095359",
+     "impact": "Der Kurs hat den nächtlichen Rücksetzer aufgeholt und hält sich über 60.000 $; die Stimmung bleibt laut Index im Bereich extremer Angst. Fachleute sehen in der Quantenforschung keine akute Gefahr für Bitcoin, die langfristige Debatte über quantensichere Signaturen dürfte aber anhalten. Nächste Impulse: ISM-Index heute um 16:00 Uhr und US-Arbeitsmarktbericht am Freitag."
     },
     {
      "tag": "ETF-Flüsse · Unternehmen",
-     "title": "Bitcoin-ETFs: 423 Mio. $ Abfluss am Montag, neunter Tag in Folge – Rekordmonat November summiert sich auf rund 6,2 Mrd. $",
-     "text": "Aus den US-Spot-Bitcoin-ETFs flossen am Montag nach SoSoValue-Daten netto 423 Mio. $ ab, davon 410 Mio. $ aus dem iShares-Fonds IBIT und rund 13,5 Mio. $ aus ARKB; es war der neunte Handelstag in Folge mit Abflüssen. Bis einschließlich Freitag hatte der November laut Farside-Daten bereits 5,78 Mrd. $ Abfluss erreicht und damit den bisherigen Monatsrekord von 4,51 Mrd. $ aus dem Juni übertroffen; mit dem Montag ergeben sich rechnerisch rund 6,2 Mrd. $. Das verwaltete Vermögen der Fonds liegt bei 68,9 Mrd. $, die kumulierten Nettozuflüsse seit Auflage bei 50,8 Mrd. $. Mit dem Indexwechsel zum US-Handelsschluss am Montag sind Strategy und Metaplanet aus den MSCI-Indizes ausgeschieden.",
-     "source": "PANews (SoSoValue-Daten, 06:07 Uhr MEZ), 1.12.",
-     "url": "https://panews.io/articles/01a22fff-c2eb-7432-a05c-8429895ad13e",
-     "impact": "Die institutionelle Nachfrage über ETFs bleibt negativ, die Abflüsse konzentrieren sich fast vollständig auf IBIT. Ob die Serie im Dezember abreißt, zeigen die Daten vom Dienstag, die am Mittwochmorgen vorliegen."
+     "title": "Bitcoin-ETFs: Rekordabfluss von rund 6,2 Mrd. $ im November, davon 5,24 Mrd. $ aus IBIT – Strategy aus MSCI-Indizes entfernt",
+     "text": "Aus den US-Spot-Bitcoin-ETFs flossen im November nach SoSoValue-Daten netto rund 6,2 Mrd. $ ab, der größte Monatsabfluss seit dem Start im Januar 2024; der bisherige Rekord lag bei 4,51 Mrd. $ im Juni. Allein auf den iShares-Fonds IBIT entfielen 5,24 Mrd. $. Am Montag betrug der Abfluss 423 Mio. $, es war der neunte Handelstag in Folge. Mit dem Indexwechsel nach US-Börsenschluss am Montag ist Strategy aus MSCI USA, MSCI World und MSCI ACWI ausgeschieden; Bloomberg rechnet laut investrends mit Verkäufen passiver Fonds von mehr als 1 Mrd. $.",
+     "source": "The Block (SoSoValue-Daten, 06:07 Uhr MEZ), 1.12.",
+     "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+     "impact": "Die institutionelle Nachfrage über ETFs war im November klar negativ und konzentrierte sich auf IBIT. Ob die Abflussserie im Dezember abreißt, zeigen die Daten vom Dienstag, die am Mittwochmorgen vorliegen."
+    },
+    {
+     "tag": "Notenbanken",
+     "title": "Fed-Erhöhung am 9. Dezember laut CME FedWatch zu 99,6 % eingepreist – Euro-Inflation sinkt auf 3,7 %, EZB-Schritt am 17. Dezember erwartet",
+     "text": "Der US-Leitzins liegt bei 3,75 bis 4,00 %; für den 9. Dezember zeigt das CME-FedWatch-Tool laut The Block eine Wahrscheinlichkeit von 99,6 % für eine Erhöhung, bei Polymarket sind es laut finanzen.net 96 %. Die Kernrate des PCE-Preisindex lag im Oktober bei 3,3 %. Im Euroraum fiel die Inflation im November laut Eurostat-Schnellschätzung auf 3,7 % nach 4,0 %. Für den 17. Dezember erwarten laut aktiencheck alle 71 von Reuters befragten Ökonomen eine Anhebung des EZB-Einlagensatzes von 2,50 auf 2,75 %; 46 von ihnen sehen darin den Zinsgipfel.",
+     "source": "The Block (06:07 Uhr MEZ), 1.12.",
+     "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+     "impact": "Der Fed-Schritt ist praktisch vollständig eingepreist; für den Markt zählen Ausblick und neue Projektionen. Der US-Arbeitsmarktbericht am Freitag ist die letzte große Zahl vor dem Entscheid. Die niedrigere Euro-Inflation ändert an der erwarteten EZB-Erhöhung nach bisherigem Stand nichts."
     },
     {
      "tag": "US-Märkte · Daten",
@@ -172,17 +180,9 @@
      "impact": "Die Erholung der Technologieaktien hat sich über Nacht nur abgeschwächt auf Bitcoin übertragen. Ein fester Dollar und robuste Konjunkturdaten stützen die Erwartung einer Fed-Erhöhung am 9. Dezember, was als Gegenwind für zinslose Anlagen gilt."
     },
     {
-     "tag": "Notenbanken",
-     "title": "Fed-Erhöhung am 9. Dezember zu rund 98 % eingepreist – Lagarde sieht Aufwärtsrisiken für die Inflation im Euroraum",
-     "text": "Die Fed hatte den Leitzins am 28. Oktober nach einer Erhöhung im September bei 3,75 bis 4,00 % belassen; für den 9. Dezember ist ein Viertelpunkt laut Bitcoin Magazine zu etwa 98 % eingepreist, die Schweigephase der Notenbanker läuft seit dem 28. November. EZB-Präsidentin Christine Lagarde verwies vor dem Wirtschaftsausschuss des Europäischen Parlaments auf eine Inflation im Euroraum von 4,0 % im Oktober und sieht die Risiken für die Inflation nach oben gerichtet; die EZB entscheide von Sitzung zu Sitzung, neue Projektionen kommen am 17. Dezember. In Deutschland fiel die Inflation im November auf 2,6 %.",
-     "source": "Bitcoin Magazine (15:49 Uhr MEZ), 30.11.",
-     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
-     "impact": "Der Fed-Schritt ist weitgehend eingepreist; entscheidend für den Markt dürften der Ausblick und die neuen Projektionen sein. Im Euroraum kommt die Schnellschätzung der Inflation am Dienstag um 11:00 Uhr, der US-Arbeitsmarktbericht am Freitag ist die letzte große Zahl vor dem Fed-Entscheid."
-    },
-    {
      "tag": "Termin",
      "title": "Di 1.12.: Inflation im Euroraum, US-ISM-Index und offene Stellen, Marvell-Zahlen, Ticketvorverkauf Pergamonmuseum",
-     "text": "Um 09:55 Uhr kommt der endgültige Einkaufsmanagerindex der deutschen Industrie, um 11:00 Uhr die Schnellschätzung der Verbraucherpreise im Euroraum (erwartet 3,9 % nach 4,0 %). Um 16:00 Uhr folgen der ISM-Index für die US-Industrie (erwartet 55 nach 55,5) und die offenen Stellen laut JOLTS (erwartet 7,45 Mio. nach 7,52 Mio.); nach 22:00 Uhr legt Marvell Technology Quartalszahlen vor. In Brüssel tagen die EU-Telekommunikations- und Entwicklungsminister. In Berlin beginnt der Ticketvorverkauf für das sanierte Pergamonmuseum; Glinkastraße und Jägerstraße werden zu Einbahnstraßen, der Sachsendamm ist ab 18:00 Uhr Richtung Dominicusstraße gesperrt.",
+     "text": "Die Schnellschätzung der Verbraucherpreise im Euroraum von 11:00 Uhr ergab 3,7 % nach 4,0 %. Um 16:00 Uhr folgen der ISM-Index für die US-Industrie (erwartet 55 nach 55,5) und die offenen Stellen laut JOLTS (erwartet 7,45 Mio. nach 7,52 Mio.); nach 22:00 Uhr legt Marvell Technology Quartalszahlen vor. In Brüssel tagen die EU-Telekommunikations- und Entwicklungsminister. In Berlin beginnt der Ticketvorverkauf für das sanierte Pergamonmuseum; der Sachsendamm ist ab 18:00 Uhr Richtung Dominicusstraße gesperrt.",
      "source": "",
      "url": ""
     },
@@ -223,8 +223,8 @@
     },
     {
      "tag": "Termin",
-     "title": "14.–18.12.: G20-Gipfel in Florida, Räumungstermin in der Rigaer Straße 94, Zinsentscheid der EZB, EU-Gipfel zum Finanzrahmen",
-     "text": "Am 14. und 15. Dezember tagen die G20 in Florida. In Berlin-Friedrichshain sollen am 15. Dezember mehrere Wohnungen des früher besetzten Hauses geräumt werden. Am 16. Dezember tagt das Bundeskabinett zum letzten Mal in diesem Jahr. Die EZB entscheidet am 17. Dezember über die Zinsen (Einlagensatz derzeit 2,50 %) und legt neue Projektionen vor; ab demselben Tag verhandeln die EU-Staats- und Regierungschefs erneut über den Finanzrahmen 2028 bis 2034. Am 18. Dezember ist großer Verfallstag an den Terminbörsen.",
+     "title": "14.–18.12.: G20-Gipfel in Miami, Räumungstermin in der Rigaer Straße 94, Zinsentscheid der EZB, EU-Gipfel zum Finanzrahmen",
+     "text": "Am 14. und 15. Dezember tagen die G20 in Miami. In Berlin-Friedrichshain sollen am 15. Dezember mehrere Wohnungen des früher besetzten Hauses geräumt werden. Am 16. Dezember tagt das Bundeskabinett zum letzten Mal in diesem Jahr. Die EZB entscheidet am 17. Dezember über die Zinsen (Einlagensatz derzeit 2,50 %) und legt neue Projektionen vor; ab demselben Tag verhandeln die EU-Staats- und Regierungschefs erneut über den Finanzrahmen 2028 bis 2034. Am 18. Dezember ist großer Verfallstag an den Terminbörsen.",
      "source": "",
      "url": ""
     },

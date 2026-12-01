@@ -1,18 +1,18 @@
 {
- "date": "Montag, 30. November 2026",
- "stand": "21:45",
+ "date": "Dienstag, 1. Dezember 2026",
+ "stand": "01:38",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "57.988 $",
-   "change": "−3,6 % zum Vortag (Stand 30.11., ca. 21:34 MEZ · Yahoo-Finance-Ticker; 13:45 MEZ laut Fortune 59.352 $)",
+   "value": "59.675 $",
+   "change": "−0,3 % in 24 h (Stand 1.12., ca. 00:42 MEZ · CoinMarketCap via Periskop; CoinGecko beim Abruf gegen 01:36 MEZ: 59.507 $, 24-h-Spanne 57.848–60.556 $)",
    "dir": "down"
   },
   {
    "label": "Ether",
-   "value": "1.656 $",
-   "change": "+0,2 % in 24 h (letzter belegter Wert: 30.11., 14:05 MEZ · Coinbase via The Company Chronicle; Fortune 13:45 MEZ: 1.655,57 $ – kein neuerer Kurs mit Zeitstempel)",
+   "value": "1.666 $",
+   "change": "+0,9 % in 24 h (Stand 1.12., ca. 00:42 MEZ · CoinMarketCap via Periskop; CoinGecko beim Abruf gegen 01:36 MEZ: 1.659 $ (+0,2 %))",
    "dir": "up"
   },
   {
@@ -29,9 +29,9 @@
   }
  ],
  "brief": [
-  "Bund: Der DAX schloss 0,27 % tiefer bei 25.373,68 Punkten und beendet den November mit rund 1,7 % Minus. Die Inflation fiel laut Schnellschätzung auf 2,6 % (Oktober 2,8 %), die Kernrate stieg auf 2,2 %. Kanzler Merz und Italiens Regierungschefin Meloni hoffen in Rom auf eine Einigung über den EU-Finanzrahmen bis Jahresende, liegen bei Umfang und Regionalhilfen aber auseinander; im Rentenstreit gibt es weiter keine Einigung.",
-  "Welt: Die EU-Handelsminister protestierten bei US-Handelsbeauftragtem Greer gegen neue 15-%-Zölle und gegen den MATCH Act zu Chip-Exportkontrollen. In Spanien haben PP und Vox 186 der 350 Sitze, das Parlament tritt am 23. Dezember zusammen. Der Kreml hofft auf eine neue Gesprächsrunde zur Ukraine vor Jahresende; Irans Außenminister hält am Zwei-Tage-Angebot zur Öffnung der Straße von Hormus fest.",
-  "Krypto und Berlin: Bitcoin fiel am Abend auf 57.988 $ (−3,6 % zum Vortag, Yahoo-Ticker gegen 21:34 MEZ) und beendet den November mit rund 23 % Verlust, dem schwächsten Monat seit Juni 2022; die Wall Street lag kurz vor Handelsschluss im Plus (Nasdaq +1,4 %). In Berlin fuhr am Nachmittag wegen einer Weichenreparatur keine S-Bahn zwischen Baumschulenweg und Neukölln; die A10 ist ab 22:00 Uhr zwischen Erkner und Freienbrink gesperrt, die Ringbahn wird im Dezember mehrfach unterbrochen."
+  "Bund: Im Rentenstreit berieten Arbeitsminister Schweitzer, Finanzstaatssekretär Böhning, Kanzleramtsministerin Warken und Innenminister Dobrindt am Montagabend mehrere Stunden im Kanzleramt; Ergebnisse wurden nicht bekannt. Der DAX schloss den November bei 25.373,68 Punkten (−0,27 % am Montag, rund −1,7 % im Monat), die Inflation fiel laut Schnellschätzung auf 2,6 %. Die Unionsfraktionschefs wollen Gesetze künftiger Regierungen in Berlin und Sachsen-Anhalt über Bayern vom Bundesverfassungsgericht prüfen lassen.",
+  "Welt: Estland hat am Montagabend seine Straßen- und Fußgängerübergänge nach Russland für mindestens sechs Monate geschlossen, darunter die Brücke in Narva. In der Straße von Hormus meldet die britische Seefahrtsbehörde UKMTO Treffer auf einen Tanker und einen Schlepper; Brent notierte um 00:45 Uhr MEZ bei 90,53 $. Die EU-Handelsminister protestierten in Washington gegen neue 15-%-Zölle, in Spanien tritt das neue Parlament am 23. Dezember zusammen.",
+  "Krypto und Berlin: Bitcoin stand gegen 00:42 Uhr MEZ bei 59.675 $ (−0,3 % in 24 h, CoinMarketCap) nach einem Tagestief von 57.848 $; der November endet mit rund 23 % Verlust. Die Wall Street schloss im Plus (S&P 500 +0,65 %, Nasdaq +1,45 %), für S&P 500 und Nasdaq war es dennoch der schwächste November seit 2008. In Berlin ist die A10 bis voraussichtlich 04:00 Uhr zwischen Erkner und Freienbrink gesperrt, ab heute sind Glinka- und Jägerstraße in Mitte Einbahnstraßen."
  ],
  "sections": [
   {
@@ -61,10 +61,10 @@
     },
     {
      "tag": "Rente · Koalition",
-     "title": "Rentenstreit weiter ohne Einigung: Regierungssprecher nennt keinen Termin – SPD-Expertin bezweifelt Gesetzgebung vor Weihnachten",
-     "text": "Ein Regierungssprecher sagte am Montag laut dpa, der beste Tag für eine Einigung wäre heute, es gehe aber um einen guten Kompromiss. SPD-Rentenexpertin Annika Klose stellte infrage, ob das Gesetzgebungsverfahren noch vor Weihnachten beginnen kann. Arbeitsminister Alexander Schweitzer (SPD) will die abschlagsfreie Rente nach 45 Beitragsjahren erhalten, Zeiten der Arbeitslosigkeit und im Minijob aber nicht mehr anrechnen, wodurch nach seinen Angaben rund 27 % der bisher Berechtigten herausfielen; die Union lehnt den nicht abgestimmten Entwurf ab. Eine neue Entwicklung gab es bis zum Abend nicht.",
-     "source": "dpa via ad-hoc-news (15:12 Uhr), 30.11.",
-     "url": "https://www.ad-hoc-news.de/politik/rente-mit-63-schweitzer-schliesst-27-prozent-der-berechtigten-aus/70569648"
+     "title": "Rentenstreit: Mehrstündige Runde im Kanzleramt endet ohne bekannt gewordenes Ergebnis",
+     "text": "Am Montagabend berieten Arbeitsminister Alexander Schweitzer und Finanzstaatssekretär Björn Böhning (beide SPD) mit Kanzleramtsministerin Nina Warken (CDU) und Innenminister Alexander Dobrindt (CSU) über mehrere Stunden im Kanzleramt über Kompromisslinien; Details oder Zwischenergebnisse wurden laut dpa zunächst nicht bekannt. Strittig sind vor allem die abschlagsfreie Rente nach 45 Beitragsjahren, die Regeln für Minijobs und die Generationengerechtigkeit. Der Zeitplan von Kanzler Merz, das Gesetzgebungsverfahren noch vor Weihnachten zu beginnen, gilt wegen des Streits als gefährdet. Schweitzer will Zeiten der Arbeitslosigkeit und im Minijob nicht mehr anrechnen, wodurch nach seinen Angaben rund 27 % der bisher Berechtigten herausfielen.",
+     "source": "dpa via news.de (00:04 Uhr), 1.12.",
+     "url": "https://www.news.de/politik/860232265/stillschweigen-ueber-rentengespraeche-im-kanzleramt-zukunft-der-altersversorgung-news-der-dpa-aktuell-zu-rente-bundesregierung-und-koalition/1/"
     }
    ]
   },
@@ -80,25 +80,25 @@
      "url": "https://www.berliner-zeitung.de/article/s-bahn-berlin-stoerung-neukoelln-ringbahn-zugausfaelle-10652108"
     },
     {
-     "tag": "Verkehr · Heute Nacht und Dienstag",
-     "title": "A10 ab 22:00 Uhr gesperrt – ab Dienstag Einbahnstraßen in Mitte bis 2029, Sachsendamm nachts dicht",
-     "text": "Die A10 ist von Montag, 22:00 Uhr, bis voraussichtlich Dienstag, 04:00 Uhr, zwischen Erkner und Freienbrink in beiden Richtungen gesperrt. Am Dienstag werden Glinkastraße und Jägerstraße in Mitte für Autos bis Ende 2029 zu Einbahnstraßen; an der Greifswalder Straße/Erich-Weinert-Straße kann von 07:00 Uhr bis Mittwoch, 07:00 Uhr, nicht links abgebogen werden. An der Wuhlheide ist Richtung Köpenick bis Ende Januar 2027 nur ein Fahrstreifen frei, auf der Bernauer Straße an der Ackerstraße bis etwa 19. Dezember je einer pro Richtung. Der Sachsendamm ist nachts von 18:00 bis 06:00 Uhr Richtung Dominicusstraße gesperrt, die Auffahrt zur A100 ist dort nicht erreichbar. Auf S41, S42, S8 und S85 gilt am Dienstag von 22:00 bis 01:30 Uhr ein 10-Minuten-Takt zwischen Treptower Park und Ostkreuz.",
+     "tag": "Verkehr · Dienstag",
+     "title": "A10 bis voraussichtlich 04:00 Uhr gesperrt – ab heute Einbahnstraßen in Mitte bis 2029, Sachsendamm nachts dicht",
+     "text": "Die A10 ist seit Montag, 22:00 Uhr, bis voraussichtlich Dienstag, 04:00 Uhr, zwischen Erkner und Freienbrink in beiden Richtungen gesperrt. Ab Dienstag sind Glinkastraße und Jägerstraße in Mitte für Autos bis Ende 2029 Einbahnstraßen; an der Greifswalder Straße/Erich-Weinert-Straße kann von 07:00 Uhr bis Mittwoch, 07:00 Uhr, nicht links abgebogen werden. An der Wuhlheide ist Richtung Köpenick bis Ende Januar 2027 nur ein Fahrstreifen frei, auf der Bernauer Straße an der Ackerstraße bis etwa 19. Dezember je einer pro Richtung. Der Sachsendamm ist nachts von 18:00 bis 06:00 Uhr Richtung Dominicusstraße gesperrt, die Auffahrt zur A100 ist dort nicht erreichbar. Auf S41, S42, S8 und S85 gilt am Dienstag von 22:00 bis 01:30 Uhr ein 10-Minuten-Takt zwischen Treptower Park und Ostkreuz.",
      "source": "Berliner Kurier (19:04 Uhr), 30.11.",
      "url": "https://www.berliner-kurier.de/article/verkehr-berlin-dienstag-baustellen-mitte-gesundbrunnen-s-bahn-ostkreuz-10651855"
     },
     {
      "tag": "Landespolitik · Koalition",
-     "title": "Rot-Grün-Rot: SPD-Landeschef Krach „sehr optimistisch“ – Mitgliederentscheid vom 4. bis 19. Januar",
-     "text": "SPD-Landeschef Steffen Krach sagte bei Welt TV, Berlin werde unter einer Regierenden Bürgermeisterin Elif Eralp (Linke) sicherer; schon das Sondierungspapier sehe eine Stärkung von Polizei und Verfassungsschutz vor. Linke, Grüne und SPD verhandeln seit Anfang November, der Koalitionsvertrag wird Anfang des neuen Jahres erwartet. Die SPD plant ihren Mitgliederentscheid vom 4. bis 19. Januar; Krach zeigte sich sehr optimistisch, dass die Mitglieder zustimmen. Am Donnerstag verhandelt das Verwaltungsgericht ab 09:30 Uhr zwei Klagen auf sichere Radwege an Schönhauser Allee und Treskowallee gegen die Verkehrsverwaltung.",
-     "source": "dpa via Nordkurier (15:47 Uhr), 30.11.",
-     "url": "https://nordkurier.de/regional/brandenburg/rot-gruen-rot-in-berlin-krach-ist-sehr-optimistisch-5049697"
+     "title": "Union will Gesetze eines rot-grün-roten Senats in Karlsruhe prüfen lassen – SPD-Landeschef Krach „sehr optimistisch“ für Mitgliederentscheid",
+     "text": "Die Fraktionschefs von CDU und CSU in Bund und Ländern haben laut Tagesspiegel ein abgestimmtes Vorgehen gegen Gesetze aus Berlin und Sachsen-Anhalt vereinbart, die sie für verfassungswidrig halten: Bayern soll sie per Normenkontrollantrag dem Bundesverfassungsgericht vorlegen, weil wegen der Koalitionen in anderen Ländern nur der Freistaat den Antrag stellen könne. Genannt werden für Berlin Vergesellschaftung, ein Wahlrecht für Nichtdeutsche und Kredite an der Schuldenbremse vorbei; CSU und Freie Wähler wollen zudem Hilfen aus dem Länderfinanzausgleich für solche Vorhaben ausschließen. Finanzsenator Stefan Evers (CDU) nannte den Schritt nachvollziehbar. SPD-Landeschef Steffen Krach zeigte sich bei Welt TV sehr optimistisch, dass die Mitglieder dem Koalitionsvertrag mit Linken und Grünen vom 4. bis 19. Januar zustimmen.",
+     "source": "Tagesspiegel (22:00 Uhr), 30.11.",
+     "url": "https://www.tagesspiegel.de/berlin/kein-koalitionsvertrag-kann-das-grundgesetz-ausser-kraft-setzen-union-will-gegen-gesetze-aus-berlin-und-sachsen-anhalt-vorgehen-16350376.html"
     },
     {
      "tag": "Polizei",
-     "title": "Drogen-Razzia mit rund 300 Einsatzkräften: zwölf Festnahmen, etwa eine halbe Tonne Cannabis sichergestellt – Autofahrer rammt Tor des Technikmuseums",
-     "text": "Die Polizei berichtete am Montag über Durchsuchungen vom 27. November bei mutmaßlichen Drogenhändlern: Rund 300 Einsatzkräfte vollstreckten zunächst 15 Durchsuchungsbeschlüsse in mehreren Berliner Ortsteilen, weitere Orte kamen hinzu, darunter Schönefeld. Sichergestellt wurden etwa 2,5 kg Kokain, 3 kg Amphetamine, rund eine halbe Tonne Cannabis und Bargeld in sechsstelliger Höhe; neun Männer und zwei Frauen wurden vorläufig festgenommen, eine weitere Frau am Flughafen BER. In Kreuzberg fuhr am Sonntagabend ein 64-Jähriger mehrfach gegen das Einfahrtstor des Technikmuseums und stieß dann am Tempelhofer Ufer mit einem Auto zusammen; zwei Polizisten wurden bei der Festnahme verletzt. Nach einem Raub bei einem Juwelier in Mitte sucht die Polizei zwei Männer.",
-     "source": "news.de (Razzia, 12:51 Uhr), 30.11.",
-     "url": "https://www.news.de/lokales/860230639/polizei-einsatz-berlin-berlin-brandenburg-drogen-heute-am-30-11-2026/1/"
+     "title": "Kreuzberg: Elf Polizisten bei Festnahme von fünf Männern verletzt – Drogen-Razzia mit rund 300 Einsatzkräften",
+     "text": "Am Spreewaldplatz wollten Polizisten am Sonntag gegen 15:45 Uhr fünf Männer festnehmen, mit denen sich ein 31-Jähriger zur Rückgabe seines am Vortag geraubten Handys verabredet hatte; die Männer leisteten laut Polizei massiven Widerstand, aus der Gruppe wurde Reizgas eingesetzt. Elf Beamte wurden verletzt, neun beendeten ihren Dienst vorzeitig, einer kam mit Verdacht auf einen Mittelhandbruch ins Krankenhaus; die Verdächtigen im Alter von 21 bis 29 Jahren kamen nach der Identitätsfeststellung wieder frei. Bei Durchsuchungen vom 27. November stellten rund 300 Einsatzkräfte etwa 2,5 kg Kokain, 3 kg Amphetamine, rund eine halbe Tonne Cannabis und Bargeld in sechsstelliger Höhe sicher; neun Männer und zwei Frauen wurden vorläufig festgenommen, eine weitere Frau am Flughafen BER.",
+     "source": "Tagesspiegel (Kreuzberg, 15:22 Uhr), 30.11.",
+     "url": "https://www.tagesspiegel.de/berlin/gewaltbereitschaft-entladt-sich-hemmungslos-an-unseren-kollegen-funf-manner-verletzen-in-berlin-kreuzberg-elf-polizisten-16347432.html"
     }
    ]
   },
@@ -121,23 +121,23 @@
      "url": "https://www.wiwo.de/politik/ausland/regierungsbildung-wie-geht-es-in-spanien-nach-der-wahl-weiter/100273804.html"
     },
     {
-     "tag": "Ukraine · Russland",
-     "title": "Ukraine: Kreml hofft auf neue Gesprächsrunde vor Jahresende – Selenskyj bietet Waffenruhe entlang der Front an",
-     "text": "Präsident Wolodymyr Selenskyj hat eine Waffenruhe entlang der Kontaktlinie mit anschließender Diplomatie vorgeschlagen, eine Anerkennung von Annexionen aber ausgeschlossen. Kremlsprecher Dmitri Peskow erwartet laut RIA Nowosti noch vor Jahresende eine weitere trilaterale Runde mit den USA und der Ukraine, ein Termin steht nicht fest; eine Zustimmung Moskaus zu einer Waffenruhe ist nicht belegt. Die letzte Runde am 10. und 11. November in Abu Dhabi brachte außer einem Gefangenenaustausch keine Ergebnisse. In der Nacht zum Montag griff Russland nach ukrainischen Angaben mit 139 Drohnen an; US-Präsident Trump nannte Kiews Bereitschaft zur Waffenruhe einen Fortschritt.",
-     "source": "aktiencheck (16:32 Uhr), 30.11.",
-     "url": "https://aktiencheck.de/artikel/ukraine-krieg-selenskyj-bietet-waffenruhe-entlang-der-front-an-kreml-hofft-auf"
+     "tag": "Russland · Estland · Ukraine",
+     "title": "Estland schließt Grenze zu Russland für mindestens sechs Monate – Kreml hofft auf neue Ukraine-Gesprächsrunde vor Jahresende",
+     "text": "Estland hat am Montag um 18:00 Uhr MEZ seine Straßen- und Fußgängerübergänge nach Russland geschlossen, darunter die Freundschaftsbrücke in Narva, bis dahin einer der wenigen offenen Landübergänge zwischen EU und Russland. Die Schließung gilt für mindestens sechs Monate und folgt auf einen mutmaßlichen Sabotageversuch gegen ein estnisches Rüstungsunternehmen, den Tallinn Moskau zuschreibt; laut Reuters gab es in diesem Jahr rund 760.000 Grenzübertritte. In der Ukraine hat Präsident Selenskyj eine Waffenruhe entlang der Kontaktlinie vorgeschlagen; Kremlsprecher Peskow erwartet laut RIA Nowosti noch vor Jahresende eine weitere Runde mit den USA und der Ukraine, eine Zustimmung Moskaus zur Waffenruhe ist nicht belegt.",
+     "source": "Reuters (Estland), 30.11.",
+     "url": "https://www.reuters.com/world/europe/families-divided-estonia-shuts-border-with-russia-2026-11-30/"
     },
     {
      "tag": "Iran · Golf",
-     "title": "Straße von Hormus: Araghtschi hält an Zwei-Tage-Angebot fest – Revolutionsgarden melden Tanker auf Minen, USA zerstören Minenleger-Boot",
-     "text": "Irans Außenminister Abbas Araghtschi sagte, der Vorschlag, die Meerenge binnen 48 Stunden zu öffnen, liege weiter auf dem Tisch, falls die USA Teherans Bedingungen erfüllen – Deeskalation, Ende der Seeblockade iranischer Häfen und Aufhebung von Sanktionen; neue Entwicklungen in den Gesprächen mit Washington gebe es nicht. Die Revolutionsgarden meldeten für Sonntag drei Tanker, die auf Minen gelaufen seien, darunter ein Supertanker nördlich des Hafens Khasab; unabhängig bestätigt ist das nicht. Das US-Kommando Centcom erklärte, es habe ein unbemanntes iranisches Minenleger-Boot zerstört und die Hauptrouten seien frei. Lloyd’s List zählt laut Al Jazeera für Oktober und November mehr als 50 Angriffe auf Schiffe.",
-     "source": "The Thursday Times (10:20 Uhr MEZ), 30.11.",
-     "url": "https://thursdaytimes.com/2026/11/30/news/international/araghchi-two-day-hormuz-offer-still-on-the-table/"
+     "title": "Straße von Hormus: Tanker und Schlepper von Geschossen getroffen – Huthi nennen Bedingungen für Waffenruhe mit Saudi-Arabien",
+     "text": "Die britische Seefahrtsbehörde UKMTO meldete laut dem Lagebericht von Straits vom Dienstag, dass ein Tanker und ein Schlepper in der Meerenge von nicht identifizierten Geschossen getroffen wurden; der Iran beansprucht Angriffe auf vier Tanker. Das US-Kommando Centcom erklärte, ein Flugzeug habe am Sonntag ein unbemanntes iranisches Boot beim Versuch des Minenlegens zerstört, die Hauptrouten seien frei. Die Gespräche zwischen Washington und Teheran laufen über Katar und Oman weiter, unterzeichnet ist nichts; Außenminister Araghtschi hält am Angebot fest, die Meerenge binnen 48 Stunden zu öffnen, falls die USA Teherans Bedingungen erfüllen. Die Huthi im Jemen nannten über Oman Bedingungen für eine Waffenruhe mit Saudi-Arabien. Brent notierte um 00:45 Uhr MEZ bei 90,53 $ (−0,34 %).",
+     "source": "Straits (Lagebericht, 01:01 Uhr MEZ), 1.12.",
+     "url": "https://straits.live/briefs/2026-12-01"
     },
     {
      "tag": "Israel · Regierung",
-     "title": "Israel: Eisenkot sieht Gespräche mit dem Likud in der Sackgasse und appelliert an Bennett – Frist läuft bis Sonntag",
-     "text": "Oppositionsführer Gadi Eisenkot bezeichnete die Gespräche mit dem Likud des geschäftsführenden Premiers Benjamin Netanjahu laut Times of Israel als festgefahren und rief Naftali Bennett auf, sich einer Regierung seines Blocks anzuschließen. Bennett hält sich nach einem Bericht der Jerusalem Post die Option einer Einheitsregierung mit Netanjahu offen. Eisenkots Frist zur Regierungsbildung läuft bis kommenden Sonntag und kann um 14 Tage verlängert werden. Neuere Angaben vom Abend lagen in diesem Lauf nicht vor.",
+     "title": "Israel: Eisenkot sieht Gespräche mit dem Likud in der Sackgasse – seine Partei will Iran-Angriff erst nach Regierungsbildung",
+     "text": "Oppositionsführer Gadi Eisenkot bezeichnete die Gespräche mit dem Likud des geschäftsführenden Premiers Benjamin Netanjahu laut Times of Israel als festgefahren und rief Naftali Bennett auf, sich einer Regierung seines Blocks anzuschließen; ein zweistündiges Treffen am Sonntag war ohne Fortschritt geendet. Eisenkots Partei Jaschar erklärte laut Gulf News am Montag, sie unterstütze die Forderung von US-Präsident Trump, einen Angriff auf den Iran aufzuschieben, bis eine stabile Regierung steht. Bennett hält sich nach einem Bericht der Jerusalem Post eine Einheitsregierung mit Netanjahu offen. Eisenkots Frist läuft bis Sonntag und kann um 14 Tage verlängert werden.",
      "source": "Times of Israel (Liveblog), 30.11.",
      "url": "https://www.timesofisrael.com/liveblog-november-30-2026/"
     }
@@ -149,27 +149,27 @@
    "items": [
     {
      "tag": "Markt",
-     "title": "Bitcoin fällt am Abend unter 58.000 $ – November mit rund 23 % Verlust der schwächste Monat seit Juni 2022",
-     "text": "Der Yahoo-Finance-Ticker zeigte Bitcoin gegen 21:34 Uhr MEZ bei 57.988 $ (−3,6 % zum Vortag); um 13:45 Uhr MEZ hatte Fortune noch 59.352 $ genannt, Ether stand zu diesem Zeitpunkt bei 1.656 $. Auf Monatssicht beträgt das Minus rund 23 % (Fortune: −23,0 % gegenüber dem Kurs vor einem Monat; Binance-Daten laut Eurasia Business News: −23,6 %), dazu kommen acht Wochenverluste in Folge. Der Fear-and-Greed-Index von CoinMarketCap steht laut Bitcoin Magazine bei 9 („extreme Angst“). An der Optionsbörse Deribit liegt für den Verfall am 4. Dezember ein offenes Volumen von rund 403 Mio. $ auf Verkaufsoptionen bei 58.000 $.",
-     "source": "Yahoo Finance (Liveblog, Ticker ca. 21:34 Uhr MEZ), 30.11.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html",
-     "impact": "Bitcoin hat sich am Montag von der Erholung der US-Technologiewerte abgekoppelt und die Marke von 60.000 $ klar unterschritten; das Jahrestief vom 21. November liegt bei rund 55.000 $. Die Stimmungs- und Optionsdaten zeigen eine defensive Positionierung. Die nächsten größeren Impulse kommen mit den US-Daten ab Dienstag und dem Arbeitsmarktbericht am Freitag."
+     "title": "Bitcoin erholt sich in der Nacht auf rund 59.700 $ – November mit rund 23 % Verlust der schwächste Monat seit Juni 2022",
+     "text": "CoinMarketCap zeigte Bitcoin gegen 00:42 Uhr MEZ bei 59.675 $ (−0,3 % in 24 Stunden) und Ether bei 1.666 $ (+0,9 %); CoinGecko nannte beim Abruf gegen 01:36 Uhr MEZ 59.507 $ und eine 24-Stunden-Spanne von 57.848 bis 60.556 $. Am Montagabend war der Kurs zeitweise unter 58.000 $ gefallen. Auf Monatssicht beträgt das Minus rund 23 % (Fortune: −23,0 %; Binance-Daten laut Eurasia Business News: −23,6 %), dazu kommen acht Wochenverluste in Folge. Der Fear-and-Greed-Index von CoinMarketCap stand laut Bitcoin Magazine bei 9 („extreme Angst“); bei Deribit liegt für den Verfall am 4. Dezember ein offenes Volumen von rund 403 Mio. $ auf Verkaufsoptionen bei 58.000 $.",
+     "source": "Periskop (CoinMarketCap, 00:42 Uhr MEZ), 1.12.",
+     "url": "https://periskop.id/kripto/20261201/harga-kripto-hari-ini-1-desember-bitcoin-di-us59675-zcash-tembus-us843",
+     "impact": "Bitcoin hat den Rückgang vom Montagabend bis in die Nacht weitgehend aufgeholt, bleibt aber unter 60.000 $; das Jahrestief vom 21. November liegt bei rund 55.000 $. Die Stimmungs- und Optionsdaten zeigen eine defensive Positionierung. Die nächsten größeren Impulse kommen mit den US-Daten ab Dienstag und dem Arbeitsmarktbericht am Freitag."
     },
     {
      "tag": "ETF-Flüsse · Unternehmen",
-     "title": "Bitcoin-ETFs mit Rekord-Monatsabfluss von 5,78 Mrd. $ – Strategy und Metaplanet verlassen zum US-Börsenschluss die MSCI-Indizes",
-     "text": "Aus den US-Spot-Bitcoin-ETFs flossen am Freitag netto 389 Mio. $ ab, davon 327 Mio. $ aus dem iShares-Fonds IBIT; es war der achte Handelstag in Folge. In der Woche vom 23. bis 27. November waren es laut Farside-Daten 1,64 Mrd. $, im November bis einschließlich Freitag 5,78 Mrd. $ – ein Monatsrekord. Mit dem Indexwechsel zum US-Handelsschluss (22:00 Uhr MEZ) scheiden Strategy und Metaplanet aus den MSCI-Indizes aus; passive Fonds müssen laut Bitcoin Magazine rund 13 Mio. Strategy-Aktien verkaufen, die Aktie fiel erstmals seit 2024 unter 100 $. Die Miner Riot und Hut 8 haben in diesem Jahr zusammen mehr als 23.000 Bitcoin abgegeben, MARA 13.597.",
-     "source": "Bitcoin Magazine (15:49 Uhr MEZ), 30.11.",
-     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
-     "impact": "Die institutionelle Nachfrage über ETFs bleibt negativ; ob die Abflussserie am letzten Handelstag des Monats einen neunten Tag erreicht hat, zeigen die Daten am Dienstagmorgen. Der MSCI-Ausschluss kann zum Handelsschluss Umschichtungen indexgebundener Fonds auslösen. Verkäufe von Minern und aus Unternehmensbeständen erhöhen das Angebot zusätzlich."
+     "title": "Bitcoin-ETFs mit Rekord-Monatsabfluss von 5,78 Mrd. $ – Strategy und Metaplanet scheiden zum Monatsende aus den MSCI-Indizes aus",
+     "text": "Aus den US-Spot-Bitcoin-ETFs flossen am Freitag netto 389 Mio. $ ab, davon 327 Mio. $ aus dem iShares-Fonds IBIT; es war der achte Handelstag in Folge mit zusammen 3,44 Mrd. $. In der Woche vom 23. bis 27. November waren es laut Farside-Daten 1,64 Mrd. $, im November bis einschließlich Freitag 5,78 Mrd. $ – mehr als der bisherige Monatsrekord von 4,51 Mrd. $ aus dem Juni. Aus Ether-Fonds flossen in der Woche rund 287 Mio. $ ab. Die Zahlen für Montag lagen in diesem Lauf noch nicht vor. Mit dem Indexwechsel zum US-Handelsschluss am Montag scheiden Strategy und Metaplanet aus den MSCI-Indizes aus; passive Fonds müssen laut Bitcoin Magazine rund 13 Mio. Strategy-Aktien verkaufen.",
+     "source": "HedgeCo (Farside-Daten), 30.11.",
+     "url": "https://hedgeco.net/news/11/2026/u-s-spot-bitcoin-etfs-shed-1-64-billion-in-thanksgiving-week-as-november-becomes-the-worst-month-on-record-for-the-funds.html",
+     "impact": "Die institutionelle Nachfrage über ETFs bleibt negativ; ob die Abflussserie am letzten Handelstag des Monats einen neunten Tag erreicht hat, zeigen die Daten am Dienstagmorgen. Der MSCI-Ausschluss kann Umschichtungen indexgebundener Fonds auslösen."
     },
     {
      "tag": "US-Märkte · Daten",
-     "title": "Wall Street kurz vor Handelsschluss im Plus: Nasdaq +1,4 %, Chipwerte erholt – Rendite zehnjähriger US-Anleihen bei 4,92 %",
-     "text": "Rund eine halbe Stunde vor Handelsschluss (ca. 21:34 Uhr MEZ) standen der S&P 500 bei 7.356,91 Punkten (+0,81 %), der Dow Jones bei 50.961,57 (+0,37 %) und der Nasdaq Composite bei 24.473,01 (+1,42 %); Schlusskurse lagen in diesem Lauf nicht vor. Gefragt waren Speicher- und Chipwerte nach der schwächsten Chipwoche seit 2001, Softwareaktien gaben nach. Der Chicago-Einkaufsmanagerindex stieg im November auf 57,4 (erwartet 55,0, zuvor 55,3). Die Rendite zehnjähriger US-Staatsanleihen lag bei 4,923 %, der Volatilitätsindex VIX bei 22,08 (−7,3 %), der Gold-Future bei 3.656,50 $ (−0,3 %).",
-     "source": "Yahoo Finance (Liveblog, Ticker ca. 21:34 Uhr MEZ), 30.11.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html",
-     "impact": "Die Erholung der Technologieaktien hat sich am Montag nicht auf Bitcoin übertragen, der Gleichlauf mit dem Nasdaq war damit unterbrochen. Robuste Konjunkturdaten stützen die Erwartung einer Fed-Erhöhung am 9. Dezember; Renditen nahe 5 % gelten als Gegenwind für zinslose Anlagen."
+     "title": "Wall Street schließt im Plus: Nasdaq +1,45 %, S&P 500 +0,65 % – dennoch schwächster November seit 2008",
+     "text": "Der S&P 500 schloss am Montag bei 7.344,73 Punkten (+0,65 %), der Dow Jones bei 50.823,73 (+0,10 %) und der Nasdaq Composite bei 24.479,21 (+1,45 %). Für S&P 500 und Nasdaq war es laut Motley Fool trotzdem der schwächste November seit der Finanzkrise 2008. Gefragt waren Technologiewerte: Alphabet gewann 7,35 %, Palo Alto Networks 10,14 %. Die Rendite zehnjähriger US-Staatsanleihen stieg auf 4,94 %. Der Chicago-Einkaufsmanagerindex war im November auf 57,4 gestiegen (erwartet 55,0, zuvor 55,3).",
+     "source": "The Motley Fool (22:38 Uhr MEZ), 30.11.",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
+     "impact": "Die Erholung der Technologieaktien hat sich am Montag nur verzögert und abgeschwächt auf Bitcoin übertragen. Robuste Konjunkturdaten stützen die Erwartung einer Fed-Erhöhung am 9. Dezember; Renditen nahe 5 % gelten als Gegenwind für zinslose Anlagen."
     },
     {
      "tag": "Notenbanken",

@@ -1,24 +1,24 @@
 {
- "date": "Dienstag, 1. Dezember 2026",
- "stand": "21:50",
+ "date": "Mittwoch, 2. Dezember 2026",
+ "stand": "01:50",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "60.504 $",
-   "change": "+3,8 % in 24 h (Stand 1.12., ca. 21:45 MEZ · CoinDesk-Ticker; Tageshoch über 61.000 $, Nachttief rund 57.800 $)",
+   "value": "59.634 $",
+   "change": "+0,4 % in 24 h (Stand 2.12., ca. 01:40 MEZ · CoinGecko; 24-h-Spanne 59.244–61.407 $)",
    "dir": "up"
   },
   {
    "label": "Ether",
-   "value": "1.684 $",
-   "change": "+3,3 % in 24 h (Stand 1.12., ca. 21:45 MEZ · CoinDesk-Ticker; November rund −25 %)",
+   "value": "1.661 $",
+   "change": "+0,2 % in 24 h (Stand 2.12., ca. 01:40 MEZ · CoinGecko; 24-h-Spanne 1.651–1.720 $)",
    "dir": "up"
   },
   {
    "label": "US-Leitzins (Fed)",
    "value": "3,75–4,00 %",
-   "change": "Erhöhung am 9.12. erwartet (Viertelpunkt auf 4,00–4,25 % laut Polymarket zu rund 96 % erwartet (finanzen.net, 1.12.) · Entscheid 9.12., 20:00 MEZ)",
+   "change": "Erhöhung am 9.12. erwartet (Viertelpunkt auf 4,00–4,25 % laut LSEG/Reuters vollständig eingepreist (1.12.) · Entscheid 9.12., 20:00 MEZ)",
    "dir": "warn"
   },
   {
@@ -29,9 +29,9 @@
   }
  ],
  "brief": [
-  "Bund: Der Rentenkompromiss ist auch am Abend nicht offiziell bestätigt: Nach Medienberichten soll der abschlagsfreie Vorruhestand nach 45 Beitragsjahren ab 2030 schrittweise von 24 auf 12 Monate sinken, das Finanztableau wird noch gerechnet. Ford beendet die Autoproduktion in Köln im Juni 2028 (2.300 Stellen); der DAX schloss 0,73 % höher bei 25.558,80 Punkten.",
-  "Welt: Nach dem russischen Luftangriff zählt Kyjiw fünf Tote und 58 Verletzte. Der Iran meldet Tanker auf Minen in der Straße von Hormus (unbestätigt), Brent stieg bis 20:09 Uhr MEZ um 4,7 % auf 94,66 $. Xi sicherte Kim in Peking Unterstützung zu, Vereinbarungen wurden nicht bekannt; Trump telefonierte erstmals mit Israels designiertem Regierungschef Eisenkot.",
-  "Krypto und Berlin: Bitcoin stand gegen 21:45 Uhr MEZ bei 60.504 $ (+3,8 %), Ether bei 1.684 $ (+3,3 %); die Rendite zehnjähriger US-Anleihen stieg nach starken US-Daten auf 5,06 %, der Nasdaq lag am Abend 1,4 % im Plus. In Berlin läuft auf dem Südring ein Pendelverkehr zwischen Ostkreuz und Neukölln, am Mittwochabend ist die Ringbahn zwischen Wedding und Schönhauser Allee gesperrt."
+  "Bund: Die Bundesregierung hat sich laut dpa auf den Spritpreisdeckel geeinigt, das Kabinett kann ihn heute beschließen; Details sind noch nicht bekannt. Der Rentenkompromiss (Vorruhestand nach 45 Beitragsjahren ab 2030 schrittweise von 24 auf 12 Monate) ist weiter nicht offiziell bestätigt. Ford beendet die Autoproduktion in Köln im Juni 2028; der DAX schloss 0,73 % höher bei 25.558,80 Punkten.",
+  "Welt: Der russische Luftangriff vom Dienstag hat in der Ukraine sechs Menschen getötet, fünf davon in Kyjiw; Splitter trafen die Residenz des britischen Botschafters. Brent schloss nach der unbestätigten iranischen Meldung über Tanker auf Minen 4,8 % höher bei 94,79 $. Trump sieht sich beim Iran mit Israels designiertem Regierungschef Eisenkot „auf einer Wellenlänge“.",
+  "Krypto und Märkte: Bitcoin ist nach US-Börsenschluss unter 60.000 $ gefallen und stand gegen 01:40 Uhr MEZ bei 59.634 $ (+0,4 % in 24 h), Ether bei 1.661 $. Die Wall Street schloss im Plus (Nasdaq +1,31 %, S&P 500 +0,81 %), die zehnjährige US-Rendite bei 5,05 %. Warren Buffett ist im Alter von 96 Jahren gestorben, wie Berkshire Hathaway um 00:01 Uhr MEZ mitteilte."
  ],
  "sections": [
   {
@@ -39,32 +39,32 @@
    "title": "Deutschland",
    "items": [
     {
+     "tag": "Bundesregierung · Energie",
+     "title": "Spritpreisdeckel: Regierung einigt sich, Kabinett kann heute beschließen – Rechnungshof rügt Verschwendung von Steuergeld",
+     "text": "Die Bundesregierung hat sich nach Angaben aus Regierungskreisen auf die Ausgestaltung des Spritpreisdeckels verständigt; das Kabinett kann ihn am Mittwoch beschließen. Einzelheiten wurden laut dpa zunächst nicht bekannt, SPD-geführte Ressorts hatten Änderungen am Entwurf von Wirtschaftsministerin Reiche (CDU) verlangt. Nach dem bisherigen Plan würden ab 4. Januar bundesweit werktäglich Höchstpreise je Liter für Super E5, E10 und Diesel festgelegt; Bundestag und Bundesrat müssen zustimmen. Der Bundesrechnungshof hält dem Bund in seinen „Bemerkungen 2026“ Einsparmöglichkeiten in Milliardenhöhe vor: Unter anderem koste die schleppende Prüfung von Steuererstattungsanträgen ausländischer Fonds bis zu 342 Mio. Euro Zinsen im Jahr, bei einem Bahnprojekt seien die Kosten von 80 auf über 450 Mio. Euro gestiegen.",
+     "source": "dpa via t-online (20:08 Uhr), 1.12.",
+     "url": "https://www.t-online.de/finanzen/aktuelles/id_101556376/bundesregierung-einigt-sich-ueber-spritpreisdeckel.html"
+    },
+    {
      "tag": "Rente · Koalition",
      "title": "Rentenstreit: Kompromiss weiter nur aus Berichten bekannt – Vorruhestand nach 45 Beitragsjahren soll von 24 auf 12 Monate sinken, DGB kritisiert",
-     "text": "Union und SPD haben sich nach Berichten von Spiegel und Bild auf Änderungen am Rentenpaket verständigt; eine offizielle Bestätigung gab es bis zum Abend nicht, Regierungskreise verweisen auf das noch ausstehende Finanztableau. Demnach bleibt die abschlagsfreie Rente nach 45 Beitragsjahren erhalten, der mögliche Vorruhestand sinkt aber ab 2030 schrittweise von heute 24 Monaten, 2035 auf 18 und bis 2047 auf 12 Monate. Laut Personalwirtschaft soll der Gesetzentwurf von Arbeitsminister Schweitzer (SPD) überarbeitet werden und die Ressortabstimmung noch in dieser Woche beginnen; offen ist, ob der Kompromiss auch die Altersteilzeit und Minijobs erfasst. DGB-Chefin Fahimi nannte das Vorhaben laut aktiencheck keine überzeugende Reform. Ein Kabinettsbeschluss gilt am 9. oder 16. Dezember als möglich, bestätigt ist kein Termin.",
+     "text": "Union und SPD haben sich nach Berichten von Spiegel und Bild auf Änderungen am Rentenpaket verständigt; eine offizielle Bestätigung lag bis in die Nacht nicht vor, Regierungskreise verweisen auf das noch ausstehende Finanztableau. Demnach bleibt die abschlagsfreie Rente nach 45 Beitragsjahren erhalten, der mögliche Vorruhestand sinkt aber ab 2030 schrittweise von heute 24 Monaten, 2035 auf 18 und bis 2047 auf 12 Monate. Laut Personalwirtschaft soll der Gesetzentwurf von Arbeitsminister Schweitzer (SPD) überarbeitet werden und die Ressortabstimmung noch in dieser Woche beginnen. DGB-Chefin Fahimi nannte das Vorhaben laut aktiencheck keine überzeugende Reform. Ein Kabinettsbeschluss gilt am 9. oder 16. Dezember als möglich, bestätigt ist kein Termin.",
      "source": "aktiencheck (21:01 Uhr), 1.12.",
      "url": "https://aktiencheck.de/artikel/rentenkompromiss-rente-mit-63-nur-noch-ein-jahr-frueher-abschlagsfrei-was-heisst"
     },
     {
      "tag": "Industrie · Unternehmen",
      "title": "Ford stellt die Autoproduktion in Köln im Juni 2028 ein – 2.300 Stellen fallen weg, IG Metall spricht von „Kahlschlag“",
-     "text": "Ford begründet das Ende der Kölner Fertigung laut dpa-AFX mit hohen Kosten und schwacher Nachfrage; Europachef Jim Baumbick verwies auf mehr als zehn Jahre Verluste im europäischen Pkw-Geschäft. Mitte 2028 sollen rund 6.200 Arbeitsplätze in Köln bleiben, darunter Teilefertigung, Verwaltung, Vertrieb und Entwicklung; der Standort Merkenich wird für rund 40 Mio. Euro ausgebaut. Betriebsratschef Benjamin Gruschka fordert, Alternativen ernsthaft zu prüfen, IG-Metall-Bezirksleiter Knut Giesler sprach von einem industriepolitischen Kahlschlag. NRW-Wirtschaftsministerin Mona Neubaur (Grüne) erwartet einen Verzicht auf betriebsbedingte Kündigungen; das Land prüft, ob die Stadt frei werdende Flächen in Niehl kaufen kann. Lufthansa und die Kabinengewerkschaft UFO einigten sich unterdessen auf einen langfristigen Tarifvertrag.",
+     "text": "Ford begründet das Ende der Kölner Fertigung laut dpa-AFX mit hohen Kosten und schwacher Nachfrage; Europachef Jim Baumbick verwies auf mehr als zehn Jahre Verluste im europäischen Pkw-Geschäft. Mitte 2028 sollen rund 6.200 Arbeitsplätze in Köln bleiben, darunter Teilefertigung, Verwaltung, Vertrieb und Entwicklung; der Standort Merkenich wird für rund 40 Mio. Euro ausgebaut. Betriebsratschef Benjamin Gruschka fordert, Alternativen ernsthaft zu prüfen, IG-Metall-Bezirksleiter Knut Giesler sprach von einem industriepolitischen Kahlschlag. NRW-Wirtschaftsministerin Mona Neubaur (Grüne) erwartet einen Verzicht auf betriebsbedingte Kündigungen. Lufthansa und die Kabinengewerkschaft UFO einigten sich unterdessen auf einen langfristigen Tarifvertrag.",
      "source": "dpa-AFX via onvista (13:33 Uhr), 1.12.",
      "url": "https://www.onvista.de/news/2026/12-01-roundup-3-ford-stellt-koelner-autoproduktion-nach-fast-100-jahren-ein-0-10-26584090"
     },
     {
-     "tag": "Börse",
-     "title": "DAX schließt 0,73 % höher bei 25.558,80 Punkten – Siemens Energy vorn, Gerresheimer springt um 11,6 %",
-     "text": "Der DAX beendete den Xetra-Handel bei 25.558,80 Punkten, 185 Punkte über dem Montagsschluss; die Tagesspanne reichte von 25.429,85 bis 25.594,91. Der MDAX stieg um 1,1 % auf 29.994 Punkte. Als Stützen nennt Dow Jones Newswires die besser als erwartete Industriestimmung im Euroraum und die auf 3,7 % gesunkene Inflation. An der DAX-Spitze lagen Siemens Energy (+3,89 %, neue Dachmarke „Omterra“ und höheres Kursziel der Bank of America), Bayer (+3,31 %) und Commerzbank (+2,93 %), am Ende Airbus (−1,59 %), SAP (−1,34 %) und Fresenius Medical Care (−1,20 %). Gerresheimer gewann 11,6 % nach dem vorzeitigen Abschluss eines Spartenverkaufs, Lufthansa verlor nach einer Abstufung durch JPMorgan 2,1 %. Der Euro kostete 1,0862 $.",
+     "tag": "Börse · Konjunktur",
+     "title": "DAX schließt 0,73 % höher bei 25.558,80 Punkten – Inflation im Euroraum sinkt auf 3,7 %",
+     "text": "Der DAX beendete den Xetra-Handel am Dienstag bei 25.558,80 Punkten, 185 Punkte über dem Montagsschluss; der MDAX stieg um 1,1 % auf 29.994 Punkte. An der DAX-Spitze lagen Siemens Energy (+3,89 %), Bayer (+3,31 %) und Commerzbank (+2,93 %), am Ende Airbus (−1,59 %) und SAP (−1,34 %); Gerresheimer gewann 11,6 %. Als Stütze nennt Dow Jones Newswires die Eurostat-Schnellschätzung: Die Verbraucherpreise im Euroraum lagen im November 3,7 % über dem Vorjahr nach 4,0 % im Oktober, erwartet waren 3,8 bis 3,9 %. In Deutschland war die Rate laut Destatis von 2,8 auf 2,6 % gefallen. Für den EZB-Entscheid am 17. Dezember rechnet der Markt laut Dow Jones weiter mit einer Anhebung des Einlagensatzes von 2,50 auf 2,75 %.",
      "source": "finanzen.net (17:57 Uhr), 1.12.",
      "url": "https://www.finanzen.net/nachricht/aktien/starker-wochentag-in-frankfurt-zum-handelsende-gewinne-im-dax-16096452"
-    },
-    {
-     "tag": "Konjunktur · Inflation",
-     "title": "Inflation im Euroraum sinkt im November auf 3,7 % – stärker als erwartet; Deutschland bei 2,6 %",
-     "text": "Nach der Schnellschätzung von Eurostat von 11:00 Uhr lagen die Verbraucherpreise im Euroraum im November 3,7 % über dem Vorjahr, nach 4,0 % im Oktober; Analysten hatten je nach Umfrage 3,8 bis 3,9 % erwartet. In Deutschland war die Rate laut Destatis von 2,8 auf 2,6 % gefallen, die Kernrate stieg dort auf 2,2 %. Für den EZB-Entscheid am 17. Dezember war laut aktiencheck vor der Veröffentlichung eine Anhebung des Einlagensatzes von 2,50 auf 2,75 % zu rund 95 % eingepreist; auch nach den Zahlen rechnet der Markt laut Dow Jones weiter mit einer Erhöhung.",
-     "source": "aktiencheck (11:13 Uhr), 1.12.",
-     "url": "https://aktiencheck.de/artikel/eurozone-inflation-sinkt-auf-37-prozent-reicht-das-fuer-die-ezb-erhoehung-am-17"
     }
    ]
   },
@@ -74,28 +74,28 @@
    "items": [
     {
      "tag": "Landespolitik · Koalition",
-     "title": "SPD-Mitglieder werben in offenem Brief für Rot-Grün-Rot – auch Giffey, Kiziltepe und Hikel unterzeichnen",
-     "text": "In einem online veröffentlichten offenen Brief werben Berliner SPD-Mitglieder für ein Bündnis mit Linken und Grünen; es biete die Chance, das Leben der Berlinerinnen und Berliner konkret zu verbessern. Laut dpa unterzeichneten unter anderen die Bundestagsabgeordneten Annika Klose, Ruppert Stüwe und Hakan Demir, Sozialsenatorin Cansel Kiziltepe, Wirtschaftssenatorin Franziska Giffey und der frühere Landesvorsitzende Martin Hikel. Den Gegenaufruf „Nicht um jeden Preis“ gegen eine Regierung mit der Linken haben bundesweit rund 2.450 SPD-Mitglieder unterschrieben, darunter Boris Pistorius und Karl Lauterbach. Die Verhandlungen laufen seit Anfang November, der Koalitionsvertrag soll Anfang 2027 vorliegen. Die Unionsfraktionschefs wollen laut Tagesspiegel Gesetze eines Linksbündnisses, die sie für verfassungswidrig halten, über Bayern in Karlsruhe prüfen lassen.",
+     "title": "SPD-Mitglieder werben in offenem Brief für Rot-Grün-Rot – Eralp fordert Kurswechsel beim privaten Silvesterfeuerwerk",
+     "text": "In einem offenen Brief werben Berliner SPD-Mitglieder für ein Bündnis mit Linken und Grünen; laut dpa unterzeichneten unter anderen Sozialsenatorin Cansel Kiziltepe, Wirtschaftssenatorin Franziska Giffey und der frühere Landesvorsitzende Martin Hikel. Den Gegenaufruf „Nicht um jeden Preis“ haben bundesweit rund 2.450 SPD-Mitglieder unterschrieben, darunter Boris Pistorius und Karl Lauterbach. Linken-Politikerin Elif Eralp, Bewerberin für das Amt der Regierenden Bürgermeisterin, verlangte laut dts im „Spiegel“ eine bessere Regelung, um privates Feuerwerk zu reduzieren, und verwies auf Verletzte, Brände und die Belastung von Notaufnahmen und Einsatzkräften; die Innenminister von Bund und Ländern beraten das Thema in dieser Woche in Hamburg. Die Koalitionsverhandlungen laufen seit Anfang November, der Vertrag soll Anfang 2027 vorliegen.",
      "source": "dpa via Tagesspiegel (10:22 Uhr), 1.12.",
      "url": "https://www.tagesspiegel.de/berlin/dpa-regierungsbildung-offener-brief-aus-der-spd-fur-rot-grun-rot-in-berlin-16351251.html"
     },
     {
      "tag": "Polizei",
-     "title": "Einbruch in Waffengeschäft an der Tauentzienstraße – Razzia mit 300 Kräften: halbe Tonne Cannabis sichergestellt, elf Festnahmen",
-     "text": "In einem Einkaufscenter an der Tauentzienstraße in Charlottenburg wurde am Montag gegen 09:30 Uhr ein Einbruch in ein Waffengeschäft entdeckt. Nach der von news.de wiedergegebenen Polizeimeldung fehlen eine größere Zahl Schreckschuss- und Gummigeschosswaffen, Zubehör und Bargeld; scharfe Schusswaffen wurden demnach nicht entwendet, die Täter sind unbekannt. Bei einer Drogenrazzia durchsuchten laut dpa rund 300 Einsatzkräfte Gebäude in Berlin, stellten etwa eine halbe Tonne Cannabis sicher und nahmen elf Verdächtige fest; die Gruppe soll über Lieferdienste gehandelt haben. Nach einem versuchten schweren Raub an einem 16-Jährigen in der S7 sucht die Polizei mit Fotos nach zwei Männern. Am Spreewaldplatz in Kreuzberg waren am Sonntag bei der Festnahme von fünf Männern elf Polizisten verletzt worden.",
+     "title": "Einbruch in Waffengeschäft an der Tauentzienstraße – Schüsse in Schöneberg: 19-Jährige war laut Staatsanwaltschaft Zufallsopfer",
+     "text": "In einem Einkaufscenter an der Tauentzienstraße wurde am Montag gegen 09:30 Uhr ein Einbruch in ein Waffengeschäft entdeckt; nach der von news.de wiedergegebenen Polizeimeldung fehlen Schreckschuss- und Gummigeschosswaffen, Zubehör und Bargeld, scharfe Schusswaffen wurden demnach nicht entwendet. Zu den Schüssen an der Dominicusstraße in Schöneberg vom 18. November teilte die Staatsanwaltschaft mit, die an den Beinen getroffene 19-Jährige sei nach bisherigem Stand ein Zufallsopfer; die Schüsse galten offenbar einem 39-Jährigen, der Täter ist flüchtig. Bei einer Drogenrazzia mit rund 300 Einsatzkräften stellte die Polizei laut dpa etwa eine halbe Tonne Cannabis sicher und nahm elf Verdächtige fest.",
      "source": "news.de nach Polizeimeldung (15:54 Uhr), 1.12.",
      "url": "https://www.news.de/lokales/860235082/polizei-einsatz-berlin-charlottenburg-wilmersdorf-diebstahl-heute-am-01-12-2026/1/"
     },
     {
      "tag": "S-Bahn · BVG",
-     "title": "Südring am Abend: Pendelverkehr Ostkreuz–Neukölln wegen Weichenreparatur – Ringbahn am Mittwochabend zwischen Wedding und Schönhauser Allee gesperrt",
-     "text": "Das Portal bahnstoerung.de führte um 21:36 Uhr eine Störung: Wegen der Reparatur einer Weiche in Neukölln fährt zwischen Ostkreuz und Neukölln ein Pendelverkehr im 10-Minuten-Takt, auf S41, S42, S46, S47, S8, S85 und S9 kommt es zu Verspätungen. Zwischen Wedding und Schönhauser Allee fahren am Mittwoch, 2.12., von 21:30 bis 01:30 Uhr keine Ringbahnen, es gibt Ersatzbusse. Von Freitag, 4.12., 21:45 Uhr bis Montag, 7.12., 01:30 Uhr sind Schöneweide–Neukölln und Halensee–Westend unterbrochen, vom 7. bis 11.12. jeweils von 22:00 bis 01:30 Uhr Westend–Beusselstraße. Die Signalstörung am Hackeschen Markt vom Morgen (S3, S5, S7, S9) wird dort nicht mehr geführt.",
-     "source": "bahnstoerung.de (Stand 21:36 Uhr), 1.12.",
-     "url": "https://bahnstoerung.de/s-bahn"
+     "title": "Ringbahn heute Abend zwischen Wedding und Schönhauser Allee gesperrt – am Dienstagabend noch Pendelverkehr auf dem Südring",
+     "text": "Zwischen Wedding und Schönhauser Allee fahren am Mittwoch, 2.12., von 21:30 bis 01:30 Uhr keine Ringbahnen, es gibt Ersatzbusse. Von Freitag, 4.12., 21:45 Uhr bis Montag, 7.12., 01:30 Uhr sind Schöneweide–Neukölln und Halensee–Westend unterbrochen, vom 7. bis 11.12. jeweils von 22:00 bis 01:30 Uhr Westend–Beusselstraße. Das Portal bahnstoerung.de führte am Dienstag um 21:36 Uhr noch eine Störung: Wegen der Reparatur einer Weiche in Neukölln fuhr zwischen Ostkreuz und Neukölln ein Pendelverkehr im 10-Minuten-Takt, mit Verspätungen auf S41, S42, S46, S47, S8, S85 und S9; ein neuerer Stand lag in diesem Lauf nicht vor.",
+     "source": "berlin.de (Ringbahn), 30.11.",
+     "url": "https://www.berlin.de/aktuelles/10790258-958090-ringbahn-anfang-dezember-mehrfach-unterb.html"
     },
     {
-     "tag": "Verkehr · Dienstag",
-     "title": "Seit heute Einbahnstraßen in Mitte bis 2029 – Sachsendamm nachts gesperrt, zweiter Zugang am U-Bahnhof Hermannplatz soll Freitag öffnen",
+     "tag": "Verkehr",
+     "title": "Einbahnstraßen in Mitte bis 2029 – Sachsendamm nachts gesperrt, zweiter Zugang am U-Bahnhof Hermannplatz soll Freitag öffnen",
      "text": "Seit Dienstag sind Glinkastraße und Jägerstraße in Mitte für Autos bis Ende 2029 Einbahnstraßen; an der Greifswalder Straße/Erich-Weinert-Straße kann bis Mittwoch, 07:00 Uhr, nicht links abgebogen werden. An der Wuhlheide ist Richtung Köpenick bis Ende Januar 2027 nur ein Fahrstreifen frei, auf der Bernauer Straße an der Ackerstraße bis etwa 19. Dezember je einer pro Richtung. Der Sachsendamm ist nachts von 18:00 bis 06:00 Uhr Richtung Dominicusstraße gesperrt, die Auffahrt zur A100 ist dort nicht erreichbar. Laut Tagesspiegel soll am Freitag der seit August 2020 gesperrte zweite Zugang zum U-Bahnhof Hermannplatz (U8) wieder öffnen.",
      "source": "Berliner Kurier (19:04 Uhr), 30.11.",
      "url": "https://www.berliner-kurier.de/article/verkehr-berlin-dienstag-baustellen-mitte-gesundbrunnen-s-bahn-ostkreuz-10651855"
@@ -108,36 +108,36 @@
    "items": [
     {
      "tag": "Ukraine · Russland",
-     "title": "Russischer Luftangriff auf die Ukraine: fünf Tote und 58 Verletzte in Kyjiw – Dnipro-Brücke in Tscherkassy getroffen",
-     "text": "Russland hat die Ukraine nach Angaben von Präsident Selenskyj mit 36 Marschflugkörpern, vier ballistischen Raketen und rund 100 Drohnen angegriffen. In Kyjiw wurden fünf Menschen getötet; die Zahl der Verletzten stieg laut Ukrinform auf 58, von denen 25 im Krankenhaus behandelt werden. Schäden und Brände gab es in vier Stadtbezirken, im Bezirk Solomjanskyj traf eine Drohne ein Wohnhochhaus und beschädigte einen Kindergarten, dessen Kinder im Schutzraum waren. Getroffen wurde laut dpa auch eine Dnipro-Brücke in Tscherkassy; die Brücken in Kyjiw waren während des Alarms gesperrt. Die US-Gesandten Witkoff und Kushner wollten laut Just Security am Dienstag Senatoren vor neuen Friedensgesprächen unterrichten. Estland hält seine Grenzübergänge nach Russland für mindestens sechs Monate geschlossen.",
-     "source": "Ukrinform, 1.12.",
-     "url": "https://www.ukrinform.net/rubric-ato/4190499-injury-toll-in-russian-attack-on-kyiv-rises-to-58-five-killed.html"
+     "title": "Russischer Luftangriff: sechs Tote in der Ukraine, fünf davon in Kyjiw – Splitter treffen Residenz des britischen Botschafters",
+     "text": "Russland hat die Ukraine am Dienstag nach Angaben von Präsident Selenskyj mit 36 Marschflugkörpern, vier ballistischen Raketen und knapp 100 Drohnen angegriffen. In Kyjiw wurden fünf Menschen getötet und 58 verletzt, in Saporischschja starb ein Mensch, vier wurden verletzt; in neun Regionen fiel der Strom aus, elf Kliniken in Kyjiw arbeiten laut ZDF mit Generatoren. Splitter trafen die Residenz des britischen Botschafters, verletzt wurde dort niemand; London bestellte den russischen Geschäftsträger ein. Nato-Generalsekretär Rutte nannte Berichte über russische Atomwaffen im Weltraum zutiefst besorgniserregend. Estland hält seine Grenzübergänge nach Russland für mindestens sechs Monate geschlossen.",
+     "source": "NZCity/Agenturbericht, 2.12.",
+     "url": "https://home.nzcity.co.nz/news/article.aspx?id=459081&fm=psp%2Ctst"
     },
     {
      "tag": "Iran · Golf",
-     "title": "Straße von Hormus: Iran meldet Tanker auf Minen – Brent steigt um 4,7 % auf 94,66 $",
-     "text": "Die Marine der iranischen Revolutionsgarden erklärte, zwei Tanker seien beim Verlassen der Straße von Hormus auf Minen gelaufen und explodiert, ein dritter sei später nördlich der omanischen Halbinsel Musandam in Brand geraten. Schiffsnamen nannte sie nicht, unabhängig bestätigt ist das nicht. Die Schiffe hätten unter US-Luftschutz eine vom Iran nicht genehmigte Südroute genutzt. Brent verteuerte sich bis 20:09 Uhr MEZ um 4,7 % auf 94,66 $ je Barrel, WTI um 4,8 % auf 86,39 $; mittags hatte Brent noch bei 91,67 $ gelegen. Die saudisch geführte Koalition meldete den Abschuss von zwei Marschflugkörpern der Huthi Richtung Riad und von sechs Drohnen über der Ostprovinz. Irans Mohsen Resai drohte für den Fall neuer US-Angriffe mit Schlägen gegen US-Rechenzentren in der Region.",
-     "source": "Stock Analysis (Kurse 20:09 Uhr MEZ), 1.12.",
-     "url": "https://stockanalysis.com/news/oil-jumps-hormuz-tankers-hit-mines/"
+     "title": "Straße von Hormus: Iran meldet drei Tanker auf Minen, Bestätigung fehlt – Brent schließt 4,8 % höher bei 94,79 $",
+     "text": "Die Marine der iranischen Revolutionsgarden erklärte, zwei Tanker seien beim Verlassen der Straße von Hormus über eine nicht genehmigte Südroute auf Minen gelaufen, ein dritter später vor der Nordküste Omans. Die britische Seehandelsstelle UKMTO gab laut ABC News zu keinem der drei Vorfälle eine Warnung heraus, unabhängig bestätigt ist nichts. Brent schloss 4,35 $ oder 4,81 % höher bei 94,79 $ je Barrel, WTI bei 86,41 $ (+4,87 %). Saudi-Arabien meldete den Abschuss von zwei Marschflugkörpern Richtung Riad und sechs Drohnen über der Ostprovinz. US-Präsident Trump sagte laut AP, die USA strebten „in keiner Weise“ ein Abkommen mit dem Iran an.",
+     "source": "BigGo Finance (Schlusskurse, 22:05 Uhr MEZ), 1.12.",
+     "url": "https://finance.biggo.com/news/08db528a-8479-451f-b629-f851b93995ac"
     },
     {
      "tag": "Nordkorea · China",
-     "title": "Xi sichert Kim in Peking Unterstützung zu – Gespräche beendet, Vereinbarungen nicht bekannt",
-     "text": "Chinas Staatschef Xi Jinping hat Kim Jong Un beim ersten Staatsbesuch eines nordkoreanischen Machthabers in China seit 1982 Unterstützung zugesagt und nach Angaben chinesischer Staatsmedien dazu aufgerufen, Solidarität und Zusammenarbeit angesichts eines unsicheren Umfelds zu stärken. Kim sprach laut dpa von besonderen Beziehungen, auf denen er aufbauen wolle. Das Gespräch ist nach einem Bericht des Staatssenders CCTV beendet; unterzeichnete Abkommen oder konkrete Ergebnisse wurden nicht gemeldet, am Abend war ein Staatsbankett vorgesehen. Zur Delegation gehören Außenministerin Choe Son Hui und Kims Schwester Kim Yo Jong. Als Hintergrund gilt eine Abstimmung vor einem möglichen Treffen von Xi und Donald Trump am Rande des G20-Gipfels in Miami am 14. und 15. Dezember.",
-     "source": "dpa via Yahoo News (16:03 Uhr MEZ), 1.12.",
-     "url": "https://www.yahoo.com/news/world/articles/xi-urges-closer-ties-kim-150339604.html"
+     "title": "Xi sichert Kim in Peking engere Wirtschaftsbeziehungen zu – unterzeichnete Abkommen nicht bekannt",
+     "text": "Chinas Staatschef Xi Jinping hat Kim Jong Un beim ersten Staatsbesuch eines nordkoreanischen Machthabers in China seit 1982 mit höchstem Protokoll empfangen. Nach Auszügen des Staatssenders CCTV sagte Xi, Chinas Haltung zur traditionellen Freundschaft werde sich nicht ändern; er kündigte mehr Austausch auf hoher Ebene, stabile Wirtschafts- und Handelsbeziehungen und den Ausbau grenzüberschreitender Infrastruktur an. Kim nannte den Ausbau der Beziehungen zu China laut AP seine beständigste strategische Entscheidung. Neue Abkommen wurden nicht gemeldet. Als Hintergrund gilt eine Abstimmung vor einem möglichen Treffen von Xi und Donald Trump am Rande des G20-Gipfels in Miami am 14. und 15. Dezember.",
+     "source": "AP via Macau Daily Times, 2.12.",
+     "url": "https://macaudailytimes.com.mo/xi-gives-kim-a-lavish-welcome-in-beijing-pledges-closer-economic-ties.html"
     },
     {
      "tag": "Israel · Regierung",
-     "title": "Israel: Trump telefoniert erstmals mit Eisenkot – Frist zur Regierungsbildung läuft am Sonntag ab",
-     "text": "Der mit der Regierungsbildung beauftragte frühere Armeechef Gadi Eisenkot hat nach Angaben seines Büros erstmals mit US-Präsident Trump telefoniert; Themen waren der Iran, die Entwaffnung der Hamas und eine Ausweitung der Abraham-Abkommen. Israelischen Medien zufolge ging der Anruf von Trump aus und dauerte etwa eine halbe Stunde. Eisenkot hat in der vergangenen Woche Vereinbarungen geschlossen, die eine Minderheitsregierung ermöglichen könnten; die Gespräche mit dem Likud nannte er laut Just Security festgefahren. Trump sagte Axios am Montag, Israel solle den Iran nicht angreifen, bevor eine neue Regierung steht; laut AP hatte Washington dem geschäftsführenden Premier Netanjahu bereits zuvor abgeraten. Eisenkots Frist endet am 6. Dezember und kann um 14 Tage verlängert werden.",
-     "source": "Al-Monitor, 1.12.",
-     "url": "https://www.al-monitor.com/originals/2026/12/israels-eisenkot-speaks-trump-coalition-talks-gain-steam"
+     "title": "Trump nach Telefonat mit Eisenkot: beim Iran „auf einer Wellenlänge“ – Frist zur Regierungsbildung läuft am Sonntag ab",
+     "text": "US-Präsident Trump sagte laut AP, er und der mit der Regierungsbildung beauftragte frühere Armeechef Gadi Eisenkot seien nach ihrem Telefonat vom Montag beim Iran auf einer Wellenlänge; Eisenkot teile die Auffassung, dass der Iran keine Atomwaffe haben dürfe. Vor der Wahl im Oktober hatte Trump Premier Netanjahu unterstützt. Eisenkot muss für seinen Block aus 48 Abgeordneten bis Sonntag eine Regierung vorlegen, Präsident Herzog kann die Frist um bis zu 14 Tage bis zum 20. Dezember verlängern. Laut AP hat Washington Netanjahu von einem Angriff auf den Iran in dieser Woche abgeraten; dessen Büro wies den Bericht zurück.",
+     "source": "AP via PBS, 1.12.",
+     "url": "https://www.pbs.org/newshour/world/trump-says-he-and-israeli-opposition-leader-eisenkot-are-on-same-wavelength-on-iran"
     },
     {
-     "tag": "Schweden · Spanien",
-     "title": "Schweden: Kristersson im dritten Anlauf als Regierungschef bestätigt – Sánchez gibt nach Wahlniederlage Parteivorsitz und Mandat ab",
-     "text": "Der schwedische Reichstag hat Ulf Kristersson im dritten Wahlgang erneut zum Ministerpräsidenten bestimmt: 127 Abgeordnete stimmten für ihn, 158 gegen ihn, 63 enthielten sich; er führt eine Minderheitsregierung, die Hängepartie nach der Wahl vom 13. September dauerte 78 Tage. In Spanien tritt Pedro Sánchez nach der Niederlage seiner Sozialisten bei der Parlamentswahl vom Sonntag als PSOE-Vorsitzender zurück und gibt seinen Sitz im Parlament auf; das neue Parlament konstituiert sich am 23. Dezember. In Frankreich wies ein Gericht laut Just Security die Berufung von Ex-Präsident Sarkozy gegen seine Verurteilung in der Libyen-Affäre zurück.",
+     "tag": "Europa · Kurz notiert",
+     "title": "Schweden: Kristersson im dritten Anlauf bestätigt – Spanien: Sánchez zieht sich zurück, Feijóo sagt Ukraine Unterstützung zu",
+     "text": "Der schwedische Reichstag hat Ulf Kristersson im dritten Wahlgang erneut zum Ministerpräsidenten bestimmt (127 Ja, 158 Nein, 63 Enthaltungen); er führt eine Minderheitsregierung. In Spanien tritt Pedro Sánchez nach der Wahlniederlage vom Sonntag als PSOE-Vorsitzender zurück und gibt sein Mandat ab, Wahlsieger Feijóo sagte der Ukraine laut ZDF seine Unterstützung zu; das Parlament konstituiert sich am 23. Dezember. Vor Mauretanien kenterte laut ZDF ein Migrantenboot, mehr als 100 Menschen starben. Der britische Schauspieler Michael Caine ist im Alter von 93 Jahren gestorben.",
      "source": "Anadolu (Morning Briefing), 1.12.",
      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449"
     }
@@ -149,47 +149,40 @@
    "items": [
     {
      "tag": "Markt",
-     "title": "Bitcoin hält sich am Abend bei rund 60.500 $ – Ether bei 1.684 $; Krypto-Aktien legen 5 bis 11 % zu",
-     "text": "Der CoinDesk-Ticker zeigte gegen 21:45 Uhr MEZ 60.504 $ für Bitcoin (+3,8 %) und 1.684 $ für Ether (+3,3 %); Yahoo Finance führte Bitcoin gegen 21:04 Uhr MEZ bei 60.467 $. Am Vormittag hatte Bitcoin knapp über 61.000 $ gestanden (finanzen.net: 61.240 $ um 12:31 Uhr MEZ), nach den US-Daten um 16:00 Uhr fiel der Kurs zeitweise auf gut 60.000 $ zurück. In der Nacht lag das Tief bei rund 57.800 $; im November hatte Bitcoin rund 23 % verloren, so viel wie seit Juni 2022 nicht. Krypto-Aktien erholten sich laut CoinDesk deutlich: Coinbase +7,7 %, Strategy +7,5 %, Galaxy +9,6 %, MARA +11 % (Stand 17:37 Uhr MEZ). Der Token WLFI stieg binnen 24 Stunden um 25 %, liegt über mehrere Tage aber mehr als 60 % im Minus.",
-     "source": "CoinDesk (Liveblog, Ticker ca. 21:45 Uhr MEZ), 1.12.",
-     "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
-     "impact": "Bitcoin hat die Marke von 60.000 $ trotz der gestiegenen US-Renditen gehalten; aktiencheck nennt Unterstützungen bei 60.000, 58.500 und 58.000 $ und Widerstände bei 62.250 und rund 64.500 $. Getragen wird die Erholung laut CoinDesk von zurückkehrendem Hebel, nicht von ETF-Käufen."
+     "title": "Bitcoin fällt nach US-Börsenschluss unter 60.000 $ – gegen 01:40 Uhr bei 59.634 $, Ether bei 1.661 $",
+     "text": "CoinGecko führte Bitcoin gegen 01:40 Uhr MEZ bei 59.634 $ (+0,4 % in 24 Stunden, Spanne 59.244 bis 61.407 $) und Ether bei 1.661 $ (+0,2 %, Spanne 1.651 bis 1.720 $). Zum US-Börsenschluss um 22:00 Uhr MEZ hatte Yahoo Finance Bitcoin noch bei 60.138 $ gezeigt, am Dienstagvormittag stand der Kurs über 61.000 $; cryptoticker nannte um 00:38 Uhr MEZ 59.579 $. Im November hatte Bitcoin rund 23 % verloren, so viel wie seit Juni 2022 nicht. Krypto-Aktien hatten sich laut CoinDesk im US-Handel deutlich erholt: Coinbase +7,7 %, Strategy +7,5 %, MARA +11 % (Stand 17:37 Uhr MEZ).",
+     "source": "CoinGecko (Kurs ca. 01:40 Uhr MEZ), 2.12.",
+     "url": "https://www.coingecko.com/en/coins/bitcoin",
+     "impact": "Die Erholung vom Dienstag ist über Nacht weitgehend abgegeben, Bitcoin notiert wieder knapp unter der Marke von 60.000 $. aktiencheck nennt Unterstützungen bei 58.500 und 58.000 $ und Widerstände bei 62.250 und rund 64.500 $."
     },
     {
-     "tag": "ETF-Flüsse · Unternehmen",
-     "title": "Bitcoin-ETFs: Rekordabfluss von rund 6,2 Mrd. $ im November, neunter Abflusstag in Folge – Strategy nach MSCI-Ausschluss erholt",
-     "text": "Aus den US-Spot-Bitcoin-ETFs flossen am Montag 423,5 Mio. $ ab, davon 410 Mio. $ aus dem iShares-Fonds IBIT; es war der neunte Handelstag in Folge. Im November summierten sich die Abflüsse auf rund 6,2 Mrd. $, den höchsten Monatswert seit dem Start im Januar 2024; aus Solana-ETFs flossen laut finanzen.net rund 64,8 Mio. $ ab. Bei den Ether-ETFs meldet aktiencheck für den 27. November einen Abfluss von 69,27 Mio. $, ebenfalls den neunten in Folge. Strategy ist seit dem Indexwechsel am Montagabend nicht mehr in MSCI USA, MSCI World und MSCI ACWI enthalten; die Aktie legte am ersten Handelstag danach zu, das Unternehmen hält laut finanzen.net 852.500 Bitcoin. Die Zahlen zu den ETF-Flüssen vom Dienstag liegen noch nicht vor.",
-     "source": "CoinDesk (13:25 Uhr MEZ), 1.12.",
-     "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
-     "impact": "Die institutionelle Nachfrage über ETFs bleibt negativ und konzentriert sich bei Bitcoin auf IBIT. Ob die Abflussserie im Dezember abreißt, zeigen die Daten vom Dienstag, die am Mittwochmorgen vorliegen."
+     "tag": "US-Märkte · Buffett",
+     "title": "Wall Street schließt im Plus: Nasdaq +1,31 %, S&P 500 +0,81 % – Warren Buffett mit 96 Jahren gestorben, Marvell, Okta und MongoDB nachbörslich schwächer",
+     "text": "Der S&P 500 schloss bei 7.404,20 Punkten (+0,81 %), der Nasdaq Composite bei 24.800,05 (+1,31 %) und der Dow Jones bei 50.935,33 (+0,22 %); Chip- und KI-Werte führten. Berkshire Hathaway teilte um 00:01 Uhr MEZ mit, dass Warren Buffett im Alter von 96 Jahren gestorben ist; die B-Aktie gab nachbörslich zeitweise rund 1,2 % nach, die Futures auf den S&P 500 reagierten laut cryptoticker nicht. Marvell meldete einen Rekordumsatz von 3,16 Mrd. $ (+52 %) und einen Ausblick über den Erwartungen, die Aktie verlor nachbörslich dennoch 4 bis 5 %, weil Anleger auf die Kosten der Lumentum-Übernahme schauten. Okta lag nachbörslich rund 8,5 % und MongoDB rund 9,9 % im Minus.",
+     "source": "Yahoo Finance (Schlusskurse), 1.12.",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html",
+     "impact": "Die Erholung der Tech-Werte stützt die Risikobereitschaft, die nachbörslichen Kursverluste bei Software- und Chipwerten dämpfen sie wieder. Auf den Kryptomarkt hatte die Nachricht von Buffetts Tod laut cryptoticker keinen erkennbaren Einfluss."
     },
     {
      "tag": "US-Daten · Fed",
-     "title": "US-Daten stärker als erwartet: ISM-Industrieindex 55,4, offene Stellen 7,74 Mio. – Rendite zehnjähriger Anleihen bei 5,06 %",
-     "text": "Der ISM-Einkaufsmanagerindex für die US-Industrie lag im November bei 55,4 (erwartet 55,0, Oktober 55,5). Die Teilindizes für Auftragseingang (56,9 nach 55,5) und Beschäftigung (54,2 nach 52,4) stiegen, der Preisindex fiel von 75,2 auf 70,2. Die Zahl der offenen Stellen lag im Oktober laut JOLTS bei 7,739 Mio. nach revidiert 7,525 Mio. im September. Die Rendite zehnjähriger US-Staatsanleihen stieg daraufhin über 5 %, erstmals seit knapp zwei Wochen, und lag gegen 21:04 Uhr MEZ bei 5,06 %; die zweijährige rentierte am Nachmittag bei 4,83 %. Der US-Leitzins steht bei 3,75 bis 4,00 %; eine Anhebung um einen Viertelpunkt am 9. Dezember sehen die Wetten bei Polymarket zu rund 96 %. Einzelne Ökonomen wie Torsten Sløk von Apollo halten eine Erhöhung laut Yahoo Finance für einen Fehler.",
-     "source": "Yahoo Finance (Liveblog, ca. 21:04 Uhr MEZ), 1.12.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html",
-     "impact": "Robuste Konjunktur- und Stellendaten stützen die Erwartung der Fed-Erhöhung, höhere Renditen gelten als Gegenwind für zinslose Anlagen wie Bitcoin. Der nachlassende Preisdruck in der Industrie spricht eher gegen zusätzliche Schritte danach; entscheidend für den Ausblick ist der US-Arbeitsmarktbericht am Freitag."
+     "title": "US-Daten stärker als erwartet: ISM-Industrieindex 55,4, offene Stellen 7,74 Mio. – zehnjährige Rendite schließt bei 5,05 %",
+     "text": "Der ISM-Einkaufsmanagerindex für die US-Industrie lag im November bei 55,4 (erwartet 55,0, Oktober 55,5); die Teilindizes für Auftragseingang und Beschäftigung stiegen, der Preisindex fiel von 75,2 auf 70,2. Die Zahl der offenen Stellen lag im Oktober laut JOLTS bei 7,739 Mio. nach revidiert 7,525 Mio. im September. Die Rendite zehnjähriger US-Staatsanleihen stieg daraufhin erstmals seit knapp zwei Wochen über 5 % und stand zum Handelsschluss laut Yahoo Finance bei 5,05 % (+0,13 Punkte). Der US-Leitzins steht bei 3,75 bis 4,00 %; eine Anhebung um einen Viertelpunkt am 9. Dezember ist laut LSEG-Daten bei Reuters vollständig eingepreist. Einzelne Ökonomen wie Torsten Sløk von Apollo halten eine Erhöhung für einen Fehler.",
+     "source": "Yahoo Finance (Liveblog, Schluss), 1.12.",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html",
+     "impact": "Robuste Konjunktur- und Stellendaten stützen die Erwartung der Fed-Erhöhung, höhere Renditen gelten als Gegenwind für zinslose Anlagen wie Bitcoin. Hinzu kommt der Ölpreisanstieg, der die Inflationssorgen nährt; entscheidend für den Ausblick ist der US-Arbeitsmarktbericht am Freitag."
     },
     {
-     "tag": "US-Märkte · Tech",
-     "title": "Wall Street eine Stunde vor Schluss im Plus: Nasdaq +1,4 %, S&P 500 +0,9 % – Chipwerte führen, Nvidia-Chef vor dem Kongress",
-     "text": "Gegen 21:04 Uhr MEZ stand der S&P 500 bei 7.407,86 Punkten (+0,86 %), der Nasdaq Composite bei 24.813,74 (+1,37 %) und der Dow Jones bei 50.946,82 (+0,24 %); Schlusskurse lagen in diesem Lauf noch nicht vor. Der Volatilitätsindex VIX fiel um 12 % auf 19,28. AMD und Broadcom gewannen laut Yahoo Finance rund 3 %; Nvidia-Chef Jensen Huang wurde hinter verschlossenen Türen von Ausschüssen des Repräsentantenhauses zu Chipexporten befragt, eine öffentliche Anhörung folgt am Donnerstag. Laut einem von CoinDesk zitierten Bloomberg-Bericht hat Präsident Trump intern eine Staatsbeteiligung an Nvidia ins Gespräch gebracht. Gold notierte 0,7 % schwächer bei 3.641 $, WTI-Öl 4,8 % höher. Nach Börsenschluss legen Marvell, Okta und MongoDB Zahlen vor.",
-     "source": "Yahoo Finance (Liveblog, ca. 21:04 Uhr MEZ), 1.12.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html",
-     "impact": "Die Erholung der Tech-Werte nach dem schwächsten November seit 2008 stützt die Risikobereitschaft und damit auch Krypto-Aktien. Dem stehen die Rendite über 5 % und der Ölpreisanstieg gegenüber, die die Zinserwartungen hoch halten."
-    },
-    {
-     "tag": "Termin",
-     "title": "Di 1.12.: Quartalszahlen nach US-Börsenschluss, Sperrung Sachsendamm",
-     "text": "Nach 22:00 Uhr legen Marvell Technology, Okta und MongoDB Zahlen vor. In Berlin ist der Sachsendamm bis 06:00 Uhr Richtung Dominicusstraße gesperrt; auf dem Südring fährt wegen einer Weichenreparatur ein Pendelverkehr zwischen Ostkreuz und Neukölln.",
-     "source": "",
-     "url": ""
+     "tag": "ETF-Flüsse · Unternehmen",
+     "title": "Bitcoin-ETFs: Rekordabfluss von rund 6,2 Mrd. $ im November, neun Abflusstage in Folge – Zahlen vom Dienstag stehen noch aus",
+     "text": "Aus den US-Spot-Bitcoin-ETFs flossen am Montag 423,5 Mio. $ ab, davon 410 Mio. $ aus dem iShares-Fonds IBIT; es war der neunte Handelstag in Folge. Im November summierten sich die Abflüsse auf rund 6,2 Mrd. $, den höchsten Monatswert seit dem Start im Januar 2024. Bei den Ether-ETFs meldet aktiencheck für den 27. November einen Abfluss von 69,27 Mio. $, ebenfalls den neunten in Folge. Strategy ist seit Montagabend nicht mehr in MSCI USA, MSCI World und MSCI ACWI enthalten und hält laut finanzen.net 852.500 Bitcoin. Die ETF-Flüsse vom Dienstag lagen in diesem Lauf noch nicht vor.",
+     "source": "CoinDesk (13:25 Uhr MEZ), 1.12.",
+     "url": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+     "impact": "Die institutionelle Nachfrage über ETFs bleibt negativ und konzentriert sich bei Bitcoin auf IBIT. Ob die Abflussserie im Dezember abreißt, zeigen die Daten vom Dienstag, die im Lauf des Mittwochmorgens erwartet werden."
     },
     {
      "tag": "Termin",
-     "title": "Mi 2.12.: ADP-Arbeitsmarktdaten, Kabinett zu Datenschutzaufsicht und möglicherweise Spritpreisdeckel, Ringbahn unterbrochen",
-     "text": "Am Morgen werden die ETF-Flüsse vom Dienstag bekannt. Um 14:15 Uhr kommen die ADP-Beschäftigungszahlen für November (erwartet +80.000 nach +86.000). Das Kabinett soll laut dts über Eckpunkte zur Bündelung der Datenschutzaufsicht für Unternehmen beraten; die Preisobergrenze an der Zapfsäule soll ab dem 4. Januar den zu Silvester auslaufenden Tankrabatt ersetzen. Am Abend legen Salesforce und Snowflake Zahlen vor. In Berlin fahren von 21:30 bis 01:30 Uhr keine Ringbahnen zwischen Wedding und Schönhauser Allee.",
+     "title": "Mi 2.12.: ADP-Arbeitsmarktdaten, Kabinett zum Spritpreisdeckel, Ringbahn am Abend unterbrochen",
+     "text": "Am Morgen werden die ETF-Flüsse vom Dienstag erwartet. Das Bundeskabinett kann laut dpa den Spritpreisdeckel beschließen, der ab 4. Januar den zu Silvester auslaufenden Tankrabatt ablösen soll; laut dts stehen auch Eckpunkte zur Bündelung der Datenschutzaufsicht für Unternehmen an. Um 14:15 Uhr kommen die ADP-Beschäftigungszahlen für November (erwartet +80.000 nach +86.000). Am Abend legen Salesforce und Snowflake Zahlen vor. In Berlin fahren von 21:30 bis 01:30 Uhr keine Ringbahnen zwischen Wedding und Schönhauser Allee.",
      "source": "",
      "url": ""
     },
@@ -210,7 +203,7 @@
     {
      "tag": "Termin",
      "title": "So 6.12.: Frist für die Regierungsbildung in Israel, Nasdaq startet 23-Stunden-Handel",
-     "text": "Gadi Eisenkot hat zunächst bis Sonntag Zeit, eine Regierung zu bilden; die Frist kann um 14 Tage verlängert werden. Die Nasdaq beginnt laut Bitcoin Magazine am 6. Dezember mit dem 23-Stunden-Handel an Wochentagen.",
+     "text": "Gadi Eisenkot hat zunächst bis Sonntag Zeit, eine Regierung zu bilden; die Frist kann um bis zu 14 Tage bis zum 20. Dezember verlängert werden. Die Nasdaq beginnt laut Bitcoin Magazine am 6. Dezember mit dem 23-Stunden-Handel an Wochentagen.",
      "source": "",
      "url": ""
     },

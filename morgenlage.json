@@ -1,24 +1,24 @@
 {
  "date": "Mittwoch, 2. Dezember 2026",
- "stand": "06:54",
+ "stand": "11:49",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "59.976 $",
-   "change": "−0,7 % in 24 h (Stand 2.12., ca. 06:40 MEZ · CoinGecko; 24-h-Spanne 59.509–61.407 $)",
+   "value": "59.555 $",
+   "change": "−2,5 % in 24 h (Stand 2.12., ca. 11:40 MEZ · CoinGecko; 24-h-Spanne 59.509–61.407 $)",
    "dir": "down"
   },
   {
    "label": "Ether",
-   "value": "1.672 $",
-   "change": "−1,5 % in 24 h (Stand 2.12., ca. 06:40 MEZ · CoinGecko; 24-h-Spanne 1.651–1.720 $)",
+   "value": "1.665 $",
+   "change": "−2,4 % in 24 h (Stand 2.12., ca. 11:40 MEZ · CoinGecko; 24-h-Spanne 1.651–1.720 $)",
    "dir": "down"
   },
   {
    "label": "US-Leitzins (Fed)",
    "value": "3,75–4,00 %",
-   "change": "Erhöhung am 9.12. erwartet (Viertelpunkt auf 4,00–4,25 % laut LSEG/Reuters vollständig eingepreist (1.12.) · Entscheid 9.12., 20:00 MEZ)",
+   "change": "Erhöhung am 9.12. erwartet (Viertelpunkt laut LSEG/Reuters vollständig eingepreist (1.12.); rund 12 % Wahrscheinlichkeit für einen halben Punkt laut wallstreet-online (2.12.) · Entscheid 9.12., 20:00 MEZ)",
    "dir": "warn"
   },
   {
@@ -29,9 +29,9 @@
   }
  ],
  "brief": [
-  "Bund: Das Kabinett soll heute den Spritpreisdeckel beschließen, auf den sich die Regierung am Dienstagabend geeinigt hat; Höchstpreise und Entlastungswirkung sind weiter nicht beziffert, Bundestag und Bundesrat müssen noch zustimmen. Der Rentenkompromiss (Vorruhestand nach 45 Beitragsjahren ab 2030 schrittweise von 24 auf 12 Monate) ist weiter nicht offiziell bestätigt. In Berlin tagt um 11:00 Uhr die Steuerungsgruppe der rot-grün-roten Koalitionsverhandlungen.",
-  "Welt: Irans Parlamentspräsident Ghalibaf will die Straße von Hormus erst nach einem Ende der US-Blockade öffnen, Trump hält ein Abkommen laut CBS nicht mehr für nötig. Nach dem russischen Luftangriff vom Dienstag mit sechs Toten beraten die Nato-Außenminister ab 09:30 Uhr in Brüssel. Kim Jong Un setzt seinen Staatsbesuch in Peking fort, Abkommen sind nicht gemeldet.",
-  "Krypto und Märkte: Bitcoin pendelt um 60.000 $ und stand gegen 06:40 Uhr MEZ bei 59.976 $ (−0,7 % in 24 h), Ether bei 1.672 $ (−1,5 %). Die US-Spot-Bitcoin-ETFs verzeichneten am Dienstag den zehnten Abflusstag in Folge (−314,4 Mio. $, davon IBIT −398,4 Mio. $). Tokio und Seoul legten am Morgen deutlich zu, die Nasdaq-100-Futures gaben laut CoinDesk knapp 1 % nach; um 14:15 Uhr kommen die ADP-Arbeitsmarktdaten."
+  "Bund: Das Kabinett hat am Vormittag den Spritpreisdeckel beschlossen: Ab 4. Januar legt die Markttransparenzstelle werktags Höchstpreise für Super E5, E10 und Diesel fest, die Tankstellenmargen wurden gegenüber dem ersten Entwurf gesenkt (E5 15,3 Cent, E10 12,2 Cent, Diesel 16,1 Cent je Liter), Autobahntankstellen dürfen 35 Cent mehr verlangen. Bundestag und Bundesrat sollen bis 18. Dezember zustimmen. In Berlin-Spandau ermittelt die Mordkommission nach zwei Toten in einer Wohnung; die Polizei schoss einem Verdächtigen ins Bein.",
+  "Welt: Irans Staatsfunk meldet zwei weitere Tanker, die in der Nacht in der Straße von Hormus auf Minen gelaufen sein sollen; unabhängig bestätigt ist das nicht, Brent stieg am Vormittag auf rund 96 $. US-Außenminister Rubio warnte beim Nato-Treffen in Brüssel vor einem Übergreifen des Ukraine-Kriegs auf Bündnisgebiet. Kim Jong Un nannte die Beziehungen zu China laut KCNA die vorrangige strategische Aufgabe seiner Außenpolitik, unterzeichnete Abkommen sind nicht gemeldet.",
+  "Krypto und Märkte: Bitcoin ist wieder unter 60.000 $ gerutscht und stand gegen 11:40 Uhr MEZ bei 59.555 $ (−2,5 % in 24 h), Ether bei 1.665 $ (−2,4 %). Die US-Spot-Bitcoin-ETFs verzeichneten am Dienstag den zehnten Abflusstag in Folge (−314,4 Mio. $), die Ether-ETFs blieben nahezu unverändert. Die zehnjährige US-Rendite liegt bei rund 5,08 %, der Dollar-Index auf einem 21-Monats-Hoch; um 14:15 Uhr kommen die ADP-Arbeitsmarktdaten."
  ],
  "sections": [
   {
@@ -40,31 +40,31 @@
    "items": [
     {
      "tag": "Bundesregierung · Energie",
-     "title": "Spritpreisdeckel: Kabinett soll heute beschließen – Höchstpreise und Entlastung weiter nicht beziffert",
-     "text": "Das Bundeskabinett soll den Spritpreisdeckel laut dpa voraussichtlich am Mittwoch beschließen; die Einigung zwischen dem CDU-geführten Wirtschafts- und dem SPD-geführten Finanzministerium fiel laut Handelsblatt am Dienstagabend. Nach den bisherigen Plänen würden ab 4. Januar montags bis freitags bundesweit Höchstpreise je Liter für Super E5, E10 und Diesel festgelegt, zusammengesetzt aus Einkaufskosten, einer Tankstellenmarge und staatlichen Preisbestandteilen. Das Wirtschaftsministerium spricht nicht von einer Entlastung, sondern von einer Dämpfung von Preisspitzen; konkrete Beträge nennt bisher keine Quelle. Bundestag und Bundesrat müssen zustimmen, der Bundesrat laut Handelsblatt in der Woche vor Weihnachten. Der Bundesrechnungshof hält dem Bund in seinen „Bemerkungen 2026“ Einsparmöglichkeiten in Milliardenhöhe vor.",
-     "source": "dpa via ad-hoc-news (05:50 Uhr), 2.12.",
-     "url": "https://www.ad-hoc-news.de/wirtschaft/kabinett-beschliesst-voraussichtlich-spritpreisdeckel/70574350"
+     "title": "Kabinett beschließt Spritpreisdeckel – niedrigere Margen als im ersten Entwurf, Autobahntankstellen einbezogen",
+     "text": "Das Bundeskabinett hat am Mittwoch Gesetzentwurf und Verordnung zum Spritpreisdeckel beschlossen. Die Markttransparenzstelle beim Bundeskartellamt legt erstmals am Montag, 4. Januar, und danach werktags Höchstpreise für Super E5, E10 und Diesel fest, die laut ZDF jeweils ab 12 Uhr des Folgetags gelten. Die zulässigen Bruttomargen wurden gegenüber dem Entwurf von Wirtschaftsministerin Reiche gesenkt: 15,3 statt 18 Cent je Liter bei E5, 12,2 statt 15 Cent bei E10 und 16,1 statt 20 Cent bei Diesel; Autobahntankstellen dürfen 35 Cent mehr verlangen, die Länder können abweichen. Die Verordnung soll Ende März 2027 auslaufen und kann bis Ende 2027 verlängert werden. Bundestag und Bundesrat müssen zustimmen, Ziel ist laut dpa der 18. Dezember; einen absoluten Höchstpreis nennt bisher keine Quelle.",
+     "source": "dpa via ad-hoc-news (11:39 Uhr), 2.12.",
+     "url": "https://www.ad-hoc-news.de/wirtschaft/spritpreisdeckel-kabinett-bezieht-autobahntankstellen-ein/70577537"
     },
     {
      "tag": "Rente · Koalition",
-     "title": "Rentenstreit: Kompromiss weiter nur aus Berichten bekannt – Vorruhestand nach 45 Beitragsjahren soll von 24 auf 12 Monate sinken, DGB kritisiert",
-     "text": "Union und SPD haben sich nach Berichten von Spiegel und Bild auf Änderungen am Rentenpaket verständigt; eine offizielle Bestätigung lag in diesem Lauf weiter nicht vor. Demnach bleibt die abschlagsfreie Rente nach 45 Beitragsjahren erhalten, der mögliche Vorruhestand sinkt aber ab 2030 schrittweise von heute 24 Monaten, 2035 auf 18 und bis 2047 auf 12 Monate. Laut Personalwirtschaft soll der Gesetzentwurf von Arbeitsminister Schweitzer (SPD) überarbeitet werden und die Ressortabstimmung noch in dieser Woche beginnen. DGB-Chefin Fahimi nannte das Vorhaben laut aktiencheck keine überzeugende Reform. Ein Kabinettsbeschluss gilt am 9. oder 16. Dezember als möglich, bestätigt ist kein Termin.",
-     "source": "aktiencheck (21:01 Uhr), 1.12.",
-     "url": "https://aktiencheck.de/artikel/rentenkompromiss-rente-mit-63-nur-noch-ein-jahr-frueher-abschlagsfrei-was-heisst"
+     "title": "Rentenreform: Frei sieht Koalition „auf der Zielgeraden“ – Wirtschaftsweiser Werding hält die Einschnitte für zu spät",
+     "text": "Unionsfraktionschef Thorsten Frei (CDU) sagte im ZDF, die Verhandlungen über die Rentenreform stünden kurz vor dem Ziel. Nach den bisherigen Berichten bleibt die abschlagsfreie Rente nach 45 Beitragsjahren erhalten, der mögliche Vorruhestand soll aber schrittweise bis 2047 von 24 auf 12 Monate sinken; als Beginn nennen die Berichte 2030 oder 2031. Der Wirtschaftsweise Martin Werding kritisierte laut ZDF, das komme zu spät und genüge nicht. Der Gesetzentwurf von Arbeitsminister Schweitzer (SPD) wird überarbeitet, die Ressortabstimmung soll noch in dieser Woche beginnen und das Kabinett vor Weihnachten beschließen; eine offizielle Bestätigung der Eckpunkte lag in diesem Lauf nicht vor.",
+     "source": "ZDFheute-Ticker (06:12 und 07:34 Uhr), 2.12.",
+     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     },
     {
      "tag": "Industrie · Unternehmen",
-     "title": "Ford stellt die Autoproduktion in Köln im Juni 2028 ein – 2.300 Stellen fallen weg, IG Metall spricht von „Kahlschlag“",
-     "text": "Ford begründet das Ende der Kölner Fertigung laut dpa-AFX mit hohen Kosten und schwacher Nachfrage; Europachef Jim Baumbick verwies auf mehr als zehn Jahre Verluste im europäischen Pkw-Geschäft. Mitte 2028 sollen rund 6.200 Arbeitsplätze in Köln bleiben, darunter Teilefertigung, Verwaltung, Vertrieb und Entwicklung; der Standort Merkenich wird für rund 40 Mio. Euro ausgebaut. Betriebsratschef Benjamin Gruschka fordert, Alternativen ernsthaft zu prüfen, IG-Metall-Bezirksleiter Knut Giesler sprach von einem industriepolitischen Kahlschlag. Lufthansa und die Kabinengewerkschaft UFO einigten sich unterdessen auf einen langfristigen Tarifvertrag.",
-     "source": "dpa-AFX via onvista (13:33 Uhr), 1.12.",
-     "url": "https://www.onvista.de/news/2026/12-01-roundup-3-ford-stellt-koelner-autoproduktion-nach-fast-100-jahren-ein-0-10-26584090"
+     "title": "Ford-Aus für die Kölner Autoproduktion 2028: IG Metall fordert Ersatzproduktion",
+     "text": "Nach der Ankündigung von Ford, die Autofertigung in Köln im Juni 2028 einzustellen und 2.300 Stellen zu streichen, verlangt die IG Metall laut ZDF eine Ersatzproduktion ab 2028; Sprecher David Lüdtke verwies darauf, dass Ford einen Standort für ein Elektroauto suche. Ford begründet den Schritt laut dpa-AFX mit hohen Kosten und schwacher Nachfrage. Mitte 2028 sollen rund 6.200 Arbeitsplätze in Köln bleiben, darunter Teilefertigung, Verwaltung, Vertrieb und Entwicklung; der Standort Merkenich wird für rund 40 Mio. Euro ausgebaut.",
+     "source": "ZDFheute-Ticker (06:43 Uhr), 2.12.",
+     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     },
     {
-     "tag": "Börse · Unternehmer",
-     "title": "DAX geht mit 25.558,80 Punkten in den Mittwoch – EU-Einigung befreit kleine Online-Händler von Verpackungspflicht",
-     "text": "Der DAX hatte am Dienstag 0,73 % höher bei 25.558,80 Punkten geschlossen, gestützt von der auf 3,7 % gesunkenen Inflation im Euroraum. Heute legte Aurubis um 07:00 Uhr endgültige Jahreszahlen vor, um 11:00 Uhr folgt die Arbeitslosenquote der Eurozone, um 12:00 Uhr zieht die Deutsche Bahn mit Verkehrsminister Bilger Bilanz ihres Sicherheits-Aktionsplans. Für Händler: Unterhändler von EU-Parlament und Mitgliedstaaten haben sich laut dpa darauf verständigt, dass nur Unternehmen, die mindestens eine Tonne Verpackung pro Jahr in ein anderes EU-Land bringen, dort einen Bevollmächtigten benennen müssen. Am Abend beginnt in Hamburg die dreitägige Innenministerkonferenz.",
-     "source": "finanzen.net (DAX-Schluss, 17:57 Uhr), 1.12.",
-     "url": "https://www.finanzen.net/nachricht/aktien/starker-wochentag-in-frankfurt-zum-handelsende-gewinne-im-dax-16096452"
+     "tag": "Börse · Konjunktur",
+     "title": "DAX am Vormittag leicht im Plus bei rund 25.609 Punkten – Arbeitslosenquote im Euroraum steigt überraschend auf 6,6 %",
+     "text": "Der DAX lag gegen 10:30 Uhr 0,2 % höher bei rund 25.609 Punkten, nach 25.558,80 Punkten zum Dienstagsschluss. Airbus gewann laut wallstreet-online rund 4,5 %, Volkswagen verlor laut Reuters 2,2 %; Aurubis legte nach dem zweitbesten Ergebnis der Firmengeschichte und einem Dividendenvorschlag von 2,10 Euro je Aktie rund 1 % zu, Aixtron kündigte einen Aktienrückkauf über 100 Mio. Euro an. Als Belastung nennen Händler den Ölpreis und die Zinssorgen. Die Arbeitslosenquote im Euroraum stieg im Oktober laut Eurostat von 6,5 auf 6,6 %, erwartet war keine Veränderung; 11,63 Mio. Menschen waren arbeitslos.",
+     "source": "wallstreet-online (10:40 Uhr), 2.12.",
+     "url": "https://wallstreet-online.de/nachricht/21779939-us-jobdaten-heute-dax-legt-zu-airbus-aktie"
     }
    ]
   },
@@ -73,23 +73,23 @@
    "title": "Berlin",
    "items": [
     {
-     "tag": "Landespolitik · Koalition",
-     "title": "Rot-Grün-Rot: Steuerungsgruppe tagt heute um 11:00 Uhr im Abgeordnetenhaus – Verhandlungen in der „heißen Phase“",
-     "text": "Die Spitzen von Linken, Grünen und SPD setzen ihre Koalitionsverhandlungen am Mittwoch um 11:00 Uhr im Abgeordnetenhaus fort, unter anderem zum Thema Kultur; am Montag ging es laut dpa um Justiz, Wissenschaft und Haushalt, das nächste Treffen ist für Freitag angesetzt. Inhalte wurden bisher kaum bekannt. Ziel bleibt ein Koalitionsvertrag bis Anfang 2027; stimmen die Mitglieder zu, könnte Linken-Fraktionschefin Elif Eralp im Januar zur Regierenden Bürgermeisterin gewählt werden. In der SPD werben zwei offene Briefe für und gegen das Bündnis. Laut Tagesspiegel bereitet sich die Union darauf vor, gegen aus ihrer Sicht verfassungswidrige Landesgesetze aus Berlin zu klagen.",
-     "source": "dpa via Nordkurier (03:30 Uhr), 2.12.",
-     "url": "https://www.nordkurier.de/regional/brandenburg/spitzen-von-rot-gruen-rot-verhandeln-weiter-5053296"
+     "tag": "Polizei",
+     "title": "Zwei Tote in Spandauer Wohnung – Polizei schießt Verdächtigem ins Bein, Mordkommission ermittelt",
+     "text": "In einem Mehrfamilienhaus in Spandau wurden in der Nacht zu Mittwoch eine 60-jährige Frau und ein 43-jähriger Mann mit schweren Verletzungen gefunden; beide starben trotz Wiederbelebungsversuchen. Nachbarn hatten gegen 23:30 Uhr wegen Hilferufen die Polizei alarmiert. Ein Mann auf dem Balkon der Wohnung bewarf die Einsatzkräfte mit Gegenständen; nachdem ein Taser wirkungslos blieb, schossen Polizisten und trafen ihn am Bein, zwei Beamte wurden leicht verletzt. Die 2. Mordkommission prüft, in welcher Verbindung der Festgenommene zu den Todesfällen steht. Zum Einbruch in ein Waffengeschäft an der Tauentzienstraße vom Montag lag kein neuer Stand vor.",
+     "source": "Berliner Zeitung (06:19 Uhr), 2.12.",
+     "url": "https://www.berliner-zeitung.de/article/mordkommission-ermittelt-nach-doppeltoetung-in-spandau-polizei-schiesst-verdaechtigen-an-10657103"
     },
     {
-     "tag": "Polizei",
-     "title": "Einbruch in Waffengeschäft an der Tauentzienstraße – elf Polizisten in Kreuzberg verletzt, Schöneberger Schussopfer laut Staatsanwaltschaft Zufallsopfer",
-     "text": "In einem Einkaufscenter an der Tauentzienstraße wurde am Montag gegen 09:30 Uhr ein Einbruch in ein Waffengeschäft entdeckt; nach der von news.de wiedergegebenen Polizeimeldung fehlen Schreckschuss- und Gummigeschosswaffen, Zubehör und Bargeld, scharfe Schusswaffen demnach nicht. Am Spreewaldplatz in Kreuzberg verletzten fünf Männer laut Tagesspiegel elf Polizisten, Auslöser war ein gestohlenes Handy. Zu den Schüssen an der Dominicusstraße vom 18. November teilte die Staatsanwaltschaft mit, die getroffene 19-Jährige sei nach bisherigem Stand ein Zufallsopfer, der Täter ist flüchtig. Neue Polizeimeldungen aus der Nacht waren in diesem Lauf nicht abrufbar.",
-     "source": "news.de nach Polizeimeldung (15:54 Uhr), 1.12.",
-     "url": "https://www.news.de/lokales/860235082/polizei-einsatz-berlin-charlottenburg-wilmersdorf-diebstahl-heute-am-01-12-2026/1/"
+     "tag": "Landespolitik · Koalition",
+     "title": "Rot-Grün-Rot verhandelt seit 11:00 Uhr über Kultur – Opern und Konzerthaus fordern Rücknahme der Kürzungen",
+     "text": "Die rund zwei Dutzend Mitglieder der Dachgruppe von Linken, Grünen und SPD tagen seit 11:00 Uhr im Abgeordnetenhaus, unter anderem zur Kultur; Ergebnisse lagen in diesem Lauf noch nicht vor, das nächste Treffen ist für Freitag angesetzt. Am Dienstagabend hatten Deutsche Oper, Staatsoper Unter den Linden, Konzerthaus und weitere Häuser ihre Gebäude rot angestrahlt. Thomas Fehrle, Geschäftsführender Direktor der Deutschen Oper, forderte vom nächsten Senat, Kürzungen zurückzunehmen sowie Tarif- und Sachkostensteigerungen vollständig auszugleichen. Ziel der Parteien bleibt ein Koalitionsvertrag bis Anfang 2027; dann könnte Elif Eralp (Linke) im Januar zur Regierenden Bürgermeisterin gewählt werden.",
+     "source": "dpa via Volksstimme (03:30 Uhr), 2.12.",
+     "url": "https://www.volksstimme.de/panorama/spitzen-von-rot-grun-rot-verhandeln-weiter-4366290"
     },
     {
      "tag": "S-Bahn · BVG",
      "title": "Ringbahn heute ab 21:30 Uhr zwischen Wedding und Schönhauser Allee gesperrt – weitere Unterbrechungen bis 11. Dezember",
-     "text": "Zwischen Wedding und Schönhauser Allee fahren von heute, 21:30 Uhr, bis Donnerstag, 01:30 Uhr, keine Züge der Linien S41, S42 und S46; es gibt Ersatzbusse. Von Freitag, 4.12., 21:45 Uhr bis Montag, 7.12., 01:30 Uhr sind gleichzeitig Schöneweide–Neukölln und Halensee–Westend unterbrochen, vom 7. bis 11.12. jeweils von 22:00 bis 01:30 Uhr Westend–Beusselstraße. Zur Weichenstörung in Neukölln, die am Dienstagabend noch einen Pendelverkehr auf dem Südring erzwang, lag in diesem Lauf kein neuerer Stand vor; vor Fahrtantritt lohnt der Blick in die Störungsmeldungen.",
+     "text": "Zwischen Wedding und Schönhauser Allee fahren von heute, 21:30 Uhr, bis Donnerstag, 01:30 Uhr, keine Züge der Linien S41, S42 und S46; es gibt Ersatzbusse. Von Freitag, 4.12., 21:45 Uhr bis Montag, 7.12., 01:30 Uhr sind gleichzeitig Schöneweide–Neukölln und Halensee–Westend unterbrochen, vom 7. bis 11.12. jeweils von 22:00 bis 01:30 Uhr Westend–Beusselstraße. Zur Weichenstörung in Neukölln vom Wochenbeginn lag in diesem Lauf kein neuerer Stand vor; vor Fahrtantritt lohnt der Blick in die Störungsmeldungen.",
      "source": "t-online (Ringbahn-Sperrungen), 2.12.",
      "url": "https://berlin.t-online.de/region/berlin/id_101554422/s-bahn-berlin-ringbahn-ab-heute-mehrfach-unterbrochen-strecken.html"
     },
@@ -108,38 +108,38 @@
    "items": [
     {
      "tag": "Iran · Golf",
-     "title": "Iran knüpft Öffnung der Straße von Hormus an Ende der US-Blockade – Trump: Abkommen nicht mehr nötig",
-     "text": "Irans Parlamentspräsident Mohammad Bagher Ghalibaf erklärte laut CBS News, die Straße von Hormus werde nicht geöffnet, solange die USA ihre Seeblockade aufrechterhalten. US-Präsident Trump sagte, man brauche kein Abkommen mehr, die Blockade bleibe so lange wie nötig; Katar spricht dennoch von laufenden Vermittlungsbemühungen. Die iranischen Meldungen über drei Tanker auf Minen sind weiter nicht unabhängig bestätigt; die britische Seehandelsstelle zählte im November mindestens 17 getroffene Tanker. Im Jemen tötete ein Raketenangriff der Huthi nach Militärangaben gegenüber AFP 60 Soldaten nahe der saudischen Grenze. AP nannte am frühen Mittwoch 92,33 $ je Barrel Brent (+0,2 %) und 86,55 $ für US-Öl; die Angaben zum Brent-Schluss vom Dienstag weichen zwischen den Quellen ab (BigGo: 94,79 $).",
-     "source": "CBS News (Liveblog), 1.12.",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
+     "title": "Iran meldet zwei weitere Tanker auf Minen in der Straße von Hormus – Brent steigt auf rund 96 $",
+     "text": "Der iranische Staatsfunk berichtete am Mittwoch unter Berufung auf die Revolutionsgarden von Explosionen auf zwei Öltankern, die in der Nacht auf Seeminen gelaufen seien; unabhängig überprüfen ließ sich das laut dpa nicht, Fachleute halten auch Drohnen- oder Marschflugkörperangriffe für möglich. Am Dienstag hatte Teheran drei getroffene Tanker gemeldet. Laut dem Datenanbieter Kpler haben die Angriffe auf Schiffe den höchsten Stand seit Mai erreicht, der Frachtverkehr durch die Meerenge hat sich gegenüber der Zeit vor Kriegsbeginn im Februar etwa halbiert. Brent kostete am Vormittag laut Reuters 95,65 $ je Barrel (rund +1 %), nachdem Öl am Dienstag um mehr als 4 $ gestiegen war. Parlamentspräsident Ghalibaf knüpft eine Öffnung weiter an ein Ende der US-Seeblockade, Präsident Trump hält ein Abkommen laut CBS nicht mehr für nötig.",
+     "source": "dpa via Yahoo News (10:03 Uhr MEZ), 2.12.",
+     "url": "https://www.yahoo.com/news/world/articles/iran-says-two-oil-tankers-090325717.html"
     },
     {
      "tag": "Ukraine · Nato",
-     "title": "Nach russischem Luftangriff mit sechs Toten: Nato-Außenminister beraten heute in Brüssel",
-     "text": "Russland hatte die Ukraine am Dienstag nach Angaben von Präsident Selenskyj mit 36 Marschflugkörpern, vier ballistischen Raketen und knapp 100 Drohnen angegriffen; in Kyjiw starben fünf Menschen, 58 wurden verletzt, in Saporischschja starb ein Mensch. Splitter trafen die Residenz des britischen Botschafters, London bestellte den russischen Geschäftsträger ein. Die Nato-Außenminister beraten ab 09:30 Uhr in Brüssel über den Schutz des Bündnisgebiets; Anlass sind laut dpa Luftraumverletzungen durch russische Marschflugkörper in Polen sowie Sabotage und Cyberangriffe. Generalsekretär Rutte tritt um 16:15 Uhr vor die Presse. Belegte Angaben zu Angriffen in der Nacht zum Mittwoch lagen in diesem Lauf nicht vor.",
-     "source": "Ukrinform, 1.12.",
-     "url": "https://www.ukrinform.net/rubric-ato/4190499-injury-toll-in-russian-attack-on-kyiv-rises-to-58-five-killed.html"
+     "title": "Nato-Außenminister in Brüssel: Rubio warnt vor Übergreifen des Ukraine-Kriegs auf Bündnisgebiet",
+     "text": "US-Außenminister Marco Rubio sagte bei seiner Ankunft im Nato-Hauptquartier, Washington sei zutiefst besorgt, dass sich der Krieg auf andere Länder ausweite; Raketen, Drohnen sowie Sabotage hätten bereits Nato-Staaten erreicht. Die Minister beraten über die Antwort auf russische Bedrohungen, darunter die jüngste Luftraumverletzung in Polen. Der ukrainische Außenminister Andrij Sybiha sagte laut Reuters, Kyjiw warte weiter auf die Freigabe von Abfangraketen; Nato-Generalsekretär Rutte hatte am Dienstag erklärt, alle über das PURL-Programm bestellten Patriot-Raketen seien geliefert. Beim russischen Luftangriff vom Dienstag waren sechs Menschen getötet worden; Angaben zu Angriffen in der Nacht zum Mittwoch lagen in diesem Lauf nicht vor. Rutte tritt um 16:15 Uhr vor die Presse.",
+     "source": "dpa via Yahoo News (10:48 Uhr MEZ), 2.12.",
+     "url": "https://www.yahoo.com/news/politics/articles/rubio-warns-ukraine-war-metastasizing-094843828.html"
     },
     {
      "tag": "Nordkorea · China",
-     "title": "Kim Jong Un am zweiten Tag in Peking – kein Abkommen gemeldet, Programm nicht öffentlich",
-     "text": "Am zweiten Tag des Staatsbesuchs verließ Kims Wagenkolonne laut dem südkoreanischen Sender SBS am Vormittag mehrfach die nordkoreanische Botschaft und wurde nahe dem Staatsgästehaus Diaoyutai gesehen; das Programm ist nicht öffentlich, über ein weiteres Treffen mit Xi Jinping wird spekuliert. Am Dienstag hatten beide Seiten laut Radio Free Asia vereinbart, Wirtschafts- und Handelsbeziehungen, den Grenzverkehr und grenzüberschreitende Infrastruktur auszubauen; ein förmliches Abkommen wurde nicht gemeldet. Analysten sehen den Besuch als Vorbereitung auf mögliche Botschaften an Donald Trump über Xi beim G20-Gipfel Mitte Dezember in Miami.",
-     "source": "SBS News (05:34 Uhr MEZ), 2.12.",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008874050"
+     "title": "Kim nennt Beziehungen zu China „vorrangige strategische Aufgabe“ – keine unterzeichneten Abkommen gemeldet",
+     "text": "Kim Jong Un sagte Xi Jinping laut der nordkoreanischen Staatsagentur KCNA, der Ausbau der Beziehungen zu China sei die vorrangige strategische Aufgabe der Außenpolitik seines Landes. Xi sagte nach Angaben des chinesischen Außenministeriums engere hochrangige Kontakte und Wirtschaftsbeziehungen zu und sprach sich für grenzüberschreitende Infrastruktur und einen leichteren Personen- und Warenverkehr aus. Unterzeichnete Abkommen wurden nicht gemeldet, das weitere Programm ist nicht öffentlich; Südkoreas Geheimdienst rechnet mit Kims Rückreise am Donnerstag. Es ist der erste Staatsbesuch eines nordkoreanischen Machthabers in China seit 1982.",
+     "source": "Reuters via Al Jazeera, 2.12.",
+     "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi"
     },
     {
      "tag": "Israel · Regierung",
-     "title": "Eisenkot meldet unterzeichnete Koalitionsvereinbarungen – Mandat läuft am Sonntag ab, Trump sieht sich beim Iran „auf einer Wellenlänge“",
-     "text": "Der mit der Regierungsbildung beauftragte frühere Armeechef Gadi Eisenkot teilte laut CBS News mit, seine Partei habe Koalitionsvereinbarungen unterzeichnet; sein Mandat endet am 6. Dezember und kann um zwei Wochen verlängert werden. US-Präsident Trump sagte, Eisenkot teile seine Haltung, dass der Iran keine Atomwaffe haben dürfe. Laut AP hat Premier Netanjahu einen Angriff auf den Iran zurückgestellt, nachdem er dafür keine Unterstützung der USA erhalten hatte; sein Büro wies den Bericht zurück. Das UN-Menschenrechtsbüro wirft Israel Kriegsverbrechen im Libanon vor und der Hisbollah ebenfalls Kriegsverbrechen, Israel weist den Bericht zurück.",
-     "source": "CBS News (Liveblog), 1.12.",
-     "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/"
+     "title": "Eisenkot einigt sich auch mit Bennetts Partei – Minderheitsregierung mit 48 Sitzen rückt näher, Frist am Sonntag",
+     "text": "Der mit der Regierungsbildung beauftragte frühere Armeechef Gadi Eisenkot hat laut Reuters am Dienstag eine Koalitionsvereinbarung mit der Partei „Gemeinsam“ von Ex-Premier Naftali Bennett geschlossen; mit drei Partnern kommt er auf 48 der 120 Sitze. Die arabisch geführten Parteien (19 Sitze) wollen ihn bei der Vertrauensabstimmung stützen, mit der ultraorthodoxen Partei Vereinigtes Tora-Judentum (7 Sitze) wird noch verhandelt; Streitpunkt ist die Befreiung von Religionsstudenten vom Wehrdienst. Das Lager von Premier Netanjahu zählt 53 Sitze, er wirbt für eine Einheitsregierung. Eisenkots Mandat läuft am 6. Dezember ab und kann um 14 Tage verlängert werden.",
+     "source": "Reuters via News Tribune, 2.12.",
+     "url": "https://www.newstribune.com/news/2026/dec/02/israels-eisenkot-nears-government-deal-that-could/"
     },
     {
-     "tag": "Europa · Kurz notiert",
-     "title": "Schweden: Kristersson im dritten Anlauf bestätigt – Spanien: Sánchez zieht sich zurück, Feijóo sagt Ukraine Unterstützung zu",
-     "text": "Der schwedische Reichstag hat Ulf Kristersson im dritten Wahlgang erneut zum Ministerpräsidenten bestimmt (127 Ja, 158 Nein, 63 Enthaltungen); er führt eine Minderheitsregierung. In Spanien tritt Pedro Sánchez nach der Wahlniederlage vom Sonntag als PSOE-Vorsitzender zurück und gibt sein Mandat ab, Wahlsieger Feijóo sagte der Ukraine laut ZDF seine Unterstützung zu; das Parlament konstituiert sich am 23. Dezember. Vor Mauretanien kenterte laut ZDF ein Migrantenboot, mehr als 100 Menschen starben. Der britische Schauspieler Michael Caine ist im Alter von 93 Jahren gestorben.",
-     "source": "Anadolu (Morning Briefing), 1.12.",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449"
+     "tag": "Kurz notiert",
+     "title": "Warren Buffett mit 96 Jahren gestorben – schwerer Sturm in Südkalifornien – Sánchez gibt PSOE-Vorsitz ab",
+     "text": "Der US-Investor Warren Buffett ist nach Angaben von Berkshire Hathaway am Dienstag im Alter von 96 Jahren gestorben. In Südkalifornien führte ein schwerer Sturm zu Überflutungen und Schlammlawinen; rund 3,5 Mio. Menschen waren von Flutwarnungen betroffen, Hunderte Flüge fielen aus oder waren verspätet. In Spanien tritt Pedro Sánchez nach der Wahlniederlage vom Sonntag als PSOE-Vorsitzender zurück, das Parlament konstituiert sich am 23. Dezember. Der schwedische Reichstag hat Ulf Kristersson im dritten Wahlgang erneut zum Ministerpräsidenten bestimmt.",
+     "source": "ZDFheute-Ticker (05:35 und 07:17 Uhr), 2.12.",
+     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     }
    ]
   },
@@ -149,47 +149,47 @@
    "items": [
     {
      "tag": "Markt",
-     "title": "Bitcoin pendelt um 60.000 $ – gegen 06:40 Uhr bei 59.976 $, Ether bei 1.672 $",
-     "text": "CoinGecko führte Bitcoin gegen 06:40 Uhr MEZ bei 59.976 $ (−0,7 % in 24 Stunden, Spanne 59.509 bis 61.407 $) und Ether bei 1.672 $ (−1,5 %, Spanne 1.651 bis 1.720 $). Laut CoinDesk erreichte Bitcoin am Dienstag sein Hoch, fiel über Nacht bis auf 59.500 $ und erholte sich im asiatischen Handel wieder über 60.000 $; Solana lag knapp 2 % im Minus bei rund 73 $, XRP bei etwa 0,95 $. Im November hatte Bitcoin rund 23 % verloren, so viel wie seit Juni 2022 nicht.",
-     "source": "CoinGecko (Bitcoin, ca. 06:40 Uhr MEZ), 2.12.",
+     "title": "Bitcoin rutscht wieder unter 60.000 $ – gegen 11:40 Uhr bei 59.555 $, Ether bei 1.665 $",
+     "text": "CoinGecko führte Bitcoin gegen 11:40 Uhr MEZ bei 59.555 $ (−2,5 % in 24 Stunden, Spanne 59.509 bis 61.407 $) und Ether bei 1.665 $ (−2,4 %, Spanne 1.651 bis 1.720 $). Am Dienstag hatte Bitcoin laut CoinDesk rund 61.400 $ erreicht, fiel über Nacht bis auf 59.500 $ und lag am asiatischen Morgen kurzzeitig wieder über 60.000 $; Solana notierte bei rund 73 $, XRP bei etwa 0,95 $. Im November hatte Bitcoin rund 23 % verloren, so viel wie seit Juni 2022 nicht.",
+     "source": "CoinGecko (Bitcoin, ca. 11:40 Uhr MEZ), 2.12.",
      "url": "https://www.coingecko.com/en/coins/bitcoin",
-     "impact": "Der Markt findet um 60.000 $ keine Richtung: Die Erholung vom Dienstag ist abgegeben, ein neuer Rutsch blieb aber aus. Laut der von CoinDesk zitierten sFOX-Managerin Diana Pires ist die institutionelle Nachfrage an der Marge versiegt."
+     "impact": "Der Kurs notiert am unteren Rand der 24-Stunden-Spanne, die Erholung vom Dienstag ist vollständig abgegeben. Laut The Block führt Presto Research die Schwäche auf hartnäckige Inflation und die erwartete Zinserhöhung der Fed zurück."
     },
     {
      "tag": "ETF-Flüsse",
-     "title": "Bitcoin-ETFs: zehnter Abflusstag in Folge – am Dienstag netto 314,4 Mio. $ abgezogen, IBIT allein 398,4 Mio. $",
-     "text": "Aus den US-Spot-Bitcoin-ETFs flossen am Dienstag laut TokenPost netto 314,4 Mio. $ ab. Der iShares-Fonds IBIT verlor 398,4 Mio. $ und Bitwise BITB 18 Mio. $; Zuflüsse gab es bei Grayscale GBTC (+41,9 Mio. $), dem Grayscale Mini Trust (+33,9 Mio. $) und Fidelity FBTC (+21 Mio. $). Frühe Zwischenstände ohne die IBIT-Zahl hatten zunächst einen Zufluss ausgewiesen. In den letzten fünf Handelstagen summieren sich die Abflüsse auf 1,81 Mrd. $, seit Auflegung bleiben netto 50,53 Mrd. $ Zuflüsse; der November brachte mit rund 6,2 Mrd. $ den höchsten Monatsabfluss seit dem Start. Aktuelle Zahlen zu den Ether-ETFs lagen in diesem Lauf nicht vor.",
-     "source": "TokenPost (06:14 Uhr MEZ), 2.12.",
-     "url": "https://www.tokenpost.com/news/investing/66632",
-     "impact": "Die Abflüsse gehen fast vollständig auf IBIT zurück, während andere Fonds wieder kleine Zuflüsse sehen. Die Serie von nun zehn Abflusstagen zeigt, dass die institutionelle Nachfrage auch zum Dezemberstart nicht zurückgekehrt ist."
+     "title": "Bitcoin-ETFs: zehnter Abflusstag in Folge (−314,4 Mio. $) – Ether-ETFs nahezu unverändert",
+     "text": "Aus den US-Spot-Bitcoin-ETFs flossen am Dienstag netto 314,4 Mio. $ ab. Der iShares-Fonds IBIT verlor 398,4 Mio. $ und Bitwise BITB 18 Mio. $; Zuflüsse gab es bei Grayscale GBTC (+41,9 Mio. $), dem Grayscale Mini Trust (+33,9 Mio. $), Fidelity FBTC (+21 Mio. $) und Morgan Stanley MSBT (+5,2 Mio. $). Die Ether-ETFs schlossen mit einem Minus von rund 0,5 Mio. $ fast ausgeglichen: Abflüssen von 19,8 Mio. $ bei BlackRocks ETHA standen 19,3 Mio. $ Zuflüsse bei Fidelitys FETH gegenüber. Der November brachte laut The Block mit 6,2 Mrd. $ den höchsten Monatsabfluss seit dem Start der Bitcoin-ETFs (bisheriger Rekord: 4,51 Mrd. $ im Juni), davon 5,24 Mrd. $ bei IBIT.",
+     "source": "CoinTurk News (ETF-Flüsse vom 1.12.), 2.12.",
+     "url": "https://en.coin-turk.com/bitcoin-etfs-see-314-million-outflows-ethereum-funds-nearly-flat-in-december-start/",
+     "impact": "Die Abflüsse gehen fast vollständig auf IBIT zurück, während andere Fonds kleine Zuflüsse sehen. Die Serie von zehn Abflusstagen zeigt, dass die institutionelle Nachfrage zum Dezemberstart nicht zurückgekehrt ist."
     },
     {
      "tag": "Aktienmärkte · Tech",
-     "title": "Asien am Morgen: Nikkei +1,8 %, Kospi +2,2 % – US-Abgeordnete kritisieren Nvidia-Chef, Nasdaq-100-Futures laut CoinDesk knapp 1 % schwächer",
-     "text": "Nach dem Plus an der Wall Street (S&P 500 +0,8 %, Nasdaq +1,3 %, Dow +0,2 %) legten am frühen Mittwoch laut AP der Nikkei um 1,8 % auf 61.420,76 und der Kospi um 2,2 % auf 5.400,89 Punkte zu, der Hang Seng fiel um 1,2 %. CoinDesk berichtet dagegen von einer ins Stocken geratenen KI-Erholung: US-Abgeordnete warfen Nvidia-Chef Jensen Huang nach seiner nichtöffentlichen Anhörung vor, Sicherheitsbedenken zu den Chips des Konzerns bewusst zu übersehen; die Nasdaq-100-Futures gaben knapp 1 %, die S&P-500-Futures 0,4 % nach. AP beschrieb die US-Futures als uneinheitlich. Die Berkshire-B-Aktie verlor nach der Nachricht vom Tod Warren Buffetts nachbörslich 1,1 %.",
-     "source": "AP via WRAL, 2.12.",
-     "url": "https://www.wral.com/news/ap/1a64d-asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/",
+     "title": "Europa leicht im Plus, Nasdaq-100-Futures schwächer – US-Abgeordnete kritisieren Nvidia-Chef",
+     "text": "Nach dem Plus an der Wall Street vom Dienstag (S&P 500 +0,8 % auf 7.404, Nasdaq +1,3 %, Dow +0,2 %) lagen DAX und EuroStoxx 50 am Vormittag 0,2 bis 0,3 % höher. In Asien fielen die Gewinne laut wallstreet-online kleiner aus als am frühen Morgen (Nikkei +0,5 %, Kospi +1,2 %, Taiwan −0,7 %). Die Nasdaq-100-Futures gaben laut CoinDesk am Morgen knapp 1 % nach, die S&P-500-Futures 0,4 %: US-Abgeordnete warfen Nvidia-Chef Jensen Huang nach seiner nichtöffentlichen Anhörung vor, Sicherheitsbedenken zu den Chips des Konzerns bewusst zu übersehen. Gold stieg um 0,7 % auf 3.638 $ je Unze.",
+     "source": "wallstreet-online (10:40 Uhr), 2.12.",
+     "url": "https://wallstreet-online.de/nachricht/21779939-us-jobdaten-heute-dax-legt-zu-airbus-aktie",
      "impact": "Bitcoin lief zuletzt eng mit den Tech-Werten; schwächere Nasdaq-Futures sprechen für einen verhaltenen Start in den US-Handel. Am Abend legen Salesforce und Snowflake Zahlen vor, am Donnerstag wird Huang öffentlich angehört."
     },
     {
-     "tag": "US-Daten · Fed",
-     "title": "Zehnjährige US-Rendite bei 5,06 % – starke Daten stützen Erwartung der Fed-Erhöhung, heute ADP-Zahlen",
-     "text": "Die Rendite zehnjähriger US-Staatsanleihen stieg laut AP von 4,93 auf 5,06 %, nachdem der ISM-Industrieindex im November mit 55,4 (erwartet 55,0) und die offenen Stellen im Oktober mit 7,739 Mio. über den Erwartungen gelegen hatten. Der Euro notierte am frühen Mittwoch bei 1,0853 $, der Dollar bei 160,75 Yen. Der US-Leitzins steht bei 3,75 bis 4,00 %; eine Anhebung um einen Viertelpunkt am 9. Dezember ist laut LSEG-Daten bei Reuters vollständig eingepreist. Heute um 14:15 Uhr MEZ kommen die ADP-Beschäftigungszahlen für November, am Freitag der offizielle Arbeitsmarktbericht.",
-     "source": "AP via WRAL, 2.12.",
-     "url": "https://www.wral.com/news/ap/1a64d-asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/",
-     "impact": "Renditen über 5 % und ein fester Dollar gelten als Gegenwind für zinslose Anlagen wie Bitcoin. Schwache Arbeitsmarktdaten könnten die Zinserwartung dämpfen, starke sie festigen; die Fed entscheidet fünf Tage nach dem Bericht vom Freitag."
+     "tag": "US-Daten · Fed · Dollar",
+     "title": "US-Rendite bei rund 5,08 %, Dollar-Index auf 21-Monats-Hoch – heute ADP-Zahlen, Öl verteuert sich weiter",
+     "text": "Die Rendite zehnjähriger US-Staatsanleihen lag am Vormittag laut wallstreet-online bei rund 5,08 %, der Dollar-Index nahe 104,7 Punkten und damit auf dem höchsten Stand seit 21 Monaten. Am Markt wird neben der vollständig eingepreisten Erhöhung um einen Viertelpunkt am 9. Dezember inzwischen mit rund 12 % Wahrscheinlichkeit ein halber Punkt erwartet, nach 4 % am Vortag. Brent verteuerte sich wegen der Tankerangriffe in der Straße von Hormus auf rund 96 $. Um 14:15 Uhr MEZ kommen die ADP-Beschäftigungszahlen für November (erwartet rund 80.000 neue Stellen), am Freitag der offizielle Arbeitsmarktbericht.",
+     "source": "wallstreet-online (10:40 Uhr), 2.12.",
+     "url": "https://wallstreet-online.de/nachricht/21779939-us-jobdaten-heute-dax-legt-zu-airbus-aktie",
+     "impact": "Renditen über 5 %, ein fester Dollar und teureres Öl gelten als Gegenwind für zinslose Anlagen wie Bitcoin. Schwache Arbeitsmarktdaten könnten die Zinserwartung dämpfen, starke sie festigen; die Fed entscheidet fünf Tage nach dem Bericht vom Freitag."
     },
     {
      "tag": "Termin",
-     "title": "Mi 2.12.: Kabinett zum Spritpreisdeckel, Nato-Außenminister, ADP-Arbeitsmarktdaten, Ringbahn am Abend unterbrochen",
-     "text": "Das Bundeskabinett soll den Spritpreisdeckel beschließen. Ab 09:30 Uhr tagen die Nato-Außenminister in Brüssel (Pressekonferenz Rutte 16:15 Uhr), um 11:00 Uhr die rot-grün-rote Steuerungsgruppe im Berliner Abgeordnetenhaus. Um 12:00 Uhr zieht die Deutsche Bahn Bilanz ihres Sicherheits-Aktionsplans, um 14:15 Uhr kommen die ADP-Beschäftigungszahlen für November, um 16:30 Uhr der wöchentliche US-Ölbericht. Um 22:00 Uhr legt Salesforce Zahlen vor, außerdem Snowflake. Am Abend beginnt die Innenministerkonferenz in Hamburg. In Berlin fahren von 21:30 bis 01:30 Uhr keine Ringbahnen zwischen Wedding und Schönhauser Allee.",
+     "title": "Mi 2.12.: ADP-Arbeitsmarktdaten, Rutte-Pressekonferenz, Quartalszahlen von Salesforce, Ringbahn am Abend unterbrochen",
+     "text": "Um 14:15 Uhr kommen die ADP-Beschäftigungszahlen für November (erwartet rund 80.000 neue Stellen), um 16:30 Uhr der wöchentliche US-Ölbericht. Nato-Generalsekretär Rutte tritt nach dem Außenministertreffen um 16:15 Uhr vor die Presse. Um 22:00 Uhr legt Salesforce Zahlen vor, außerdem Snowflake. Am Abend beginnt die dreitägige Innenministerkonferenz in Hamburg. In Berlin fahren von 21:30 bis 01:30 Uhr keine Ringbahnen zwischen Wedding und Schönhauser Allee.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
      "title": "Do 3.12.: Radweg-Klagen vor dem Verwaltungsgericht Berlin, Index-Überprüfung der Deutschen Börse, Nvidia-Chef öffentlich vor dem US-Kongress",
-     "text": "Um 09:30 Uhr verhandelt das Verwaltungsgericht Berlin über Radwege an Schönhauser Allee und Treskowallee. Um 14:30 Uhr kommen die US-Erstanträge auf Arbeitslosenhilfe, um 16:00 Uhr der ISM-Index für US-Dienstleister (erwartet 54,5); am selben Tag wird Jensen Huang öffentlich zu Exportkontrollen für KI-Chips angehört. Um 22:05 Uhr gibt die Deutsche Börse das Ergebnis der Überprüfung von DAX, MDAX, SDAX und TecDAX bekannt.",
+     "text": "Um 09:30 Uhr verhandelt das Verwaltungsgericht Berlin über Radwege an Schönhauser Allee und Treskowallee. Um 14:30 Uhr kommen die US-Erstanträge auf Arbeitslosenhilfe, um 16:00 Uhr der ISM-Index für US-Dienstleister (erwartet 54,5); am selben Tag wird Jensen Huang öffentlich zu Exportkontrollen für KI-Chips angehört. Um 22:05 Uhr gibt die Deutsche Börse das Ergebnis der Überprüfung von DAX, MDAX, SDAX und TecDAX bekannt. Südkoreas Geheimdienst rechnet für Donnerstag mit der Rückreise von Kim Jong Un aus Peking.",
      "source": "",
      "url": ""
     },
@@ -217,7 +217,7 @@
     {
      "tag": "Termin",
      "title": "14.–18.12.: G20-Gipfel in Miami, Räumungstermin in der Rigaer Straße 94, Zinsentscheid der EZB, EU-Gipfel zum Finanzrahmen",
-     "text": "Am 14. und 15. Dezember tagen die G20 in Miami. In Berlin-Friedrichshain sollen am 15. Dezember mehrere Wohnungen des früher besetzten Hauses geräumt werden. Am 16. Dezember tagt das Bundeskabinett zum letzten Mal in diesem Jahr. Die EZB entscheidet am 17. Dezember über die Zinsen (Einlagensatz derzeit 2,50 %) und legt neue Projektionen vor; ab demselben Tag verhandeln die EU-Staats- und Regierungschefs erneut über den Finanzrahmen 2028 bis 2034. Am 18. Dezember ist großer Verfallstag an den Terminbörsen.",
+     "text": "Am 14. und 15. Dezember tagen die G20 in Miami. In Berlin-Friedrichshain sollen am 15. Dezember mehrere Wohnungen des früher besetzten Hauses geräumt werden. Am 16. Dezember tagt das Bundeskabinett zum letzten Mal in diesem Jahr. Die EZB entscheidet am 17. Dezember über die Zinsen (Einlagensatz derzeit 2,50 %) und legt neue Projektionen vor; ab demselben Tag verhandeln die EU-Staats- und Regierungschefs erneut über den Finanzrahmen 2028 bis 2034. Am 18. Dezember ist großer Verfallstag an den Terminbörsen. Bundestag und Bundesrat sollen dem Spritpreisdeckel bis 18. Dezember zustimmen.",
      "source": "",
      "url": ""
     },

@@ -1,24 +1,24 @@
 {
  "date": "Donnerstag, 3. Dezember 2026",
- "stand": "06:45",
+ "stand": "11:49",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "57.458 $",
-   "change": "−4,2 % in 24 h (Stand 3.12., 06:42 MEZ · CoinGecko)",
+   "value": "53.109 $",
+   "change": "−10,9 % in 24 h (Stand 3.12., ca. 11:40 MEZ · CoinDesk; Tagestief 52.020 $)",
    "dir": "down"
   },
   {
    "label": "Ether",
-   "value": "1.613 $",
-   "change": "−3,5 % in 24 h (Stand 3.12., 06:42 MEZ · CoinGecko)",
+   "value": "1.527 $",
+   "change": "−8,2 % in 24 h (Stand 3.12., ca. 11:40 MEZ · CoinDesk)",
    "dir": "down"
   },
   {
    "label": "US-Leitzins (Fed)",
    "value": "3,75–4,00 %",
-   "change": "Erhöhung am 9.12. erwartet (89,5 % Wahrscheinlichkeit für einen Viertelpunkt laut CME FedWatch, Rest halber Punkt (IBTimes, 2.12.) · Entscheid 9.12., 20:00 MEZ)",
+   "change": "Erhöhung am 9.12. erwartet (Markt preist 91 % für einen Viertelpunkt, 9 % für einen halben Punkt (IANS, 3.12.) · Entscheid 9.12., 20:00 MEZ)",
    "dir": "warn"
   },
   {
@@ -29,9 +29,9 @@
   }
  ],
  "brief": [
-  "Bund: Der Rentenkompromiss von Union und SPD – abschlagsfreie Rente nach 45 Beitragsjahren künftig nur noch ein statt zwei Jahre vor der Regelaltersgrenze, schrittweise bis 2047 – stößt bei Ökonomen, Arbeitgebern und Gewerkschaften auf Kritik; das Kabinett soll vor Weihnachten entscheiden. Vizekanzler Klingbeil beziffert die Lücke in der Finanzplanung bis 2030 auf mehr als 100 Milliarden Euro. Am Mittwoch hatte das Kabinett Spritpreisdeckel und Bürokratieabbau-Paket beschlossen.",
-  "Welt: Bei den russischen Angriffen vom Mittwoch starben nach Behördenangaben mindestens 17 Menschen in Kiew und Charkiw, die deutsche Botschaft wurde beschädigt; heute berät die OSZE in Lugano, Charkiw begeht einen Trauertag. Kim Jong Un ist nach seinem Staatsbesuch in China offenbar per Sonderzug auf dem Heimweg. Brent notierte in der Nacht bei 95,53 $, der Iran meldet weitere Tankervorfälle in der Straße von Hormus.",
-  "Krypto und Märkte: Bitcoin fiel am frühen Morgen auf 57.458 $ (−4,2 % in 24 h, Stand 06:42 Uhr MEZ) und damit unter das Montagstief, Ether auf 1.613 $ (−3,5 %). Die US-Spot-Bitcoin-ETFs verbuchten am Mittwoch mit 190,2 Mio. $ den ersten Nettozufluss nach zehn Abflusstagen. In Asien legten Nikkei (+1,6 %) und Kospi (+3,1 %) zu; heute folgen der ISM-Index der US-Dienstleister und die Senatsanhörung von Nvidia-Chef Huang."
+  "Krypto und Märkte: Bitcoin ist am Vormittag um rund 11 % auf zeitweise 52.020 $ eingebrochen, den tiefsten Stand seit acht Monaten, und stand gegen 11:40 Uhr MEZ bei 53.109 $; Ether fiel auf 1.527 $ (−8,2 %). Auslöser ist neben Zinssorgen ein Aufruf von NSA, CISA und Weißem Haus vom Mittwoch, schneller auf quantensichere Verschlüsselung umzustellen – die Behörden sehen keine unmittelbare, breite Bedrohung und nennen Bitcoin nicht. Laut CoinGlass wurden binnen 24 Stunden gehebelte Positionen über mehr als 1,4 Mrd. $ liquidiert.",
+  "Bund: Das Auswärtige Amt hat den russischen Botschafter einbestellt, nachdem eine russische Drohne unmittelbar neben der deutschen Botschaft in Kiew eingeschlagen ist; Außenminister Wadephul spricht von einer weiteren Eskalation. Das Landgericht Berlin hat die neue Satzung der Grünen zwei Tage vor ihrem Parteitag für ungültig erklärt. Der DAX stieg im frühen Handel um 0,3 % auf 25.878 Punkte, der Maschinenbau meldet für Oktober 1 % weniger Aufträge.",
+  "Welt und Berlin: In Lugano berät die OSZE ohne die Außenminister Russlands und der USA über die Ukraine; im Großraum Kiew starben am Mittwoch laut ukrainischem Innenministerium mindestens zehn Menschen. Brent pendelte am Morgen zwischen 94,72 und 95,87 $, der Dollar erreichte ein 21-Monats-Hoch. In Berlin befasst sich heute der Stabilitätsrat mit dem Landeshaushalt – drei von vier Kennziffern gelten als auffällig –, und das Verwaltungsgericht verhandelt über Radstreifen an der Schönhauser Allee."
  ],
  "sections": [
   {
@@ -39,32 +39,32 @@
    "title": "Deutschland",
    "items": [
     {
+     "tag": "Außenpolitik · Sicherheit",
+     "title": "Auswärtiges Amt bestellt russischen Botschafter ein – Drohne schlug neben der deutschen Botschaft in Kiew ein",
+     "text": "Nach dem Einschlag einer russischen Drohne in unmittelbarer Nähe der deutschen Botschaft in Kiew hat das Auswärtige Amt Russlands Botschafter einbestellt; das gab Außenminister Johann Wadephul (CDU) am Donnerstagmorgen vor dem OSZE-Treffen in Lugano bekannt. Es entstand erheblicher Sachschaden, verletzt wurde niemand, die Botschaft arbeitet weiter; ob der Angriff gezielt war, ist nicht bekannt. Wadephul sprach von einer weiteren Eskalation und einem Versuch, Deutschland zu provozieren, Kanzler Merz kündigte an, die Unterstützung der Ukraine unbeirrt fortzusetzen. Bundesinnenminister Dobrindt sagte zur laufenden Innenministerkonferenz in Hamburg, hinter den Angriffen auf Kühlanlagen von Supermärkten in mehreren europäischen Ländern stehe nach aktueller Einschätzung mehr als ein Akteur.",
+     "source": "AFP via Yahoo Nachrichten (10:24 Uhr), 3.12.",
+     "url": "https://de.nachrichten.yahoo.com/angriff-nahe-deutscher-botschaft-kiew-092434700.html"
+    },
+    {
+     "tag": "Parteien",
+     "title": "Landgericht Berlin erklärt neue Grünen-Satzung für ungültig – Parteitag beginnt am Freitag, Banaszak offen für Bündnis mit der Linken",
+     "text": "Das Landgericht Berlin hat am Mittwochnachmittag per einstweiliger Verfügung die im Sommer per Urabstimmung beschlossene neue Satzung der Grünen für ungültig erklärt, weil sie nicht ordnungsgemäß beschlossen worden sei; geklagt hatte die Gruppe Unabhängige Grüne Linke. Der Bundesvorstand muss Anträge zulassen, die das alte, niedrigere Quorum erreicht haben – nach Angaben der Kläger elf –, andernfalls droht ein Ordnungsgeld von bis zu 250.000 Euro. Die Parteizentrale will dem folgen, prüft Rechtsmittel und sieht den Ablauf des dreitägigen Parteitags ab Freitag in Berlin nicht gefährdet. Co-Parteichef Felix Banaszak zeigte sich in der „Süddeutschen Zeitung“ offen für ein Bündnis mit der Linken im Bund, sieht aber großen Klärungsbedarf, etwa bei der Ukraine.",
+     "source": "t-online (06:00 Uhr), 3.12.",
+     "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101558718/gruene-gericht-erklaert-neue-satzung-kurz-vor-parteitag-fuer-ungueltig.html"
+    },
+    {
      "tag": "Rente · Finanzen",
-     "title": "Rentenkompromiss in der Kritik: Ökonomen, Arbeitgeber und IG Metall unzufrieden – Klingbeil sieht Lücke von mehr als 100 Milliarden Euro bis 2030",
-     "text": "Union und SPD haben sich am Dienstag darauf verständigt, dass Versicherte mit 45 Beitragsjahren künftig nur noch ein Jahr statt zwei Jahre vor der Regelaltersgrenze ohne Abschläge in Rente gehen können; die Einschränkung soll schrittweise bis 2047 greifen. Der Wirtschaftsweise Martin Werding nennt die Übergangszeit extrem lang, die Vorsitzende des Sachverständigenrats Monika Schnitzer spricht laut FAZ von einer Bankrotterklärung, der Arbeitgeberverband BDA von organisierter Reformverschleppung; auch IG Metall und DGB sind unzufrieden. Die Regierung verteidigte den Kompromiss am Mittwochabend und will den Entwurf laut Regierungssprecher Kornelius vor Weihnachten im Kabinett beschließen; die Einsparwirkung wird noch berechnet. Vizekanzler Lars Klingbeil (SPD) stellte am Mittwoch seine Initiative „Deutschland 2035“ vor und sagte, in der Finanzplanung bis 2030 fehlten mehr als 100 Milliarden Euro.",
+     "title": "Rentenkompromiss weiter in der Kritik – Kabinett soll vor Weihnachten entscheiden, Klingbeil sieht Lücke von mehr als 100 Milliarden Euro bis 2030",
+     "text": "Union und SPD haben sich am Dienstag darauf verständigt, dass Versicherte mit 45 Beitragsjahren künftig nur noch ein Jahr statt zwei Jahre vor der Regelaltersgrenze ohne Abschläge in Rente gehen können; die Einschränkung greift schrittweise bis 2047. Ökonomen wie Martin Werding und Monika Schnitzer, der Arbeitgeberverband BDA sowie IG Metall und DGB kritisieren den Kompromiss aus unterschiedlichen Gründen. Die Regierung will den Entwurf laut Regierungssprecher Kornelius vor Weihnachten im Kabinett beschließen. Vizekanzler Lars Klingbeil (SPD) bezifferte die Lücke in der Finanzplanung bis 2030 am Mittwoch auf mehr als 100 Milliarden Euro; laut Tagesspiegel regt sich in der Union zudem Widerstand gegen den Plan, Abgeordnete in die gesetzliche Rentenversicherung einzubeziehen.",
      "source": "AFP via Yahoo Nachrichten (15:21 Uhr), 2.12.",
      "url": "https://de.nachrichten.yahoo.com/rentenkompromiss-bald-gesetz-kabinettsvotum-weihnachten-142141002.html"
     },
     {
-     "tag": "Bundesregierung · Energie · Bürokratie",
-     "title": "Kabinett beschließt Spritpreisdeckel und Entlastungspaket – DIW sieht keine echte Entlastung, Bürokratieabbau soll mehr als acht Milliarden Euro bringen",
-     "text": "Das Bundeskabinett hat am Mittwoch den Spritpreisdeckel beschlossen: Die Markttransparenzstelle beim Bundeskartellamt legt werktags Höchstpreise für Super E5, E10 und Diesel fest, berechnet aus regionalen Großhandelspreisen, einer festen Marge (15,3 Cent je Liter bei E5, 12,2 bei E10, 16,1 bei Diesel) und der Mehrwertsteuer. Die erste Festlegung ist laut dpa für Montag, 4. Januar, vorgesehen, die Verordnung läuft Ende März 2027 aus; Bundestag und Bundesrat sollen bis 18. Dezember zustimmen. Das DIW hält den Deckel für keine echte Entlastung, das RWI errechnet etwa 10 bis 15 Euro pro Jahr. Vom ebenfalls beschlossenen Bürokratieabbau-Paket erwartet die Regierung mehr als acht Milliarden Euro Entlastung jährlich, davon rund 7,7 Milliarden durch das Gebäudetyp-E-Gesetz, das Abweichungen von üblichen Baustandards erleichtert.",
-     "source": "ZDFheute (15:13 Uhr), 2.12.",
-     "url": "https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html"
-    },
-    {
-     "tag": "Innere Sicherheit",
-     "title": "Innenministerkonferenz in Hamburg: Abhängigkeit von US-Technik und hybride Bedrohungen im Mittelpunkt – Beratungen bis Freitag",
-     "text": "Die Innenminister von Bund und Ländern haben am Mittwochabend in Hamburg ihre dreitägige Herbstkonferenz eröffnet. Laut ZDF stehen die Abhängigkeit von US-Technologie und hybride Bedrohungen vor allem aus Russland im Mittelpunkt; auf der Tagesordnung stehen außerdem Drohnenabwehr, der Schutz von Rüstungsfirmen und Häfen, Abschiebungen und auf Wunsch Hamburgs die leichtere Rückführung obdachloser EU-Bürger. Auf Antrag Berlins geht es erneut um mehr Spielraum beim Silvesterfeuerwerk; die Bundesärztekammer fordert ein Böllerverbot, Bundesinnenminister Dobrindt hält das derzeit nicht für realistisch. Für Beschlüsse genügen künftig 13 von 16 Ländern.",
-     "source": "ZDFheute-Ticker (22:22 Uhr), 2.12.",
-     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-    },
-    {
      "tag": "Börse · Unternehmen",
-     "title": "DAX nach Schluss bei 25.801 Punkten vor gemischten Vorgaben – heute VDMA-Auftragseingang, Einkaufsmanagerindizes und abends die Index-Überprüfung",
-     "text": "Der DAX beendete den Xetra-Handel am Mittwoch 0,9 % fester bei 25.801 Punkten, der MDAX gewann 1,1 % auf 30.312 Punkte; Airbus stieg um 6,4 %. Die Vorgaben sind gemischt: Der Dow schloss 0,6 % höher, die Nasdaq 0,4 % tiefer, in Asien legten Nikkei (+1,6 %) und Kospi (+3,1 %) zu, während der Hang Seng 1 % verlor. Heute stehen um 09:00 Uhr der VDMA-Auftragseingang für Oktober und der Kapitalmarkttag von Jenoptik an, um 09:55 Uhr der endgültige Einkaufsmanagerindex für die deutschen Dienstleister und um 11:00 Uhr die Erzeugerpreise im Euroraum; das Kraftfahrt-Bundesamt legt die Neuzulassungen vor. Um 22:05 Uhr gibt die Deutsche Börse das Ergebnis der Überprüfung von DAX, MDAX, SDAX und TecDAX bekannt.",
-     "source": "dpa-AFX via Ariva (Tagesvorschau), 3.12.",
-     "url": "https://www.ariva.de/news/tagesvorschau-termine-am-3-dezember-2026-12228605"
+     "title": "DAX im frühen Handel bei 25.878 Punkten (+0,3 %) – Maschinenbau-Aufträge im Oktober 1 % unter Vorjahr, Daimler Truck an der Spitze",
+     "text": "Der DAX legte am Donnerstag im frühen Handel um 0,3 % auf 25.878 Punkte zu, der MDAX um 0,6 % auf 30.478 Punkte; feste asiatische Technologiewerte stützten Chipaktien wie Infineon (+1 %). Daimler Truck führte den DAX mit +4,4 % nach starken Lkw-Bestellungen in Nordamerika an, Jenoptik gewann nach neuen Mittelfristzielen bis 2030 mehr als 3 %. Der Auftragseingang im Maschinenbau lag laut VDMA im Oktober real 1 % unter dem Vorjahr (Inland −2 %, Ausland unverändert), von Januar bis Oktober aber 5 % darüber; VDMA-Chefvolkswirt Johannes Gernandt nennt das Inlandsgeschäft die größte Problemzone. Um 22:05 Uhr gibt die Deutsche Börse das Ergebnis der Überprüfung von DAX, MDAX, SDAX und TecDAX bekannt.",
+     "source": "dpa-AFX via Ariva (Eröffnung), 3.12.",
+     "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-eroeffnung-dax-legt-etwas-weiter-zu-12228937"
     }
    ]
   },
@@ -73,30 +73,30 @@
    "title": "Berlin",
    "items": [
     {
-     "tag": "Landespolitik · Koalition",
-     "title": "Umfrage: Mehrheit der SPD-Anhänger gegen Rot-Grün-Rot – Linke käme bei einer Neuwahl auf 23 %",
-     "text": "Laut einer Infratest-dimap-Umfrage für den rbb befürworten nur 39 % der Berliner SPD-Anhänger ein Bündnis mit Linken und Grünen, 52 % würden eine Koalition mit CDU und Grünen vorziehen. Unter den Anhängern der Linken sind 92 % für Rot-Grün-Rot, bei den Grünen 73 %. In der Sonntagsfrage käme die Linke auf 23 %, CDU und AfD auf je 18 %, die Grünen auf 16 % und die SPD auf 11 %. Die Chefverhandler berieten am Mittwoch unter anderem über Kultur, begleitet von Protesten von Beschäftigten der Zentral- und Landesbibliothek; Zusagen gibt es laut dpa noch nicht. Der Koalitionsvertrag soll Anfang 2027 stehen, das SPD-Mitgliedervotum läuft vom 4. bis 19. Januar.",
-     "source": "dpa via Tagesspiegel (Umfrage, 19:47 Uhr), 2.12.",
-     "url": "https://www.tagesspiegel.de/berlin/dpa-regierungsbildung-in-berlin-umfrage-mehrheit-der-spd-wahler-ist-gegen-rot-grun-rot-16359351.html"
-    },
-    {
      "tag": "Heute · Haushalt · Radverkehr",
-     "title": "Stabilitätsrat befasst sich mit Berlins Finanzen – Verwaltungsgericht verhandelt über Radstreifen an Schönhauser Allee und Treskowallee",
-     "text": "Der Stabilitätsrat von Bund und Ländern entscheidet nach Angaben des Tagesspiegels am Donnerstag über die Haushaltslage Berlins; die Hauptstadt könnte erneut als Sanierungsfall eingestuft werden. Ebenfalls heute verhandelt das Verwaltungsgericht Berlin, ob der Senat zum Weiterbau geschützter Radstreifen auf der Schönhauser Allee verpflichtet werden kann; auch die Treskowallee ist Thema. Die Kläger berufen sich auf das Mobilitätsgesetz, die Verkehrsverwaltung hält die Radstreifen für unnötig, das Bezirksamt Pankow unterstützt den Weiterbau. Ein Urteil könnte laut Tagesspiegel noch am Donnerstag fallen.",
-     "source": "Tagesspiegel (Radstreifen, 21:20 Uhr), 2.12.",
-     "url": "https://www.tagesspiegel.de/berlin/bezirke/pankow/auf-schonhauser-allee-und-treskowallee-verdonnert-das-verwaltungsgericht-den-berliner-senat-jetzt-zum-bau-neuer-radstreifen-16355973.html"
+     "title": "Stabilitätsrat prüft heute Berlins Haushalt: drei von vier Kennziffern auffällig – Verwaltungsgericht verhandelt über Radstreifen",
+     "text": "Der Stabilitätsrat von Bund und Ländern befasst sich am Donnerstag mit dem Berliner Stabilitätsbericht 2026. Laut dpa verfehlt Berlin bei Schuldenstand, Kreditfinanzierungsanteil und Finanzierungssaldo für die Jahre 2024 bis 2026 die Grenzwerte; die Finanzverwaltung rechnet damit, dass der Rat die Auffälligkeit bestätigt. Danach könnte ein Evaluationsausschuss prüfen, ob eine Haushaltsnotlage droht – dann müsste Berlin ein Sanierungsprogramm vorlegen. Finanzsenator Stefan Evers (CDU) sieht keinen Spielraum für neue Ausgabenversprechen. Ebenfalls heute verhandelt das Verwaltungsgericht, ob der Senat zum Weiterbau geschützter Radstreifen an Schönhauser Allee und Treskowallee verpflichtet werden kann; Ergebnisse beider Termine lagen bis zum späten Vormittag nicht vor.",
+     "source": "dpa via Tagesspiegel (Stabilitätsrat, 15:18 Uhr), 2.12.",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-landeshaushalt-stabilitatsrat-nimmt-berliner-haushalt-unter-die-lupe-16357942.html"
     },
     {
-     "tag": "Polizei",
-     "title": "Zwei Tote in Spandauer Wohnung – Polizei schoss Verdächtigem ins Bein, Mordkommission ermittelt",
-     "text": "In einem Mehrfamilienhaus in Spandau wurden in der Nacht zu Mittwoch eine 60-jährige Frau und ein 43-jähriger Mann mit schweren Verletzungen gefunden; beide starben trotz Wiederbelebungsversuchen. Ein Mann auf dem Balkon der Wohnung bewarf die Einsatzkräfte mit Gegenständen; nachdem ein Taser wirkungslos blieb, schossen Polizisten ihm ins Bein, zwei Beamte wurden leicht verletzt. Der Festgenommene wird im Krankenhaus behandelt. Die 2. Mordkommission prüft, in welcher Verbindung er zu den Todesfällen steht; neue Angaben der Ermittler lagen am Donnerstagmorgen nicht vor.",
-     "source": "dpa via t-online, 2.12.",
-     "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101556628/zwei-tote-in-berlin-spandau-verdaechtiger-verletzt.html"
+     "tag": "Landespolitik · Koalition",
+     "title": "Rot-Grün-Rot will Böllerverbot und ZLB-Standort am Alexanderplatz – Umfrage: Mehrheit der SPD-Anhänger gegen das Bündnis",
+     "text": "Linke, Grüne und SPD wollen sich nach ihren Koalitionsgesprächen für ein Böllerverbot in Berlin einsetzen, brauchen dafür aber die Zustimmung des Bundes, deren Aussichten als fraglich gelten. Außerdem bekennen sich die drei Parteien laut Tagesspiegel zu einem neuen Standort der Zentral- und Landesbibliothek am Alexanderplatz. Einer Infratest-dimap-Umfrage für den rbb zufolge befürworten nur 39 % der Berliner SPD-Anhänger Rot-Grün-Rot, 52 % würden ein Bündnis mit CDU und Grünen vorziehen; bei Anhängern der Linken (92 %) und der Grünen (73 %) ist die Zustimmung klar. Der Koalitionsvertrag soll Anfang 2027 stehen, das SPD-Mitgliedervotum läuft vom 4. bis 19. Januar.",
+     "source": "dpa via Tagesspiegel (Böllerverbot)",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-rot-grun-rot-will-sich-fur-bollerverbot-in-berlin-einsetzen-16356559.html"
     },
     {
-     "tag": "S-Bahn · BVG",
-     "title": "Ringbahn: ab Freitagabend zwei Abschnitte übers Wochenende gesperrt – zweiter Zugang am Hermannplatz soll Freitag öffnen",
-     "text": "Von Freitag, 4.12., 21:45 Uhr bis Montag, 7.12., 01:30 Uhr ist die Ringbahn gleichzeitig zwischen Schöneweide und Neukölln sowie zwischen Halensee und Westend unterbrochen, vom 7. bis 11.12. jeweils von 22:00 bis 01:30 Uhr zwischen Westend und Beusselstraße; es fahren Ersatzbusse. Am Freitag soll laut Tagesspiegel der seit August 2020 gesperrte zweite Zugang zum U-Bahnhof Hermannplatz (U8) wieder öffnen. Ebenfalls am Freitag berät der Senat mit den Bezirken darüber, wer an Silvester Böllerverbote überwachen soll, und die Tarifgespräche an der Charité gehen weiter. Vor Fahrtantritt lohnt der Blick in die Störungsmeldungen.",
+     "tag": "Polizei · Justiz",
+     "title": "Zwei Tote in Spandauer Wohnung: Ermittlungen wegen Totschlags – Serienvergewaltiger zu zwölf Jahren Haft verurteilt",
+     "text": "In einem Mehrfamilienhaus in Spandau wurden in der Nacht zu Mittwoch eine 60-jährige Frau und ein 43-jähriger Mann mit schweren Verletzungen gefunden; beide starben. Ein Mann auf dem Balkon der Wohnung griff die Einsatzkräfte an, Polizisten schossen ihm ins Bein; laut Tagesspiegel wird wegen Totschlags ermittelt. Das Landgericht verurteilte den Serienvergewaltiger Marvin S. zu zwölf Jahren Haft mit anschließender Sicherungsverwahrung. Die Polizei sucht außerdem den 70-jährigen Ronald Pahlow aus Mecklenburg-Vorpommern, der medizinische Hilfe braucht und in Berlin vermutet wird.",
+     "source": "Tagesspiegel (Spandau)",
+     "url": "https://www.tagesspiegel.de/berlin/zwei-tote-in-wohnung-in-berlin-spandau-aufgefunden-16354666.html"
+    },
+    {
+     "tag": "Verkehr · S-Bahn · BVG",
+     "title": "Ringbahn ab Freitagabend an zwei Stellen gesperrt – Schloßstraße in Steglitz dicht, zweiter Zugang am Hermannplatz soll Freitag öffnen",
+     "text": "Von Freitag, 4.12., 21:45 Uhr bis Montag, 7.12., 01:30 Uhr ist die Ringbahn gleichzeitig zwischen Schöneweide und Neukölln sowie zwischen Halensee und Westend unterbrochen, vom 7. bis 11.12. jeweils von 22:00 bis 01:30 Uhr zwischen Westend und Beusselstraße; es fahren Ersatzbusse. In Steglitz führt die Sperrung der Schloßstraße am Bierpinsel laut Tagesspiegel zu verstopften Nebenstraßen und gefährlichen Situationen für Schulkinder. Am Freitag soll der seit August 2020 gesperrte zweite Zugang zum U-Bahnhof Hermannplatz (U8) wieder öffnen. Vor Fahrtantritt lohnt der Blick in die Störungsmeldungen.",
      "source": "t-online (Ringbahn-Sperrungen), 2.12.",
      "url": "https://berlin.t-online.de/region/berlin/id_101554422/s-bahn-berlin-ringbahn-ab-heute-mehrfach-unterbrochen-strecken.html"
     }
@@ -107,38 +107,38 @@
    "title": "Welt",
    "items": [
     {
-     "tag": "Ukraine · Nato · OSZE",
-     "title": "Mindestens 17 Tote in Kiew und Charkiw, deutsche Botschaft beschädigt – OSZE berät heute in Lugano, Charkiw begeht Trauertag",
-     "text": "Bei den russischen Angriffen vom Mittwoch wurden nach Angaben ukrainischer Behörden in Kiew neun Menschen getötet und 34 verletzt, in Charkiw starben sechs Menschen beim Beschuss des Busbahnhofs, zwölf wurden verletzt. Die deutsche Botschaft in Kiew wurde beschädigt, Mitarbeiter blieben unverletzt; Außenminister Wadephul warf Russland vor, die Angriffe zeitlich auf das Nato-Treffen abgestimmt zu haben. Die Nato-Außenminister fanden in Brüssel keinen Konsens, russische Raketen schon über der Ukraine abzufangen. Charkiw hat den 3. Dezember zum Trauertag erklärt. Heute und morgen berät die OSZE in Lugano über die Ukraine; Wadephul nimmt teil, die Außenminister Russlands und der USA laut ZDF nicht. Altkanzlerin Merkel forderte eine größere diplomatische Rolle der EU.",
-     "source": "SBS News (Morgenbulletin), 3.12.",
-     "url": "https://www.sbs.com.au/news/podcast-episode/deadly-strikes-on-ukraine-as-nato-meets-morning-news-bulletin-3-december-2026/dl8l41b3c"
+     "tag": "Ukraine · OSZE",
+     "title": "OSZE berät in Lugano ohne Lawrow und Rubio – mindestens zehn Tote im Großraum Kiew, Charkiw begeht Trauertag",
+     "text": "In Lugano hat am Donnerstag das zweitägige Ministertreffen der OSZE begonnen. Die Außenminister Russlands und der USA, Lawrow und Rubio, bleiben fern, ebenso laut Reuters die Chefdiplomaten Großbritanniens und Frankreichs; Hoffnungen auf direkte Gespräche über ein Kriegsende haben sich zerschlagen. Offen ist auch, wer nach der Schweiz den Vorsitz übernimmt – Aserbaidschan gehört zu den Bewerbern. Bei den russischen Drohnenangriffen vom Mittwoch wurden im Großraum Kiew laut ukrainischem Innenministerium mindestens zehn Menschen getötet; in Charkiw, wo sechs Menschen beim Beschuss des Busbahnhofs starben, gilt heute ein Trauertag. Außenminister Wadephul kündigte in Lugano Gespräche mit russischen Vertretern an.",
+     "source": "Reuters via ThePrint (OSZE), 3.12.",
+     "url": "https://theprint.in/world/osce-meets-in-switzerland-with-future-clouded-by-ukraine-war-deadlock/3116275/"
     },
     {
-     "tag": "Iran · Golf",
-     "title": "Hormus: Iran meldet drei Tanker auf Minen, Trump hält Abkommen für unnötig – Brent in der Nacht bei 95,53 $",
-     "text": "Die iranischen Revolutionsgarden melden, drei Tanker seien in der Straße von Hormus auf Seeminen gelaufen; unabhängig bestätigt ist das nicht. Die britische Seefahrtsbehörde UKMTO berichtete von einem Flüssiggastanker, der von einem unbekannten Geschoss getroffen wurde, Indien von einem Treffer auf den Tanker „MT Glasgow“. Präsident Trump erklärte, die USA strebten kein Abkommen mehr an und hielten die Seeblockade so lange wie nötig aufrecht; Irans Parlamentspräsident Ghalibaf kündigte an, die Meerenge bleibe bis zum Ende der Blockade geschlossen. Brent stieg laut Reuters bis 03:05 Uhr MEZ um 0,2 % auf 95,53 $ je Barrel, WTI auf 87,16 $ – der dritte Anstieg in Folge; die Ölmengen durch Hormus lagen im November wieder bei über 80 % des Vorkriegsniveaus. Die US-Regierung schneidet zudem die Filialen der UBL Digital Bank in den Emiraten wegen mutmaßlicher Sanktionsumgehung vom Dollar-Zahlungsverkehr ab.",
-     "source": "Reuters via Business Recorder (Ölpreis, 03:05 Uhr MEZ), 3.12.",
-     "url": "https://www.brecorder.com/news/40451875/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries"
+     "tag": "Iran · Golf · Öl",
+     "title": "Hormus: Ölpreis schwankt um 95 $ – mindestens 18 Tankerangriffe im November, Dollar auf 21-Monats-Hoch",
+     "text": "Brent wurde am frühen Donnerstag zunächst mit 94,72 $ je Barrel (−0,6 %) gemeldet, später am Morgen mit 95,87 $ (+0,6 %); WTI lag zwischen 86,60 und gut 87 $. Laut einem von Reuters zitierten Forscher des Washington Institute wurden im November mindestens 18 Tanker in der Straße von Hormus angegriffen; die Rohölexporte aus dem Nahen Osten sanken nach Kpler-Daten auf 15,94 Mio. Barrel pro Tag, während Vortexa einen geringeren Rückgang sieht. Präsident Trump hatte am Mittwoch erklärt, die USA strebten kein Abkommen mehr an und hielten die Seeblockade aufrecht; der Iran will die Meerenge bis zum Ende der Blockade geschlossen halten. Die US-Rohöllagerbestände stiegen um 3,3 Mio. Barrel.",
+     "source": "PiQ Markets (06:50 Uhr MEZ), 3.12.",
+     "url": "https://piqmarkets.com/story/brent-crude-trades-at-94-72-as-hormuz-tanker-attacks-continue"
     },
     {
      "tag": "Israel · Regierung",
      "title": "Bennett schließt Regierung mit Stimmen der Gemeinsamen Liste aus – Rückschlag für Eisenkot vor Fristende am Sonntag",
-     "text": "Naftali Bennett, Chef des Bündnisses B'Yachad, erklärte am Mittwochabend, er werde keine Minderheitsregierung mittragen, die auf die Stimmen der arabischen Gemeinsamen Liste angewiesen ist; eine solche Regierung würde seiner Ansicht nach rasch scheitern. Die Jerusalem Post wertet das als großes Hindernis für Gadi Eisenkots Plan, notfalls mit 48 Sitzen und Duldung der arabischen Parteien zu regieren. Laut Times of Israel deutete Yair Lapid an, dass sein Teil des Bündnisses Bennetts Kurs nicht mitträgt. Netanjahus Block hat 53 der 120 Sitze; Eisenkots Mandat läuft am Sonntag ab und kann um 14 Tage verlängert werden.",
+     "text": "Naftali Bennett, Chef des Bündnisses B'Yachad, erklärte am Mittwochabend, er werde keine Minderheitsregierung mittragen, die auf die Stimmen der arabischen Gemeinsamen Liste angewiesen ist. Die Jerusalem Post wertet das als großes Hindernis für Gadi Eisenkots Plan, notfalls mit 48 Sitzen und Duldung der arabischen Parteien zu regieren; laut Times of Israel deutete Yair Lapid an, dass sein Teil des Bündnisses Bennetts Kurs nicht mitträgt. Netanjahus Block hat 53 der 120 Sitze; Eisenkots Mandat läuft am Sonntag ab und kann um 14 Tage verlängert werden.",
      "source": "Jerusalem Post (22:21 Uhr Ortszeit), 2.12.",
      "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916913"
     },
     {
-     "tag": "Nordkorea · China",
-     "title": "Kim Jong Un offenbar per Sonderzug auf dem Heimweg – Staatsbesuch in China endet mit Abstecher nach Tianjin",
-     "text": "Kim Jong Un hat nach Angaben informierter Kreise am späten Mittwoch in Tianjin seinen Sonderzug bestiegen; erwartet wird, dass er am Donnerstagmorgen über Dandong nach Sinuiju einreist. Weder Pjöngjang noch Peking haben die Route bestätigt. Laut der Staatsagentur KCNA besichtigte Kim in Tianjin eine Stadtplanungsausstellung und zwei Geschäfte; zuvor hatte er Xi Jinping zu Tee und Mittagessen getroffen und die Parteihochschule besucht. Unterzeichnete Abkommen wurden nicht gemeldet. Es war der erste Staatsbesuch eines nordkoreanischen Machthabers in China seit 1982 und Kims siebte China-Reise.",
-     "source": "Korea Herald (01:26 Uhr MEZ), 3.12.",
-     "url": "https://www.koreaherald.com/article/10957577"
+     "tag": "USA",
+     "title": "Berufungsgericht macht Weg für erste US-Militärhinrichtung seit 65 Jahren frei – Prüfbericht rügt verkürzte ICE-Ausbildung",
+     "text": "Ein US-Berufungsgericht hat die Entscheidung einer unteren Instanz aufgehoben und damit die für Donnerstag geplante Hinrichtung von Nidal Hasan ermöglicht, der wegen des Anschlags mit 13 Toten auf einem Militärstützpunkt in Texas verurteilt wurde; Präsident Trump hatte sie bereits genehmigt. Ein Prüfbericht des Heimatschutzministeriums bemängelt, dass die Grundausbildung der ICE-Abteilung für Festnahmen und Abschiebungen von 72 auf 42 Tage verkürzt wurde und bei der Abschlussprüfung unbegrenzt viele Fehlversuche erlaubt sind. Vizepräsident Vance deutete laut Tagesspiegel in einer Rede einen Kurswechsel bei der Krankenversicherung an.",
+     "source": "ZDFheute-Ticker (06:34 und 10:05 Uhr), 3.12.",
+     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     },
     {
      "tag": "Kurz notiert",
-     "title": "224 Tote nach Bootsunglück vor Mauretanien – US-Kongress beschließt Gesetz zu Epstein-Akten – früherer Assad-Berater an Frankreich überstellt",
-     "text": "Die Zahl der Toten nach dem Untergang eines Migrantenboots vor Mauretanien ist laut ZDF auf 224 gestiegen; an Bord sollen etwa 395 Menschen gewesen sein. Der US-Kongress verabschiedete ein Gesetz, mit dem Generalstaatsanwälte der Bundesstaaten und Opfer die Freigabe zurückgehaltener oder geschwärzter Epstein-Akten erzwingen können. Der frühere Sicherheitsberater des syrischen Machthabers Assad, Bassam al-Hassan, wurde nach seiner Festnahme im Libanon an Frankreich überstellt; ihm wird Beihilfe zu Kriegsverbrechen vorgeworfen. Ein UN-Bericht sieht hinreichende Gründe für Kriegsverbrechen Israels im Libanon-Krieg und wirft auch der Hisbollah Kriegsverbrechen vor; Israel weist das zurück. Trump sagte, Russland werde am G20-Gipfel Mitte Dezember in Florida teilnehmen, nannte aber keine Einzelheiten.",
-     "source": "ZDFheute-Ticker (20:02, 21:21 und 21:43 Uhr am 2.12., 00:03 Uhr am 3.12.)",
+     "title": "Elf Tote bei Schusswaffenangriffen in Guatemala – Spaniens Polizei will Ermittlungen gegen Sánchez – EU einigt sich auf digitalen Fahrzeugschein",
+     "text": "In Guatemala wurden bei zwei Schusswaffenangriffen mindestens elf Menschen getötet, sieben davon vor einem Nachtklub in der Hauptstadt. Die spanische Polizei fordert laut Tagesspiegel Ermittlungen gegen den abgewählten Ministerpräsidenten Pedro Sánchez wegen mutmaßlicher Behinderung von Ermittlungen. Unterhändler der EU-Staaten und des Europaparlaments einigten sich darauf, dass künftig alle Mitgliedsländer digitale Fahrzeugscheine anerkennen müssen. Kim Jong Un war nach seinem Staatsbesuch in China laut Korea Herald per Sonderzug auf dem Heimweg; eine offizielle Bestätigung der Ankunft lag nicht vor. Der frühere Assad-Berater Bassam al-Hassan wurde an Frankreich überstellt.",
+     "source": "ZDFheute-Ticker (00:03, 06:51 und 09:33 Uhr), 3.12.",
      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     }
    ]
@@ -149,47 +149,47 @@
    "items": [
     {
      "tag": "Markt",
-     "title": "Bitcoin rutscht am Morgen auf 57.458 $ – unter dem Montagstief, Ether bei 1.613 $",
-     "text": "CoinGecko führte Bitcoin um 06:42 Uhr MEZ bei 57.458 $ (−4,2 % in 24 Stunden) und Ether bei 1.613 $ (−3,5 %); um 01:40 Uhr hatte Bitcoin noch bei 59.150 $ gelegen. Kurz nach 05:00 Uhr MEZ fiel der Kurs laut Cryptoticker auf 58.577 $ und danach weiter unter das Montagstief von 57.777 $; das Tief vom 21. November liegt bei rund 55.100 $. Der Tagesschluss vom Mittwoch war mit 58.857 $ (Coinbase) der niedrigste seit dem 20. November. Die Marktkapitalisierung aller Kryptowerte sank laut TokenPost bis 06:03 Uhr MEZ um 4,1 % auf 2,05 Billionen $; auf Binance, Bybit und OKX wurden binnen 24 Stunden Positionen über 164,7 Mio. $ liquidiert, davon 105,8 Mio. $ Long-Positionen. Der Fear-and-Greed-Index steht bei 13.",
-     "source": "CoinGecko (Bitcoin, 06:42 Uhr MEZ), 3.12.",
-     "url": "https://www.coingecko.com/en/coins/bitcoin",
-     "impact": "Der Kurs hat die untere Kante der zweiwöchigen Spanne (Tagesschlüsse zwischen 58.815 und 61.190 $) nach unten verlassen. Als Auslöser nennen Marktberichte vor allem die Zinserwartungen an die Fed; die bislang gemeldeten Liquidationen sind deutlich kleiner als beim Einbruch am 21. November."
+     "title": "Bitcoin bricht um rund 11 % ein: Tagestief 52.020 $, gegen 11:40 Uhr bei 53.109 $ – Ether bei 1.527 $",
+     "text": "Bitcoin fiel am Vormittag laut CoinDesk auf bis zu 52.020 $ (11:33 Uhr MEZ), den tiefsten Stand seit acht Monaten, und damit unter das Zweijahrestief vom November bei rund 55.500 $ sowie unter den sogenannten Realized Price von 52.884 $. Der CoinDesk-Ticker zeigte gegen 11:40 Uhr MEZ 53.109 $ (−10,9 % in 24 Stunden) für Bitcoin und 1.527 $ (−8,2 %) für Ether; um 06:42 Uhr hatte Bitcoin noch bei 57.458 $ gelegen, um 09:50 Uhr laut CoinGecko bei 56.023 $. Solana verlor rund 10 %, XRP fiel unter 0,90 $. Laut CoinGlass wurden binnen 24 Stunden gehebelte Positionen über mehr als 1,4 Mrd. $ liquidiert, zu etwa 90 % Long-Positionen; ein später aktualisierter Bericht nennt 1,79 Mrd. $ und 209.000 betroffene Händler. Der Fear-and-Greed-Index stand am Morgen bei 13.",
+     "source": "CoinDesk (Liveblog, bis 11:39 Uhr MEZ), 3.12.",
+     "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+     "impact": "Der Kurs hat die zweiwöchige Spanne und das Novembertief klar nach unten verlassen; Analysten nennen 53.000 $ (Realized Price) als nächste Marke, an der sich der Markt orientiert. Die Liquidationen sind um ein Vielfaches höher als am Morgen, was auf erzwungene Verkäufe als Verstärker hindeutet."
+    },
+    {
+     "tag": "Sicherheit · Regulierung",
+     "title": "US-Behörden drängen auf quantensichere Verschlüsselung – keine unmittelbare Bedrohung, Bitcoin nicht genannt, Markt reagiert trotzdem",
+     "text": "NSA, CISA und das Büro des Nationalen Cyberdirektors im Weißen Haus teilten am Mittwoch mit, KI-Unternehmen hätten der Regierung Erkenntnisse gemeldet, die die Sicherheit einiger derzeit genutzter Verschlüsselungsverfahren betreffen. Eine unmittelbare und breite Bedrohung sehen die Behörden nicht; die NSA wies Betreiber nationaler Sicherheitssysteme aber an, den Umstieg auf Post-Quanten-Kryptografie sofort zu beschleunigen. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI und Oracle unterstützten das in einer gemeinsamen Erklärung; Cloudflare-Chef Matthew Prince mahnte, die Warnung nicht zu unterschätzen. Anthropic erklärte laut Trending Topics, seine Forschung breche weder Bitcoin noch elliptische Kurven, RSA oder AES; Blockstream-Chef Adam Back sprach von einem Lesefehler des Marktes. Hinweise auf eine Kompromittierung des Bitcoin-Netzwerks gibt es laut CoinDesk nicht.",
+     "source": "CoinDesk (11:27 Uhr MEZ), 3.12.",
+     "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+     "impact": "Bitcoin-Schlüssel beruhen auf elliptischen Kurven, deshalb trifft die Debatte den Markt direkt, obwohl die Behörden Kryptowährungen nicht erwähnen. Glassnode schätzt, dass rund 30 % des Bitcoin-Angebots an öffentlich sichtbaren Schlüsseln hängen; Token mit Post-Quanten-Bezug wie Algorand (+17 %) legten gegen den Trend zu."
     },
     {
      "tag": "ETF-Flüsse",
-     "title": "Bitcoin-ETFs: erster Nettozufluss nach zehn Abflusstagen – 190,2 Mio. $ am Mittwoch, IBIT +221,5 Mio. $",
-     "text": "Die US-Spot-Bitcoin-ETFs verbuchten am Mittwoch laut Farside Investors einen Nettozufluss von 190,2 Mio. $, den ersten seit dem 16. November. In den iShares-Fonds IBIT flossen 221,5 Mio. $, während Fidelity (−16,9 Mio. $), Bitwise (−6,5 Mio. $) und der Grayscale Mini Trust (−7,9 Mio. $) Abflüsse meldeten. In den zehn Handelstagen davor waren zusammen 4,18 Mrd. $ abgeflossen. Bei den Ether-ETFs setzte sich die Abflussserie mit 8,2 Mio. $ am zwölften Tag in Folge fort; seit dem 16. November summiert sie sich auf 832 Mio. $.",
+     "title": "Bitcoin-ETFs: 190,2 Mio. $ Zufluss am Mittwoch stoppen den Rückgang nicht – Coinbase-Prämie weiter negativ",
+     "text": "Die US-Spot-Bitcoin-ETFs verbuchten am Mittwoch laut Farside Investors einen Nettozufluss von 190,2 Mio. $, den ersten nach zehn Abflusstagen mit zusammen 4,18 Mrd. $; in den iShares-Fonds IBIT flossen 221,5 Mio. $. Bei den Ether-ETFs setzte sich die Abflussserie mit 8,2 Mio. $ am zwölften Tag fort. Laut CryptoQuant ist die Coinbase-Prämie seit mehreren Wochen negativ, was auf schwache US-Nachfrage hindeutet. Die Bestände von Strategy liegen bei einem durchschnittlichen Einstandskurs von rund 75.452 $ je Bitcoin; für die Aktien von Strategy und Coinbase wurde zum US-Handelsstart Druck erwartet.",
      "source": "Bloomingbit (Farside-Daten, Bitcoin), 3.12.",
      "url": "https://en.bloomingbit.io/feed/news/125781",
-     "impact": "Der Zufluss beendet die Abflussserie, gleicht aber nur einen kleinen Teil der zuvor abgezogenen 4,18 Mrd. $ aus und hat den Kursrückgang am Morgen nicht verhindert. Ob daraus eine Trendwende wird, zeigen erst die Zahlen der nächsten Tage."
+     "impact": "Der Zufluss vom Mittwoch stammt von vor dem Einbruch und sagt wenig über die heutige Lage. Aussagekräftig werden die ETF-Daten für Donnerstag, die erst in der Nacht zu Freitag vorliegen: Sie zeigen, ob institutionelle Anleger den Rückgang zum Kauf oder zum Ausstieg nutzen."
     },
     {
-     "tag": "Aktienmärkte · Tech",
-     "title": "Asien uneinheitlich: Nikkei +1,6 %, Kospi +3,1 %, Hang Seng −1 % – Nvidia nachbörslich weiter schwächer, Huang heute vor dem Senat",
-     "text": "In Tokio stieg der Nikkei 225 um 1,6 % auf 61.571 Punkte, der Kospi in Seoul um 3,1 % auf 5.517 Punkte; der Hang Seng verlor 1 %, der Shanghai Composite 0,2 %. Die Wall Street hatte am Mittwoch gespalten geschlossen: Dow +0,6 % auf 51.257 Punkte (siebter Gewinntag in Folge), S&P 500 kaum verändert, Nasdaq Composite −0,4 %. Nvidia verlor im regulären Handel rund 3 % und nachbörslich weitere 0,9 %; laut AP hat Chefjurist Tim Teter am Mittwoch in nichtöffentlicher Sitzung ausgesagt und dabei offenbar Teilen früherer Aussagen von Firmenchef Jensen Huang widersprochen. Huang wird heute ab 16:00 Uhr MEZ öffentlich im Senat angehört. Nachbörslich fiel Salesforce um rund 10,5 %, Snowflake stieg um etwa 9 %; um 22:00 Uhr MEZ beginnt die Hauptversammlung von Tesla.",
-     "source": "AP via WSLS (Asien, Nvidia), 3.12.",
-     "url": "https://www.wsls.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/",
-     "impact": "Die festen asiatischen Chipwerte stützten Bitcoin am Morgen nicht; die US-Futures tendieren uneinheitlich. Die Nvidia-Anhörung am Nachmittag kann die Tech-Stimmung bewegen, mit der Bitcoin zuletzt eng lief."
-    },
-    {
-     "tag": "US-Daten · Fed · Dollar",
-     "title": "Zinssorgen vor dem Fed-Entscheid: zehnjährige US-Rendite bei 5,08 %, Dollar fester – heute Erstanträge und ISM-Dienstleister",
-     "text": "Die US-Privatwirtschaft schuf im November laut ADP 76.000 Stellen und damit etwa so viele wie erwartet. Laut CME FedWatch lag die Wahrscheinlichkeit für eine Erhöhung um einen Viertelpunkt auf 4,00–4,25 % am 9. Dezember am Mittwoch bei 89,5 %, der Rest entfiel auf einen halben Punkt; es wäre die zweite Erhöhung in diesem Jahr. Die zehnjährige US-Rendite schloss bei 5,076 %, der Dollar-Index bei 104,84 Punkten; am Donnerstagmorgen kostete der Euro 1,0817 $ nach 1,0838 $, der Dollar 160,94 Yen. Heute folgen um 14:30 Uhr MEZ die Erstanträge auf Arbeitslosenhilfe und um 16:00 Uhr der ISM-Index der Dienstleister sowie die Auftragseingänge der Industrie, am Freitag der offizielle Arbeitsmarktbericht.",
-     "source": "IBTimes (ADP, FedWatch), 2.12.",
-     "url": "https://www.ibtimes.com/us-private-payrolls-rise-76000-november-adp-3810399",
-     "impact": "Renditen über 5 % und ein fester Dollar gelten weiter als Gegenwind für zinslose Anlagen wie Bitcoin. Ein starker ISM-Wert heute oder ein starker Arbeitsmarktbericht am Freitag würde die Erwartung eines größeren Zinsschritts stützen, schwache Daten würden sie dämpfen."
+     "tag": "Fed · Dollar · Aktien",
+     "title": "Zinssorgen: Dollar auf 21-Monats-Hoch, zehnjährige US-Rendite über 5 % – heute ISM-Dienstleister und Nvidia-Chef vor dem Senat",
+     "text": "Der Markt preist für den Fed-Entscheid am 9. Dezember laut IANS zu 91 % eine Erhöhung um einen Viertelpunkt auf 4,00–4,25 % ein und zu 9 % einen halben Punkt; die zehnjährige US-Rendite liegt über 5 %. Der Dollar erreichte gegenüber den wichtigsten Währungen ein 21-Monats-Hoch und mit 1,0832 $ je Euro den stärksten Stand seit April 2025. Die Aktienmärkte zeigen sich davon bislang wenig beeindruckt: Der Nikkei stieg um 1,6 %, der Kospi um 3,1 %, der DAX im frühen Handel um 0,3 %. Um 14:30 Uhr MEZ folgen die US-Erstanträge auf Arbeitslosenhilfe, um 16:00 Uhr der ISM-Index der Dienstleister; ebenfalls ab 16:00 Uhr wird Nvidia-Chef Jensen Huang im Senat angehört, um 22:00 Uhr beginnt die Tesla-Hauptversammlung. Am Freitag steht der Arbeitsmarktbericht an.",
+     "source": "IANS via Social News XYZ (08:28 Uhr MEZ), 3.12.",
+     "url": "https://www.socialnews.xyz/2026/12/03/brent-nears-96-on-strait-of-hormuz-tensions-gold-jumps-1-pc",
+     "impact": "Hohe Renditen und ein fester Dollar belasten zinslose Anlagen und kommen zur Quanten-Debatte hinzu. Anders als bei früheren Rücksetzern fällt Bitcoin heute, während Aktien steigen – der Auslöser ist also kryptospezifisch. Starke US-Daten am Nachmittag oder am Freitag würden die Erwartung eines größeren Zinsschritts stützen."
     },
     {
      "tag": "Termin",
      "title": "Do 3.12.: Stabilitätsrat zu Berlin, Radweg-Verhandlung, OSZE in Lugano, US-Daten, Nvidia-Chef vor dem Senat, Index-Überprüfung der Deutschen Börse",
-     "text": "Der Stabilitätsrat befasst sich mit Berlins Haushaltslage, das Verwaltungsgericht Berlin verhandelt über Radstreifen an Schönhauser Allee und Treskowallee. In Lugano beginnt das zweitägige OSZE-Ministertreffen, in Hamburg tagt die Innenministerkonferenz weiter, in Brüssel treffen sich die EU-Innenminister. Um 11:00 Uhr kommen die Erzeugerpreise im Euroraum, um 14:30 Uhr die US-Erstanträge auf Arbeitslosenhilfe, um 16:00 Uhr der ISM-Index für US-Dienstleister; ebenfalls ab 16:00 Uhr wird Jensen Huang öffentlich im Senat angehört. Um 22:00 Uhr beginnt die Tesla-Hauptversammlung, um 22:05 Uhr gibt die Deutsche Börse das Ergebnis der Überprüfung von DAX, MDAX, SDAX und TecDAX bekannt.",
+     "text": "Der Stabilitätsrat befasst sich mit Berlins Haushaltslage, das Verwaltungsgericht Berlin verhandelt über Radstreifen an Schönhauser Allee und Treskowallee. In Lugano läuft das zweitägige OSZE-Ministertreffen, in Hamburg tagt die Innenministerkonferenz weiter, in Bonn beginnt der dreitägige Kinder- und Jugendgipfel der Bundesregierung. Um 14:30 Uhr kommen die US-Erstanträge auf Arbeitslosenhilfe, um 16:00 Uhr der ISM-Index für US-Dienstleister; ebenfalls ab 16:00 Uhr wird Jensen Huang öffentlich im Senat angehört. Um 22:00 Uhr beginnt die Tesla-Hauptversammlung, um 22:05 Uhr gibt die Deutsche Börse das Ergebnis der Überprüfung von DAX, MDAX, SDAX und TecDAX bekannt.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
      "title": "Fr 4.12.: US-Arbeitsmarktbericht, Optionsverfall bei Deribit, Ringbahn-Sperrungen am Wochenende",
-     "text": "Die US-Zahlen für November werden für 14:30 Uhr MEZ erwartet (rund 90.000 neue Stellen nach 165.000 im Oktober, Arbeitslosenquote unverändert 4,1 %); Cryptoticker weist darauf hin, dass der Kalender des US-Arbeitsministeriums stattdessen den 8. Dezember nennt. Um 09:00 Uhr MEZ verfallen bei Deribit die Wochenoptionen. Innenministerkonferenz und OSZE-Treffen enden. In Berlin soll der zweite Zugang zum U-Bahnhof Hermannplatz öffnen, der Senat berät mit den Bezirken über Böllerverbots-Kontrollen, Koalitionsverhandlungen und Charité-Tarifgespräche gehen weiter; ab 21:45 Uhr bis Montag, 01:30 Uhr, ist die Ringbahn zwischen Schöneweide und Neukölln sowie zwischen Halensee und Westend unterbrochen.",
+     "text": "Die US-Zahlen für November werden für 14:30 Uhr MEZ erwartet (rund 90.000 neue Stellen nach 165.000 im Oktober, Arbeitslosenquote unverändert 4,1 %); Cryptoticker weist darauf hin, dass der Kalender des US-Arbeitsministeriums stattdessen den 8. Dezember nennt. Um 09:00 Uhr MEZ verfallen bei Deribit die Wochenoptionen. Innenministerkonferenz und OSZE-Treffen enden, in Berlin beginnt der dreitägige Bundesparteitag der Grünen. In Berlin soll der zweite Zugang zum U-Bahnhof Hermannplatz öffnen, der Senat berät mit den Bezirken über Böllerverbots-Kontrollen, Koalitionsverhandlungen und Charité-Tarifgespräche gehen weiter; ab 21:45 Uhr bis Montag, 01:30 Uhr, ist die Ringbahn zwischen Schöneweide und Neukölln sowie zwischen Halensee und Westend unterbrochen.",
      "source": "",
      "url": ""
     },

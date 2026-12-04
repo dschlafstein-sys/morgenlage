@@ -1,37 +1,37 @@
 {
   "date": "Freitag, 4. Dezember 2026",
-  "stand": "11:45",
+  "stand": "16:45",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "51.377 $",
-      "change": "−3,1 % in 24 h (Stand 4.12., 11:40 MEZ · CoinGecko; 24-h-Spanne 50.091–54.919 $)",
+      "value": "51.022 $",
+      "change": "−5,7 % in 24 h (Stand 4.12., 16:39 MEZ · CoinGecko; 24-h-Spanne 50.091–54.919 $)",
       "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.573 $",
-      "change": "+3,1 % in 24 h (Stand 4.12., 11:40 MEZ · CoinGecko; 24-h-Spanne 1.488–1.657 $)",
-      "dir": "up"
+      "value": "1.558 $",
+      "change": "−2,6 % in 24 h (Stand 4.12., 16:39 MEZ · CoinGecko; 24-h-Spanne 1.534–1.657 $)",
+      "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "3,75–4,00 %",
-      "change": "Erhöhung am 9.12. erwartet (CME FedWatch: 88,9 % für einen Viertelpunkt (Aktiencheck, 4.12.) · Entscheid 9.12., 20:00 MEZ)",
+      "change": "Erhöhung am 9.12. erwartet (Terminmarkt: rund 92 % für einen Viertelpunkt (Bitcoin Magazine, 4.12.) · Entscheid 9.12., 20:00 MEZ)",
       "dir": "warn"
     },
     {
-      "label": "ISM Dienstleister USA",
-      "value": "55,8",
-      "change": "nach 54,5 im Oktober (November, veröffentlicht 3.12. · Beschäftigungskomponente 48,9; US-Arbeitsmarktbericht heute 14:30 MEZ)",
+      "label": "US-Stellen November",
+      "value": "−6.000",
+      "change": "erwartet +86.000 (veröffentlicht 4.12., 14:30 MEZ · Arbeitslosenquote 4,0 % (Oktober 4,1 %); Vormonate um 78.000 nach unten revidiert)",
       "dir": "warn"
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin steht bei 51.377 $ (11:40 Uhr MEZ, −3,1 % in 24 Stunden) und damit knapp über dem 24-Stunden-Tief von 50.091 $; Ether notiert bei 1.573 $ (+3,1 %). Die US-Spot-Bitcoin-ETFs verloren am Donnerstag laut Farside netto 715,6 Mio. $. Ein Bericht des Wall Street Journal, wonach OpenAI seine Umsatzziele um fast 20 % verfehlt, drückte Asiens Technologiewerte (Kospi −4,72 %) und die Nasdaq-100-Futures (bis −2,2 %). Um 14:30 Uhr kommt der US-Arbeitsmarktbericht (erwartet 90.000 Stellen), am 9. Dezember entscheidet die Fed.",
-    "Bund und Wirtschaft: Die Koalitionsfraktionen wollen die Pflegereform entschärfen: Der Pflegegrad 1 bleibt laut ZDFheute bis Mitte 2028 in bisheriger Form, die Verhinderungspflege bleibt gesichert. In Sachsen-Anhalt lehnen CDU-Abgeordnete die SPD-Kandidatin Grimm-Benne ab, die heute vorgestellt werden soll; am Dienstag stellt sich AfD-Politiker Siegmund zur Wahl. Außenminister Wadephul reist am Montag nach China. Der DAX lag am Vormittag mit 25.825 Punkten leicht im Plus, Infineon und Siemens Energy verloren je rund 3 %.",
-    "Berlin und Welt: Beim Wohnungsbrand in Reinickendorf starb eine 73-Jährige; in Neukölln nahm die Polizei nach einem Schuss auf ein Lokal zwei Männer mit geladenen Waffen fest. Ab heute, 21:45 Uhr, ist die S-Bahn bis Montagfrüh auf acht Linien unterbrochen, am Samstag wird die Elsenbrücke Richtung Friedrichshain eingeengt. In Kiew starben am dritten Tag schwerer russischer Angriffe mindestens zehn Menschen; im russischen Atomforschungszentrum Sarow kamen bei einem Zwischenfall fünf Menschen ums Leben, eine Gefahr für die Bevölkerung besteht laut Behörden nicht."
+    "Krypto und Märkte: Die US-Wirtschaft hat im November überraschend 6.000 Stellen verloren (erwartet: +86.000), die Arbeitslosenquote sank auf 4,0 %. Am Terminmarkt gilt eine Fed-Erhöhung am 9. Dezember weiter als zu rund 92 % eingepreist. Bitcoin stieg nach den Daten kurz auf etwa 52.500 $ und steht um 16:39 Uhr MEZ bei 51.022 $ (−5,7 % in 24 Stunden), Ether bei 1.558 $ (−2,6 %). An der Wall Street fiel der Nasdaq 100 im frühen Handel um mehr als 2 %, nachdem ein Bericht über verfehlte Umsatzziele bei OpenAI die KI-Werte belastet hatte.",
+    "Bund und Wirtschaft: SPD und Grüne haben in Magdeburg Sozialministerin Petra Grimm-Benne als Gegenkandidatin zu AfD-Politiker Ulrich Siegmund für die Ministerpräsidentenwahl am Dienstag vorgestellt; mehrere CDU-Abgeordnete lehnen sie ab. Die Innenministerkonferenz einigte sich auf eine gemeinsame Drohnenabwehr-Strategie und ein Schutzraumkonzept ohne neue Bunker, eine Öffnungsklausel für Böllerverbote fand keine Mehrheit. Der DAX stieg nach den US-Daten am frühen Nachmittag um 0,6 % auf 25.977 Punkte.",
+    "Berlin und Welt: Ein herrenloser Koffer am Brandenburger Tor unterbrach am Mittag die S-Bahn-Linien S1, S2, S25 und S26, gefunden wurde nichts Gefährliches. Bei einer Geldwäsche-Razzia durchsuchten rund 300 Polizisten 23 Objekte. Ab 21:45 Uhr ist die S-Bahn bis Montagfrüh auf acht Linien unterbrochen. Die Ukraine griff nach eigenen Angaben eine Sprengstofffabrik im russischen Gebiet Nischni Nowgorod an; Irans Revolutionsgarden melden drei Tanker-Explosionen in der Straße von Hormus seit Donnerstagabend."
   ],
   "sections": [
     {
@@ -39,32 +39,32 @@
       "title": "Deutschland",
       "items": [
         {
+          "tag": "Länder · Sachsen-Anhalt",
+          "title": "SPD und Grüne stellen Grimm-Benne als Gegenkandidatin zu Siegmund vor – CDU-Abgeordnete lehnen sie ab",
+          "text": "Sozialministerin Petra Grimm-Benne (SPD) ist am Freitag in Magdeburg von SPD und Grünen gemeinsam als Kandidatin für die Ministerpräsidentenwahl am Dienstag vorgestellt worden. Sie sehe sich verpflichtet, einen Ministerpräsidenten der AfD zu verhindern, und verstehe ihre Kandidatur als Angebot zur Zusammenarbeit über Parteigrenzen hinweg; beide Parteien zeigten sich auch für einen möglichen CDU-Kandidaten offen. CDU-Fraktionsvize Tim Teßmann hält sie als Ministerpräsidentin für nicht vorstellbar, auch der Abgeordnete Marco Tullner kritisierte die Personalie. Im Landtag mit 83 Sitzen hat die AfD 39 Mandate – so viele wie CDU (15), SPD, Grüne und Linke (je 8) zusammen; das BSW (5) will sich enthalten. In den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten reicht die einfache Mehrheit. Ob Linken-Fraktionschefin Eva von Angern ihre Kandidatur zurückzieht, soll am Montag entschieden werden; dann tagen auch die CDU-Spitzengremien in Berlin.",
+          "source": "dpa via Yahoo Nachrichten (Vorstellung), 4.12.",
+          "url": "https://de.nachrichten.yahoo.com/kandidatin-grimm-benne-will-afd-125403518.html"
+        },
+        {
+          "tag": "Innere Sicherheit",
+          "title": "Innenminister einigen sich auf Drohnenabwehr-Strategie und Schutzraumkonzept – keine Mehrheit für Böller-Öffnungsklausel, kein Beschluss zur AfD",
+          "text": "Die Innenministerkonferenz in Hamburg hat sich zum Abschluss auf den Entwurf einer gemeinsamen Drohnenabwehr-Strategie von Bund und Ländern verständigt, einschließlich gemeinsamer Beschaffung von Technik; Betreiber kritischer Infrastruktur sollen einbezogen werden. Neue Bunker werden nicht gebaut: Bestehende Anlagen wie U-Bahnhöfe und Tiefgaragen sollen als Schutzräume hergerichtet und in einem bundesweiten Register erfasst werden, die Finanzierung ist offen. Für das Vorgehen gegen angeworbene, teils unter 14 Jahre alte Täter schwerer Straftaten vereinbarten die Minister ein abgestimmtes Vorgehen. Der Vorstoß von Berlins Innensenatorin Iris Spranger (SPD), den Ländern per Öffnungsklausel im Sprengstoffgesetz eigene Regeln für privates Silvesterfeuerwerk zu erlauben, fand nicht die nötige Mehrheit. Über den Umgang mit der AfD wurde beraten, aber nichts beschlossen.",
+          "source": "dpa-AFX via Ariva (14:00 Uhr), 4.12.",
+          "url": "https://www.ariva.de/news/roundup-innenminister-einigen-sich-zu-drohnenabwehr-und-12230885"
+        },
+        {
           "tag": "Pflege · Soziales",
-          "title": "Koalition entschärft Pflegereform: Pflegegrad 1 bleibt vorerst, Verhinderungspflege gesichert – IG Metall kritisiert Pläne zur Altersteilzeit",
-          "text": "Die Fraktionen von Union und SPD wollen Teile des Pflegeneuordnungsgesetzes zurücknehmen, wie aus einem Papier hervorgeht, das ZDFheute vorliegt. Der Pflegegrad 1 bleibt bis 30. Juni 2028 in bisheriger Form erhalten, mit monatlich 131 € Entlastungsbetrag und 42 € für Pflegehilfsmittel; danach soll ein Rechtsanspruch auf Pflegebegleitung greifen. Die Verhinderungspflege bleibt finanziell gesichert, dafür fällt die Erhöhung des Pflegegelds in den Pflegegraden 3 bis 5 um jeweils neun Euro geringer aus. IG-Metall-Chefin Christiane Benner nannte die geplante Abschaffung der Block-Altersteilzeit in der „Rheinischen Post“ einen schweren Fehler, weil Unternehmen dann keine Stellen mehr sozialverträglich frei machen könnten.",
-          "source": "ZDFheute (Pflegereform, 11:00 Uhr), 4.12.",
+          "title": "Koalition entschärft Pflegereform: Pflegegrad 1 bleibt bis Mitte 2028, Verhinderungspflege gesichert",
+          "text": "Die Fraktionen von Union und SPD wollen Teile des Pflegeneuordnungsgesetzes zurücknehmen, wie aus einem Papier hervorgeht, das ZDFheute vorliegt. Der Pflegegrad 1 bleibt bis 30. Juni 2028 in bisheriger Form erhalten, mit monatlich 131 € Entlastungsbetrag und 42 € für Pflegehilfsmittel; danach soll ein Rechtsanspruch auf Pflegebegleitung greifen. Die Verhinderungspflege bleibt finanziell gesichert, dafür fällt die Erhöhung des Pflegegelds in den Pflegegraden 3 bis 5 um jeweils neun Euro geringer aus.",
+          "source": "ZDFheute (11:00 Uhr), 4.12.",
           "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-aenderungen-koalition-spd-linnemann-100.html"
         },
         {
-          "tag": "Länder · Sachsen-Anhalt",
-          "title": "CDU-Abgeordnete lehnen SPD-Kandidatin Grimm-Benne ab – Siegmund stellt sich am Dienstag zur Wahl",
-          "text": "SPD und Grüne wollen Sozialministerin Petra Grimm-Benne heute als Gegenkandidatin zu AfD-Politiker Ulrich Siegmund für die Ministerpräsidentenwahl am Dienstag vorstellen. CDU-Fraktionsvize Tim Teßmann hält sie als Ministerpräsidentin für nicht vorstellbar, weitere CDU-Abgeordnete äußerten sich ähnlich; Fraktionschef Sven Schulze sagte, die CDU sei an dem Vorschlag nicht beteiligt gewesen. Im Landtag mit 83 Sitzen hat die AfD 39 Mandate – so viele wie CDU (15), SPD, Grüne und Linke (je 8) zusammen; das BSW (5) will sich enthalten. In den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten reicht die einfache Mehrheit. Die Klage der Grünen-Fraktion gegen die Gestaltung der Stimmzettel ist noch anhängig.",
-          "source": "dpa via taz (09:09 Uhr), 4.12.",
-          "url": "https://taz.de/Chaos-in-Sachsen-Anhalt/!6236100/"
-        },
-        {
-          "tag": "Außenpolitik · Sicherheit",
-          "title": "Wadephul reist am Montag nach China – nach Drohneneinschlag in Kiew liefert Berlin weitere Iris-T-Raketen, FDP-Politikerin fordert schärfere Reaktion",
-          "text": "Außenminister Johann Wadephul (CDU) reist auf Einladung seines Amtskollegen Wang Yi nach China; Anlass ist laut Pekinger Außenamt die neunte Runde des strategischen Dialogs über Diplomatie und Sicherheit am Montag. Nach dem Einschlag einer russischen Drohne nahe der deutschen Botschaft in Kiew überlässt Verteidigungsminister Boris Pistorius (SPD) der Ukraine kurzfristig weitere Lenkflugkörper für das System Iris-T SLM aus Bundeswehrbeständen. Die FDP-Europapolitikerin Marie-Agnes Strack-Zimmermann nannte die Einbestellung des russischen Botschafters im Deutschlandfunk unzureichend und forderte eine in Europa abgestimmte, deutlich schärfere Reaktion. Estlands Außenminister Margus Tsahkna drohte im RND für den Fall eines russischen Angriffs auf ein EU- oder Nato-Land mit einer Sperrung der Ostsee.",
-          "source": "ZDFheute-Ticker (China 05:28, Strack-Zimmermann 04:42, Estland 02:15, Iris-T 00:23 Uhr), 4.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
-          "tag": "Börse · Unternehmen · Handel",
-          "title": "DAX am Vormittag bei 25.825 Punkten leicht im Plus – Chipwerte unter Druck, Einzelhandel blickt verhalten aufs Weihnachtsgeschäft",
-          "text": "Der DAX eröffnete laut Handelsblatt 0,4 % tiefer bei 25.699 Punkten und drehte bis zum späten Vormittag leicht ins Plus auf 25.825 Punkte; der MDAX verlor 0,1 % auf 30.397 Punkte, der EuroStoxx 50 0,4 %. Nach einem Bericht über verfehlte Umsatzziele bei OpenAI gaben Infineon und Siemens Energy je rund 3 % nach, im MDAX verloren Aixtron, Suss Microtec, Jenoptik und Siltronic bis zu 5,2 %. Zalando fiel nach einer Abstufung durch die Deutsche Bank um 3,8 %; Ströer, CTS Eventim und Auto1 stiegen nach einer JPMorgan-Empfehlung um bis zu 4,4 %. Laut ifo-Umfrage erwarten nur 8,4 % der Einzelhändler ein gutes Weihnachtsgeschäft, 23,0 % sind eher pessimistisch. Am Donnerstag hatte der DAX bei 25.812,68 Punkten geschlossen; im Übernahmestreit will Unicredit am 4. Februar über einen Vertrauensentzug gegen alle sieben Commerzbank-Vorstände abstimmen lassen.",
-          "source": "dpa-AFX via Ariva (Eröffnung, 11:08 Uhr), 4.12.",
-          "url": "https://www.ariva.de/news/wdh-roundup-aktien-frankfurt-eroeffnung-wenig-bewegung-vor-12230647"
+          "tag": "Börse · Unternehmen",
+          "title": "DAX steigt nach schwachen US-Jobdaten auf 25.977 Punkte – Rheinmetall an der Spitze, Infineon Schlusslicht",
+          "text": "Der DAX legte am frühen Nachmittag um rund 0,6 % auf 25.977 Punkte zu und steuert auf den zweiten Wochengewinn in Folge zu; der MDAX gewann 0,3 % auf 30.524 Punkte, der EuroStoxx 50 ebenfalls 0,3 %. Der unerwartete Stellenrückgang in den USA dämpfte die Zinssorgen: Nach Einschätzung der Helaba bleibt eine Fed-Erhöhung in der kommenden Woche gerechtfertigt, weitere Schritte im nächsten Jahr würden aber unwahrscheinlicher. Rheinmetall stieg nach einem Bundeswehr-Auftrag für Übungsmunition um 4,8 %, Infineon verlor nach dem Bericht über verfehlte Umsatzziele bei OpenAI 2,8 %, Siemens Energy 1,4 %. Laut ifo-Umfrage erwarten nur 8,4 % der Einzelhändler ein gutes Weihnachtsgeschäft.",
+          "source": "dpa-AFX via boerse.de (früher Nachmittag), 4.12.",
+          "url": "https://www.boerse.de/nachrichten/Aktien-Frankfurt-Dax-wieder-auf-Erholungskurs-US-Jobdaten-mildern-Zinssorgen/38754346"
         }
       ]
     },
@@ -73,30 +73,30 @@
       "title": "Berlin",
       "items": [
         {
-          "tag": "Feuerwehr · Unfall",
-          "title": "73-Jährige stirbt bei Wohnungsbrand in Reinickendorf – nach Zusammenstoß mit BVG-Bus in Hermsdorf drei Schwerverletzte, darunter ein fünfjähriges Kind",
-          "text": "Bei dem Wohnungsbrand in der Scharnweberstraße in Reinickendorf ist am Donnerstagabend eine 73 Jahre alte Frau ums Leben gekommen; die Polizei bestätigte ihre Identität am Freitag. Die Wohnung im dritten Stock stand beim Eintreffen der Feuerwehr in Vollbrand, rund 40 Bewohner mussten das Haus verlassen und blieben unverletzt. 96 Einsatzkräfte löschten das Feuer nach etwa einer halben Stunde, die Kriminalpolizei ermittelt zur Ursache. Beim Zusammenstoß eines BVG-Busses mit einem Auto an der Kreuzung Burgfrauenstraße/Silvesterweg in Hermsdorf wurden am Donnerstag gegen 17 Uhr vier Menschen verletzt, drei davon schwer: Die Insassen des Autos, unter ihnen ein fünfjähriges Kind, mussten mit hydraulischem Gerät befreit werden, ein Rettungshubschrauber war im Einsatz. Eine Frau im Bus wurde leicht verletzt.",
-          "source": "dpa via Tagesspiegel (Wohnungsbrand, 11:25 Uhr), 4.12.",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-berliner-feuerwehr-findet-tote-73-jahrige-in-reinickendorf-16367291.html"
+          "tag": "Polizei · Feuerwehr",
+          "title": "Herrenloser Koffer am Brandenburger Tor unterbricht S-Bahn – Brandanschlag auf Kirchentür in Kreuzberg, 73-Jährige stirbt bei Wohnungsbrand",
+          "text": "Wegen eines vergessenen Koffers auf einem Bahnsteig sperrte die Polizei am Freitag gegen 11:30 Uhr die U- und S-Bahn-Zugänge am Brandenburger Tor; die Linien S1, S2, S25 und S26 waren zwischen Oranienburger Straße und Potsdamer Platz unterbrochen. Gefährliches wurde nicht gefunden, die Sperrungen sind aufgehoben. In der Taborstraße in Kreuzberg schütteten Unbekannte gegen 0:40 Uhr brennbare Flüssigkeit an die Eingangstür der evangelischen Kirche und zündeten sie an; Anwohner löschten, verletzt wurde niemand, ein politisches Motiv ist laut Polizei bisher nicht erkennbar. Beim Wohnungsbrand in der Scharnweberstraße in Reinickendorf starb am Donnerstagabend eine 73 Jahre alte Frau, rund 40 Bewohner blieben unverletzt.",
+          "source": "dpa via Tagesspiegel (Koffer, 13:20 Uhr), 4.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-grosser-polizeieinsatz-am-brandenburger-tor-wegen-herrenlosem-koffer-beendet-16369422.html"
         },
         {
           "tag": "Polizei · Justiz",
-          "title": "Schuss auf Lokal in Neukölln: Zivilfahnder nehmen zwei Männer mit geladenen Waffen fest – BKA sieht in Mafia-Schießereien nationale Herausforderung",
-          "text": "Im Neuköllner Körnerkiez ist am Donnerstagabend auf ein Lokal geschossen worden; verletzt wurde niemand. Zivilkräfte der Polizei hatten zwei verdächtige Männer zuvor beobachtet, stoppten nach dem Schuss in der Nähe ein Fahrzeug, nahmen beide fest und stellten zwei geladene Schusswaffen sicher. Das Bundeskriminalamt stuft die Schießereien türkischer Mafiabanden in Berlin und anderen Städten laut Tagesspiegel als nationale Herausforderung ein. In der Rigaer Straße waren in der Nacht zu Donnerstag Polizisten mit Pyrotechnik und Steinen angegriffen worden; dort steht am 15. Dezember die Räumung mehrerer Wohnungen an. Am Flughafen BER stahlen zwei Männer am Donnerstagmorgen einen Linienbus.",
-          "source": "Tagesspiegel (Neukölln, 07:48 Uhr), 4.12.",
-          "url": "https://www.tagesspiegel.de/berlin/auf-lokal-in-neukolln-geschossen-berliner-polizei-nimmt-zwei-manner-fest-16367693.html"
+          "title": "Geldwäsche-Razzia: 300 Polizisten durchsuchen 23 Objekte – zwei Festnahmen nach Schuss auf Lokal in Neukölln",
+          "text": "Rund 300 Polizeikräfte, darunter Spezialeinheiten, haben am Donnerstag 23 Geschäfts- und Privatadressen in sechs Berliner Bezirken sowie in Kleinmachnow, Panketal und Karlsruhe durchsucht. Die Staatsanwaltschaft Berlin ermittelt gegen zwölf Beschuldigte im Alter von 34 bis 60 Jahren wegen des Verdachts der Bildung einer kriminellen Vereinigung zur Geldwäsche: Die Gruppe soll mit rund 50 eigens gegründeten Firmen Erlöse aus Straftaten für Mitglieder arabischstämmiger Großfamilien in den legalen Wirtschaftskreislauf geschleust haben. Sichergestellt wurden mehr als 200.000 € Bargeld, Tresore, Laptops und Datenträger. Im Neuköllner Körnerkiez nahmen Zivilfahnder am Donnerstagabend nach einem Schuss auf ein Lokal zwei Männer fest und stellten zwei geladene Schusswaffen sicher; verletzt wurde niemand.",
+          "source": "news.de nach Polizei Berlin (Durchsuchungen), 4.12.",
+          "url": "https://www.news.de/lokales/860245225/polizei-einsatz-berlin-kriminalitaet-heute-am-04-12-2026/1/"
         },
         {
           "tag": "Senat · Silvester · Haushalt",
-          "title": "Umfrage: Drei Viertel der Berliner für Böllerverbot an Silvester – Senatskanzlei drängt auf Einsatz der Ordnungsämter, Stabilitätsrat prüft Haushalt",
-          "text": "In einer Umfrage sprechen sich 75 % der Berlinerinnen und Berliner für ein Verbot von Böllern und Feuerwerk an Silvester aus, 20 % wollen privates Feuerwerk weiter erlauben; unter Grünen-Anhängern liegt die Zustimmung bei 92 %, unter AfD-Anhängern sind 55 % dagegen. Innensenatorin Iris Spranger (SPD) wirbt bei der Innenministerkonferenz für eine Rechtsgrundlage, mit der Kommunen solche Verbote verhängen können. Die Senatskanzlei drängt zudem auf eine einheitliche Lösung für den Einsatz der bezirklichen Ordnungsämter in der Silvesternacht; das Unfallkrankenhaus meldet bereits zwei Kinder mit schweren Handverletzungen durch Böller. Pläne für Enteignungen bewerten laut derselben Umfrage 56 % negativ. Der Stabilitätsrat von Bund und Ländern lässt seit Donnerstag prüfen, ob Berlin eine Haushaltsnotlage droht; entschieden wird spätestens im Mai 2027.",
-          "source": "Tagesspiegel (Umfrage, 09:28 Uhr), 4.12.",
-          "url": "https://www.tagesspiegel.de/berlin/besonders-hohe-zustimmung-unter-grunen-anhangern-drei-viertel-der-berliner-sind-fur-ein-bollerverbot-an-silvester-16367833.html"
+          "title": "Sprangers Vorstoß für Böllerverbote scheitert in der Innenministerkonferenz – Umfrage: 75 % der Berliner dafür",
+          "text": "Innensenatorin Iris Spranger (SPD) hat in der Innenministerkonferenz keine Mehrheit für eine Öffnungsklausel im Sprengstoffgesetz bekommen, mit der Länder privates Silvesterfeuerwerk selbst regeln und etwa große Verbotszonen ausweisen könnten; Minister von CDU und CSU hielten die Probleme einzelner Großstädte nicht für einen Grund, Bundesrecht zu ändern. In einer Umfrage sprechen sich 75 % der Berlinerinnen und Berliner für ein Böllerverbot aus, 20 % wollen privates Feuerwerk weiter erlauben. Die Senatskanzlei drängt auf einen einheitlichen Einsatz der bezirklichen Ordnungsämter in der Silvesternacht. Der Stabilitätsrat von Bund und Ländern lässt seit Donnerstag prüfen, ob Berlin eine Haushaltsnotlage droht; entschieden wird spätestens im Mai 2027.",
+          "source": "dpa-AFX via Ariva (Innenministerkonferenz, 14:00 Uhr), 4.12.",
+          "url": "https://www.ariva.de/news/roundup-innenminister-einigen-sich-zu-drohnenabwehr-und-12230885"
         },
         {
-          "tag": "Verkehr · S-Bahn · Straße",
-          "title": "S-Bahn ab heute 21:45 Uhr auf acht Linien unterbrochen – Elsenbrücke am Samstag Richtung Friedrichshain eingeengt",
-          "text": "Ab Freitag, 21:45 Uhr, fahren bis Montag gegen 01:30 Uhr keine Züge zwischen Halensee und Westend (S41, S42, S46) sowie zwischen Schöneweide und Neukölln und zwischen Schöneweide und Treptower Park (S46, S47, S8, S85, S9); die S1 ist ab etwa 22 Uhr zwischen Schlachtensee und Botanischem Garten unterbrochen. Es fahren Ersatzbusse, für Fahrten zum BER sollte mehr Zeit eingeplant werden. Auf den Behelfsbrücken der Elsenbrücke werden am Samstag von 7 bis etwa 18 Uhr rund 20.000 Schrauben kontrolliert: In Richtung Friedrichshain bleibt durchgehend nur ein Teil der Fahrstreifen frei, mindestens eine Spur ist immer offen; Fußgänger, Radfahrer und BVG-Busse sind nicht betroffen. Am Freitag soll außerdem der seit 2020 gesperrte zweite Zugang zum U-Bahnhof Hermannplatz wieder öffnen.",
+          "tag": "Verkehr · Veranstaltungen",
+          "title": "S-Bahn ab heute 21:45 Uhr auf acht Linien unterbrochen – Elsenbrücke am Samstag eingeengt, Grünen-Parteitag bis Sonntag in Berlin",
+          "text": "Ab Freitag, 21:45 Uhr, fahren bis Montag gegen 01:30 Uhr keine Züge zwischen Halensee und Westend (S41, S42, S46) sowie zwischen Schöneweide und Neukölln und zwischen Schöneweide und Treptower Park (S46, S47, S8, S85, S9); die S1 ist ab etwa 22 Uhr zwischen Schlachtensee und Botanischem Garten unterbrochen. Es fahren Ersatzbusse, für Fahrten zum BER sollte mehr Zeit eingeplant werden. Auf der Elsenbrücke bleibt am Samstag von 7 bis etwa 18 Uhr in Richtung Friedrichshain nur ein Teil der Fahrstreifen frei. Die seit rund einem Jahr bestehende Teilsperrung der Lietzenburger Straße in Wilmersdorf wegen der Erneuerung von Fernwärmeleitungen dauert laut Tagesspiegel länger als geplant. In Berlin hat am Freitag der dreitägige Bundesparteitag der Grünen begonnen; Parteichefin Franziska Brantner will noch am Abend über eine Satzungsänderung abstimmen lassen, die das Landgericht Berlin in der per Urabstimmung beschlossenen Form für rechtswidrig erklärt hatte.",
           "source": "Berliner Kurier (S-Bahn-Sperrungen), 3.12.",
           "url": "https://www.berliner-kurier.de/article/berlin-s-bahn-sperrungen-8-linien-suedosten-ber-10663823"
         }
@@ -108,38 +108,38 @@
       "items": [
         {
           "tag": "Ukraine · Russland",
-          "title": "Dritter Tag schwerer Angriffe auf Kiew: mindestens zehn Tote – Moskau bestellt Botschafter Londons und Paris’ ein, Kreml warnt Polen",
-          "text": "Bei russischen Angriffen auf Kiew wurden laut RTÉ mindestens zehn Menschen getötet, vier davon in einem Einkaufszentrum im Stadtteil Obolon; aus Saporischschja meldete die Polizei sechs weitere Tote. Ein UN-Sprecher sprach von einigen der heftigsten Angriffe seit Beginn der Invasion 2022. Russland bestellte die Botschafter Großbritanniens und Frankreichs wegen eines angeblichen Gesprächsprotokolls von Emmanuel Macron und Andy Burnham ein, das London und Paris als Fälschung bezeichnen, und warnte Polen davor, russische Raketen über der Ukraine abzuschießen. Das russische Verteidigungsministerium meldete den Abschuss von 918 ukrainischen Drohnen in einer Nacht. In Washington berieten Sicherheitsberater aus Deutschland, Frankreich und Großbritannien mit den US-Gesandten Witkoff und Kushner; Details wurden nicht bekannt.",
-          "source": "RTÉ (01:35 Uhr), 4.12.",
-          "url": "https://www.rte.ie/news/world/2026/1204/1601661-ukraine-russia-strike/"
+          "title": "Ukraine greift Sprengstofffabrik im Gebiet Nischni Nowgorod an – Stromausfälle in Dnipro, Sicherheitsberater bei Rubio",
+          "text": "Die Ukraine hat nach eigenen Angaben mit Langstreckendrohnen militärische Ziele im russischen Gebiet Nischni Nowgorod angegriffen; Präsident Wolodymyr Selenskyj sprach von einem der größten Sprengstoffhersteller Russlands. Ukrainische Kanäle nannten ein Werk in Dserschinsk, das russische Portal Astra zudem ein Munitionsdepot. Moskau bestätigte nur Drohnenangriffe auf die Region und meldete landesweit 332 abgeschossene Drohnen. Russland griff Umspannwerke bei Kiew und in Dnipro an, der Versorger DTEK meldet großflächige Stromausfälle im Gebiet Dnipropetrowsk; laut Energieminister Denys Schmyhal wurden seit Monatsbeginn mehr als 40 Energieanlagen beschossen. Im besetzten Skadowsk starben nach Angaben der von Moskau eingesetzten Verwaltung mindestens vier Menschen, unabhängig prüfen lässt sich das nicht. In Kiew waren bei den Angriffen der Vortage laut RTÉ mindestens zehn Menschen getötet worden. US-Außenminister Marco Rubio empfängt am Freitag die Sicherheitsberater Deutschlands, Frankreichs und Großbritanniens.",
+          "source": "dpa-AFX via Ariva (12:34 Uhr), 4.12.",
+          "url": "https://www.ariva.de/news/roundup-berichte-ukrainischer-drohnenangriff-auf-12230770"
+        },
+        {
+          "tag": "Iran · Golf · Öl",
+          "title": "Revolutionsgarden melden drei Tanker-Explosionen in der Straße von Hormus – Teheran will Meerenge geschlossen halten, Brent fällt auf 90,51 $",
+          "text": "Irans Revolutionsgarden erklärten, seit Donnerstagabend seien drei Tanker nach Minentreffern explodiert und in Brand geraten, zwei weitere hätten umgedreht; unabhängig bestätigt ist das nicht. Die britische Seefahrtsbehörde UKMTO meldete einen Maschinenraumbrand auf einem Tanker im Golf von Oman mit mehreren verletzten Besatzungsmitgliedern, die Ursache ist unklar. Das US-Regionalkommando Centcom hat nach eigenen Angaben bis 3. Dezember 163 Handelsschiffe abgewiesen; Iran nannte die Blockade vor dem UN-Sicherheitsrat rechtswidrig. Der iranische Politiker Mohsen Rezaei sagte, die Meerenge bleibe geschlossen, bis sieben Bedingungen Teherans erfüllt seien. US-Präsident Donald Trump nannte es sinnvoll, israelische Angriffe auf Iran nach der Bildung einer neuen Regierung wieder aufzunehmen; entschieden sei nichts. Die saudisch geführte Koalition fing erneut einen auf Riad gerichteten Marschflugkörper der Huthi ab. Brent-Öl verbilligte sich um 2,6 % auf 90,51 $ je Barrel.",
+          "source": "Gulf News (Liveblog), 4.12.",
+          "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828"
+        },
+        {
+          "tag": "Israel · Regierung",
+          "title": "Sechs Abgeordnete aus Bennetts Partei wechseln zu Eisenkot – er kündigt für nächste Woche notfalls eine Notstandsregierung an",
+          "text": "Sechs Abgeordnete der Partei B’Yachad von Naftali Bennett haben sich dem mit der Regierungsbildung beauftragten Gadi Eisenkot angeschlossen und laut Jerusalem Post zwei Ministerien zugesichert bekommen. Eisenkot erklärte, er strebe eine breite Koalition an, werde aber in der kommenden Woche eine nationale Notstandsregierung bilden, falls die Gespräche scheitern. Benjamin Netanjahu bot Berichten zufolge für eine Einheitsregierung an, die Justizreform einzufrieren und eine Untersuchung des 7. Oktober unter einem bestimmten Richter zuzulassen; Eisenkot warf ihm vor, die Öffentlichkeit manipulieren zu wollen. Ultraorthodoxe Rabbiner beraten noch über die vorgeschlagene Regelung zur Wehrpflicht. Eisenkots Mandat läuft am Sonntag aus und kann verlängert werden.",
+          "source": "Jerusalem Post (Liveblog), 4.12.",
+          "url": "https://www.jpost.com/israel-election-2026/2026-12-04/live-updates-917084"
         },
         {
           "tag": "Russland · Atomanlage",
           "title": "Fünf Tote bei Zwischenfall im russischen Atomforschungszentrum Sarow – Behörden: keine Gefahr für die Bevölkerung",
-          "text": "Im Allrussischen Forschungszentrum für experimentelle Physik in der geschlossenen Stadt Sarow (Gebiet Nischni Nowgorod) sind am Donnerstagabend bei einem Zwischenfall fünf Menschen ums Leben gekommen. Das Institut sprach von schwerwiegenden Folgen bei planmäßigen Arbeiten an einem Produktionsstandort; der Unfall habe sich nicht im nuklearen Teil der Anlage ereignet, die Strahlung liege im Normbereich. Eine Gefahr für Bevölkerung und Umwelt bestehe nicht. Zur Ursache machten die Behörden zunächst keine Angaben.",
-          "source": "ZDFheute-Ticker (03:59 Uhr), 4.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
-          "tag": "Iran · Golf · Öl",
-          "title": "Riad fängt zweiten Tag in Folge Rakete ab, Iran meldet Tanker-Explosion in der Straße von Hormus – Bericht: Netanjahu drängt Trump zu neuer Großoperation",
-          "text": "Die saudisch geführte Koalition fing nach eigenen Angaben den zweiten Tag in Folge einen auf Riad gerichteten Marschflugkörper ab; am Vortag hatten Trümmer vier Menschen verletzt. Irans Revolutionsgarden erklärten, ein Öltanker sei beim Versuch, die Straße von Hormus unter dem Schutz von US-Militärflugzeugen zu verlassen, auf eine Seemine gelaufen und explodiert. Laut UN-Generalsekretär wurden in der Region in diesem Jahr mindestens 150 Handelsschiffe angegriffen. Israels Premier Benjamin Netanjahu drängt nach Darstellung des New-York-Times-Reporters Jonathan Swan die US-Regierung zu einer weiteren Runde großer Kampfhandlungen gegen Iran; Trump nannte es laut der Nachrichtenagentur ANI sinnvoll, israelische Angriffe nach der Bildung einer neuen Regierung wieder aufzunehmen. US-Rohöl der Sorte WTI verbilligte sich am Freitagmorgen um 1 % auf 83,49 $ je Barrel.",
-          "source": "Al Jazeera (Liveblog), 4.12.",
-          "url": "https://aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
-        },
-        {
-          "tag": "Israel · Regierung",
-          "title": "Eisenkot nach Treffen seines Blocks vorsichtig optimistisch – Thora-Judentum will frühestens Samstagabend entscheiden",
-          "text": "Der mit der Regierungsbildung beauftragte frühere Armeechef Gadi Eisenkot erklärte nach einem Treffen mit den Spitzen seines Oppositionsblocks, man habe sich auf die nächsten Schritte geeinigt, um so schnell wie möglich eine neue Regierung zu bilden. Seine Partei „Yashar“ und das ultraorthodoxe Vereinigte Thora-Judentum hatten sich laut israelischen Medien auf einen Rahmen zur Wehrdienstbefreiung verständigt; dessen Fraktionschef Yaakov Asher will vor Samstagabend nichts abschließen. Rechnerisch käme das Bündnis auf 62 von 120 Mandaten. Eisenkots Mandat läuft am Sonntag ab und kann verlängert werden. In Kafr Qasim wurde ein jüdischer Israeli wegen Terrorismus angeklagt, der fünf arabische Fußgänger angefahren haben soll.",
-          "source": "ZDFheute-Ticker (02:28 Uhr), 4.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "text": "Im Allrussischen Forschungszentrum für experimentelle Physik in der geschlossenen Stadt Sarow (Gebiet Nischni Nowgorod) sind am Donnerstagabend bei einem Zwischenfall fünf Menschen ums Leben gekommen. Das Institut sprach von schwerwiegenden Folgen bei planmäßigen Arbeiten an einem Produktionsstandort; der Unfall habe sich nicht im nuklearen Teil der Anlage ereignet, die Strahlung liege im Normbereich. Zur Ursache machten die Behörden zunächst keine Angaben.",
+          "source": "Kyiv Independent, 4.12.",
+          "url": "https://kyivindependent.com/breaking-5-dead-after-serious-incident-at-russian-nuclear-research-facility/"
         },
         {
           "tag": "Kurz notiert",
-          "title": "62 Tote bei Ausschreitungen in Papua – González zurück in Venezuela – USA: 29,8 Millionen ohne Krankenversicherung – 40 Grad in Sydney",
-          "text": "In der indonesischen Provinz Papua kamen bei Ausschreitungen laut Polizei mindestens 62 Menschen ums Leben, 69 wurden verletzt und mehr als 11.000 Einwohner in Sicherheit gebracht; Auslöser waren Gerüchte über getötete Studenten auf Sulawesi. Der venezolanische Oppositionspolitiker Edmundo González ist nach mehr als zwei Jahren im spanischen Exil in seine Heimat zurückgekehrt. In den USA waren von Februar bis Juni 8,8 % der Bevölkerung, rund 29,8 Millionen Menschen, nicht krankenversichert (2025: 8,3 %). In Sydney stiegen die Temperaturen auf bis zu 40 Grad, im Stadtgebiet gilt ein Feuerverbot im Freien. Die Gaza-Stabilisierungstruppe will binnen 60 Tagen die ersten 500 Soldaten aufnehmen; China plant Regeln gegen emotionale Abhängigkeit von humanoiden Robotern.",
-          "source": "ZDFheute-Ticker (Papua 03:29, USA 04:55, Sydney 04:30, China 03:57, Venezuela 00:54, Gaza 00:40 Uhr), 4.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "title": "OECD hebt Wachstumsprognose auf 3,2 % – Indiens Notenbank erhöht Leitzins auf 6 % – Konferenz zur russischen Schattenflotte – 62 Tote in Papua",
+          "text": "Die OECD erwartet für 2026 nun ein weltweites Wachstum von 3,2 % statt 2,9 % und für 2027 von 3,0 %. Indiens Zentralbank hob ihren Leitzins um 50 Basispunkte auf 6 % an. In Paris berieten Frankreich und Großbritannien mit Dutzenden Staaten über ein schärferes Vorgehen gegen die Schattenflotte, mit der Russland Ölsanktionen umgeht. In Bagdad demonstrierten Zehntausende Anhänger des Geistlichen Muqtada al-Sadr für die von Ministerpräsident Ali Al Zaidi angestrebte Entwaffnung bewaffneter Gruppen. In der indonesischen Provinz Papua kamen bei Ausschreitungen laut Polizei mindestens 62 Menschen ums Leben, mehr als 11.000 Einwohner wurden in Sicherheit gebracht.",
+          "source": "Gulf News (OECD, Indien, Bagdad), 4.12.",
+          "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828"
         }
       ]
     },
@@ -149,68 +149,68 @@
       "items": [
         {
           "tag": "Markt",
-          "title": "Bitcoin bei 51.377 $ knapp über dem 24-Stunden-Tief von 50.091 $ – Ether legt auf 1.573 $ zu, Angst-und-Gier-Index bei 6",
-          "text": "CoinGecko zeigte um 11:40 Uhr MEZ 51.377 $ für Bitcoin (−3,1 % in 24 Stunden, 24-Stunden-Spanne 50.091 bis 54.919 $) und 1.573 $ für Ether (+3,1 %, Spanne 1.488 bis 1.657 $). Das Handelsblatt sah Bitcoin am Morgen auf Wochensicht bis zu 18 % im Minus und auf dem tiefsten Stand seit mehr als zwei Jahren. Der Angst-und-Gier-Index fiel laut Aktiencheck von 13 auf 6; binnen 24 Stunden wurden Bitcoin-Positionen im Wert von 1,28 Mrd. $ zwangsweise aufgelöst. Auslöser des Einbruchs bleibt die Debatte um quantensichere Verschlüsselung nach Warnungen von US-Behörden; Coinbase-Chef Brian Armstrong hat das Thema zur obersten Priorität erklärt, sieht aber keine unmittelbare Bedrohung.",
-          "impact": "Bitcoin hält sich bisher über 50.000 $, die Erholung vom Tief ist aber gering, während Ether sich besser behauptet. Kurzfristig hängt die Richtung am US-Arbeitsmarktbericht um 14:30 Uhr und an der Stimmung bei Technologiewerten.",
-          "source": "CoinGecko (Bitcoin-Kurs, 11:40 Uhr MEZ), 4.12.",
+          "title": "Bitcoin nach kurzer Erholung wieder bei 51.022 $ – Ether fällt auf 1.558 $, neunter Wochenverlust in Folge zeichnet sich ab",
+          "text": "CoinGecko zeigte um 16:39 Uhr MEZ 51.022 $ für Bitcoin (−5,7 % in 24 Stunden, 24-Stunden-Spanne 50.091 bis 54.919 $) und 1.558 $ für Ether (−2,6 %, Spanne 1.534 bis 1.657 $). Nach dem US-Arbeitsmarktbericht war Bitcoin laut TokenPost kurz auf rund 52.500 $ gestiegen, gab die Gewinne aber wieder ab. In der Nacht hatte der Kurs laut Bitcoin Magazine mit 50.018 $ den tiefsten Stand seit mehr als zwei Jahren erreicht; auf Wochensicht liegt er rund 15 % im Minus und steuert laut CoinDesk auf den neunten Wochenverlust in Folge zu. Der Kurs liegt damit unter dem sogenannten realisierten Preis von rund 52.800 $, dem durchschnittlichen Einstandskurs aller Bestände. Der Angst-und-Gier-Index steht laut Aktiencheck bei 6. Auslöser des Einbruchs bleibt die Debatte um quantensichere Verschlüsselung; US-Behörden sehen laut CoinDesk keine unmittelbare, umfassende Bedrohung.",
+          "impact": "Die Erholung nach den Jobdaten hat nicht gehalten, Bitcoin notiert wieder nahe der Marke von 50.000 $, die in der Nacht knapp verteidigt wurde. Die Richtung hängt kurzfristig an den US-Technologiewerten und an den ETF-Flüssen vom Freitag.",
+          "source": "CoinGecko (Kurse, 16:39 Uhr MEZ), 4.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin"
         },
         {
-          "tag": "ETF-Flüsse · Krypto-Aktien",
-          "title": "US-Spot-Bitcoin-ETFs verlieren am Donnerstag netto 715,6 Mio. $ – Strategy schließt 15,5 % tiefer auf 52-Wochen-Tief",
-          "text": "Die US-Spot-Bitcoin-ETFs verzeichneten am Donnerstag laut Farside Investors einen Nettoabfluss von 715,6 Mio. $; am stärksten betroffen waren BlackRocks IBIT (−420,4 Mio. $), Fidelitys FBTC (−203,6 Mio. $) und Grayscales GBTC (−59,4 Mio. $). Zusammen mit den Ether-ETFs summierten sich die Abflüsse laut Coinotag auf 870,9 Mio. $. Am Mittwoch hatte es nach zehn Abflusstagen noch einen Zufluss von rund 190 Mio. $ gegeben, im November waren rund 6,2 Mrd. $ abgeflossen. Die Aktie von Strategy, das 852.500 Bitcoin hält, schloss 15,49 % tiefer bei 70,96 $ auf einem 52-Wochen-Tief, Coinbase verlor 9,92 %.",
-          "impact": "Die Zahlen beantworten die offene Frage vom Morgen: Institutionelle Anleger haben den Einbruch am Donnerstag unter dem Strich zum Ausstieg genutzt. Hält der Abfluss an, fehlt dem Markt ein wichtiger Käufer.",
-          "source": "Blockchain.News (Farside-Daten), 3.12.",
-          "url": "https://blockchain.news/flashnews/bitcoin-etfs-715-6m-net-outflow-dec-3"
+          "tag": "Fed · US-Daten",
+          "title": "US-Wirtschaft verliert im November überraschend 6.000 Stellen – Arbeitslosenquote sinkt auf 4,0 %, Fed-Erhöhung bleibt eingepreist",
+          "text": "Statt des erwarteten Zuwachses von 86.000 Stellen meldete das US-Arbeitsministerium für November einen Rückgang um 6.000. Der Oktoberwert wurde von 165.000 auf 144.000 gesenkt, der September von 60.000 auf 3.000 – zusammen 78.000 weniger. Die Arbeitslosenquote fiel dennoch von 4,1 auf 4,0 %, weil laut Aktiencheck die Zahl der Erwerbspersonen um rund 178.000 schrumpfte; die Erwerbsquote sank auf 61,8 %. Die Stundenlöhne stiegen um 0,2 % zum Vormonat und 3,0 % zum Vorjahr. Am Terminmarkt wird für den 9. Dezember weiter eine Zinserhöhung um einen Viertelpunkt erwartet, die Wahrscheinlichkeit wird mit rund 88 bis 92 % angegeben; laut Dow Jones sind für 2027 mindestens zwei weitere Schritte eingepreist. Die Rendite zehnjähriger US-Staatsanleihen sank um 4 Basispunkte auf 5,04 %, der Dollar-Index verlor 0,3 %.",
+          "impact": "Der schwache Bericht ändert an der erwarteten Zinserhöhung kaum etwas, dämpft aber die Erwartung weiterer Schritte im nächsten Jahr; Renditen und Dollar gaben leicht nach. Das nimmt etwas Zinsdruck von Bitcoin, wurde am Freitag aber von der Schwäche der Technologiewerte überlagert.",
+          "source": "Dow Jones via finanzen.net (Arbeitsmarktbericht), 4.12.",
+          "url": "https://www.finanzen.net/nachricht/aktien/us-wirtschaft-baut-stellen-ab-arbeitslosenquote-sinkt-16102641"
         },
         {
           "tag": "KI · Tech-Aktien",
-          "title": "Bericht über verfehlte OpenAI-Umsatzziele drückt Asiens Börsen: Kospi −4,72 %, Nasdaq-100-Futures bis zu 2,2 % im Minus – Anthropic rückt in den Nasdaq 100 auf",
-          "text": "Laut Wall Street Journal lag der annualisierte Umsatz von OpenAI Ende November bei rund 50 Mrd. $, kaum verändert gegenüber dem Stand zwei Monate zuvor und fast 20 % unter dem internen Quartalsziel. Der südkoreanische Kospi drehte daraufhin von knapp 3 % Plus ins Minus und schloss 4,72 % tiefer bei 5.257,59 Punkten, Tokio und Taipeh verloren laut Malay Mail mehr als 2 %. Die Futures auf den Nasdaq 100 fielen um bis zu 2,2 %, die auf den S&P 500 um 1,1 %; Nvidia gab nachbörslich knapp 3 % nach. Gold fiel um mehr als 2 % unter 3.650 $ je Unze. Die Nasdaq nimmt Anthropic zum 21. Dezember in den Nasdaq 100 auf.",
-          "impact": "Bitcoin bewegt sich häufig im Gleichlauf mit US-Technologiewerten. Schwache Nasdaq-Futures erschweren eine Erholung, zumal die Quanten-Debatte den Markt ohnehin belastet; ein schwacher Start an der Wall Street würde den Druck erhöhen.",
-          "source": "News USA Today (08:10 Uhr MEZ), 4.12.",
-          "url": "https://news-usa.today/openai-revenue-stall-triggers-asian-stock-selloff-nasdaq-futures-drop-2-2/"
+          "title": "Wall Street: Nasdaq 100 fällt im frühen Handel um mehr als 2 % – Bericht über verfehlte OpenAI-Umsatzziele belastet KI-Werte",
+          "text": "Im frühen New Yorker Handel sank der Nasdaq 100 um mehr als 2 % auf 26.984 Punkte, der S&P 500 verlor 1,1 % auf 7.323 Punkte, der Dow Jones hielt sich mit 51.190 Punkten 0,1 % im Plus. Auslöser ist ein Bericht des Wall Street Journal, wonach der annualisierte Umsatz von OpenAI Ende November bei rund 50 Mrd. $ lag – kaum verändert gegenüber dem Stand zwei Monate zuvor und rund 20 % unter dem internen Ziel. Vorbörslich hatten CoreWeave rund 6 %, Nvidia 4,4 % sowie Intel, AMD und Micron bis zu 4,7 % verloren. In Seoul war der Kospi zuvor 4,72 % tiefer aus dem Handel gegangen. Gold gab um 0,7 % auf rund 3.707 $ je Unze nach.",
+          "impact": "Bitcoin bewegt sich häufig im Gleichlauf mit US-Technologiewerten. Solange der Nasdaq unter Druck steht, fehlt Rückenwind für eine Erholung, zumal die Quanten-Debatte den Markt zusätzlich belastet.",
+          "source": "dpa-AFX via Ariva (früher Handel, 16:02 Uhr), 4.12.",
+          "url": "https://www.ariva.de/news/aktien-new-york-neue-ki-sorgen-belasten-nasdaq-jobdaten-12231063"
         },
         {
-          "tag": "Fed · US-Daten",
-          "title": "US-Arbeitsmarktbericht um 14:30 Uhr: 90.000 neue Stellen erwartet – Fed-Erhöhung am 9. Dezember laut CME FedWatch zu 88,9 % eingepreist",
-          "text": "Für den November-Bericht erwarten Ökonomen rund 90.000 neue Stellen außerhalb der Landwirtschaft nach etwa 165.000 im Oktober und eine unveränderte Arbeitslosenquote von 4,1 %. Die Terminmärkte preisen laut CME FedWatch zu 88,9 % eine Zinserhöhung um einen Viertelpunkt am 9. Dezember ein; nach Einschätzung von QC Partners bräuchte es eine außergewöhnlich große negative Überraschung, um die Fed davon abzubringen. Die Rendite zehnjähriger US-Staatsanleihen sank am Freitagmorgen um 3 Basispunkte auf 5,06 %. Am Donnerstag waren die Erstanträge auf Arbeitslosenhilfe auf 181.000 gefallen, der ISM-Index der Dienstleister stieg auf 55,8, seine Beschäftigungskomponente sank jedoch auf 48,9. S&P 500 (7.405,98; +0,06 %) und Nasdaq Composite (24.773,02; +0,34 %) hatten am Donnerstag leicht höher geschlossen.",
-          "impact": "Ein Stellenzuwachs deutlich über den Erwartungen würde die Zinserwartungen festigen und zinslose Anlagen wie Bitcoin zusätzlich belasten. Ein schwacher Bericht nähme etwas Zinsdruck heraus, könnte aber die Sorgen um Konjunktur und Technologiewerte verstärken.",
-          "source": "Handelsblatt (Erwartungen, 09:16 Uhr), 4.12.",
-          "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-verliert-zu-handelsbeginn-us-jobdaten-im-fokus/100275023.html"
+          "tag": "ETF-Flüsse · Krypto-Aktien",
+          "title": "US-Spot-Bitcoin-ETFs verlieren am Donnerstag netto 715,6 Mio. $ – größter Abfluss seit Ende Mai, Strategy vorbörslich bei rund 70,75 $",
+          "text": "Die US-Spot-Bitcoin-ETFs verzeichneten am Donnerstag einen Nettoabfluss von 715,6 Mio. $, laut CoinDesk den größten seit Ende Mai. Am stärksten betroffen waren BlackRocks IBIT (−420,4 Mio. $) und Fidelitys FBTC (−203,6 Mio. $); einzig der Morgan-Stanley-Fonds MSBT verbuchte mit 4,5 Mio. $ einen Zufluss. Am Donnerstag wurden laut Bitcoin Magazine Krypto-Positionen im Wert von mehr als 2,7 Mrd. $ zwangsweise aufgelöst. Die Aktie von Strategy, das 852.500 Bitcoin zu einem Durchschnittspreis von 75.424 $ hält, notierte am Freitag vorbörslich bei rund 70,75 $, Coinbase bei rund 96,95 $. Die Zahlen für Freitag werden erst nach US-Börsenschluss veröffentlicht.",
+          "impact": "Institutionelle Anleger haben den Einbruch am Donnerstag unter dem Strich zum Ausstieg genutzt. Setzt sich der Abfluss am Freitag fort, fehlt dem Markt weiter ein wichtiger Käufer.",
+          "source": "Bitcoin Magazine (ETF-Daten, Strategy), 4.12.",
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-50000-test-jobs-report"
         },
         {
           "tag": "Termin",
-          "title": "Fr 4.12.: US-Arbeitsmarktbericht, Grimm-Benne-Vorstellung, S-Bahn-Sperrungen ab dem Abend",
-          "text": "Um 14:30 Uhr MEZ kommt der US-Arbeitsmarktbericht für November (erwartet rund 90.000 neue Stellen, Arbeitslosenquote 4,1 %). SPD und Grüne in Sachsen-Anhalt wollen ihre Kandidatin Petra Grimm-Benne vorstellen. In Berlin soll der zweite Zugang zum U-Bahnhof Hermannplatz öffnen; ab 21:45 Uhr sind bis Montag, 01:30 Uhr, die Ringbahn zwischen Halensee und Westend, die Strecken ab Schöneweide Richtung Neukölln und Treptower Park sowie ab etwa 22 Uhr die S1 zwischen Schlachtensee und Botanischem Garten unterbrochen.",
+          "title": "Fr 4.12.: S-Bahn-Sperrungen ab dem Abend, Grünen-Parteitag, Beratungen in Washington",
+          "text": "Ab 21:45 Uhr sind bis Montag, 01:30 Uhr, die Ringbahn zwischen Halensee und Westend, die Strecken ab Schöneweide Richtung Neukölln und Treptower Park sowie ab etwa 22 Uhr die S1 zwischen Schlachtensee und Botanischem Garten unterbrochen. Die Grünen wollen auf ihrem Bundesparteitag in Berlin am Abend über die Satzungsänderung abstimmen. In Washington trifft US-Außenminister Rubio die Sicherheitsberater Deutschlands, Frankreichs und Großbritanniens.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "5.–7.12.: Elsenbrücke eingeengt, Entscheidung des Thora-Judentums, Wadephul in China",
-          "text": "Am Samstag werden von 7 bis etwa 18 Uhr die Behelfsbrücken der Elsenbrücke kontrolliert, in Richtung Friedrichshain ist mit Stau zu rechnen. Das Vereinigte Thora-Judentum will frühestens am Samstagabend über den Rahmen mit Gadi Eisenkot entscheiden; dessen Mandat läuft am Sonntag ab und kann verlängert werden. Am Montag nimmt Außenminister Wadephul in China am strategischen Dialog teil. Vom 7. bis 11. Dezember ist die Ringbahn jeweils von 22:00 bis 01:30 Uhr zwischen Westend und Beusselstraße gesperrt.",
+          "title": "5.–7.12.: Elsenbrücke eingeengt, Grünen-Parteitag, Frist für Eisenkot, Wadephul in China",
+          "text": "Am Samstag werden von 7 bis etwa 18 Uhr die Behelfsbrücken der Elsenbrücke kontrolliert, in Richtung Friedrichshain ist mit Stau zu rechnen. Der Grünen-Parteitag dauert bis Sonntag, die inhaltlichen Beratungen beginnen am Samstag. Das Mandat von Gadi Eisenkot zur Regierungsbildung läuft am Sonntag ab und kann verlängert werden. Am Montag nimmt Außenminister Wadephul in China am strategischen Dialog teil; die CDU-Spitzengremien tagen, und die Linke in Sachsen-Anhalt entscheidet über die Kandidatur von Eva von Angern.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "8.–10.12.: Ministerpräsidentenwahl in Sachsen-Anhalt, Zinsentscheid der Fed, US-Verbraucherpreise",
-          "text": "Am Dienstag, 8. Dezember, stellt sich Ulrich Siegmund (AfD) im Magdeburger Landtag zur Wahl. Die Fed entscheidet am 9. Dezember um 20:00 Uhr MEZ; der Markt erwartet eine Erhöhung um einen Viertelpunkt. Am 10. Dezember folgen die US-Verbraucherpreise für November.",
+          "text": "Am Dienstag, 8. Dezember, wählt der Magdeburger Landtag; es kandidieren Ulrich Siegmund (AfD), Petra Grimm-Benne (SPD) und bislang Eva von Angern (Linke). Die Fed entscheidet am 9. Dezember um 20:00 Uhr MEZ; der Markt erwartet eine Erhöhung um einen Viertelpunkt. Am 10. Dezember folgen die US-Verbraucherpreise für November.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "14.–18.12.: Räumungstermin in der Rigaer Straße, Zinsentscheid der EZB",
-          "text": "Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße geräumt werden, es wird mit einem Großeinsatz der Polizei gerechnet. Am 16. Dezember tritt der Deutsche Jürgen Ebner sein Amt als Europol-Chef an. Die EZB entscheidet am 17. Dezember über die Zinsen.",
+          "text": "Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße geräumt werden, es wird mit einem Großeinsatz der Polizei gerechnet. Die EZB entscheidet am 17. Dezember über die Zinsen.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "21.12.: Anthropic wird in den Nasdaq 100 aufgenommen",
-          "text": "Die Indexänderung wird laut Nasdaq am 21. Dezember wirksam. Am 4. Februar findet die außerordentliche Hauptversammlung der Commerzbank statt; über Berlins Haushaltslage entscheidet der Stabilitätsrat spätestens im Mai 2027.",
+          "text": "Die Indexänderung wird laut Nasdaq am 21. Dezember wirksam. Über Berlins Haushaltslage entscheidet der Stabilitätsrat spätestens im Mai 2027.",
           "source": "",
           "url": ""
         }

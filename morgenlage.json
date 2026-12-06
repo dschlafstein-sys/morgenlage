@@ -1,19 +1,19 @@
 {
   "date": "Sonntag, 6. Dezember 2026",
-  "stand": "11:44",
+  "stand": "16:48",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "44.730 $",
-      "change": "+0,5 % in 24 h (Stand 6.12., ca. 11:40 MEZ · CoinGecko; 24-Stunden-Umsatz 66,7 Mrd. $)",
+      "value": "46.780 $",
+      "change": "+10,3 % in 24 h (Stand 6.12., 16:39 MEZ · CoinGecko; 24-Stunden-Umsatz 54,2 Mrd. $)",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.410 $",
-      "change": "−0,2 % in 24 h (Stand 6.12., ca. 11:40 MEZ · CoinGecko; 24-Stunden-Umsatz 30,1 Mrd. $)",
-      "dir": "down"
+      "value": "1.441 $",
+      "change": "+10,8 % in 24 h (Stand 6.12., 16:39 MEZ · CoinGecko; 24-Stunden-Umsatz 20,7 Mrd. $)",
+      "dir": "up"
     },
     {
       "label": "US-Leitzins (Fed)",
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin hält sich über 44.000 $: CoinGecko zeigte gegen 11:40 Uhr MEZ 44.730 $ (+0,5 % in 24 Stunden), Ether stand bei 1.410 $ (−0,2 %). OpenAI und Anthropic haben erklärt, die von ihnen entdeckten Schwächen in Verschlüsselungsverfahren seien keine unmittelbare Bedrohung; auf Wochensicht liegt Bitcoin weiter rund ein Viertel im Minus. Am Mittwoch entscheidet die Fed, der Markt erwartet eine Zinserhöhung um einen Viertelpunkt.",
-    "Bund und Wirtschaft: Vor der Ministerpräsidentenwahl in Sachsen-Anhalt am Dienstag droht CDU-Generalsekretärin Hoppermann Abgeordneten, die den AfD-Kandidaten Siegmund ins Amt bringen, mit dem Ende ihrer Parteizugehörigkeit. Die Grünen beenden heute ihren Parteitag mit Beschlüssen zu künstlicher Intelligenz. Die deutschen Exporte dürften 2026 laut GTAI um 4,6 % auf den Rekord von rund 1,645 Billionen € steigen, während die deutschen Autobauer laut EY im dritten Quartal 5,8 % Umsatz verloren.",
-    "Berlin und Welt: In Friedrichshagen ist ein Mann bei einem Wohnmobilbrand gestorben, die dort am Freitagabend überrollte Fußgängerin ist laut Polizei tot; die S-Bahn bleibt bis Montagfrüh auf acht Linien unterbrochen. Israel hat nach eigenen Angaben den Hamas-Militärchef Nafez Sabih in Gaza getötet, Gadi Eisenkot will Präsident Herzog voraussichtlich heute die Regierungsbildung melden. Die saudisch geführte Koalition fing erneut eine Huthi-Drohne über Riad ab."
+    "Krypto und Märkte: Bitcoin hat sich deutlich erholt: CoinGecko zeigte um 16:39 Uhr MEZ 46.780 $ (+10,3 % in 24 Stunden, gemessen am Tief vom Samstag), Ether stand bei 1.441 $ (+10,8 %). Auf Wochensicht liegt Bitcoin laut TokenPost weiter rund 21 % im Minus, aus den US-Spot-Bitcoin-ETFs flossen in der Woche 1,8 Mrd. $ ab. Am Mittwoch entscheidet die Fed, der Markt erwartet eine Zinserhöhung um einen Viertelpunkt.",
+    "Bund und Wirtschaft: Vor der Ministerpräsidentenwahl in Sachsen-Anhalt am Dienstag hat der neue CDU-Landesvorstand den Weg für einen eigenen CDU-Kandidaten gegen den AfD-Bewerber Siegmund frei gemacht; die Entscheidung liegt bei der Fraktion. Die Grünen fordern zum Abschluss ihres Parteitags eine internationale Entwicklungspause für die stärksten KI-Modelle. Die Junge Union nennt den Rentenkompromiss der Koalition „einen Witz“, und 59 % der vom Handelsverband befragten Händler sind mit dem Weihnachtsgeschäft unzufrieden.",
+    "Berlin und Welt: Die S-Bahn bleibt bis Montagfrüh auf acht Linien unterbrochen; am Montag sperrt die Polizei von 14 bis 20 Uhr den Pariser Platz für das Chanukka-Lichterzünden. Israel hat nach eigenen Angaben den Hamas-Militärchef Nafez Sabih getötet, Gadi Eisenkots Frist zur Regierungsbildung läuft um Mitternacht ab. Am Golf wurde erneut ein Tanker nahe der Straße von Hormus getroffen, und Wolodymyr Selenskyj ist nach eigenen Worten nicht zum G20-Gipfel in Miami eingeladen."
   ],
   "sections": [
     {
@@ -40,30 +40,30 @@
       "items": [
         {
           "tag": "Länder · Sachsen-Anhalt",
-          "title": "Ministerpräsidentenwahl am Dienstag: CDU-Generalsekretärin droht Abweichlern, Justizministerin Hubig appelliert an die Abgeordneten",
-          "text": "CDU-Generalsekretärin Franziska Hoppermann sagte der „Bild am Sonntag“, wer einem AfD-Ministerpräsidenten ins Amt verhelfe, habe in der CDU nichts mehr verloren; sie gehe davon aus, dass kein CDU-Abgeordneter für Ulrich Siegmund stimmt. Auch Bundesjustizministerin Stefanie Hubig (SPD) rief dazu auf, Siegmund nicht zu wählen. Die Wahl im Magdeburger Landtag ist geheim: Die AfD hat 39 von 83 Sitzen, in den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten reicht die einfache Mehrheit. Am Samstag hatte die Landes-CDU Sepp Müller mit 53,1 % zum neuen Vorsitzenden gewählt.",
-          "source": "FAZ-Liveticker (Hoppermann), 6.12.",
-          "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-klingbeil-warnt-vor-blockade-der-einkommensteuerreform-faz-110093143.html"
-        },
-        {
-          "tag": "Parteien · Grüne",
-          "title": "Grüne beenden Parteitag mit KI-Beschlüssen – Kennzeichnungspflicht für KI-Inhalte gefordert, Giegold ist Generalsekretär",
-          "text": "Am dritten und letzten Tag ihres Bundesparteitags in Berlin beraten die Grünen über künstliche Intelligenz und Digitalisierung; gefordert werden demokratische Kontrolle, strenge Sicherheitsstandards und eine Kennzeichnung KI-erzeugter Inhalte. Am Samstag hatten die Delegierten Franziska Brantner (80,26 %) und Felix Banaszak (81,77 %) als Vorsitzende bestätigt und Sven Giegold mit 87,2 % zum ersten gewählten Generalsekretär der Partei gemacht. Beschlossen wurden zudem eine Vermögensteuer ab 100 Mio. € und Einschränkungen bei der abschlagsfreien Rente nach 45 Versicherungsjahren.",
-          "source": "dts via FinanzNachrichten (Abschlusstag), 6.12.",
-          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70313962-gruene-setzen-parteitag-fort-ki-und-digitalisierung-im-fokus-003.htm"
-        },
-        {
-          "tag": "Wirtschaft · Unternehmen",
-          "title": "Exporte steuern 2026 auf Rekord zu – deutsche Autobauer verlieren im dritten Quartal 5,8 % Umsatz",
-          "text": "Die bundeseigene Gesellschaft Germany Trade & Invest erwartet, dass die deutschen Ausfuhren 2026 um 4,6 % auf den Höchststand von rund 1,645 Billionen € steigen, getragen vor allem von Europa; die Exporte nach China gehen zurück. Nach einer Auswertung des Beratungsunternehmens EY wuchs der Umsatz der 19 größten Autokonzerne im dritten Quartal um 2,2 % auf den Rekord von 536 Mrd. €, während der Umsatz der deutschen Hersteller um 5,8 % sank. Mercedes-Benz hatte am Samstag den Erhalt aller deutschen Werke zugesagt; die Beschäftigten arbeiten dafür 2,5 Stunden pro Woche mehr ohne Lohnausgleich.",
-          "source": "ZDFheute-Ticker (GTAI, EY), 6.12.",
+          "title": "Ministerpräsidentenwahl am Dienstag: CDU-Landesvorstand macht Weg für eigenen Kandidaten frei",
+          "text": "Der neu gewählte CDU-Landesvorstand in Sachsen-Anhalt will, dass die Partei bei der Wahl am Dienstag einen eigenen Bewerber stellen kann; das geht aus einem Schreiben an die Mitglieder hervor, über das dpa berichtet. Ob und mit wem, entscheidet die Landtagsfraktion. Damit könnte ein weiterer Gegenkandidat zum AfD-Bewerber Ulrich Siegmund antreten. CDU-Generalsekretärin Franziska Hoppermann hatte zuvor gewarnt, wer einem AfD-Ministerpräsidenten ins Amt verhelfe, habe in der CDU nichts mehr verloren. Die Wahl ist geheim: Die AfD hat 39 von 83 Sitzen, in den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten reicht die einfache Mehrheit.",
+          "source": "ZDFheute-Ticker (CDU-Landesvorstand, Hoppermann), 6.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "Koalition · Steuern · Pflege",
-          "title": "Einkommensteuerreform: Union sieht Klingbeil am Zug – Pflegekassen melden vor der Reform deutlich mehr Anträge",
-          "text": "Im Streit über die Einkommensteuerreform hat der finanzpolitische Sprecher der Unionsfraktion, Fritz Güntzler (CDU), die Aufforderung von Finanzminister Lars Klingbeil (SPD) zurückgewiesen, die Blockade zu beenden: Der Ball liege bei Klingbeil und der SPD. Die Union verlangt, dass zuvor Zusagen bei der Arbeitsrechtsreform umgesetzt werden. Vor der zum Jahreswechsel geplanten Pflegereform, die Kürzungen enthält, verzeichnen große Pflegekassen laut einer dpa-Umfrage seit Oktober zweistellige Zuwächse bei den Anträgen; die DAK meldet seit August 46 % mehr Anträge auf einen höheren Pflegegrad.",
-          "source": "ZDFheute-Ticker (Güntzler, Pflegekassen), 6.12.",
+          "tag": "Parteien · Grüne",
+          "title": "Grüne fordern Entwicklungspause für die stärksten KI-Modelle – Brantner will die Debatte anführen",
+          "text": "Am letzten Tag ihres Bundesparteitags in Berlin haben die Grünen beschlossen, dass sich Deutschland international für eine Pause bei der Entwicklung der leistungsfähigsten KI-Modelle einsetzen soll, bis Sicherheitsfragen geklärt sind; außerdem verlangen sie deutlich mehr EU-Fördermittel für digitale Schlüsseltechnologien. Parteichefin Franziska Brantner sagte, die Bundesregierung sei bei dem Thema nicht auf der Höhe der Zeit. Am Samstag waren Brantner (80,26 %) und Felix Banaszak (81,77 %) als Vorsitzende bestätigt und Sven Giegold mit 87,2 % zum Generalsekretär gewählt worden.",
+          "source": "ZDFheute-Ticker (KI-Beschluss), 6.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        },
+        {
+          "tag": "Wirtschaft · Unternehmen",
+          "title": "Händler mehrheitlich unzufrieden mit dem Weihnachtsgeschäft – Exporte steuern 2026 auf Rekord zu",
+          "text": "In einer Umfrage des Handelsverbands Deutschland unter 275 Händlern nannten 59 % den bisherigen Verlauf des Weihnachtsgeschäfts nicht so gut, 23 % sind zufrieden; am besten liefen Bücher, Uhren und Schmuck, größere Firmen behaupteten sich besser als kleine. Die bundeseigene Germany Trade & Invest erwartet für 2026 ein Exportplus von 4,6 % auf den Rekord von rund 1,645 Billionen €, getragen von Europa, bei sinkenden Ausfuhren nach China. Laut EY sank der Umsatz der deutschen Autobauer im dritten Quartal um 5,8 %, während die 19 größten Autokonzerne zusammen um 2,2 % auf 536 Mrd. € zulegten.",
+          "source": "ZDFheute-Ticker (HDE, GTAI, EY), 6.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        },
+        {
+          "tag": "Koalition · Rente · Steuern",
+          "title": "Junge Union nennt Rentenkompromiss „einen Witz“ – Union sieht bei der Steuerreform Klingbeil am Zug",
+          "text": "JU-Chef Johannes Winkel (CDU) kritisierte in der „Bild am Sonntag“, dass die großen Punkte der Reform der abschlagsfreien Frührente erst 2027 in einem zweiten Paket beschlossen werden sollen; die Union dürfe sich nicht von der SPD treiben lassen. Im Streit über die Einkommensteuerreform wies der CDU-Finanzpolitiker Fritz Güntzler die Aufforderung von Finanzminister Lars Klingbeil (SPD) zurück, die Blockade zu beenden: Der Ball liege bei Klingbeil und der SPD. Vor der Pflegereform zum Jahreswechsel melden große Pflegekassen zweistellige Zuwächse bei den Anträgen; die DAK zählt seit August 46 % mehr Anträge auf einen höheren Pflegegrad.",
+          "source": "ZDFheute-Ticker (Winkel, Güntzler, Pflegekassen), 6.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -74,31 +74,31 @@
       "items": [
         {
           "tag": "Polizei · Feuerwehr",
-          "title": "Toter bei Wohnmobilbrand in Friedrichshagen – überrollte Fußgängerin gestorben, Supermarkt in Weißensee mit Axt überfallen",
-          "text": "In Friedrichshagen hat die Feuerwehr am Samstagabend einen Mann tot aus einem ausgebrannten Wohnmobil geborgen; ein Zeuge hatte noch versucht, ihn zu retten, das Landeskriminalamt ermittelt wegen des Verdachts der fahrlässigen Brandstiftung. Die 63-Jährige, die am Freitagabend in Friedrichshagen auf der Fahrbahn liegend von einem Auto überrollt worden war, ist laut Polizeimeldung vom Sonntag gestorben. In Weißensee überfielen zwei Maskierte am Samstag gegen 18:30 Uhr einen Supermarkt, brachen eine Kasse mit einer Axt auf und flüchteten mit der Kassenlade; verletzt wurde niemand. In Spandau wurde in der Nacht ein 21-Jähriger vor einem Wohnhaus mit einem Messer an Arm und Oberkörper verletzt, Lebensgefahr besteht nicht.",
+          "title": "Toter bei Wohnmobilbrand in Friedrichshagen – Bedrohung mit Schusswaffe in Neukölln, Überfall in Pankower Wohnung",
+          "text": "In Friedrichshagen hat die Feuerwehr am Samstagabend einen Mann tot aus einem ausgebrannten Wohnmobil geborgen, das Landeskriminalamt ermittelt wegen des Verdachts der fahrlässigen Brandstiftung; die 63-Jährige, die dort am Freitagabend von einem Auto überrollt worden war, ist gestorben. In Weißensee überfielen zwei Maskierte am Samstag gegen 18:30 Uhr einen Supermarkt und brachen eine Kasse mit einer Axt auf. Am Sonntagnachmittag meldete die Polizei außerdem eine Bedrohung mit einer Schusswaffe in Neukölln, einen Überfall auf einen Mann in seiner Wohnung im Bezirk Pankow, die Festnahme mutmaßlicher Taschendiebe in Mitte und einen Unfall nach der Flucht eines Fahrers unter Drogeneinfluss vor einer Kontrolle.",
           "source": "Polizei Berlin (Wohnmobilbrand), 6.12.",
           "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1748195.php"
         },
         {
-          "tag": "Verkehr · Sonntag",
-          "title": "S-Bahn bis Montagfrüh auf acht Linien unterbrochen – Demos in Neukölln und Marzahn, verkaufsoffener Sonntag",
-          "text": "Bis Montag gegen 01:30 Uhr fahren keine Züge zwischen Halensee und Westend (S41, S42, S46) sowie zwischen Schöneweide und Neukölln beziehungsweise Treptower Park (S46, S47, S8, S85, S9); die S1 ist zwischen Schlachtensee und Botanischem Garten unterbrochen, es fahren Ersatzbusse. Für heute sind Demonstrationen in Neukölln (13:30 bis 17:30 Uhr) und Marzahn (15 bis 17:30 Uhr) angemeldet. Der Nikolaustag ist der erste verkaufsoffene Adventssonntag, geöffnet sind unter anderem das Alexa, die East Side Mall und das Gesundbrunnen-Center.",
-          "source": "Berliner Kurier (Wochenendverkehr), 4.12.",
-          "url": "https://www.berliner-kurier.de/article/berlin-verkehr-wochenende-6-demos-sperrungen-re1-ausfall-10667866"
+          "tag": "Verkehr · Mitte",
+          "title": "Pariser Platz am Montag von 14 bis 20 Uhr gesperrt – S-Bahn bis Montagfrüh auf acht Linien unterbrochen",
+          "text": "Für das Chanukka-Lichterzünden am Montag, 7. Dezember, hat die Polizei eine Allgemeinverfügung erlassen: Von 14 bis 20 Uhr sind auf dem Pariser Platz, dem Platz des 18. März und Unter den Linden bis zur Wilhelmstraße keine Versammlungen möglich, Autos, Fahrräder und E-Roller dürfen dort nicht abgestellt werden; Anlieger brauchen einen Ausweis. Bis Montag gegen 01:30 Uhr fahren keine S-Bahnen zwischen Halensee und Westend (S41, S42, S46) sowie zwischen Schöneweide und Neukölln beziehungsweise Treptower Park (S46, S47, S8, S85, S9); die S1 ist zwischen Schlachtensee und Botanischem Garten unterbrochen, es fahren Ersatzbusse.",
+          "source": "Polizei Berlin (Allgemeinverfügung), 6.12.",
+          "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1748204.php"
         },
         {
           "tag": "Landespolitik · Koalition",
           "title": "Koalitionsverhandlungen: Richtungsstreit in der SPD – Gruppe um Giffey will das Bündnis mit der Linken verhindern",
-          "text": "Während SPD, Grüne und Linke über eine Koalition verhandeln, spitzt sich laut Berliner Morgenpost der Richtungsstreit in der SPD zu: Eine Gruppe um Franziska Giffey will ein Bündnis mit der Linken verhindern. In den Verhandlungen haben sich die drei Parteien darauf verständigt, stärker gegen Wirtschafts- und Finanzkriminalität sowie Steuerhinterziehung vorzugehen; die Finanzierung von Großprojekten wie einem neuen Standort der Zentral- und Landesbibliothek ist offen. Der Senat hält trotz Protesten am Abriss des Bunkers der Neuen Reichskanzlei in Mitte fest.",
+          "text": "Während SPD, Grüne und Linke über eine Koalition verhandeln, spitzt sich laut Berliner Morgenpost der Richtungsstreit in der SPD zu: Eine Gruppe um Franziska Giffey will ein Bündnis mit der Linken verhindern. In den Verhandlungen haben sich die drei Parteien darauf verständigt, stärker gegen Wirtschafts- und Finanzkriminalität sowie Steuerhinterziehung vorzugehen; schwierige Gespräche stehen beim Haushalt an. Der Koalitionsvertrag soll nach früheren Angaben Anfang Januar vorgestellt werden.",
           "source": "Berliner Morgenpost (SPD), 5.12.",
           "url": "https://www.morgenpost.de/berlin/article413865407/die-einen-sehen-sich-sogar-als-verteidiger-der-galaxie-richtungskampf-in-der-spd.html"
         },
         {
-          "tag": "Vom Samstag · Kreuzberg · Steglitz",
-          "title": "Nach Brand in Kreuzberg Feuerwehrleute mit Flaschen beworfen – Blitzer am Bierpinsel löste 12.000 Mal aus",
-          "text": "In der Schönleinstraße in Kreuzberg brannten in der Nacht zum Samstag vier Wohnungen aus; nach Angaben der Feuerwehr wurden Einsatzkräfte bei den Löscharbeiten mit Flaschen beworfen, das Landeskriminalamt ermittelt wegen fahrlässiger Brandstiftung. Im Park am Gleisdreieck überfielen rund zwölf teils vermummte Männer eine Geburtstagsfeier; die Polizei fasste zwei Jugendliche. Der neue Blitzer an der gesperrten Schloßstraße am Steglitzer Bierpinsel hat laut rbb in zwei Wochen rund 12.000 Mal ausgelöst, möglich sind Bußgelder von bis zu 360.000 €.",
-          "source": "rbb24 (Brand in Kreuzberg), 5.12.",
-          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-kreuzberg-brand-feuerwehr-angegriffen.html"
+          "tag": "Sonntag · Stadt · Sport",
+          "title": "Verkaufsoffener Nikolaussonntag und zwei Demos – Hertha verspielt in Hannover den Sieg in der Nachspielzeit",
+          "text": "Der Nikolaustag ist der erste verkaufsoffene Adventssonntag, geöffnet sind unter anderem das Alexa, die East Side Mall und das Gesundbrunnen-Center. In Neukölln und Marzahn waren Demonstrationen bis 17:30 Uhr angemeldet. Zweitliga-Tabellenführer Hertha BSC kam im Topspiel bei Hannover 96 nur zu einem 3:3: Hannovers Torwart Leo Weinkauf traf in der Nachspielzeit nach einem Freistoß zum Ausgleich, zehn Minuten zuvor hatten die Berliner noch mit zwei Toren geführt.",
+          "source": "rbb24 (verkaufsoffener Sonntag), 6.12.",
+          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-verkaufsoffener-sonntag-nikolaus.html"
         }
       ]
     },
@@ -109,36 +109,36 @@
         {
           "tag": "Gaza · Israel",
           "title": "Israel meldet Tötung von Hamas-Militärchef Nafez Sabih bei Luftangriff in Gaza-Stadt",
-          "text": "Ministerpräsident Benjamin Netanjahu und Verteidigungsminister Israel Katz teilten mit, Armee und Inlandsgeheimdienst Schin Bet hätten Nafez Sabih in der Nacht zu Sonntag bei einem Angriff auf ein Wohnhaus in Gaza-Stadt getötet. Er ist demnach der fünfte Chef des militärischen Flügels der Hamas, der seit Oktober 2023 getötet wurde, und hatte das Amt nach dem Tod von Mohammed Odeh im Mai übernommen. Palästinensische Medien berichten je nach Quelle von vier bis sechs Toten; Hamas-nahe Quellen bestätigten Sabihs Tod laut AFP, ein Angehöriger tat das gegenüber Al Jazeera.",
+          "text": "Ministerpräsident Benjamin Netanjahu und Verteidigungsminister Israel Katz teilten mit, Armee und Inlandsgeheimdienst Schin Bet hätten Nafez Sabih in der Nacht zu Sonntag bei einem Angriff auf ein Wohnhaus in Gaza-Stadt getötet. Er ist demnach der fünfte Chef des militärischen Flügels der Hamas, der seit Oktober 2023 getötet wurde. Die palästinensische Agentur Wafa meldet sechs Tote und zehn Verletzte; Hamas-nahe Quellen bestätigten Sabihs Tod laut AFP.",
           "source": "BBC, 6.12.",
           "url": "https://www.bbc.com/news/articles/cmkgk17zkgqeo"
         },
         {
           "tag": "Iran · Golf · Jemen",
-          "title": "Koalition fängt erneut Huthi-Drohne über Riad ab – Huthi fordern Aramco-Beschäftigte zum Verlassen der Zentrale auf",
-          "text": "Die saudisch geführte Koalition hat nach eigenen Angaben am Sonntag eine Huthi-Drohne über Riad zerstört; laut dem Portal House of Saud wurde die Hauptstadt seit dem 1. Dezember jede Nacht angegriffen. Die Huthi drohen mit Angriffen auf die Aramco-Zentrale und ein Hochhaus in Riad und riefen Beschäftigte auf, die Gebäude zu verlassen; ihre Angabe, das Finanzviertel getroffen zu haben, ist nicht unabhängig bestätigt. Die Koalition hatte am Samstag Ziele in mehreren jemenitischen Provinzen bombardiert. In Doha riefen sechs Außenminister der Region, darunter die Saudi-Arabiens und Irans, zu mehr Diplomatie auf; auch Bundespräsident Frank-Walter Steinmeier warb dort für Dialog. Irans Revolutionsgarden melden fünf brennende Tanker in der Straße von Hormus, die Ursache des Absturzes einer US-F-16 vom Freitag ist weiter offen.",
-          "source": "House of Saud (Drohne, Aramco), 6.12.",
-          "url": "https://houseofsaud.com/houthi-riyadh-drone-dec6/"
+          "title": "Erneut Tanker nahe der Straße von Hormus getroffen – Koalition fängt Huthi-Drohnen über Riad und Südsaudi-Arabien ab",
+          "text": "Nach Angaben der britischen Seefahrtsbehörde UKMTO wurde am Sonntagmorgen ein vor Anker liegender Tanker nahe der Straße von Hormus von einem unbekannten Geschoss getroffen, die Besatzung blieb unverletzt; Irans Agentur Irna meldet zudem einen Tankerbrand nach einem Minentreffer, was nicht unabhängig bestätigt ist. Die saudisch geführte Koalition fing im Tagesverlauf mehrere Huthi-Drohnen ab, laut Anadolu sechs über der Region Riad und dem Süden des Landes. In Doha sagte Irans Vizeaußenminister Said Chatibsadeh, Teheran habe auf seinen Friedensvorschlag noch keine Antwort der USA; Außenminister Johann Wadephul sprach nach einem Treffen mit seinem pakistanischen Kollegen von einem sich abzeichnenden Verständnis über Kernpunkte, es fehle aber Vertrauen. Israels Schin Bet nahm sechs Israelis wegen mutmaßlicher Spionage für Iran fest.",
+          "source": "Gulf News (Überblick am Abend), 6.12.",
+          "url": "https://gulfnews.com/world/gulf/middle-east-conflict-10-key-developments-for-uae-residents-this-evening-december-6-2026-1.500773271"
         },
         {
           "tag": "Israel · Regierungsbildung",
-          "title": "Frist läuft heute ab: Eisenkot will Herzog offenbar auch ohne Zusage der Ultraorthodoxen eine Regierung melden",
-          "text": "Gadi Eisenkot wird israelischen Medienberichten zufolge Präsident Isaac Herzog an diesem Sonntag mitteilen, dass er eine Regierung bilden kann, obwohl sich die ultraorthodoxe Partei Vereinigtes Tora-Judentum noch nicht erklärt hat. Deren Führung beriet zuletzt über Eisenkots Vorschlag zur Wehrpflicht für Ultraorthodoxe. Nach der Aufnahme von sechs Abgeordneten aus der Partei von Naftali Bennett kommt Eisenkots Partei Jaschar auf 27 Sitze; für eine Mehrheit braucht er weitere Partner, im Gespräch sind die Ultraorthodoxen und die arabische Partei Ra'am.",
-          "source": "The Tribune (Times of Israel), 6.12.",
-          "url": "https://www.tribuneindia.com/news/arab-led-raam/israel-eisenkot-likely-to-form-coalition-today-despite-no-announcement-from-ultra-orthodox-utj"
+          "title": "Eisenkots Frist endet um Mitternacht – Meldung an Präsident Herzog für heute angekündigt, Ultraorthodoxe weiter unentschieden",
+          "text": "Gadi Eisenkot will Präsident Isaac Herzog nach übereinstimmenden israelischen Medienberichten noch vor Ablauf seines Mandats um Mitternacht mitteilen, dass er eine Regierung bilden kann; der Aggregator Particle meldete am Nachmittag unter Berufung auf spanischsprachige Medien, dies sei geschehen, eine Bestätigung aus israelischen Quellen lag bei Redaktionsschluss nicht vor. Die Partei Vereinigtes Tora-Judentum hat sich noch nicht entschieden. Eisenkots Partei Jaschar kommt mit sechs übergetretenen Abgeordneten auf 27 Sitze; ohne die Ultraorthodoxen wäre es eine Minderheitsregierung, die auf Stimmen von Ra'am und eine Enthaltung der Vereinten Liste angewiesen ist. Nach der Meldung muss die Knesset binnen sieben Tagen über das Vertrauen abstimmen.",
+          "source": "Ynet (Verfahren), 6.12.",
+          "url": "https://www.ynetnews.com/article/sk85epfgqg"
         },
         {
           "tag": "Ukraine · Russland",
-          "title": "Mindestens zwölf Tote bei russischen Angriffen seit Freitagabend – CIA-Chef erwartet Verhandlungen erst im Frühjahr",
-          "text": "Bei russischen Angriffen mit Drohnen, Raketen und Gleitbomben wurden in der Nacht zu Samstag und am Samstag nach ukrainischen Behördenangaben mindestens zwölf Menschen getötet, unter anderem in Kiew, Charkiw, Riwne und Saporischschja; getroffen wurde auch das Wasserkraftwerk Kaniw. In Saporischschja schlug eine Drohne vor einem Weihnachtsbaum ein, die Ukraine veröffentlichte dazu ein Video. In der russisch besetzten Region Luhansk blieben nach ukrainischen Angriffen knapp 80.000 Menschen ohne Strom. CIA-Chef John Ratcliffe rechnet laut tagesschau.de erst im Frühjahr mit Verhandlungen; Wladimir Putin nimmt nicht am G20-Gipfel in den USA teil.",
-          "source": "ZDFheute-Liveblog (Opferzahl, Kaniw), 5.12.",
-          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"
+          "title": "Selenskyj nicht zum G20-Gipfel eingeladen – CIA-Chef erwartet Verhandlungen erst im Frühjahr, Kreml-Unterhändler trifft AfD-Politiker",
+          "text": "Der ukrainische Präsident Wolodymyr Selenskyj sagte dem US-Sender Newsmax, Donald Trump habe ihn nicht zum G20-Gipfel in gut einer Woche in Miami eingeladen; Wladimir Putin lässt sich dort von Außenminister Sergej Lawrow vertreten. CIA-Chef John Ratcliffe erwartet, dass Putin im Frühjahr zu Verhandlungen gezwungen sein könnte, falls die Ukraine den Winter übersteht. Kreml-Unterhändler Kirill Dmitrijew hat sich nach eigenen Angaben mit dem AfD-Bundestagsabgeordneten Markus Frohnmaier getroffen und ein Wirtschaftsforum für 2027 vorbereitet; Frohnmaier bedankte sich auf X für das Gespräch. Frankreich will 2027 nur noch halb so viele Touristenvisa an Russen vergeben.",
+          "source": "ZDFheute-Ticker (Selenskyj, Ratcliffe, Dmitrijew), 6.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
           "tag": "Kurz notiert",
-          "title": "Fort-Hood-Attentäter hingerichtet – Machado-Konvoi angegriffen – Meta sperrt 1,5 Mio. Jugendkonten in Australien – Proteste in New York",
-          "text": "Das US-Militär hat am Samstag den Fort-Hood-Attentäter Nidal Hasan durch ein Erschießungskommando hingerichtet, die erste Hinrichtung durch die Streitkräfte seit 1961. In Venezuela wurden Begleitfahrzeuge der Oppositionsführerin María Corina Machado auf dem Weg nach Guanare mit Steinen, Stöcken und Flaschen angegriffen. Meta hat seit Inkrafttreten des australischen Social-Media-Verbots für unter 16-Jährige vor einem Jahr nach eigenen Angaben 1.536.000 Konten gesperrt. In New York demonstrierten Tausende nach dem Tod eines chinesischen Einwanderers, der in der U-Bahn von drei Minderjährigen angegriffen worden war. Donald Trump hat Mike Waltz zum Sprecher des Weißen Hauses gemacht; in Pakistan starben beim Einsatz zur Beendigung der Geiselnahme in Belutschistan acht Geiseln.",
-          "source": "ZDFheute-Ticker (Machado, Meta, New York), 6.12.",
+          "title": "Mindestens 80 Tote bei Angriffen in Nigeria – 26 Tote bei Tunnelbrand in China – zwei WHO-Helfer im Kongo getötet",
+          "text": "Bei Angriffen Bewaffneter auf Dörfer im zentralnigerianischen Bundesstaat Plateau wurden am Donnerstag und Freitag mindestens 80 Menschen getötet und mehr als 1.000 Häuser niedergebrannt. Nach dem Brand im chinesischen Jikeng-Tunnel mit 26 Toten, alle Fahrgäste eines Reisebusses, gibt es schwere Vorwürfe gegen den Busfahrer. Im Osten der Demokratischen Republik Kongo wurden zwei Fahrer der WHO getötet, die Ebola-Hilfsgüter transportierten; in Baidoa im Südwesten Somalias starben bei Kämpfen mindestens 16 Menschen. In Sydney gedachten Tausende der 15 Toten des Anschlags am Bondi Beach vor rund einem Jahr, und in Venezuela wurde der Konvoi von Oppositionsführerin María Corina Machado mit Steinen und Flaschen angegriffen.",
+          "source": "ZDFheute-Ticker (Nigeria, China, Kongo, Somalia, Bondi, Machado), 6.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -149,26 +149,26 @@
       "items": [
         {
           "tag": "Markt",
-          "title": "Bitcoin hält sich über 44.000 $ – auf Wochensicht weiter rund ein Viertel im Minus",
-          "text": "CoinGecko zeigte gegen 11:40 Uhr MEZ 44.730 $ für Bitcoin (+0,5 % in 24 Stunden) und 1.410 $ für Ether (−0,2 %); um 06:40 Uhr hatte Bitcoin bei 43.894 $ gelegen. Am frühen Morgen lag die 24-Stunden-Spanne laut FinanceFeeds bei 41.034 bis 45.275 $, das Minus auf Sieben-Tage-Sicht bei 26,6 %; das Wochentief wird mit 40.833 $ angegeben, dem tiefsten Stand seit Januar 2024. Nach Daten von Glassnode realisierten Anleger am Donnerstag und Freitag zusammen Verluste von rund 9 Mrd. $, der höchste Zwei-Tages-Wert in den Aufzeichnungen des Anbieters.",
-          "source": "CoinGecko (Bitcoin, ca. 11:40 Uhr MEZ), 6.12.",
+          "title": "Bitcoin erholt sich auf knapp 47.000 $ – auf Wochensicht weiter rund ein Fünftel im Minus",
+          "text": "CoinGecko zeigte um 16:39 Uhr MEZ 46.780 $ für Bitcoin (+10,3 % in 24 Stunden) und 1.441 $ für Ether (+10,8 %); der Vergleichswert liegt nahe dem Tief vom Samstag, als Bitcoin mit 40.833 $ den tiefsten Stand seit Januar 2024 markierte. Gegen 11:40 Uhr hatte Bitcoin bei 44.730 $ gelegen, um 14:13 Uhr MEZ nannte TokenPost 46.630 $ und ein Sieben-Tage-Minus von rund 21 %. Nach Daten von Glassnode realisierten Anleger am Donnerstag und Freitag zusammen Verluste von rund 9 Mrd. $, der höchste Zwei-Tages-Wert in den Aufzeichnungen des Anbieters.",
+          "source": "CoinGecko (Bitcoin, 16:39 Uhr MEZ), 6.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Kurs hat sich oberhalb des Wochentiefs stabilisiert, die Verluste der Woche sind aber nicht aufgeholt. Bis Montag fehlen ETF- und Aktienhandel; bei dünnem Wochenendhandel können die Ausschläge groß bleiben."
+          "impact": "Die Erholung holt nur einen Teil des Wochenverlusts auf und fällt in den dünnen Wochenendhandel. Ob sie trägt, zeigt sich erst, wenn am Montag ETF- und Aktienhandel in den USA wieder laufen."
         },
         {
           "tag": "Verschlüsselung · KI",
           "title": "OpenAI und Anthropic: Entdeckte Schwächen in Verschlüsselungsverfahren sind keine unmittelbare Bedrohung",
-          "text": "In einer gemeinsamen Erklärung teilten OpenAI und Anthropic mit, ihre Forscher hätten beim Test unveröffentlichter Modelle unabhängig voneinander Schwächen in Teilen der Kryptografie gefunden, die das Internet schützt; sie lägen in der zugrunde liegenden Mathematik und hätten schon immer bestanden. Beide Firmen haben die Funde der US-Regierung gemeldet, den Zugang dazu beschränkt und verweisen auf die von der NSA empfohlenen Schritte, also den Umstieg auf quantensichere Verfahren. Die NSA hatte am Mittwoch gewarnt, sieht aber keine unmittelbare und breite Gefahr; laut „New York Times“ bat sie die Unternehmen, ihre Verschlüsselungsforschung auszusetzen. Welche Verfahren betroffen sind, legten die Firmen nicht offen.",
+          "text": "In einer gemeinsamen Erklärung teilten OpenAI und Anthropic mit, ihre Forscher hätten beim Test unveröffentlichter Modelle unabhängig voneinander Schwächen in Teilen der Kryptografie gefunden, die das Internet schützt; sie lägen in der zugrunde liegenden Mathematik und hätten schon immer bestanden. Beide Firmen haben die Funde der US-Regierung gemeldet, den Zugang dazu beschränkt und verweisen auf den von der NSA empfohlenen Umstieg auf quantensichere Verfahren. Die NSA hatte am Mittwoch gewarnt, sieht aber keine unmittelbare und breite Gefahr; laut „New York Times“ bat sie die Unternehmen, ihre Verschlüsselungsforschung auszusetzen. Welche Verfahren betroffen sind, legten die Firmen nicht offen.",
           "source": "BBC, 5.12.",
           "url": "https://www.bbc.com/news/articles/ckreg03197ygo",
-          "impact": "Die NSA-Warnung vom 3. Dezember war der Auslöser des Kurssturzes. Die Erklärung dämpft die Sorge vor einem akuten Angriff, bestätigt aber, dass die Schwächen real sind; ob die bei Bitcoin und Ether eingesetzten Signaturverfahren dazugehören, bleibt offen."
+          "impact": "Die NSA-Warnung vom 3. Dezember war der Auslöser des Kurssturzes, die Erklärung der beiden Firmen gilt als ein Grund für die Erholung am Wochenende. Ob die bei Bitcoin und Ether eingesetzten Signaturverfahren zu den betroffenen gehören, bleibt offen."
         },
         {
           "tag": "ETF-Flüsse · Unternehmen",
-          "title": "Bitcoin-ETFs verloren am Freitag 536 Mio. $ – Metaplanet erlaubt sich Verkäufe, Trump Media deckt Nachschussforderung",
-          "text": "Die US-Spot-Bitcoin-ETFs verzeichneten am Freitag Nettoabflüsse von 535,7 Mio. $, davon 528,4 Mio. $ beim BlackRock-Fonds IBIT; am Donnerstag waren es 715,6 Mio. $ gewesen, der höchste Tageswert seit Mai. Der japanische Bitcoin-Halter Metaplanet hat seine Kapitalrichtlinie geändert und kann nun rund 15 % seines Bestands schrittweise verkaufen; ein Verkauf ist nicht beschlossen. Trump Media hat laut Reuters 25 Mio. $ an Blockchain.com überwiesen, um die Nachschussforderung für einen mit Bitcoin besicherten Kredit über 200 Mio. $ zu decken.",
-          "source": "CryptoTicker (ETF-Flüsse, Metaplanet), 5.12.",
-          "url": "https://cryptoticker.io/en/metaplanet-drops-100000-btc-target-bitcoin-price-41666/",
+          "title": "Bitcoin-ETFs verloren in der Woche 1,8 Mrd. $ – Metaplanet erlaubt sich Verkäufe, Trump Media deckt Nachschussforderung",
+          "text": "Aus den US-Spot-Bitcoin-ETFs flossen vom 30. November bis 4. Dezember netto 1,8 Mrd. $ ab, davon 1,54 Mrd. $ aus dem BlackRock-Fonds IBIT; die Ether-ETFs verloren 364,7 Mio. $. Allein am Freitag waren es bei den Bitcoin-Fonds 535,7 Mio. $, am Donnerstag 715,6 Mio. $. Der japanische Bitcoin-Halter Metaplanet hat seine Kapitalrichtlinie geändert und kann nun rund 15 % seines Bestands schrittweise verkaufen; ein Verkauf ist nicht beschlossen. Trump Media hat laut Reuters 25 Mio. $ an Blockchain.com überwiesen, um die Nachschussforderung für einen mit Bitcoin besicherten Kredit über 200 Mio. $ zu decken.",
+          "source": "TokenPost (Wochenabflüsse), 6.12.",
+          "url": "https://www.tokenpost.com/news/investing/69833",
           "impact": "Mit ETFs und Unternehmen fallen zwei wichtige Käufergruppen aus oder werden zu möglichen Verkäufern. Neue Daten zu den ETF-Flüssen gibt es erst nach dem Handel am Montag."
         },
         {
@@ -181,36 +181,36 @@
         },
         {
           "tag": "Termin",
-          "title": "So 6.12.: Frist für Eisenkot, Ende des Grünen-Parteitags, Demos in Neukölln und Marzahn",
-          "text": "An diesem Sonntag endet die reguläre Frist von Gadi Eisenkot zur Regierungsbildung; die Grünen schließen ihren Parteitag mit Beschlüssen zu künstlicher Intelligenz ab. In Neukölln (13:30 bis 17:30 Uhr) und Marzahn (15 bis 17:30 Uhr) sind Demonstrationen angemeldet, in Berlin ist verkaufsoffener Sonntag.",
+          "title": "So 6.12.: Frist für Eisenkot läuft um Mitternacht ab",
+          "text": "Das Mandat von Gadi Eisenkot zur Regierungsbildung endet um Mitternacht; Präsident Herzog könnte es um 14 Tage verlängern. Die S-Bahn-Sperrungen in Berlin dauern bis Montag gegen 01:30 Uhr.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "Mo 7.12.: Ende der S-Bahn-Sperrungen, Wadephul in China, CDU-Gremien tagen",
-          "text": "Die S-Bahn-Sperrungen dauern bis Montag gegen 01:30 Uhr. Außenminister Wadephul nimmt in China am strategischen Dialog teil, die CDU-Spitzengremien tagen, die Linke in Sachsen-Anhalt entscheidet über die Kandidatur von Eva von Angern, und Bundesinnenminister Dobrindt besucht um 11:30 Uhr die Bundespolizei am Ostbahnhof. Aktien- und ETF-Handel in den USA laufen wieder.",
+          "title": "Mo 7.12.: Chanukka-Lichterzünden am Pariser Platz, Wadephul in China, CDU-Gremien tagen",
+          "text": "Von 14 bis 20 Uhr gilt rund um den Pariser Platz eine Allgemeinverfügung der Polizei. Außenminister Wadephul nimmt in China am strategischen Dialog teil, die CDU-Spitzengremien tagen, die Linke in Sachsen-Anhalt entscheidet über die Kandidatur von Eva von Angern, und Bundesinnenminister Dobrindt besucht um 11:30 Uhr die Bundespolizei am Ostbahnhof. Aktien- und ETF-Handel in den USA laufen wieder.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "8.–10.12.: Ministerpräsidentenwahl in Sachsen-Anhalt, Zinsentscheid der Fed, US-Verbraucherpreise",
-          "text": "Am Dienstag, 8. Dezember, wählt der Magdeburger Landtag, in Magdeburg und Halle sind Proteste angemeldet; es kandidieren Ulrich Siegmund (AfD), Petra Grimm-Benne (SPD) und bislang Eva von Angern (Linke). Der Bundestag könnte in der Woche die Einkommensteuerreform beschließen, sofern sich die Koalition einigt. Die Fed entscheidet am 9. Dezember um 20:00 Uhr MEZ und legt neue Projektionen vor; der Markt erwartet eine Erhöhung um einen Viertelpunkt. Am 10. Dezember folgen die US-Verbraucherpreise für November.",
+          "text": "Am Dienstag, 8. Dezember, wählt der Magdeburger Landtag; es kandidieren Ulrich Siegmund (AfD), Petra Grimm-Benne (SPD) und bislang Eva von Angern (Linke), die CDU-Fraktion kann einen eigenen Bewerber aufstellen. Der Deutsche Wetterdienst warnt für Dienstag und Mittwoch örtlich vor Glatteis. Die Fed entscheidet am 9. Dezember um 20:00 Uhr MEZ und legt neue Projektionen vor; der Markt erwartet eine Erhöhung um einen Viertelpunkt. Am 10. Dezember folgen die US-Verbraucherpreise für November.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "14.–18.12.: G20-Gipfel in Miami, Räumungstermin in der Rigaer Straße, Zinsentscheid der EZB",
-          "text": "Am 14. und 15. Dezember tagt die G20 in Miami, Russland wird von Außenminister Lawrow vertreten; ab 14. Dezember gelten im Bundestag verschärfte Einlasskontrollen. Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße geräumt werden, es wird mit einem Großeinsatz der Polizei gerechnet. Die EZB entscheidet am 17. Dezember über die Zinsen.",
+          "text": "Am 14. und 15. Dezember tagt die G20 in Miami, Russland wird von Außenminister Lawrow vertreten, der ukrainische Präsident ist nach eigenen Worten nicht eingeladen. Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße geräumt werden, es wird mit einem Großeinsatz der Polizei gerechnet. Die EZB entscheidet am 17. Dezember über die Zinsen.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "21.12.: Anthropic wird in den Nasdaq 100 aufgenommen",
-          "text": "Die Indexänderung wird laut Nasdaq am 21. Dezember wirksam. Die dritte Tarifrunde bei Volkswagen ist für den 7. Januar angeboten; über Berlins Haushaltslage entscheidet der Stabilitätsrat spätestens im Mai 2027.",
+          "text": "Die Indexänderung wird laut Nasdaq am 21. Dezember wirksam. Die dritte Tarifrunde bei Volkswagen ist für den 7. Januar angeboten; der Berliner Koalitionsvertrag soll Anfang Januar vorgestellt werden.",
           "source": "",
           "url": ""
         }

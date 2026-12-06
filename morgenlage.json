@@ -1,19 +1,19 @@
 {
   "date": "Sonntag, 6. Dezember 2026",
-  "stand": "06:42",
+  "stand": "11:44",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "43.894 $",
-      "change": "+2,2 % in 24 h (Stand 6.12., ca. 06:40 MEZ · CoinGecko; 24-Stunden-Umsatz 73,8 Mrd. $)",
+      "value": "44.730 $",
+      "change": "+0,5 % in 24 h (Stand 6.12., ca. 11:40 MEZ · CoinGecko; 24-Stunden-Umsatz 66,7 Mrd. $)",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.385 $",
-      "change": "+1,6 % in 24 h (Stand 6.12., ca. 06:40 MEZ · CoinGecko; 24-Stunden-Umsatz 31,9 Mrd. $)",
-      "dir": "up"
+      "value": "1.410 $",
+      "change": "−0,2 % in 24 h (Stand 6.12., ca. 11:40 MEZ · CoinGecko; 24-Stunden-Umsatz 30,1 Mrd. $)",
+      "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin hat sich nach dem Tagestief vom Samstag (rund 40.800 $ an der Börse Bitstamp, tiefster Stand seit Januar 2024) leicht erholt: Gegen 06:40 Uhr MEZ zeigte CoinGecko 43.894 $ (+2,2 % in 24 Stunden), Ether stand bei 1.385 $ (+1,6 %). Laut Glassnode realisierten Anleger am Donnerstag und Freitag zusammen Verluste von rund 9 Mrd. $, ein Rekordwert. Die US-Spot-Bitcoin-ETFs verloren am Freitag 535,7 Mio. $, Metaplanet erlaubt sich den Verkauf von rund 15 % seiner Bitcoin. Am Mittwoch entscheidet die Fed über die Zinsen.",
-    "Bund und Wirtschaft: Die Grünen beenden an diesem Sonntag ihren Parteitag mit einem Leitantrag zur künstlichen Intelligenz; am Samstag hatten sie Franziska Brantner (80,26 %) und Felix Banaszak (81,77 %) als Vorsitzende bestätigt und eine Vermögensteuer ab 100 Mio. € sowie Einschränkungen bei der Rente mit 63 beschlossen. Mercedes-Benz erhält alle deutschen Werke, die Beschäftigten arbeiten dafür 2,5 Stunden pro Woche mehr ohne Lohnausgleich. Vor dem geplanten Spargesetz für die Pflegeversicherung melden große Pflegekassen deutlich mehr Anträge. Sepp Müller ist neuer CDU-Chef in Sachsen-Anhalt, wo der Landtag am Dienstag den Ministerpräsidenten wählt.",
-    "Berlin und Welt: Die S-Bahn ist bis Montagfrüh auf acht Linien unterbrochen, für heute sind Demonstrationen in Neukölln und Marzahn angemeldet. In Doha riefen die Außenminister von Saudi-Arabien, Iran, der Türkei, Katar, Ägypten und Pakistan zu verstärkter Diplomatie auf, während die saudisch geführte Koalition Ziele in sechs jemenitischen Provinzen angriff und die Huthi mit Angriffen auf Riad drohen. In Israel läuft heute die Frist von Gadi Eisenkot zur Regierungsbildung ab. In der Ukraine starben bei russischen Angriffen seit Freitagabend nach Behördenangaben mindestens zwölf Menschen; CIA-Chef Ratcliffe rechnet erst im Frühjahr mit Verhandlungen. Das US-Militär hat den Fort-Hood-Attentäter Nidal Hasan hingerichtet, Donald Trump macht Mike Waltz zum Sprecher des Weißen Hauses."
+    "Krypto und Märkte: Bitcoin hält sich über 44.000 $: CoinGecko zeigte gegen 11:40 Uhr MEZ 44.730 $ (+0,5 % in 24 Stunden), Ether stand bei 1.410 $ (−0,2 %). OpenAI und Anthropic haben erklärt, die von ihnen entdeckten Schwächen in Verschlüsselungsverfahren seien keine unmittelbare Bedrohung; auf Wochensicht liegt Bitcoin weiter rund ein Viertel im Minus. Am Mittwoch entscheidet die Fed, der Markt erwartet eine Zinserhöhung um einen Viertelpunkt.",
+    "Bund und Wirtschaft: Vor der Ministerpräsidentenwahl in Sachsen-Anhalt am Dienstag droht CDU-Generalsekretärin Hoppermann Abgeordneten, die den AfD-Kandidaten Siegmund ins Amt bringen, mit dem Ende ihrer Parteizugehörigkeit. Die Grünen beenden heute ihren Parteitag mit Beschlüssen zu künstlicher Intelligenz. Die deutschen Exporte dürften 2026 laut GTAI um 4,6 % auf den Rekord von rund 1,645 Billionen € steigen, während die deutschen Autobauer laut EY im dritten Quartal 5,8 % Umsatz verloren.",
+    "Berlin und Welt: In Friedrichshagen ist ein Mann bei einem Wohnmobilbrand gestorben, die dort am Freitagabend überrollte Fußgängerin ist laut Polizei tot; die S-Bahn bleibt bis Montagfrüh auf acht Linien unterbrochen. Israel hat nach eigenen Angaben den Hamas-Militärchef Nafez Sabih in Gaza getötet, Gadi Eisenkot will Präsident Herzog voraussichtlich heute die Regierungsbildung melden. Die saudisch geführte Koalition fing erneut eine Huthi-Drohne über Riad ab."
   ],
   "sections": [
     {
@@ -39,31 +39,31 @@
       "title": "Deutschland",
       "items": [
         {
-          "tag": "Parteien · Grüne",
-          "title": "Grüne bestätigen Brantner und Banaszak – Parteitag beschließt Vermögensteuer ab 100 Mio. € und will die Rente mit 63 einschränken",
-          "text": "Der Bundesparteitag in Berlin hat die Doppelspitze für zwei weitere Jahre gewählt: Franziska Brantner erhielt ohne Gegenkandidatin 80,26 % der Delegiertenstimmen, Felix Banaszak bei zwei Gegenkandidaten 81,77 % und damit weniger als vor zwei Jahren. In der Steuerpolitik setzte sich die Grüne Jugend gegen den Bundesvorstand durch: Besteuert werden sollen Vermögen ab 100 Mio. € statt, wie vom Vorstand vorgeschlagen, ab 500 Mio. €; Fraktionschefin Katharina Dröge hatte für die höhere Grenze geworben. Die Delegierten folgten außerdem einem Reformvorschlag des Vorstands, wonach die abschlagsfreie Rente nach 45 Versicherungsjahren nur noch Menschen offenstehen soll, die aus gesundheitlichen Gründen nicht mehr in ihrem Beruf arbeiten können; eine weitere Anhebung des Rentenalters schließt die Partei nicht aus. Zuvor hatte Brantner Fehler beim Heizungsgesetz eingeräumt. Kanzler Friedrich Merz gratulierte dem Duo auf X. An diesem Sonntag endet der Parteitag mit einem Leitantrag zur künstlichen Intelligenz.",
-          "source": "ZDFheute-Ticker (Wahl, Vermögensteuer, Rente, Merz), 5.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
-          "tag": "Wirtschaft · Koalition",
-          "title": "Mercedes-Benz erhält alle deutschen Werke – Beschäftigte arbeiten 2,5 Stunden pro Woche mehr ohne Lohnausgleich; Gasspeicher unter 50 %",
-          "text": "Im Streit über die Arbeitskosten haben Mercedes-Benz, der Gesamtbetriebsrat und die IG Metall eine Einigung erzielt: Der Konzern verzichtet auf die angedrohte Schließung von Standorten und kündigt Milliardeninvestitionen an, Medienberichten zufolge mehr als sieben Milliarden Euro für die deutschen Werke. Im Gegenzug leisten die Beschäftigten pro Woche 2,5 zusätzliche Arbeitsstunden ohne Entgeltausgleich. Die deutschen Gasspeicher sind laut dem Portal Gas Infrastructure Europe im Schnitt nur noch zu 49,22 % gefüllt (EU-Schnitt 62,5 %). In der Koalition warnt Finanzminister Lars Klingbeil (SPD) die Union davor, die vereinbarte Einkommensteuerreform weiter aufzuhalten; sie könne in der kommenden Woche im Bundestag beschlossen werden. Die Union will die Anhebung der Reichensteuer nur zusammen mit der Arbeitsmarktreform mittragen. Vor Weihnachten will die Koalition außerdem ein Spargesetz für die Pflegeversicherung beschließen; einer Befragung großer Pflegekassen zufolge reichen deshalb derzeit deutlich mehr Menschen Anträge ein. Das Institut der deutschen Wirtschaft erwartet für 2027 ein Wachstum von einem Prozent. Der DAX hatte am Freitag 0,4 % höher bei 25.917,05 Punkten geschlossen.",
-          "source": "ZDFheute-Ticker (Mercedes, Gasspeicher, Klingbeil, IW), 5.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
           "tag": "Länder · Sachsen-Anhalt",
-          "title": "Sepp Müller neuer CDU-Landeschef in Sachsen-Anhalt – drei Tage vor der Ministerpräsidentenwahl",
-          "text": "Der Bundestagsabgeordnete Sepp Müller ist auf dem Landesparteitag in Zerbst mit 110 zu 97 Stimmen (53,1 %) gegen Artjom Pusch zum Vorsitzenden der CDU Sachsen-Anhalt gewählt worden; er folgt auf Sven Schulze, der nach der Wahlniederlage im September (CDU 17,2 %, AfD 43,8 %) abgetreten war. Müller sprach sich gegen eine Zusammenarbeit mit AfD und Linken aus und schlug Thomas de Maizière als Vermittler für die zerstrittene Landtagsfraktion vor; Kanzler Friedrich Merz gratulierte. Am Dienstag will sich Ulrich Siegmund (AfD) im Landtag zum Ministerpräsidenten wählen lassen: Die AfD hat 39 von 83 Sitzen, in den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten reicht die einfache Mehrheit. SPD und Grüne haben Sozialministerin Petra Grimm-Benne (SPD) als Gegenkandidatin aufgestellt, mehrere CDU-Abgeordnete lehnen sie ab; die CDU-Fraktion will erst unmittelbar vor der Sitzung über ihr Vorgehen entscheiden. In Magdeburg sind für Dienstag fünf Versammlungen angemeldet, auch in Halle sind Proteste geplant. Unionsfraktionschef Thorsten Frei sprach sich in der „Augsburger Allgemeinen“ gegen ein AfD-Verbotsverfahren aus und begründete das mit Zweifeln an den Erfolgsaussichten.",
-          "source": "dpa/AFP via Tagesspiegel (CDU-Landesparteitag), 5.12.",
-          "url": "https://www.tagesspiegel.de/politik/dpa-mit-531-prozent-der-stimmen-an-die-spitze-sepp-muller-zum-neuen-cdu-landeschef-in-sachsen-anhalt-gewahlt-16372829.html"
+          "title": "Ministerpräsidentenwahl am Dienstag: CDU-Generalsekretärin droht Abweichlern, Justizministerin Hubig appelliert an die Abgeordneten",
+          "text": "CDU-Generalsekretärin Franziska Hoppermann sagte der „Bild am Sonntag“, wer einem AfD-Ministerpräsidenten ins Amt verhelfe, habe in der CDU nichts mehr verloren; sie gehe davon aus, dass kein CDU-Abgeordneter für Ulrich Siegmund stimmt. Auch Bundesjustizministerin Stefanie Hubig (SPD) rief dazu auf, Siegmund nicht zu wählen. Die Wahl im Magdeburger Landtag ist geheim: Die AfD hat 39 von 83 Sitzen, in den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten reicht die einfache Mehrheit. Am Samstag hatte die Landes-CDU Sepp Müller mit 53,1 % zum neuen Vorsitzenden gewählt.",
+          "source": "FAZ-Liveticker (Hoppermann), 6.12.",
+          "url": "https://www.faz.net/aktuell/politik/inland/liveticker-bundespolitik-klingbeil-warnt-vor-blockade-der-einkommensteuerreform-faz-110093143.html"
         },
         {
-          "tag": "Parteien · BSW",
-          "title": "BSW: Vier Vize-Vorsitzende treten wegen des AfD-Kurses aus – Wagenknecht bedauert, Großspender stellen Unterstützung ein",
-          "text": "Die stellvertretenden BSW-Vorsitzenden Christian Leye, Amid Rabieh, Ralph Suikat und Jessica Tatti, alle vier Gründungsmitglieder, haben mit sofortiger Wirkung ihren Parteiaustritt erklärt. Sie begründen den Schritt mit einer „Lagerbildung mit der AfD“, die die Partei in die politische Bedeutungslosigkeit führe. Zuvor hatten die Großspender Lotte Salingre und Thomas Stanger, die dem BSW mehr als acht Millionen Euro gespendet haben, in der ARD angekündigt, ihre Unterstützung einzustellen, weil sich die Partei nach rechts öffne. Parteigründerin Sahra Wagenknecht nannte die Austritte bedauerlich; die in der Erklärung angesprochenen Differenzen habe es „so nicht“ gegeben, sagte sie der dpa.",
-          "source": "ZDFheute-Ticker (Austritte, Wagenknecht, Großspender), 5.12.",
+          "tag": "Parteien · Grüne",
+          "title": "Grüne beenden Parteitag mit KI-Beschlüssen – Kennzeichnungspflicht für KI-Inhalte gefordert, Giegold ist Generalsekretär",
+          "text": "Am dritten und letzten Tag ihres Bundesparteitags in Berlin beraten die Grünen über künstliche Intelligenz und Digitalisierung; gefordert werden demokratische Kontrolle, strenge Sicherheitsstandards und eine Kennzeichnung KI-erzeugter Inhalte. Am Samstag hatten die Delegierten Franziska Brantner (80,26 %) und Felix Banaszak (81,77 %) als Vorsitzende bestätigt und Sven Giegold mit 87,2 % zum ersten gewählten Generalsekretär der Partei gemacht. Beschlossen wurden zudem eine Vermögensteuer ab 100 Mio. € und Einschränkungen bei der abschlagsfreien Rente nach 45 Versicherungsjahren.",
+          "source": "dts via FinanzNachrichten (Abschlusstag), 6.12.",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70313962-gruene-setzen-parteitag-fort-ki-und-digitalisierung-im-fokus-003.htm"
+        },
+        {
+          "tag": "Wirtschaft · Unternehmen",
+          "title": "Exporte steuern 2026 auf Rekord zu – deutsche Autobauer verlieren im dritten Quartal 5,8 % Umsatz",
+          "text": "Die bundeseigene Gesellschaft Germany Trade & Invest erwartet, dass die deutschen Ausfuhren 2026 um 4,6 % auf den Höchststand von rund 1,645 Billionen € steigen, getragen vor allem von Europa; die Exporte nach China gehen zurück. Nach einer Auswertung des Beratungsunternehmens EY wuchs der Umsatz der 19 größten Autokonzerne im dritten Quartal um 2,2 % auf den Rekord von 536 Mrd. €, während der Umsatz der deutschen Hersteller um 5,8 % sank. Mercedes-Benz hatte am Samstag den Erhalt aller deutschen Werke zugesagt; die Beschäftigten arbeiten dafür 2,5 Stunden pro Woche mehr ohne Lohnausgleich.",
+          "source": "ZDFheute-Ticker (GTAI, EY), 6.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        },
+        {
+          "tag": "Koalition · Steuern · Pflege",
+          "title": "Einkommensteuerreform: Union sieht Klingbeil am Zug – Pflegekassen melden vor der Reform deutlich mehr Anträge",
+          "text": "Im Streit über die Einkommensteuerreform hat der finanzpolitische Sprecher der Unionsfraktion, Fritz Güntzler (CDU), die Aufforderung von Finanzminister Lars Klingbeil (SPD) zurückgewiesen, die Blockade zu beenden: Der Ball liege bei Klingbeil und der SPD. Die Union verlangt, dass zuvor Zusagen bei der Arbeitsrechtsreform umgesetzt werden. Vor der zum Jahreswechsel geplanten Pflegereform, die Kürzungen enthält, verzeichnen große Pflegekassen laut einer dpa-Umfrage seit Oktober zweistellige Zuwächse bei den Anträgen; die DAK meldet seit August 46 % mehr Anträge auf einen höheren Pflegegrad.",
+          "source": "ZDFheute-Ticker (Güntzler, Pflegekassen), 6.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -74,31 +74,31 @@
       "items": [
         {
           "tag": "Polizei · Feuerwehr",
-          "title": "Vier Wohnungen in Kreuzberg ausgebrannt, Einsatzkräfte bedrängt – Frau in Friedrichshagen überrollt, Überfall auf Geburtstagsfeier",
-          "text": "In der Schönleinstraße in Kreuzberg sind in der Nacht zum Samstag vier Wohnungen eines Mehrfamilienhauses ausgebrannt. Das Feuer soll gegen 22:30 Uhr auf einem Balkon ausgebrochen sein, zuvor war dort laut Zeugen wiederholt Pyrotechnik abgebrannt worden. Verletzt wurde niemand, eine Person kam in eine Notunterkunft; das Landeskriminalamt ermittelt wegen des Verdachts der fahrlässigen Brandstiftung. Als Anwohner erfuhren, dass eine Katze den Brand nicht überlebt hatte, kam es zu einem Handgemenge mit Polizisten, vereinzelt sollen Flaschen in Richtung der Rettungskräfte geflogen sein; einem 39-Jährigen wurden kurzzeitig Handfesseln angelegt. In Friedrichshagen überrollte ein 39-jähriger Autofahrer beim Abbiegen in eine Anwohnerstraße eine 63-Jährige, die auf der Fahrbahn lag; sie musste wiederbelebt werden und wurde lebensbedrohlich verletzt. Im Park am Gleisdreieck überfielen etwa zwölf teilweise vermummte Männer eine Geburtstagsfeier mit mehreren hundert Gästen, zogen ein Messer und stahlen Gegenstände; die Polizei ermittelt wegen schweren Raubes und hat zwei Jugendliche gefasst. Eine 70-jährige Fußgängerin ist Tage nach einem Straßenbahnunfall im Krankenhaus gestorben. In Charlottenburg wurden bei einem Gasaustritt, vermutlich einem Arbeitsunfall, vier Menschen verletzt.",
-          "source": "Polizei Berlin via news.de (Brand), 5.12.",
-          "url": "https://www.news.de/lokales/860246803/polizei-einsatz-berlin-friedrichshain-kreuzberg-feuerwehreinsatz-heute-am-05-12-2026/1/"
+          "title": "Toter bei Wohnmobilbrand in Friedrichshagen – überrollte Fußgängerin gestorben, Supermarkt in Weißensee mit Axt überfallen",
+          "text": "In Friedrichshagen hat die Feuerwehr am Samstagabend einen Mann tot aus einem ausgebrannten Wohnmobil geborgen; ein Zeuge hatte noch versucht, ihn zu retten, das Landeskriminalamt ermittelt wegen des Verdachts der fahrlässigen Brandstiftung. Die 63-Jährige, die am Freitagabend in Friedrichshagen auf der Fahrbahn liegend von einem Auto überrollt worden war, ist laut Polizeimeldung vom Sonntag gestorben. In Weißensee überfielen zwei Maskierte am Samstag gegen 18:30 Uhr einen Supermarkt, brachen eine Kasse mit einer Axt auf und flüchteten mit der Kassenlade; verletzt wurde niemand. In Spandau wurde in der Nacht ein 21-Jähriger vor einem Wohnhaus mit einem Messer an Arm und Oberkörper verletzt, Lebensgefahr besteht nicht.",
+          "source": "Polizei Berlin (Wohnmobilbrand), 6.12.",
+          "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1748195.php"
         },
         {
-          "tag": "Verkehr · Wochenende",
-          "title": "S-Bahn bis Montagfrüh auf acht Linien unterbrochen – heute Demos in Neukölln und Marzahn, RE1-Sperrung war bis 6:20 Uhr angekündigt",
-          "text": "Bis Montag gegen 01:30 Uhr fahren keine Züge zwischen Halensee und Westend (S41, S42, S46) sowie zwischen Schöneweide und Neukölln und zwischen Schöneweide und Treptower Park (S46, S47, S8, S85, S9); die S1 ist zwischen Schlachtensee und Botanischem Garten unterbrochen. Es fahren Ersatzbusse, für Fahrten zum BER sollte mehr Zeit eingeplant werden. Die Sperrung des RE1 zwischen Frankfurt (Oder) und Ostbahnhof war bis Sonntag, 6:20 Uhr, angekündigt. An diesem Sonntag sind Demonstrationen in Neukölln (13:30 bis 17:30 Uhr) und Marzahn (15 bis 17:30 Uhr) angemeldet.",
+          "tag": "Verkehr · Sonntag",
+          "title": "S-Bahn bis Montagfrüh auf acht Linien unterbrochen – Demos in Neukölln und Marzahn, verkaufsoffener Sonntag",
+          "text": "Bis Montag gegen 01:30 Uhr fahren keine Züge zwischen Halensee und Westend (S41, S42, S46) sowie zwischen Schöneweide und Neukölln beziehungsweise Treptower Park (S46, S47, S8, S85, S9); die S1 ist zwischen Schlachtensee und Botanischem Garten unterbrochen, es fahren Ersatzbusse. Für heute sind Demonstrationen in Neukölln (13:30 bis 17:30 Uhr) und Marzahn (15 bis 17:30 Uhr) angemeldet. Der Nikolaustag ist der erste verkaufsoffene Adventssonntag, geöffnet sind unter anderem das Alexa, die East Side Mall und das Gesundbrunnen-Center.",
           "source": "Berliner Kurier (Wochenendverkehr), 4.12.",
           "url": "https://www.berliner-kurier.de/article/berlin-verkehr-wochenende-6-demos-sperrungen-re1-ausfall-10667866"
         },
         {
-          "tag": "Landespolitik · Koalition · Stadtentwicklung",
-          "title": "Rot-Grün-Rot will Justiz stärken, Geld für Großprojekte ist offen – Streit um Abriss des Reichskanzlei-Bunkers, Spranger scheitert mit Böller-Vorstoß",
-          "text": "SPD, Grüne und Linke haben sich in ihren Koalitionsverhandlungen darauf verständigt, stärker gegen Wirtschafts-, Finanz- und Organisierte Kriminalität sowie Steuerhinterziehung vorzugehen; die Justiz soll laut Linken-Fraktionschefin Elif Eralp ein Schwerpunkt des Koalitionsvertrags werden. Geplant sind außerdem eine Bundesratsinitiative, die Fahren ohne Fahrschein entkriminalisiert, und eine Jugendkulturkarte. Über Großprojekte wie einen neuen Standort der Zentral- und Landesbibliothek ist nicht entschieden, ihre Finanzierung ist laut Grünen-Fraktionschef Werner Graf ungeklärt. Hintergrund sind die Mahnung des Landesrechnungshofs und die Prüfung des Stabilitätsrats, ob Berlin eine Haushaltsnotlage droht. In der Innenministerkonferenz fand Innensenatorin Iris Spranger (SPD) keine Einstimmigkeit für eine Öffnungsklausel, mit der Länder und Kommunen Verbots- und Erlaubniszonen für privates Feuerwerk ausweisen könnten; nach Informationen des Tagesspiegels sperrte sich Hessen. Anfang 2027 soll eine Arbeitsgruppe unter Führung des Bundesinnenministeriums eingerichtet werden. In einer Umfrage sprechen sich 75 % der Berlinerinnen und Berliner für ein Böllerverbot aus. Der neue Blitzer am Steglitzer Bierpinsel hat rund 7.200 Verstöße registriert; Berlin könnte dadurch Bußgelder in Höhe von Hunderttausenden Euro einnehmen. Der Senat hält trotz Protesten am Abriss des Bunkers der Neuen Reichskanzlei in der Voßstraße in Mitte fest; interne Schreiben zeigen laut Tagesspiegel, wie nachdrücklich das Landesdenkmalamt davor gewarnt hatte. Die Linke Neukölln wählte am Samstag ihren Bezirksvorstand unter Ausschluss der Presse und begründete das mit einer angeblichen „Hetzkampagne“; der Verband steht wegen israelfeindlicher Vorfälle in der Kritik.",
-          "source": "dpa via Tagesspiegel (Koalitionsverhandlungen), 4.12.",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-linke-grune-und-spd-wollen-verstarkt-geldwasche-bekampfen-16369294.html"
+          "tag": "Landespolitik · Koalition",
+          "title": "Koalitionsverhandlungen: Richtungsstreit in der SPD – Gruppe um Giffey will das Bündnis mit der Linken verhindern",
+          "text": "Während SPD, Grüne und Linke über eine Koalition verhandeln, spitzt sich laut Berliner Morgenpost der Richtungsstreit in der SPD zu: Eine Gruppe um Franziska Giffey will ein Bündnis mit der Linken verhindern. In den Verhandlungen haben sich die drei Parteien darauf verständigt, stärker gegen Wirtschafts- und Finanzkriminalität sowie Steuerhinterziehung vorzugehen; die Finanzierung von Großprojekten wie einem neuen Standort der Zentral- und Landesbibliothek ist offen. Der Senat hält trotz Protesten am Abriss des Bunkers der Neuen Reichskanzlei in Mitte fest.",
+          "source": "Berliner Morgenpost (SPD), 5.12.",
+          "url": "https://www.morgenpost.de/berlin/article413865407/die-einen-sehen-sich-sogar-als-verteidiger-der-galaxie-richtungskampf-in-der-spd.html"
         },
         {
-          "tag": "Polizei · Justiz",
-          "title": "Geldwäsche-Razzia: 300 Polizisten durchsuchen 23 Objekte – Festnahmen nach Schuss in Neukölln, Brandanschlag auf Kirchentür",
-          "text": "Rund 300 Polizeikräfte haben 23 Geschäfts- und Privatadressen in sechs Berliner Bezirken sowie in Kleinmachnow, Panketal und Karlsruhe durchsucht. Die Staatsanwaltschaft Berlin ermittelt gegen zwölf Beschuldigte im Alter von 34 bis 60 Jahren wegen des Verdachts der Bildung einer kriminellen Vereinigung zur Geldwäsche: Die Gruppe soll mit rund 50 eigens gegründeten Firmen Erlöse aus Straftaten in den legalen Wirtschaftskreislauf geschleust haben; sichergestellt wurden mehr als 200.000 € Bargeld. Der Hauptbeschuldigte wurde laut Tagesspiegel festgenommen. Im Neuköllner Körnerkiez nahmen Zivilfahnder am Donnerstagabend nach einem Schuss auf ein Lokal zwei Männer fest und stellten zwei geladene Schusswaffen sicher. In der Taborstraße in Kreuzberg zündeten Unbekannte in der Nacht zu Freitag brennbare Flüssigkeit an der Eingangstür der evangelischen Kirche an; Anwohner löschten, ein politisches Motiv ist laut Polizei bisher nicht erkennbar.",
-          "source": "Tagesspiegel (Razzia, Festnahme)",
-          "url": "https://www.tagesspiegel.de/berlin/mutmassliche-geldwasche-fur-die-beute-von-clankriminellen-finanzermittler-starten-grossrazzia-bei-deutsch-turkischer-bande-in-berlin-16370918.html"
+          "tag": "Vom Samstag · Kreuzberg · Steglitz",
+          "title": "Nach Brand in Kreuzberg Feuerwehrleute mit Flaschen beworfen – Blitzer am Bierpinsel löste 12.000 Mal aus",
+          "text": "In der Schönleinstraße in Kreuzberg brannten in der Nacht zum Samstag vier Wohnungen aus; nach Angaben der Feuerwehr wurden Einsatzkräfte bei den Löscharbeiten mit Flaschen beworfen, das Landeskriminalamt ermittelt wegen fahrlässiger Brandstiftung. Im Park am Gleisdreieck überfielen rund zwölf teils vermummte Männer eine Geburtstagsfeier; die Polizei fasste zwei Jugendliche. Der neue Blitzer an der gesperrten Schloßstraße am Steglitzer Bierpinsel hat laut rbb in zwei Wochen rund 12.000 Mal ausgelöst, möglich sind Bußgelder von bis zu 360.000 €.",
+          "source": "rbb24 (Brand in Kreuzberg), 5.12.",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-kreuzberg-brand-feuerwehr-angegriffen.html"
         }
       ]
     },
@@ -107,38 +107,38 @@
       "title": "Welt",
       "items": [
         {
+          "tag": "Gaza · Israel",
+          "title": "Israel meldet Tötung von Hamas-Militärchef Nafez Sabih bei Luftangriff in Gaza-Stadt",
+          "text": "Ministerpräsident Benjamin Netanjahu und Verteidigungsminister Israel Katz teilten mit, Armee und Inlandsgeheimdienst Schin Bet hätten Nafez Sabih in der Nacht zu Sonntag bei einem Angriff auf ein Wohnhaus in Gaza-Stadt getötet. Er ist demnach der fünfte Chef des militärischen Flügels der Hamas, der seit Oktober 2023 getötet wurde, und hatte das Amt nach dem Tod von Mohammed Odeh im Mai übernommen. Palästinensische Medien berichten je nach Quelle von vier bis sechs Toten; Hamas-nahe Quellen bestätigten Sabihs Tod laut AFP, ein Angehöriger tat das gegenüber Al Jazeera.",
+          "source": "BBC, 6.12.",
+          "url": "https://www.bbc.com/news/articles/cmkgk17zkgqeo"
+        },
+        {
           "tag": "Iran · Golf · Jemen",
-          "title": "Sechs Regionalmächte fordern in Doha mehr Diplomatie – saudisch geführte Koalition greift Ziele in sechs jemenitischen Provinzen an, Huthi drohen Riad",
-          "text": "Am Rande des Doha-Forums haben die Außenminister von Saudi-Arabien, Iran, der Türkei, Katar, Ägypten und Pakistan nach saudischen Angaben gemeinsam zu verstärkter Diplomatie aufgerufen, um die Spannungen in der Golfregion abzubauen. Nach einem Huthi-Raketentreffer auf einen Kai im saudischen Hafen Farasan (begrenzter Sachschaden, keine Verletzten) hat die saudisch geführte Koalition am Samstag nach eigenen Angaben eine „entschlossene militärische Antwort“ begonnen und Zivilisten aufgefordert, das Treibstofflager al-Sabaha am Rand von Sanaa zu verlassen. Die Luftangriffe trafen dem Portal House of Saud zufolge neben Sanaa auch die Provinzen Dhamar, Taiz, Hadscha, Saada und al-Baida; Angaben der Huthi zu Opfern und Schäden sind nicht unabhängig bestätigt. Am Abend meldete der Huthi-Sender Al Masirah einen Angriff auf das Lager; ein AFP-Reporter hörte in Sanaa vier schwere Explosionen. Huthi-nahe Medien berichten zudem von zwölf Verletzten und beschädigten Häusern bei Luftangriffen auf ein Wohnviertel im Stadtbezirk Azal sowie von einem Toten nach einem Treffer auf eine Seifenfabrik nördlich der Hauptstadt. Die Huthi drohten, in Riad den Al-Faisaliah-Turm und die Zentrale des Ölkonzerns Aramco anzugreifen, erklärten den saudischen Luftraum für unsicher und gaben an, das Finanzviertel von Riad attackiert zu haben; unabhängig bestätigt ist das nicht. Die Koalition meldete, einen Angriff auf ein Kraftwerk auf den Farasan-Inseln vereitelt und eine Drohne abgefangen zu haben; der Golf-Kooperationsrat verurteilte den Angriff auf Farasan. Die Ursache für den Absturz der US-F-16 nahe der Straße von Hormus am Freitag bleibt offen: Das US-Regionalkommando Centcom spricht von einem Notausstieg vor der Küste Omans, der Pilot ist wohlauf; Irans Generalstab behauptet, die Maschine sei von einer anderen US-F-16 getroffen worden. Der Chef der US-Luftwaffe, General Ken Wilsbach, nannte es laut Al Jazeera verfrüht, die Ursache zu benennen; erste Berichte deuteten auf Beschuss durch eigene Kräfte hin. Die Marine der Revolutionsgarden meldete zudem, in der Meerenge seien fünf Tanker in Brand geraten, die nicht genehmigte Routen genutzt hätten; eine unabhängige Bestätigung lag in den ausgewerteten Quellen nicht vor. Die britische Schifffahrtsbehörde UKMTO meldete, gut 30 Kilometer östlich von Fudschaira sei ein Tanker von einem unbekannten Geschoss getroffen worden; das Feuer an Bord wurde gelöscht, die Besatzung ist in Sicherheit. Außenminister Abbas Araghtschi sagte auf dem Doha-Forum, über die nächsten Schritte möglicher Verhandlungen entscheide Washington, und warnte, die Lage könne außer Kontrolle geraten; er traf dort unter anderem seine Amtskollegen aus Saudi-Arabien, Pakistan und dem Irak. Brent-Rohöl hatte am Freitag 1,4 % tiefer bei 91,63 $ je Barrel geschlossen.",
-          "source": "Al Jazeera (Liveblog: Doha-Treffen, F-16), 6.12.",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+          "title": "Koalition fängt erneut Huthi-Drohne über Riad ab – Huthi fordern Aramco-Beschäftigte zum Verlassen der Zentrale auf",
+          "text": "Die saudisch geführte Koalition hat nach eigenen Angaben am Sonntag eine Huthi-Drohne über Riad zerstört; laut dem Portal House of Saud wurde die Hauptstadt seit dem 1. Dezember jede Nacht angegriffen. Die Huthi drohen mit Angriffen auf die Aramco-Zentrale und ein Hochhaus in Riad und riefen Beschäftigte auf, die Gebäude zu verlassen; ihre Angabe, das Finanzviertel getroffen zu haben, ist nicht unabhängig bestätigt. Die Koalition hatte am Samstag Ziele in mehreren jemenitischen Provinzen bombardiert. In Doha riefen sechs Außenminister der Region, darunter die Saudi-Arabiens und Irans, zu mehr Diplomatie auf; auch Bundespräsident Frank-Walter Steinmeier warb dort für Dialog. Irans Revolutionsgarden melden fünf brennende Tanker in der Straße von Hormus, die Ursache des Absturzes einer US-F-16 vom Freitag ist weiter offen.",
+          "source": "House of Saud (Drohne, Aramco), 6.12.",
+          "url": "https://houseofsaud.com/houthi-riyadh-drone-dec6/"
+        },
+        {
+          "tag": "Israel · Regierungsbildung",
+          "title": "Frist läuft heute ab: Eisenkot will Herzog offenbar auch ohne Zusage der Ultraorthodoxen eine Regierung melden",
+          "text": "Gadi Eisenkot wird israelischen Medienberichten zufolge Präsident Isaac Herzog an diesem Sonntag mitteilen, dass er eine Regierung bilden kann, obwohl sich die ultraorthodoxe Partei Vereinigtes Tora-Judentum noch nicht erklärt hat. Deren Führung beriet zuletzt über Eisenkots Vorschlag zur Wehrpflicht für Ultraorthodoxe. Nach der Aufnahme von sechs Abgeordneten aus der Partei von Naftali Bennett kommt Eisenkots Partei Jaschar auf 27 Sitze; für eine Mehrheit braucht er weitere Partner, im Gespräch sind die Ultraorthodoxen und die arabische Partei Ra'am.",
+          "source": "The Tribune (Times of Israel), 6.12.",
+          "url": "https://www.tribuneindia.com/news/arab-led-raam/israel-eisenkot-likely-to-form-coalition-today-despite-no-announcement-from-ultra-orthodox-utj"
         },
         {
           "tag": "Ukraine · Russland",
-          "title": "Russische Angriffe: mindestens zwölf Tote seit Freitagabend – Wasserkraftwerk Kaniw getroffen, CIA-Chef erwartet Verhandlungen erst im Frühjahr",
-          "text": "Bei russischen Angriffen mit Drohnen, Marschflugkörpern, ballistischen Raketen und Gleitbomben sind in der Nacht zu Samstag und am Samstag nach ukrainischen Behördenangaben mindestens zwölf Menschen getötet worden, unter anderem in Kiew, in der Region Charkiw, in Riwne und in Saporischschja, wo am Nachmittag vier Menschen starben. Getroffen wurde auch Kaniw im Gebiet Tscherkassy: Laut Ministerpräsident Serhij Korezkyj war das dortige Wasserkraftwerk ein Hauptziel, der Staudamm – die einzige Straßenverbindung der Stadt über den Dnipro – wurde für den Verkehr gesperrt. CIA-Chef John Ratcliffe rechnet nach einem Bericht von tagesschau.de erst im Frühjahr mit Verhandlungen; Wladimir Putin sei entschlossen, den Winter über weiterzukämpfen. Putin nimmt laut Kreml nicht am G20-Gipfel in den USA teil. Laut Präsident Wolodymyr Selenskyj setzte Russland 25 Marschflugkörper, die alle abgefangen worden seien, und 123 Langstreckendrohnen ein; ballistische Raketen schlugen in beiden Städten ein. Bürgermeister Vitali Klitschko meldete mindestens 17 Verletzte in Kiew, wo nach den Angriffen dieser Woche mit mehr als 20 Toten ein Trauertag galt. Moskau sprach von einem „massiven Schlag“ gegen Rüstungsbetriebe und Verkehrsinfrastruktur. Die EU-Außenbeauftragte Kaja Kallas erklärte, die Angriffe auf zivile Ziele könnten Kriegsverbrechen darstellen. Kremlsprecher Dmitri Peskow nannte weitere Gespräche mit den Europäern in einem multilateralen Format „absolut sinnlos“; Nato, EU und Ukraine hatten Russland zuvor aufgefordert, einem Verhandlungstermin zuzustimmen. Die Ukraine griff laut Selenskyj in den Regionen Nischni Nowgorod und Krasnodar Rüstungsanlagen an, darunter einen großen Sprengstoffhersteller. In Saporischschja schlug laut Selenskyj eine russische Drohne vor einem Weihnachtsbaum ein, mindestens fünf Menschen wurden verletzt, darunter zwei Kinder. In der Siedlung Balabyne in der Region Saporischschja tötete eine drei Tonnen schwere russische Fliegerbombe vom Typ FAB-3000 laut der regionalen Militärverwaltung zwei Menschen; sie traf einen Schutzbunker, der früher als unterirdische Schule gedient hatte und zum Zeitpunkt des Angriffs leer war. Die ukrainische Armee zerstörte nach eigenen Angaben im besetzten Berdjansk einen Kommandoposten der russischen Eliteeinheit „Rubicon“. Laut NBC News verzögert sich die für Oktober zugesagte Lieferung von rund 60 Patriot-Abfangraketen aus den USA an die Ukraine. In der russisch besetzten Region Luhansk blieben nach ukrainischen Angriffen auf die Energieinfrastruktur laut den von Moskau eingesetzten Behörden knapp 80.000 Menschen ohne Strom. Frankreich will 2027 nur noch halb so viele Touristenvisa an russische Staatsbürger vergeben wie 2025. Der britische Auslandsgeheimdienst schätzt die Zahl der seit Kriegsbeginn getöteten russischen Soldaten auf mehr als 600.000. Nach der Explosion in einer Munitionsfabrik im russischen Atomforschungszentrum Sarow sieht das Bundesamt für Strahlenschutz weiter keine erhöhten Messwerte.",
-          "source": "ZDFheute-Liveblog (Opferzahl, Kaniw, G20), 5.12.",
+          "title": "Mindestens zwölf Tote bei russischen Angriffen seit Freitagabend – CIA-Chef erwartet Verhandlungen erst im Frühjahr",
+          "text": "Bei russischen Angriffen mit Drohnen, Raketen und Gleitbomben wurden in der Nacht zu Samstag und am Samstag nach ukrainischen Behördenangaben mindestens zwölf Menschen getötet, unter anderem in Kiew, Charkiw, Riwne und Saporischschja; getroffen wurde auch das Wasserkraftwerk Kaniw. In Saporischschja schlug eine Drohne vor einem Weihnachtsbaum ein, die Ukraine veröffentlichte dazu ein Video. In der russisch besetzten Region Luhansk blieben nach ukrainischen Angriffen knapp 80.000 Menschen ohne Strom. CIA-Chef John Ratcliffe rechnet laut tagesschau.de erst im Frühjahr mit Verhandlungen; Wladimir Putin nimmt nicht am G20-Gipfel in den USA teil.",
+          "source": "ZDFheute-Liveblog (Opferzahl, Kaniw), 5.12.",
           "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"
         },
         {
-          "tag": "USA · Militärjustiz",
-          "title": "US-Militär richtet Fort-Hood-Attentäter Nidal Hasan hin – erste Hinrichtung durch die Streitkräfte seit 65 Jahren",
-          "text": "Ein Erschießungskommando hat den früheren Heeresmajor Nidal Hasan am Samstag auf dem Stützpunkt Fort Hood in Texas hingerichtet, wie das US-Heer mitteilte. Hasan hatte dort 2009 das Feuer auf Soldaten eröffnet, 13 Menschen getötet und mehr als 30 verletzt; 2013 wurde er zum Tode verurteilt. Wenige Stunden vor der Vollstreckung hatte der Supreme Court einen letzten Antrag auf Aufschub abgelehnt. Es ist die erste Hinrichtung durch das US-Militär seit 1961.",
-          "source": "ZDFheute-Ticker, 5.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
-          "tag": "Pakistan · Terror",
-          "title": "Geiselnahme in Belutschistan beendet: Acht Geiseln bei Befreiungseinsatz getötet, darunter drei Ausländer",
-          "text": "Beim Militäreinsatz zur Befreiung der Geiseln nach dem Separatisten-Angriff auf ein Kupfer- und Goldprojekt des Konzerns Barrick Mining in der pakistanischen Provinz Belutschistan sind nach Angaben des Außenministeriums acht Geiseln ums Leben gekommen: ein Australier, zwei Südafrikaner und fünf Pakistaner. Alle sieben Angreifer seien getötet worden, auch ein Soldat starb. Zuvor hatten Einsatzkräfte nach offiziellen Angaben mehr als 950 Menschen vom Gelände in Sicherheit gebracht. Die Separatistengruppe Balochistan Liberation Front hatte die Tat für sich reklamiert. Pakistans Regierung wirft dem Nachbarland Indien vor, hinter dem Überfall zu stecken.",
-          "source": "ZDFheute-Ticker (Befreiungseinsatz), 5.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
           "tag": "Kurz notiert",
-          "title": "Frist für Eisenkot läuft heute ab – Waltz wird Trumps Sprecher – 26 Tote bei Tunnelbrand in China – Sturzfluten auf den Azoren – Verletzte bei Protesten in Beirut",
-          "text": "In Israel endet an diesem Sonntag die reguläre Frist von 28 Tagen für Gadi Eisenkot zur Regierungsbildung; laut Al Jazeera berät die ultraorthodoxe Partei Vereinigtes Tora-Judentum über sein Koalitionsangebot, Streitpunkt ist die Wehrpflicht für Ultraorthodoxe. Nach Übertritten aus der Partei von Naftali Bennett kommt Eisenkots Partei Jaschar demnach auf 27 Sitze und damit auf so viele wie der Likud; erwartet wird, dass er Präsident Isaac Herzog ohne Fristverlängerung eine Regierungsbildung meldet. US-Präsident Donald Trump hat den bisherigen UN-Botschafter Mike Waltz zum Sprecher des Weißen Hauses ernannt. Auf der Azoreninsel São Miguel wurden bei Sturzfluten mindestens fünf Menschen verletzt, Dutzende mussten ihre Häuser verlassen. In Gambia sind die Wahllokale geschlossen; Präsident Adama Barrow bewirbt sich um eine dritte Amtszeit. In der chinesischen Provinz Fujian starben bei einem Brand im Jikeng-Autobahntunnel laut Behörden 26 Menschen, zehn wurden verletzt; ein Sattelzug war in Brand geraten, 58 Fahrzeuge waren zeitweise eingeschlossen. Im Libanon wurden bei Protesten von Hisbollah-Anhängern laut Al Jazeera mehr als 60 Menschen verletzt; die Polizei spricht von mindestens 29 verletzten Einsatzkräften, die Hisbollah von rund 30 verletzten Demonstranten. In Frankreich hat die Justiz rund vier Monate vor der Präsidentschaftswahl Ermittlungen wegen Betrugsvorwürfen gegen zwei frühere enge Mitarbeiter von Marine Le Pen eingeleitet. In Venezuela bewarfen Regierungsanhänger in Guanare Fahrzeuge eines Konvois der Oppositionspolitikerin María Corina Machado mit Steinen und Stöcken; sie blieb unverletzt. In Spanien hat die sozialistische PSOE nach dem Rücktritt von Regierungschef Pedro Sánchez vom Parteivorsitz eine Interimsführung unter Parlamentspräsidentin Francina Armengol bestimmt. Kanadas Premierminister Mark Carney erhält den Karlspreis 2027. MI6-Chefin Blaise Metreweli warnte in Doha vor „potenziell katastrophalen Risiken“ durch den Missbrauch künstlicher Intelligenz.",
-          "source": "ZDFheute-Ticker (China, Beirut, Frankreich, Venezuela, PSOE, Karlspreis, MI6), 5.12.",
+          "title": "Fort-Hood-Attentäter hingerichtet – Machado-Konvoi angegriffen – Meta sperrt 1,5 Mio. Jugendkonten in Australien – Proteste in New York",
+          "text": "Das US-Militär hat am Samstag den Fort-Hood-Attentäter Nidal Hasan durch ein Erschießungskommando hingerichtet, die erste Hinrichtung durch die Streitkräfte seit 1961. In Venezuela wurden Begleitfahrzeuge der Oppositionsführerin María Corina Machado auf dem Weg nach Guanare mit Steinen, Stöcken und Flaschen angegriffen. Meta hat seit Inkrafttreten des australischen Social-Media-Verbots für unter 16-Jährige vor einem Jahr nach eigenen Angaben 1.536.000 Konten gesperrt. In New York demonstrierten Tausende nach dem Tod eines chinesischen Einwanderers, der in der U-Bahn von drei Minderjährigen angegriffen worden war. Donald Trump hat Mike Waltz zum Sprecher des Weißen Hauses gemacht; in Pakistan starben beim Einsatz zur Beendigung der Geiselnahme in Belutschistan acht Geiseln.",
+          "source": "ZDFheute-Ticker (Machado, Meta, New York), 6.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -149,47 +149,47 @@
       "items": [
         {
           "tag": "Markt",
-          "title": "Bitcoin erholt sich am Morgen auf knapp 43.900 $ – Rekord bei realisierten Verlusten, Tagestief vom Samstag bei rund 40.800 $",
-          "text": "CoinGecko zeigte gegen 06:40 Uhr MEZ 43.894 $ für Bitcoin (+2,2 % in 24 Stunden) und 1.385 $ für Ether (+1,6 %); gegen 01:40 Uhr hatte Bitcoin bei 43.155 $ gelegen. Nach Daten des Analysehauses Glassnode realisierten Anleger am Freitag Verluste von rund 5 Mrd. $ und am Donnerstag von rund 4 Mrd. $ – zusammen der höchste Zwei-Tages-Wert, den der Anbieter je erfasst hat. Auf Sieben-Tage-Sicht lag Bitcoin laut NewsBTC in der Nacht rund 27 % im Minus. An der Börse Bitstamp war der Kurs am Samstag zeitweise auf rund 40.800 $ gefallen, den tiefsten Stand seit Januar 2024. Axios zufolge verlor der Kryptomarkt binnen eines Tages mehr als 200 Mrd. $ an Wert, über 500.000 Händler wurden zwangsliquidiert. Laut dpa-AFX hat Bitcoin in den ersten fünf Dezembertagen rund 30 % verloren, seit dem Rekordhoch von gut 126.000 $ im Oktober 2025 etwa zwei Drittel; die Marktkapitalisierung sank laut CoinMarketCap auf rund 840 Mrd. $ und damit unter eine Billion. Nach Schätzungen auf Basis von CoinGlass-Daten standen seit Donnerstagmorgen Netto-Verkäufen von rund 8,3 Mrd. $ am Bitcoin-Terminmarkt nur 349 Mio. $ am Kassamarkt gegenüber; die Zwangsauflösungen binnen 24 Stunden näherten sich zeitweise 4 Mrd. $, ein viel beachteter Stimmungsindex fiel auf 8 von 100. Auslöser bleibt die Sorge um die Sicherheit gängiger Verschlüsselung nach einer Aufforderung der NSA, schneller auf quantensichere Verfahren umzusteigen. Zusätzlich kursierte am Freitag eine unbelegte Behauptung des Investors Martin Shkreli über einen mathematischen Durchbruch bei OpenAI; dessen Forschungschef Mark Chen wies sie auf X zurück.",
-          "source": "CoinGecko (Kurse, ca. 06:40 Uhr MEZ), 6.12.",
+          "title": "Bitcoin hält sich über 44.000 $ – auf Wochensicht weiter rund ein Viertel im Minus",
+          "text": "CoinGecko zeigte gegen 11:40 Uhr MEZ 44.730 $ für Bitcoin (+0,5 % in 24 Stunden) und 1.410 $ für Ether (−0,2 %); um 06:40 Uhr hatte Bitcoin bei 43.894 $ gelegen. Am frühen Morgen lag die 24-Stunden-Spanne laut FinanceFeeds bei 41.034 bis 45.275 $, das Minus auf Sieben-Tage-Sicht bei 26,6 %; das Wochentief wird mit 40.833 $ angegeben, dem tiefsten Stand seit Januar 2024. Nach Daten von Glassnode realisierten Anleger am Donnerstag und Freitag zusammen Verluste von rund 9 Mrd. $, der höchste Zwei-Tages-Wert in den Aufzeichnungen des Anbieters.",
+          "source": "CoinGecko (Bitcoin, ca. 11:40 Uhr MEZ), 6.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Die leichte Erholung auf knapp 44.000 $ ändert das Bild bisher nicht: Die Marke von 40.000 $ knapp unter dem Tagestief gilt am Markt als nächste Orientierung. Der Abverkauf wird vor allem von gehebelten Terminpositionen getrieben; bis Montag fehlen ETF- und Aktienhandel, die Schwankungen können daher groß bleiben. Ein Angriff auf Bitcoin-Signaturen ist bislang nicht öffentlich nachgewiesen."
+          "impact": "Der Kurs hat sich oberhalb des Wochentiefs stabilisiert, die Verluste der Woche sind aber nicht aufgeholt. Bis Montag fehlen ETF- und Aktienhandel; bei dünnem Wochenendhandel können die Ausschläge groß bleiben."
+        },
+        {
+          "tag": "Verschlüsselung · KI",
+          "title": "OpenAI und Anthropic: Entdeckte Schwächen in Verschlüsselungsverfahren sind keine unmittelbare Bedrohung",
+          "text": "In einer gemeinsamen Erklärung teilten OpenAI und Anthropic mit, ihre Forscher hätten beim Test unveröffentlichter Modelle unabhängig voneinander Schwächen in Teilen der Kryptografie gefunden, die das Internet schützt; sie lägen in der zugrunde liegenden Mathematik und hätten schon immer bestanden. Beide Firmen haben die Funde der US-Regierung gemeldet, den Zugang dazu beschränkt und verweisen auf die von der NSA empfohlenen Schritte, also den Umstieg auf quantensichere Verfahren. Die NSA hatte am Mittwoch gewarnt, sieht aber keine unmittelbare und breite Gefahr; laut „New York Times“ bat sie die Unternehmen, ihre Verschlüsselungsforschung auszusetzen. Welche Verfahren betroffen sind, legten die Firmen nicht offen.",
+          "source": "BBC, 5.12.",
+          "url": "https://www.bbc.com/news/articles/ckreg03197ygo",
+          "impact": "Die NSA-Warnung vom 3. Dezember war der Auslöser des Kurssturzes. Die Erklärung dämpft die Sorge vor einem akuten Angriff, bestätigt aber, dass die Schwächen real sind; ob die bei Bitcoin und Ether eingesetzten Signaturverfahren dazugehören, bleibt offen."
         },
         {
           "tag": "ETF-Flüsse · Unternehmen",
-          "title": "Bitcoin-ETFs verlieren am Freitag 536 Mio. $ – Metaplanet erlaubt sich Verkäufe, Trump Media deckt Nachschussforderung",
-          "text": "Die US-Spot-Bitcoin-ETFs verzeichneten am Freitag Nettoabflüsse von 535,7 Mio. $, davon 528,4 Mio. $ beim BlackRock-Fonds IBIT; am Donnerstag waren es 715,6 Mio. $ gewesen, der November war mit 6,2 Mrd. $ der schwächste Monat seit Auflage der Fonds. Der japanische Bitcoin-Halter Metaplanet hat seine Kapitalrichtlinie geändert und kann nun rund 15 % seines Bestands schrittweise verkaufen – bei etwa 44.000 Bitcoin wären das rund 6.600 Stück; das Ziel von 100.000 Bitcoin bis Jahresende wurde gestrichen, ein Verkauf ist nicht beschlossen. Trump Media hat laut Reuters 25 Mio. $ an Blockchain.com überwiesen, um die Nachschussforderung für einen mit Bitcoin besicherten Kredit über 200 Mio. $ zu decken. Laut den bei der SEC eingereichten Unterlagen darf der Kreditgeber ab einer Beleihungsquote von 87 % Sicherheiten ohne Vorwarnung verkaufen; ob eine zweite Forderung folgte, ist nicht bekannt.",
+          "title": "Bitcoin-ETFs verloren am Freitag 536 Mio. $ – Metaplanet erlaubt sich Verkäufe, Trump Media deckt Nachschussforderung",
+          "text": "Die US-Spot-Bitcoin-ETFs verzeichneten am Freitag Nettoabflüsse von 535,7 Mio. $, davon 528,4 Mio. $ beim BlackRock-Fonds IBIT; am Donnerstag waren es 715,6 Mio. $ gewesen, der höchste Tageswert seit Mai. Der japanische Bitcoin-Halter Metaplanet hat seine Kapitalrichtlinie geändert und kann nun rund 15 % seines Bestands schrittweise verkaufen; ein Verkauf ist nicht beschlossen. Trump Media hat laut Reuters 25 Mio. $ an Blockchain.com überwiesen, um die Nachschussforderung für einen mit Bitcoin besicherten Kredit über 200 Mio. $ zu decken.",
           "source": "CryptoTicker (ETF-Flüsse, Metaplanet), 5.12.",
           "url": "https://cryptoticker.io/en/metaplanet-drops-100000-btc-target-bitcoin-price-41666/",
-          "impact": "Mit ETFs und Unternehmen fallen zwei wichtige Käufergruppen aus oder werden zu möglichen Verkäufern. Mit Bitcoin besicherte Kredite können bei weiter fallenden Kursen Zwangsverkäufe auslösen; die ETF-Flüsse ruhen bis Montag."
+          "impact": "Mit ETFs und Unternehmen fallen zwei wichtige Käufergruppen aus oder werden zu möglichen Verkäufern. Neue Daten zu den ETF-Flüssen gibt es erst nach dem Handel am Montag."
         },
         {
-          "tag": "KI · Tech-Aktien",
-          "title": "Wall Street schließt deutlich schwächer: Nasdaq −2,4 %, S&P 500 −1,5 % – Nvidia verliert 7,8 %, Oracle 9,5 %",
-          "text": "Der S&P 500 fiel am Freitag um 1,5 % auf 7.297,07 Punkte und beendete die Woche damit praktisch unverändert; der Nasdaq Composite verlor 2,4 % auf 24.186,78 Punkte (Wochenplus 0,2 %), der Dow Jones 0,8 % auf 50.760,79 Punkte. Nvidia gab 7,8 % nach, nachdem ein Semafor-Reporter eine Verzögerung des Quartalsberichts gemeldet hatte. Der Konzern legte den Bericht nicht wie vorgeschrieben bis Freitag vor und verwies auf wesentliche Schwächen in den internen Kontrollen der Finanzberichterstattung; frühere Zahlenwerke würden nicht infrage gestellt, die Untersuchung gegen Konzernchef Jensen Huang laufe weiter. Oracle verlor 9,5 %; die Kosten für die Absicherung seiner Schulden stiegen laut Reuters auf einen Rekordwert, weil Anleger die Abhängigkeit von OpenAI neu bewerten – dessen annualisierter Umsatz lag laut Wall Street Journal Ende November fast 20 % unter dem internen Ziel. Tesla gab 3,3 % nach, die Coinbase-Aktie rund 6 % auf 91 $. Der Volatilitätsindex VIX stieg um 18,3 % auf 21,84 Punkte, Gold schloss 0,3 % höher bei 3.783,30 $. Der Halbleiterindex PHLX fiel um 6,4 %, die Aktie des größten börsennotierten Bitcoin-Halters Strategy um 9 %.",
-          "source": "Forbes Middle East (Schlusskurse), 4.12.",
-          "url": "https://www.forbesmiddleeast.com/money/markets/wall-street-ends-week-flat-as-nasdaq-sinks-24-on-nvidia-oracle-slide",
-          "impact": "Bitcoin bewegt sich häufig im Gleichlauf mit US-Technologiewerten. Der Ausverkauf bei den KI-Werten hat die Risikobereitschaft zusätzlich gedrückt; bis zur Öffnung der Börsen am Montag fehlt ein Signal, ob sich der Nasdaq stabilisiert."
-        },
-        {
-          "tag": "Fed · US-Daten",
-          "title": "US-Wirtschaft verliert im November überraschend 6.000 Stellen – Fed-Erhöhung am Mittwoch bleibt eingepreist",
-          "text": "Statt des erwarteten Zuwachses von 86.000 Stellen meldete das US-Arbeitsministerium für November einen Rückgang um 6.000; die beiden Vormonate wurden zusammen um 78.000 nach unten revidiert. Die Arbeitslosenquote fiel dennoch von 4,1 auf 4,0 %, weil die Zahl der Erwerbspersonen schrumpfte. Die Stundenlöhne stiegen um 0,2 % zum Vormonat und 3,0 % zum Vorjahr. Am Terminmarkt wird für den 9. Dezember weiter eine Zinserhöhung um einen Viertelpunkt erwartet (Wahrscheinlichkeit rund 88 bis 92 %). Die Rendite zehnjähriger US-Staatsanleihen gab zum Handelsschluss auf 5,02 % nach, die der zweijährigen laut CryptoSlate auf 4,79 %. Am 10. Dezember folgen die US-Verbraucherpreise für November.",
+          "tag": "Fed · Wall Street",
+          "title": "Fed-Woche: Zinserhöhung am Mittwoch gilt als eingepreist – Nasdaq schloss am Freitag 2,4 % tiefer",
+          "text": "Die US-Wirtschaft verlor im November überraschend 6.000 Stellen (erwartet: +86.000), die Arbeitslosenquote fiel auf 4,0 %. Am Terminmarkt wird für den Zinsentscheid am 9. Dezember dennoch mit einer Wahrscheinlichkeit von rund 88 bis 92 % eine Erhöhung um einen Viertelpunkt erwartet; am 10. Dezember folgen die US-Verbraucherpreise. An der Wall Street fiel der Nasdaq Composite am Freitag um 2,4 % auf 24.186,78 Punkte, der S&P 500 um 1,5 % auf 7.297,07 Punkte; Nvidia verlor 7,8 %, Oracle 9,5 %.",
           "source": "Dow Jones via finanzen.net (Arbeitsmarktbericht), 4.12.",
           "url": "https://www.finanzen.net/nachricht/aktien/us-wirtschaft-baut-stellen-ab-arbeitslosenquote-sinkt-16102641",
-          "impact": "Der schwache Bericht ändert an der erwarteten Zinserhöhung kaum etwas, dämpft aber die Erwartung weiterer Schritte im nächsten Jahr. Das nimmt etwas Zinsdruck von Bitcoin, wird derzeit aber von der Verschlüsselungsdebatte und dem Ausverkauf bei Technologiewerten überlagert."
+          "impact": "Bitcoin bewegt sich häufig im Gleichlauf mit US-Technologiewerten. Der Zinsentscheid und die neuen Projektionen der Fed am Mittwoch sowie die Inflationsdaten am Donnerstag sind die nächsten Makro-Impulse; ein Signal vom Aktienmarkt gibt es erst wieder am Montag."
         },
         {
           "tag": "Termin",
           "title": "So 6.12.: Frist für Eisenkot, Ende des Grünen-Parteitags, Demos in Neukölln und Marzahn",
-          "text": "An diesem Sonntag endet die reguläre Frist von Gadi Eisenkot zur Regierungsbildung; die Grünen beraten zum Abschluss ihres Parteitags einen Leitantrag zur künstlichen Intelligenz. In Neukölln (13:30 bis 17:30 Uhr) und Marzahn (15 bis 17:30 Uhr) sind Demonstrationen angemeldet.",
+          "text": "An diesem Sonntag endet die reguläre Frist von Gadi Eisenkot zur Regierungsbildung; die Grünen schließen ihren Parteitag mit Beschlüssen zu künstlicher Intelligenz ab. In Neukölln (13:30 bis 17:30 Uhr) und Marzahn (15 bis 17:30 Uhr) sind Demonstrationen angemeldet, in Berlin ist verkaufsoffener Sonntag.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "Mo 7.12.: Ende der S-Bahn-Sperrungen, Wadephul in China, CDU-Gremien tagen",
-          "text": "Die S-Bahn-Sperrungen dauern bis Montag gegen 01:30 Uhr. Außenminister Wadephul nimmt in China am strategischen Dialog teil, die CDU-Spitzengremien tagen, die Linke in Sachsen-Anhalt entscheidet über die Kandidatur von Eva von Angern, und Bundesinnenminister Dobrindt besucht um 11:30 Uhr die Bundespolizei am Ostbahnhof.",
+          "text": "Die S-Bahn-Sperrungen dauern bis Montag gegen 01:30 Uhr. Außenminister Wadephul nimmt in China am strategischen Dialog teil, die CDU-Spitzengremien tagen, die Linke in Sachsen-Anhalt entscheidet über die Kandidatur von Eva von Angern, und Bundesinnenminister Dobrindt besucht um 11:30 Uhr die Bundespolizei am Ostbahnhof. Aktien- und ETF-Handel in den USA laufen wieder.",
           "source": "",
           "url": ""
         },

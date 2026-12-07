@@ -1,18 +1,18 @@
 {
-  "date": "Sonntag, 6. Dezember 2026",
-  "stand": "21:43",
+  "date": "Montag, 7. Dezember 2026",
+  "stand": "01:44",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "46.766 $",
-      "change": "+8,1 % in 24 h (Stand 6.12., 21:40 MEZ · CoinGecko; 24-Stunden-Umsatz 47,3 Mrd. $)",
+      "value": "46.596 $",
+      "change": "+7,3 % in 24 h (Stand 7.12., 01:40 MEZ · CoinGecko; 24-Stunden-Umsatz 45,6 Mrd. $)",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.454 $",
-      "change": "+10,2 % in 24 h (Stand 6.12., 21:40 MEZ · CoinGecko; 24-Stunden-Umsatz 16,8 Mrd. $)",
+      "value": "1.434 $",
+      "change": "+7,3 % in 24 h (Stand 7.12., 01:40 MEZ · CoinGecko; 24-Stunden-Umsatz 16,0 Mrd. $)",
       "dir": "up"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin hält die Erholung: CoinGecko zeigte um 21:40 Uhr MEZ 46.766 $ (+8,1 % in 24 Stunden), Ether stand bei 1.454 $ (+10,2 %); das Tageshoch lag bei rund 47.250 $. Auf Wochensicht bleibt Bitcoin rund 23 % im Minus, der gesamte Kryptomarkt verlor etwa 20 %. Am Mittwoch entscheidet die Fed, der Terminmarkt preist eine Zinserhöhung um einen Viertelpunkt mit rund 95 % ein.",
-    "Bund und Wirtschaft: Vor der Ministerpräsidentenwahl in Sachsen-Anhalt am Dienstag hat der CDU-Landesvorstand den Weg für einen eigenen Kandidaten frei gemacht; die Fraktion entscheidet erst am Dienstag kurz vor der Wahl. Grünen-Chef Banaszak hält eine gemeinsame Abstimmung mit der CDU für möglich, wenn sich alle auf einen Bewerber einigen können. Die Junge Union nennt den Rentenkompromiss „einen Witz“, und 59 % der vom Handelsverband befragten Händler sind mit dem Weihnachtsgeschäft unzufrieden.",
-    "Berlin und Welt: In Israel hat Gadi Eisenkot Präsident Herzog wenige Stunden vor Fristablauf mitgeteilt, dass er eine Regierung gebildet hat; sie stützt sich auf 47 Abgeordnete und Stimmen arabischer Parteien von außen, die Knesset muss binnen sieben Tagen zusammentreten. In Riad traf eine Huthi-Drohne den Al-Faisalijah-Wolkenkratzer, verletzt wurde niemand. In Berlin bleibt die S-Bahn bis Montagfrüh auf acht Linien unterbrochen; am Montag ist der Pariser Platz von 14 bis 20 Uhr gesperrt."
+    "Krypto und Märkte: Bitcoin hält die Erholung über Nacht: CoinGecko zeigte um 01:40 Uhr MEZ 46.596 $ (+7,3 % in 24 Stunden), Ether stand bei 1.434 $ (+7,3 %); auf Wochensicht bleibt Bitcoin gut 22 % im Minus. Die US-Aktienfutures legten am Sonntagabend leicht zu, nachdem das Justizministerium erklärt hatte, bei Nvidia keine Hinweise auf strafbares Verhalten gefunden zu haben. Am Mittwoch entscheidet die Fed, der Terminmarkt preist eine Zinserhöhung um einen Viertelpunkt mit rund 95 % ein.",
+    "Bund und Wirtschaft: Die CDU-Fraktion in Sachsen-Anhalt hat sich nach Informationen von ARD und dpa auf Innenministerin Tamara Zieschang als Kandidatin für die Ministerpräsidentenwahl am Dienstag verständigt; Landeschef Sepp Müller bestätigte das am Abend noch nicht. CDU-Generalsekretärin Hoppermann droht Abgeordneten, die AfD-Kandidat Siegmund wählen, mit dem Ende ihrer Parteizugehörigkeit. Die Junge Union nennt den Rentenkompromiss „einen Witz“, und 59 % der vom Handelsverband befragten Händler sind mit dem Weihnachtsgeschäft unzufrieden.",
+    "Berlin und Welt: In Israel will Gadi Eisenkot der Knesset eine Minderheitsregierung mit 47 Abgeordneten vorstellen, das Vertrauensvotum wird binnen einer Woche erwartet; er ist auf arabische Abgeordnete oder die Partei Vereinigtes Tora-Judentum angewiesen. Die saudisch geführte Koalition meldet nach dem Drohnentreffer in Riad einen Huthi-Angriff auf ein Kraftwerk auf der Insel Farasan. In Berlin ist der Pariser Platz heute von 14 bis 20 Uhr gesperrt, der Wetterdienst warnt vereinzelt vor Glätte."
   ],
   "sections": [
     {
@@ -40,10 +40,10 @@
       "items": [
         {
           "tag": "Länder · Sachsen-Anhalt",
-          "title": "Ministerpräsidentenwahl am Dienstag: CDU-Fraktion entscheidet erst kurz vor der Wahl – Grüne offen für gemeinsamen Kandidaten",
-          "text": "Der neue CDU-Landesvorstand um Sepp Müller hat der Landtagsfraktion den Weg für einen eigenen Bewerber geöffnet; er soll im Landtag „weithin wählbar“ sein, ob und wen sie aufstellt, entscheidet die Fraktion am Dienstag in Magdeburg kurz vor der Wahl. Weder AfD-Kandidat Ulrich Siegmund noch Linken-Fraktionschefin Eva von Angern sollen CDU-Stimmen bekommen, die CDU will weiter aus der Opposition arbeiten. Grünen-Chef Felix Banaszak stellte im ZDF eine gemeinsame Abstimmung mit der CDU in Aussicht, wenn es ein Kandidat sei, auf den sich alle einigen können. Die AfD hat 39 von 83 Sitzen; in den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten reicht die einfache Mehrheit, das BSW hat Enthaltung angekündigt.",
-          "source": "dpa via Tagesspiegel (Landesvorstand, Verfahren), 6.12.",
-          "url": "https://www.tagesspiegel.de/politik/dpa-sachsen-anhalt-kurz-vor-ministerprasidentenwahl--kommt-ein-cdu-kandidat-16374352.html"
+          "title": "Ministerpräsidentenwahl am Dienstag: CDU-Fraktion einigt sich auf Innenministerin Zieschang als Kandidatin",
+          "text": "Die CDU-Landtagsfraktion hat sich nach Informationen von ARD und dpa am Sonntagabend in einer digitalen Schalte auf die geschäftsführende Innenministerin Tamara Zieschang (56) verständigt; sie soll am Dienstag gegen AfD-Kandidat Ulrich Siegmund antreten. Landeschef Sepp Müller wollte die Personalie in der ARD-Sendung „Caren Miosga“ nicht bestätigen und sprach von internen Gesprächen. Ebenfalls antreten sollen Eva von Angern (Linke) und Petra Grimm-Benne (SPD); möglich ist, dass sich mehrere Fraktionen noch auf eine gemeinsame Bewerbung einigen. CDU-Generalsekretärin Franziska Hoppermann sagte der „Bild am Sonntag“, wer Siegmund erkennbar ins Amt helfe, habe in der Partei nichts mehr verloren. Die AfD hat 39 von 83 Sitzen; in den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten reicht die einfache Mehrheit, das BSW hat Enthaltung angekündigt. Thüringens Ministerpräsident Mario Voigt (CDU) sagte im ZDF, die fehlenden Stimmen kämen im Fall einer Wahl Siegmunds vermutlich vom BSW.",
+          "source": "tagesschau.de (Zieschang, Hoppermann), 6.12.",
+          "url": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html"
         },
         {
           "tag": "Parteien · Grüne",
@@ -73,32 +73,32 @@
       "title": "Berlin",
       "items": [
         {
-          "tag": "Verkehr · Mitte",
-          "title": "Pariser Platz am Montag von 14 bis 20 Uhr gesperrt – S-Bahn bis Montagfrüh auf acht Linien unterbrochen",
-          "text": "Für das Chanukka-Lichterzünden am Montag, 7. Dezember, gilt eine Allgemeinverfügung der Polizei: Von 14 bis 20 Uhr sind auf dem Pariser Platz, dem Platz des 18. März und Unter den Linden bis zur Wilhelmstraße keine Versammlungen möglich, Autos, Fahrräder und E-Roller dürfen dort nicht abgestellt werden; Anlieger brauchen einen Ausweis. Bis Montag gegen 01:30 Uhr fahren keine S-Bahnen zwischen Halensee und Westend (S41, S42, S46) sowie zwischen Schöneweide und Neukölln beziehungsweise Treptower Park (S46, S47, S8, S85, S9); die S1 ist zwischen Schlachtensee und Botanischem Garten unterbrochen, es fahren Ersatzbusse.",
+          "tag": "Verkehr · Mitte · Wetter",
+          "title": "Pariser Platz heute von 14 bis 20 Uhr gesperrt – Wetterdienst warnt vereinzelt vor Glätte",
+          "text": "Für das Chanukka-Lichterzünden am heutigen Montag gilt eine Allgemeinverfügung der Polizei: Von 14 bis 20 Uhr sind auf dem Pariser Platz, dem Platz des 18. März und Unter den Linden bis zur Wilhelmstraße keine Versammlungen möglich, Autos, Fahrräder und E-Roller dürfen dort nicht abgestellt werden; Anlieger brauchen einen Ausweis. Die Wochenendsperrungen der S-Bahn auf acht Linien (unter anderem Ringbahn zwischen Halensee und Westend, S1 zwischen Schlachtensee und Botanischem Garten) sollten laut Plan in der Nacht gegen 01:30 Uhr enden. Der Deutsche Wetterdienst warnt für Berlin und Brandenburg vereinzelt vor Glätte, dazu kommen in den nächsten Tagen Nebel und Sprühregen.",
           "source": "Polizei Berlin (Allgemeinverfügung), 6.12.",
           "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1748204.php"
         },
         {
           "tag": "Polizei · Feuerwehr",
-          "title": "Toter bei Wohnmobilbrand in Friedrichshagen – Messerangriff in Spandau, Bedrohung mit Schusswaffe in Neukölln",
-          "text": "In Friedrichshagen hat die Feuerwehr am Samstagabend einen Mann tot aus einem ausgebrannten Wohnmobil geborgen, das Landeskriminalamt ermittelt wegen des Verdachts der fahrlässigen Brandstiftung; die 63-Jährige, die dort am Freitagabend von einem Auto überrollt worden war, ist gestorben. In Weißensee überfielen zwei Maskierte am Samstag gegen 18:30 Uhr einen Supermarkt und brachen eine Kasse mit einer Axt auf. Die Polizei meldete am Sonntag außerdem einen bei einem Messerangriff verletzten Mann in Spandau, eine Bedrohung mit einer Schusswaffe in Neukölln, einen Überfall auf einen Mann in seiner Wohnung im Bezirk Pankow und einen Unfall nach der Flucht eines Fahrers unter Drogeneinfluss vor einer Kontrolle. Seit 14:45 Uhr hat die Polizei keine weiteren Meldungen veröffentlicht.",
-          "source": "Polizei Berlin (Wohnmobilbrand), 6.12.",
-          "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1748195.php"
+          "title": "Drei lebensgefährlich Verletzte nach Verfolgungsfahrt in Kreuzberg – Toter bei Wohnmobilbrand in Friedrichshagen",
+          "text": "In Kreuzberg ist am Samstagabend ein Auto nach einer Verfolgungsfahrt mit der Polizei gegen einen Brückenpfeiler geprallt, drei Insassen kamen mit lebensgefährlichen Verletzungen ins Krankenhaus. In Friedrichshagen hat die Feuerwehr am Samstagabend einen Mann tot aus einem ausgebrannten Wohnmobil geborgen, das Landeskriminalamt ermittelt wegen des Verdachts der fahrlässigen Brandstiftung; die 63-Jährige, die dort am Freitagabend von einem Auto überrollt worden war, ist gestorben. In Weißensee überfielen zwei Maskierte am Samstag gegen 18:30 Uhr einen Supermarkt und brachen eine Kasse mit einer Axt auf. Die Polizei meldete am Sonntag außerdem einen bei einem Messerangriff verletzten Mann in Spandau und eine Bedrohung mit einer Schusswaffe in Neukölln. Seit Sonntag, 14:45 Uhr, hat die Polizei keine weiteren Meldungen veröffentlicht.",
+          "source": "rbb24 (Unfall in Kreuzberg), 6.12.",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-kreuzberg-oberbaumbruecke-unfall-verletzte.html"
         },
         {
           "tag": "Landespolitik · Koalition",
           "title": "Koalitionsverhandlungen: Richtungsstreit in der SPD – Gruppe um Giffey will das Bündnis mit der Linken verhindern",
-          "text": "Während SPD, Grüne und Linke über eine Koalition verhandeln, spitzt sich laut Berliner Morgenpost der Richtungsstreit in der SPD zu: Eine Gruppe um Franziska Giffey will ein Bündnis mit der Linken verhindern. In den Verhandlungen haben sich die drei Parteien darauf verständigt, stärker gegen Wirtschafts- und Finanzkriminalität sowie Steuerhinterziehung vorzugehen; schwierige Gespräche stehen beim Haushalt an. Der Koalitionsvertrag soll nach früheren Angaben Anfang Januar vorgestellt werden.",
+          "text": "Während SPD, Grüne und Linke über eine Koalition verhandeln, spitzt sich laut Berliner Morgenpost der Richtungsstreit in der SPD zu: Eine Gruppe um Franziska Giffey will ein Bündnis mit der Linken verhindern. Nach dem jüngsten BerlinTrend des rbb bevorzugt eine Mehrheit der SPD-Anhänger ein Bündnis mit der CDU, die Linke liegt in der Sonntagsfrage weiter vorn. In den Verhandlungen haben sich die drei Parteien darauf verständigt, stärker gegen Wirtschafts- und Finanzkriminalität sowie Steuerhinterziehung vorzugehen; schwierige Gespräche stehen beim Haushalt an. Der Koalitionsvertrag soll nach früheren Angaben Anfang Januar vorgestellt werden.",
           "source": "Berliner Morgenpost (SPD), 5.12.",
           "url": "https://www.morgenpost.de/berlin/article413865407/die-einen-sehen-sich-sogar-als-verteidiger-der-galaxie-richtungskampf-in-der-spd.html"
         },
         {
-          "tag": "Sonntag · Stadt · Sport",
-          "title": "Verkaufsoffener Nikolaussonntag – Hertha verspielt in Hannover den Sieg in der Nachspielzeit",
-          "text": "Der Nikolaustag war der erste verkaufsoffene Adventssonntag, geöffnet waren unter anderem das Alexa, die East Side Mall und das Gesundbrunnen-Center; in Neukölln und Marzahn waren Demonstrationen angemeldet. Zweitliga-Tabellenführer Hertha BSC kam im Topspiel bei Hannover 96 nur zu einem 3:3: Hannovers Torwart Leo Weinkauf traf in der Nachspielzeit nach einem Freistoß zum Ausgleich, zehn Minuten zuvor hatten die Berliner noch mit zwei Toren geführt.",
-          "source": "rbb24 (verkaufsoffener Sonntag), 6.12.",
-          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-verkaufsoffener-sonntag-nikolaus.html"
+          "tag": "Wochenende · Stadt · Sport",
+          "title": "Hertha verspielt in Hannover den Sieg in der Nachspielzeit – Union verliert spät gegen den HSV, Eisbären unterliegen Köln",
+          "text": "Zweitliga-Tabellenführer Hertha BSC kam im Topspiel bei Hannover 96 nur zu einem 3:3: Hannovers Torwart Leo Weinkauf traf in der Nachspielzeit zum Ausgleich, zehn Minuten zuvor hatten die Berliner noch mit zwei Toren geführt. Der 1. FC Union verlor beim Debüt von Trainer Jess Thorup in der Schlussphase gegen den Hamburger SV, die Eisbären unterlagen den Kölner Haien zu Hause mit 1:4. Der Nikolaustag war der erste verkaufsoffene Adventssonntag, geöffnet waren unter anderem das Alexa, die East Side Mall und das Gesundbrunnen-Center.",
+          "source": "rbb24 (Hertha), 6.12.",
+          "url": "https://www.rbb24.de/sport/beitrag/2026/12/berlin-fussball-hertha-bsc-hannover-96-audio-stream-liveticker-spielbericht.html"
         }
       ]
     },
@@ -108,17 +108,17 @@
       "items": [
         {
           "tag": "Israel · Regierungsbildung",
-          "title": "Eisenkot meldet Präsident Herzog die Regierungsbildung – Minderheitsbündnis mit 47 Sitzen, Knesset tagt binnen sieben Tagen",
-          "text": "Gadi Eisenkot hat am Sonntagabend, weniger als drei Stunden vor Ablauf seiner Frist, Präsident Isaac Herzog mitgeteilt, dass er eine Regierung gebildet hat; das Präsidialamt bestätigte den Eingang. Nach Berichten umfasst das Bündnis die 47 Abgeordneten seines Lagers und soll von außen von der arabischen Partei Ra'am und möglicherweise der Vereinten Liste gestützt werden, die zusammen 19 der 120 Sitze halten; mit dem Vereinigten Tora-Judentum will Eisenkot weiterverhandeln. Parlamentspräsident Matan Kahana muss binnen sieben Tagen eine Sitzung zur Vorstellung der Regierung ansetzen. Herzog rief dazu auf, das Bündnis zu verbreitern; Finanzminister Bezalel Smotrich warf Eisenkot vor, bewusst eine Minderheitsregierung zu wählen. Bundespräsident Frank-Walter Steinmeier hat zum Auftakt eines Israel-Besuchs mit Herzog in Yad Vashem einen Kranz niedergelegt.",
-          "source": "JNS (Mitteilung an Herzog), 6.12.",
-          "url": "https://www.jns.org/news/israel-news/eisenkot-tells-president-herzog-he-has-formed-government-hours-before-midnight-deadline"
+          "title": "Eisenkot will der Knesset eine Minderheitsregierung vorstellen – 47 Sitze, Vertrauensvotum binnen einer Woche erwartet",
+          "text": "Gadi Eisenkot hat Präsident Isaac Herzog am Sonntagabend kurz vor Ablauf seiner Frist mitgeteilt, dass er der Knesset die 38. Regierung Israels zur Billigung vorstellen will; zunächst soll es eine Notstandsregierung sein, über eine Erweiterung will er weiterverhandeln. Zu dem Bündnis gehören seine Partei Jaschar, Israel Beitenu, die Demokraten und Jair Lapids Zukunftspartei, zusammen 47 der 120 Abgeordneten. Für das Vertrauensvotum ist Eisenkot auf die Unterstützung oder Duldung der 19 Abgeordneten arabischer Parteien oder auf die sieben Stimmen des Vereinigten Tora-Judentums angewiesen. Finanzminister Bezalel Smotrich kritisierte, die Regierung stütze sich auf Feinde Israels; Jousef Dschabarin von der Vereinten Liste begrüßte den Schritt. Bundespräsident Frank-Walter Steinmeier mahnte bei einem Abendessen mit Herzog eine Zweistaatenlösung an.",
+          "source": "tagesschau.de (Koalition, Sitze), 6.12.",
+          "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
         },
         {
           "tag": "Iran · Golf · Jemen",
-          "title": "Huthi-Drohne trifft Wolkenkratzer in Riad – Iran meldet mehrere brennende Tanker in der Straße von Hormus",
-          "text": "In der saudischen Hauptstadt Riad wurde der Al-Faisalijah-Wolkenkratzer von einer Drohne getroffen; nach Angaben des Zivilschutzes wurde niemand verletzt. Die Huthi im Jemen bestätigten den Angriff und nannten ihn eine Reaktion auf saudische Luftangriffe. Iran meldet, dass in der Straße von Hormus sechs Tanker auf einer nicht genehmigten Route in Brand geraten seien; unabhängig bestätigt ist das nicht, die britische Seefahrtsbehörde UKMTO hatte am Morgen einen Treffer auf einen vor Anker liegenden Tanker gemeldet. In Doha riefen Außenminister aus sechs Staaten zu mehr Diplomatie auf; Irans Vizeaußenminister Said Chatibsadeh sagte, Teheran habe auf seinen Friedensvorschlag noch keine Antwort der USA.",
-          "source": "ZDFheute-Ticker (Riad), 6.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "title": "Nach Drohnentreffer in Riad: Koalition meldet Huthi-Angriff auf Kraftwerk auf der Insel Farasan – US-Jet laut Centcom durch eigene Kräfte abgeschossen",
+          "text": "Die saudisch geführte Militärkoalition meldete in der Nacht einen Angriff der Huthi auf ein Kraftwerk auf der Insel Farasan im Roten Meer; verletzt wurde demnach niemand. Zuvor war in Riad der Al-Faisalijah-Wolkenkratzer von einer Drohne getroffen worden, die Huthi nannten das eine Reaktion auf saudische Luftangriffe. Das US-Regionalkommando Centcom führt den Absturz eines US-Kampfjets vorläufig auf eine fehlerhafte Zielerfassung durch ein anderes US-Flugzeug zurück; der Pilot rettete sich mit dem Schleudersitz. Die britische Seefahrtsbehörde UKMTO meldete einen Treffer auf einen vor Anker liegenden Tanker 13 Seemeilen östlich von Chor Fakkan, die Besatzung ist unverletzt; iranische Angaben über mehrere brennende Tanker in der Straße von Hormus sind nicht unabhängig bestätigt.",
+          "source": "Jerusalem Post (Farasan, Tanker), 7.12.",
+          "url": "https://www.jpost.com/middle-east/article-917331"
         },
         {
           "tag": "Gaza · Israel",
@@ -129,16 +129,16 @@
         },
         {
           "tag": "Ukraine · Russland",
-          "title": "Selenskyj in Großbritannien eingetroffen, am Montag Krim-Plattform in London – zum G20-Gipfel nicht eingeladen",
-          "text": "Der ukrainische Präsident Wolodymyr Selenskyj ist zu einem Besuch in Großbritannien eingetroffen; am Montag findet in London der Gipfel der „Krim-Plattform“ statt. Am Tag der Streitkräfte sagte er in Kiew, die Armee habe in diesem Jahr 875 Quadratkilometer in den Gebieten Donezk, Saporischschja und Dnipropetrowsk zurückerobert, und warnte, Russland bereite Angriffe vor, um einen landesweiten Stromausfall zu erzwingen. Dem US-Sender Newsmax sagte er, Donald Trump habe ihn nicht zum G20-Gipfel in gut einer Woche in Miami eingeladen. CIA-Chef John Ratcliffe erwartet, dass Wladimir Putin im Frühjahr zu Verhandlungen gezwungen sein könnte, falls die Ukraine den Winter übersteht.",
-          "source": "ZDFheute-Ticker (Großbritannien, Streitkräfte, G20), 6.12.",
+          "title": "Krim-Plattform tagt heute in London – ukrainischer Armeechef nennt die Front „stabilisiert“",
+          "text": "Der ukrainische Präsident Wolodymyr Selenskyj ist zu Gesprächen in Großbritannien, heute findet in London der Gipfel der „Krim-Plattform“ statt. Armeechef Mychajlo Drapatyj sagte, an der Front sei eine gewisse Stabilisierung erreicht; die Lage sei nicht kritisch und kein Grund für Zugeständnisse am Verhandlungstisch. Selenskyj hatte am Tag der Streitkräfte gesagt, die Armee habe in diesem Jahr 875 Quadratkilometer zurückerobert, und vor russischen Angriffen auf die Stromversorgung gewarnt; zum G20-Gipfel in Miami in gut einer Woche ist er nach eigenen Angaben nicht eingeladen. CIA-Chef John Ratcliffe erwartet, dass Wladimir Putin im Frühjahr zu Verhandlungen gezwungen sein könnte, falls die Ukraine den Winter übersteht.",
+          "source": "ZDFheute-Ticker (Drapatyj, Großbritannien, G20), 6.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
           "tag": "Kurz notiert",
-          "title": "Spanien: Feijóo strebt Koalition mit Vox an – Le Pen wirbt in Rom für Dreierbündnis – Schumer tritt 2028 nicht mehr an",
-          "text": "Spaniens konservativer Wahlsieger Alberto Núñez Feijóo will mit der Rechtsaußen-Partei Vox eine feste Koalition bilden; es wäre die erste Regierungsbeteiligung der extremen Rechten seit dem Ende der Franco-Diktatur. Marine Le Pen rief in Rom im Beisein von Giorgia Meloni zu einem Bündnis Frankreichs mit Italien und Spanien auf, um die EU zu reformieren; der Sozialist Raphaël Glucksmann startete in Paris seinen Präsidentschaftswahlkampf. Der Mehrheitsführer der US-Demokraten im Senat, Chuck Schumer (76), will 2028 nicht mehr antreten. Pakistan macht den indischen Geheimdienst für einen Angriff auf eine Gold- und Kupfermine verantwortlich, bei dem am Samstag acht Geiseln getötet wurden. In Zentralnigeria starben bei Angriffen auf Dörfer im Bundesstaat Plateau mindestens 80 Menschen.",
-          "source": "ZDFheute-Ticker (Spanien, Le Pen, Glucksmann, Schumer, Pakistan, Nigeria), 6.12.",
+          "title": "Spanien: Feijóo strebt Koalition mit Vox an – Le Pen wirbt in Rom für Dreierbündnis – Gambias Präsident Barrow wiedergewählt",
+          "text": "Spaniens konservativer Wahlsieger Alberto Núñez Feijóo will mit der Rechtsaußen-Partei Vox eine feste Koalition bilden. Marine Le Pen rief in Rom im Beisein von Giorgia Meloni zu einem Bündnis Frankreichs mit Italien und Spanien auf, um die EU zu reformieren; der Sozialist Raphaël Glucksmann startete in Paris seinen Präsidentschaftswahlkampf. In Gambia sicherte sich Präsident Adama Barrow mit rund 39 % der Stimmen eine dritte Amtszeit, Herausforderer Ousainou Darboe kam auf etwa 34 %. In Ecuador verlängerte das Oberste Wahlgericht die Suspendierung der größten Oppositionspartei von Ex-Präsident Rafael Correa um 15 Monate. Der Mehrheitsführer der US-Demokraten im Senat, Chuck Schumer (76), will 2028 nicht mehr antreten.",
+          "source": "ZDFheute-Ticker (Spanien, Le Pen, Glucksmann, Gambia, Ecuador, Schumer), 6.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -149,47 +149,47 @@
       "items": [
         {
           "tag": "Markt",
-          "title": "Bitcoin hält sich am Abend bei knapp 47.000 $ – Kryptomarkt verliert auf Wochensicht rund ein Fünftel",
-          "text": "CoinGecko zeigte um 21:40 Uhr MEZ 46.766 $ für Bitcoin (+8,1 % in 24 Stunden) und 1.454 $ für Ether (+10,2 %). Das Tageshoch lag gegen 13:40 Uhr MEZ bei rund 47.250 $, nachdem binnen einer halben Stunde Wetten auf fallende Kurse aufgelöst worden waren; am Samstag hatte Bitcoin mit rund 40.800 $ den tiefsten Stand seit Januar 2024 markiert. Auf Wochensicht liegt Bitcoin laut Bitcoin Magazine rund 23 % im Minus, die Marktkapitalisierung aller Kryptowerte fiel laut Bitcoin.com News um etwa 20 %. Standard Chartered senkte sein Jahresendziel für Bitcoin auf 60.000 $.",
-          "source": "CoinGecko (Bitcoin, 21:40 Uhr MEZ), 6.12.",
+          "title": "Bitcoin hält sich über Nacht bei rund 46.600 $ – auf Wochensicht weiter gut 22 % im Minus",
+          "text": "CoinGecko zeigte um 01:40 Uhr MEZ 46.596 $ für Bitcoin und 1.434 $ für Ether, jeweils 7,3 % mehr als 24 Stunden zuvor. Das Tageshoch lag am Sonntag gegen 13:40 Uhr MEZ bei rund 47.250 $; am Samstag hatte Bitcoin mit rund 40.800 $ den tiefsten Stand seit Anfang 2024 markiert. Über sieben Tage lag Bitcoin laut CoinGecko-Daten vom Sonntagabend 22,6 % im Minus, Ether 13,0 %. Beobachter führen die Erholung auch auf die Eindeckung von Wetten auf fallende Kurse zurück; Standard Chartered senkte sein Jahresendziel für Bitcoin auf 60.000 $.",
+          "source": "CoinGecko (Bitcoin, 01:40 Uhr MEZ), 7.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Die Erholung holt nur einen Teil des Wochenverlusts auf und fällt in den dünnen Wochenendhandel. Ob sie trägt, zeigt sich erst, wenn am Montag ETF- und Aktienhandel in den USA wieder laufen."
+          "impact": "Die Erholung holt nur einen Teil des Wochenverlusts auf und fiel in den dünnen Wochenendhandel. Ob sie trägt, zeigt sich, wenn heute ETF- und Aktienhandel in den USA wieder laufen."
         },
         {
           "tag": "Verschlüsselung · KI",
-          "title": "OpenAI und Anthropic: Entdeckte Schwächen in Verschlüsselungsverfahren sind keine unmittelbare Bedrohung",
-          "text": "In einer gemeinsamen Erklärung teilten OpenAI und Anthropic am Samstag mit, ihre Forscher hätten beim Test unveröffentlichter Modelle unabhängig voneinander Schwächen in Teilen der Kryptografie gefunden, die das Internet schützt; sie lägen in der zugrunde liegenden Mathematik und hätten schon immer bestanden. Beide Firmen haben die Funde der US-Regierung gemeldet und wollen ihre eigenen Systeme im ersten Halbjahr 2027 auf quantensichere Verfahren umstellen. Die NSA hatte am Mittwoch zu einem schnelleren Umstieg gedrängt, sieht aber keine unmittelbare und breite Gefahr. Welche Verfahren betroffen sind, legten die Firmen nicht offen.",
-          "source": "BBC, 5.12.",
-          "url": "https://www.bbc.com/news/articles/ckreg03197ygo",
-          "impact": "Die NSA-Warnung war der Auslöser des Kurssturzes, die Erklärung der beiden Firmen gilt als ein Grund für die Erholung am Wochenende. Ob die bei Bitcoin und Ether eingesetzten Signaturverfahren zu den betroffenen gehören, bleibt offen."
+          "title": "Ethereum-Forscher stufen Kurve BN254 als unsicher ein – OpenAI und Anthropic sehen keine unmittelbare Bedrohung",
+          "text": "Die Ethereum-Foundation-Forscher Justin Drake und Antonio Sanso raten, die elliptische Kurve BN254 als unsicher zu behandeln; betroffen sind darauf aufbauende Beweissysteme wie bei Tornado Cash sowie einzelne Rollups und Brücken, deren Nutzer Guthaben in den nächsten Wochen abziehen sollen. Die Basisschicht von Ethereum und gewöhnliche Wallets sind laut dem Bericht nicht betroffen. OpenAI und Anthropic hatten am Samstag erklärt, ihre Forscher hätten beim Test unveröffentlichter Modelle Schwächen in Teilen der Internet-Kryptografie gefunden, die keine unmittelbare Bedrohung seien; beide wollen im ersten Halbjahr 2027 auf quantensichere Verfahren umstellen. Welche Verfahren betroffen sind, legten die Firmen nicht offen.",
+          "source": "TokenPost (BN254-Warnung), 6.12.",
+          "url": "https://www.tokenpost.com/news/technology/69861",
+          "impact": "Die NSA-Warnung vom Mittwoch war der Auslöser des Kurssturzes, die Erklärung der beiden Firmen gilt als ein Grund für die Erholung. Die BN254-Warnung betrifft einzelne Anwendungen, nicht die Signaturen von Bitcoin oder Ether; ob diese zu den von den KI-Firmen gefundenen Schwächen gehören, bleibt offen."
         },
         {
           "tag": "ETF-Flüsse · Kredite",
           "title": "Bitcoin-ETFs verloren in der Woche 1,8 Mrd. $ – Rekord bei Zwangsauflösungen bitcoinbesicherter Kredite",
-          "text": "Aus den US-Spot-Bitcoin-ETFs flossen in der Woche bis 4. Dezember netto rund 1,8 Mrd. $ ab; allein am Freitag waren es 535,7 Mio. $, davon 528,4 Mio. $ aus dem BlackRock-Fonds IBIT. Laut Bloomberg wurden in den sieben Tagen bis Samstag mit Bitcoin besicherte Kredite über 636 Mio. $ zwangsweise aufgelöst, der höchste Wochenwert seit Beginn der Aufzeichnungen 2020. Der japanische Bitcoin-Halter Metaplanet kann nach einer Änderung seiner Kapitalrichtlinie rund 15 % seines Bestands schrittweise verkaufen; ein Verkauf ist nicht beschlossen.",
+          "text": "Aus den US-Spot-Bitcoin-ETFs flossen in der Woche bis 4. Dezember netto rund 1,8 Mrd. $ ab, davon laut SoSoValue 1,54 Mrd. $ aus dem BlackRock-Fonds IBIT; aus den Ether-ETFs waren es 364,6 Mio. $. Laut Bloomberg wurden in den sieben Tagen bis Samstag mit Bitcoin besicherte Kredite über 636 Mio. $ zwangsweise aufgelöst, der höchste Wochenwert seit Beginn der Aufzeichnungen 2020. Der japanische Bitcoin-Halter Metaplanet kann nach einer Änderung seiner Kapitalrichtlinie rund 15 % seines Bestands schrittweise verkaufen; ein Verkauf ist nicht beschlossen.",
           "source": "Bitcoin Magazine (ETF-Flüsse, Kredite), 6.12.",
           "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
-          "impact": "Mit ETFs und kreditfinanzierten Haltern fallen wichtige Käufergruppen aus oder werden zu möglichen Verkäufern. Neue Daten zu den ETF-Flüssen gibt es erst nach dem Handel am Montag."
+          "impact": "Mit ETFs und kreditfinanzierten Haltern fallen wichtige Käufergruppen aus oder werden zu möglichen Verkäufern. Neue Daten zu den ETF-Flüssen gibt es erst nach dem US-Handel am heutigen Montag."
         },
         {
           "tag": "Fed · Wall Street",
-          "title": "Fed-Woche: Zinserhöhung am Mittwoch gilt als eingepreist – Nasdaq schloss am Freitag 2,4 % tiefer",
-          "text": "Die US-Wirtschaft verlor im November überraschend 6.000 Stellen (erwartet: +86.000), die Arbeitslosenquote fiel auf 4,0 %. Dennoch erwarten fast alle von Bloomberg befragten Ökonomen für Mittwoch eine Erhöhung des Leitzinses um einen Viertelpunkt auf 4,00 bis 4,25 %, der Terminmarkt preist sie mit rund 95 % ein; am 10. Dezember folgen die US-Verbraucherpreise. An der Wall Street fiel der Nasdaq Composite am Freitag um 2,4 % auf 24.186,78 Punkte, der S&P 500 um 1,5 % auf 7.297,07 Punkte; Nvidia verlor 7,8 %, Oracle 9,5 %.",
-          "source": "Dow Jones via finanzen.net (Arbeitsmarktbericht), 4.12.",
-          "url": "https://www.finanzen.net/nachricht/aktien/us-wirtschaft-baut-stellen-ab-arbeitslosenquote-sinkt-16102641",
-          "impact": "Bitcoin bewegt sich häufig im Gleichlauf mit US-Technologiewerten. Der Zinsentscheid und die neuen Projektionen der Fed am Mittwoch sowie die Inflationsdaten am Donnerstag sind die nächsten Makro-Impulse; ein Signal vom Aktienmarkt gibt es erst wieder am Montag."
+          "title": "US-Futures legen zum Start der Fed-Woche leicht zu – Justizministerium entlastet Nvidia, Trump fordert „riesige“ Zinssenkung",
+          "text": "Die Futures auf den Nasdaq 100 stiegen am Sonntagabend um 0,48 % auf 27.058,50 Punkte, die auf den S&P 500 um 0,18 % auf 7.319 (Stand 00:20 Uhr MEZ). Zuvor hatte Justizminister Todd Blanche im Sender ABC gesagt, in der Untersuchung zu Chiplieferungen nach China gebe es keine Hinweise auf strafbares Verhalten von Nvidia oder Konzernchef Jensen Huang; die Geschäftsbeziehungen würden weiter geprüft. Für Mittwoch wird eine Erhöhung des Leitzinses um einen Viertelpunkt auf 4,00 bis 4,25 % erwartet, obwohl die US-Wirtschaft im November 6.000 Stellen verlor. Präsident Donald Trump forderte am Sonntag eine „riesige“ Zinssenkung und sagte, es gebe keine echte Inflation. Am Freitag hatte der Nasdaq Composite 2,4 % auf 24.186,78 Punkte verloren, Nvidia 7,8 %.",
+          "source": "Investing.com (Futures, Nvidia, Trump), 6.12.",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5069805",
+          "impact": "Bitcoin bewegt sich häufig im Gleichlauf mit US-Technologiewerten, festere Futures stützen daher zunächst. Der Zinsentscheid und die neuen Projektionen der Fed am Mittwoch sowie die Inflationsdaten am Donnerstag sind die nächsten Makro-Impulse."
         },
         {
           "tag": "Termin",
           "title": "Mo 7.12.: Chanukka-Lichterzünden am Pariser Platz, Krim-Plattform in London, CDU-Gremien tagen",
-          "text": "Von 14 bis 20 Uhr gilt rund um den Pariser Platz eine Allgemeinverfügung der Polizei; die S-Bahn-Sperrungen enden gegen 01:30 Uhr. In London tagt die Krim-Plattform mit Präsident Selenskyj, Außenminister Wadephul nimmt in China am strategischen Dialog teil, die CDU-Spitzengremien tagen, und Bundesinnenminister Dobrindt besucht um 11:30 Uhr die Bundespolizei am Ostbahnhof. Aktien- und ETF-Handel in den USA laufen wieder.",
+          "text": "Von 14 bis 20 Uhr gilt rund um den Pariser Platz eine Allgemeinverfügung der Polizei. In London tagt die Krim-Plattform mit Präsident Selenskyj, Außenminister Wadephul nimmt in China am strategischen Dialog teil, die CDU-Spitzengremien tagen, und Bundesinnenminister Dobrindt besucht um 11:30 Uhr die Bundespolizei am Ostbahnhof. Aktien- und ETF-Handel in den USA laufen wieder.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "Di 8.12.: Ministerpräsidentenwahl in Sachsen-Anhalt",
-          "text": "Der Magdeburger Landtag wählt; es kandidieren Ulrich Siegmund (AfD), Petra Grimm-Benne (SPD) und bislang Eva von Angern (Linke), die CDU-Fraktion entscheidet kurz vor der Wahl über einen eigenen Bewerber. Der Deutsche Wetterdienst warnt für Dienstag und Mittwoch örtlich vor Glatteis.",
+          "text": "Der Magdeburger Landtag wählt; antreten sollen Ulrich Siegmund (AfD), Tamara Zieschang (CDU, laut ARD und dpa), Petra Grimm-Benne (SPD) und Eva von Angern (Linke). Die zweitägige Sitzung der Fed beginnt. Der Deutsche Wetterdienst warnt für Dienstag und Mittwoch örtlich vor Glatteis.",
           "source": "",
           "url": ""
         },

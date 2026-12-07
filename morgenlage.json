@@ -1,24 +1,24 @@
 {
   "date": "Montag, 7. Dezember 2026",
-  "stand": "06:43",
+  "stand": "11:59",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "47.665 $",
-      "change": "+8,7 % in 24 h (Stand 7.12., ca. 06:40 MEZ · CoinGecko; 24-Stunden-Umsatz 47,1 Mrd. $)",
+      "value": "47.616 $",
+      "change": "+6,6 % in 24 h (Stand 7.12., ca. 11:45 MEZ · CoinGecko; 24-Stunden-Umsatz 50,1 Mrd. $)",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.486 $",
-      "change": "+7,3 % in 24 h (Stand 7.12., ca. 06:40 MEZ · CoinGecko; 24-Stunden-Umsatz 15,6 Mrd. $; 7 Tage −11,6 %)",
+      "value": "1.487 $",
+      "change": "+5,5 % in 24 h (Stand 7.12., ca. 11:45 MEZ · CoinGecko; 24-Stunden-Umsatz 16,3 Mrd. $)",
       "dir": "up"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "3,75–4,00 %",
-      "change": "Erhöhung am 9.12. erwartet (Terminmarkt preist einen Viertelpunkt auf 4,00–4,25 % voll ein (Reuters, 7.12.) · Entscheid 9.12., 20:00 MEZ)",
+      "change": "Erhöhung am 9.12. erwartet (CME FedWatch: 96,6 % für einen Viertelpunkt auf 4,00–4,25 %, 3,4 % für einen halben Punkt (Bitcoin.com, 7.12.) · Entscheid 9.12., 20:00 MEZ)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin steht laut CoinGecko gegen 06:40 Uhr MEZ bei 47.665 $ (+8,7 % in 24 Stunden), Ether bei 1.486 $ (+7,3 %); in der Vorwoche hatte Bitcoin knapp 22 % verloren. Die Börsen in Asien geben zum Start der Fed-Woche nach, die Futures auf den Nasdaq liegen rund 0,5 % im Minus, Taiwans Leitindex verlor am Vormittag mehr als 4 %. Am Mittwoch entscheidet die Fed, der Terminmarkt preist eine Zinserhöhung um einen Viertelpunkt vollständig ein.",
-    "Bund und Wirtschaft: In Sachsen-Anhalt soll Innenministerin Tamara Zieschang (CDU) am Dienstag gegen AfD-Kandidat Ulrich Siegmund antreten, offiziell bestätigt ist das noch nicht; die Fraktionsvorsitzenden wollen sich heute um 10 Uhr äußern, für Dienstagmorgen erwartet die Polizei in Magdeburg mehrere Tausend Demonstranten. Um 8 Uhr kommen die Auftragseingänge der Industrie für Oktober, um 15 Uhr äußert sich Wirtschaftsministerin Reiche. In Hamburg fällt um 10 Uhr das Urteil im „White Tiger“-Prozess.",
-    "Berlin und Welt: In Israel will Gadi Eisenkot eine Minderheitsregierung mit 47 Abgeordneten bilden, die Vertrauensabstimmung wird für Mittwoch erwartet. Vor Fudschaira wurden laut Marktberichten Tanker angegriffen, Brent verteuert sich um gut 1 % auf rund 93 $; der Batteriehersteller LG Energy Solution hat nach einem Cyberangriff die Produktion weltweit gestoppt. In Berlin ist der Pariser Platz heute von 14 bis 20 Uhr gesperrt."
+    "Bund und Wirtschaft: Vor der Ministerpräsidentenwahl in Sachsen-Anhalt am Dienstag hat das Landesverfassungsgericht entschieden, dass in einem dritten Wahlgang auch Nein-Stimmen möglich sein müssen; das BSW bleibt laut Fraktionschef Thomas Schulze bei der Enthaltung und will die mutmaßliche CDU-Kandidatin Tamara Zieschang nicht wählen. Die Aufträge der Industrie sind im Oktober um 3,1 % zum Vormonat gefallen, ohne Großaufträge um 5,9 %. Im Hamburger „White Tiger“-Prozess wurde der Angeklagte Medienberichten zufolge wegen Mordes zu neuneinhalb Jahren Haft verurteilt.",
+    "Krypto und Märkte: Bitcoin steht laut CoinGecko gegen 11:45 Uhr MEZ bei 47.616 $ (+6,6 % in 24 Stunden), Ether bei 1.487 $ (+5,5 %). Das Vermögen der US-Spot-Bitcoin-ETFs ist binnen einer Woche um gut 21 % auf 56 Mrd. $ gesunken. Europas Börsen starten leichter in die Fed-Woche, der DAX liegt rund 0,4 % im Minus; CME FedWatch zeigt für Mittwoch 96,6 % Wahrscheinlichkeit für eine Zinserhöhung um einen Viertelpunkt.",
+    "Berlin und Welt: In Israel verzögert sich die Vertrauensabstimmung über die Minderheitsregierung von Gadi Eisenkot laut Medienberichten auf frühestens Donnerstag. LG Energy Solution hat nach dem Cyberangriff 7 von 15 Werken wieder angefahren, Brent notiert nach Angriffen auf Tanker vor Fudschaira bei rund 93 $. In Berlin gab es am Morgen drei Glätteunfälle mit zwei Leichtverletzten, der Pariser Platz ist von 14 bis 20 Uhr gesperrt."
   ],
   "sections": [
     {
@@ -40,31 +40,31 @@
       "items": [
         {
           "tag": "Länder · Sachsen-Anhalt",
-          "title": "Ministerpräsidentenwahl am Dienstag: Zieschang soll für die CDU antreten – Fraktionschefs äußern sich um 10 Uhr",
-          "text": "Die CDU-Landtagsfraktion hat sich nach Informationen der dpa aus Parteikreisen am Sonntagabend in einer Videokonferenz auf die geschäftsführende Innenministerin Tamara Zieschang (56) verständigt; Landeschef Sepp Müller bestätigte das bis zum frühen Montagmorgen nicht. Gegen AfD-Kandidat Ulrich Siegmund treten außerdem Eva von Angern (Linke) und Petra Grimm-Benne an, die für SPD und Grüne ins Rennen geht; möglich ist, dass sich mehrere Fraktionen noch auf eine gemeinsame Bewerbung einigen. Heute um 10 Uhr wollen sich die Fraktionsvorsitzenden äußern, die CDU-Fraktion tagt am Dienstag unmittelbar vor der Wahl. Die AfD hat 39 von 83 Sitzen, die CDU 15, SPD, Grüne und Linke je 8, das BSW 5; in den ersten beiden Wahlgängen sind 42 Stimmen nötig, im dritten reicht die einfache Mehrheit, das BSW hat Enthaltung angekündigt. Für Dienstagmorgen sind in Magdeburg Demonstrationen angemeldet, die Polizei rechnet mit mehreren Tausend Teilnehmern.",
-          "source": "dpa via Tagesspiegel (Stand 04:31 Uhr), 7.12.",
-          "url": "https://www.tagesspiegel.de/politik/dpa-wahl-des-regierungschefs-sachsen-anhalt-auch-cdu-kandidatin-tritt-gegen-siegmund-an-16375152.html"
+          "title": "Verfassungsgericht: Im dritten Wahlgang muss ein Nein möglich sein – BSW bleibt bei Enthaltung und lehnt Zieschang ab",
+          "text": "Das Landesverfassungsgericht in Dessau-Roßlau hat am Sonntagabend auf Antrag der acht Grünen-Abgeordneten eine einstweilige Anordnung erlassen: Ein dritter Wahlgang mit mehreren Bewerbern darf nur stattfinden, wenn die Abgeordneten auch mit Nein stimmen können, andernfalls ist die Hauptsache abzuwarten. Bisher waren nur die Stimme für einen Bewerber oder Enthaltung vorgesehen. BSW-Fraktionschef Thomas Schulze sagte am Vormittag, seine Fraktion werde keinen überparteilichen Gegenkandidaten unterstützen und sich wie angekündigt enthalten; Vizefraktionschefin Claudia Wittig nannte die geschäftsführende Innenministerin Tamara Zieschang, die die CDU Medienberichten zufolge aufstellen will, nicht die richtige Wahl. Linken-Fraktionschefin Eva von Angern will laut ZDF noch heute über ihre Kandidatur entscheiden. Die AfD hat 39 von 83 Sitzen, in den ersten beiden Wahlgängen sind 42 Stimmen nötig. Die Bundestagsfraktionen von SPD und Grünen haben ihre Sitzungen auf heute 16 Uhr vorgezogen und fahren am Dienstag wie die Linke zum Protest nach Magdeburg.",
+          "source": "ZDFheute-Liveblog (Stand 11:12 Uhr), 7.12.",
+          "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
         },
         {
-          "tag": "Wirtschaft · Termine heute",
-          "title": "Industrieaufträge um 8 Uhr, Maschinenbauer ziehen Bilanz – DAX-Futures vorbörslich 0,5 % im Minus",
-          "text": "Das Statistische Bundesamt veröffentlicht um 8 Uhr Auftragseingang und Umsatz der Industrie für Oktober, um 10:30 Uhr folgt das Sentix-Konjunkturbarometer. Der Maschinenbauverband VDMA hält um 10 Uhr seine Jahrespressekonferenz, das Bundeswirtschaftsministerium lädt um 14 Uhr zu einer Konferenz über Industrie und KI, Ministerin Katherina Reiche gibt um 15 Uhr ein Statement ab. Jahreszahlen legen unter anderem TKMS und Stabilus vor. Die Futures auf den DAX lagen am Morgen 0,5 % im Minus. Am Sonntag hatte der Handelsverband gemeldet, dass 59 % der befragten Händler mit dem Weihnachtsgeschäft unzufrieden sind.",
-          "source": "dpa-AFX via finanzen.net (Tagesvorschau), 7.12.",
-          "url": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-termine-am-7-dezember-2026-16104758"
+          "tag": "Wirtschaft · Konjunktur",
+          "title": "Industrieaufträge fallen im Oktober um 3,1 % – ohne Großaufträge minus 5,9 %, Inlandsbestellungen minus 10,5 %",
+          "text": "Der Auftragseingang im Verarbeitenden Gewerbe ist nach vorläufigen Angaben des Statistischen Bundesamts im Oktober preis-, saison- und kalenderbereinigt um 3,1 % gegenüber September gesunken; laut Marktberichten war ein Plus von 0,9 % erwartet worden. Der September wurde auf plus 4,9 % nach oben revidiert. Die Aufträge aus dem Inland gingen um 10,5 % zurück, die aus dem Ausland stiegen um 2,1 %; im Automobilbau lag das Minus bei 7,9 %, im Maschinenbau bei 8,6 %. Der reale Umsatz der Industrie sank um 1,0 %. Der DAX gab im frühen Handel rund 0,4 % nach.",
+          "source": "Statistisches Bundesamt via Presseportal, 7.12.",
+          "url": "https://www.presseportal.de/pm/32102/6404750"
         },
         {
           "tag": "Justiz",
-          "title": "Urteil im „White Tiger“-Prozess in Hamburg erwartet – Bundesgerichtshof prüft Mordurteil gegen früheren Stasi-Offizier",
-          "text": "Das Landgericht Hamburg will um 10 Uhr unter Ausschluss der Öffentlichkeit das Urteil gegen einen 22-jährigen Deutsch-Iraner verkünden, dem 204 Straftaten vorgeworfen werden, darunter ein vollendeter und fünf versuchte Morde. Ebenfalls um 10 Uhr verhandelt der Bundesgerichtshof über die Verurteilung eines 83 Jahre alten früheren Stasi-Offiziers wegen eines tödlichen Schusses am Grenzübergang Bahnhof Friedrichstraße; ob heute schon ein Urteil fällt, ist offen.",
-          "source": "news.de (Tagesvorschau), 7.12.",
-          "url": "https://www.news.de/panorama/860249041/7-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-07-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+          "title": "„White Tiger“-Prozess: Angeklagter laut Medienberichten wegen Mordes zu neuneinhalb Jahren Haft verurteilt",
+          "text": "Das Landgericht Hamburg hat den 22-jährigen Deutsch-Iraner nach Berichten der „Bild“ und weiterer Medien wegen Mordes zu neuneinhalb Jahren Haft verurteilt; das Urteil wurde unter Ausschluss der Öffentlichkeit verkündet, die Pressestelle des Gerichts kündigte eine Mitteilung an. Die Staatsanwaltschaft hatte ihm 204 über das Internet begangene Straftaten vorgeworfen, darunter einen vollendeten und fünf versuchte Morde; betroffen waren mehr als 30 Kinder und Jugendliche aus Deutschland, England, Kanada und den USA. Ob das Urteil rechtskräftig wird, ist offen.",
+          "source": "dpa via Tagesspiegel (Stand 11:14 Uhr), 7.12.",
+          "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-padokrimineller-wegen-mordes-offenbar-zu-neuneinhalb-jahren-haft-verurteilt-16376474.html"
         },
         {
-          "tag": "Koalition · Parteien",
-          "title": "Junge Union nennt Rentenkompromiss „einen Witz“ – Grüne fordern Entwicklungspause für die stärksten KI-Modelle",
-          "text": "JU-Chef Johannes Winkel (CDU) kritisierte in der „Bild am Sonntag“, dass die großen Punkte der Reform der abschlagsfreien Frührente erst 2027 in einem zweiten Paket beschlossen werden sollen. Im Streit über die Einkommensteuerreform sieht der CDU-Finanzpolitiker Fritz Güntzler Finanzminister Lars Klingbeil (SPD) am Zug. Die Grünen beschlossen zum Abschluss ihres Parteitags in Berlin, dass sich Deutschland international für eine Pause bei der Entwicklung der leistungsfähigsten KI-Modelle einsetzen soll, bis Sicherheitsfragen geklärt sind.",
-          "source": "ZDFheute-Ticker (Winkel, Güntzler, Grüne), 6.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "tag": "Bund · Kommunen · Sicherheit",
+          "title": "Kommunen warnen vor Finanzkollaps – Verfassungsschutz in Thüringen hält Nowitschok-Anschläge für möglich",
+          "text": "Vor einem Spitzentreffen bei Bundeskanzler Friedrich Merz warnen Städte und Landkreise vor der Handlungsunfähigkeit: Städtetagspräsident Burkhard Jung (SPD) verlangt schnelle Hilfe, Landkreistagspräsident Achim Brötel (CDU) spricht von Rekorddefiziten von rund 30 Mrd. € im Jahr. Thüringens Verfassungsschutzpräsident Stephan Kramer sagte dem „Handelsblatt“, Anschläge russischer Geheimdienste mit dem Nervengift Nowitschok seien in Deutschland möglich, gefährdet seien vor allem Beschäftigte von Rüstungsfirmen, die die Ukraine beliefern. DGB und Arbeitgeberverband BDA haben Merz laut „Politico“ ein gemeinsames Papier zu künstlicher Intelligenz übergeben, uneins sind sie bei der Mitbestimmung. Gesetzlich Versicherte warten laut einer Umfrage für den GKV-Spitzenverband im Mittel 14 Tage auf einen Facharzttermin, vor einem Jahr waren es 10.",
+          "source": "ZDFheute (Kommunen), 7.12.",
+          "url": "https://www.zdfheute.de/politik/deutschland/staedte-finanzen-kollaps-kommunen-100.html"
         }
       ]
     },
@@ -73,32 +73,32 @@
       "title": "Berlin",
       "items": [
         {
-          "tag": "Verkehr · Mitte · Wetter",
-          "title": "Pariser Platz heute von 14 bis 20 Uhr gesperrt – Wetterdienst warnt vereinzelt vor Glätte",
-          "text": "Für das Chanukka-Lichterzünden gilt heute eine Allgemeinverfügung der Polizei: Von 14 bis 20 Uhr sind auf dem Pariser Platz, dem Platz des 18. März und Unter den Linden bis zur Wilhelmstraße keine Versammlungen möglich, Autos, Fahrräder und E-Roller dürfen dort nicht abgestellt werden; Anlieger brauchen einen Ausweis, Autofahrer sollen den Bereich umfahren. Die Wochenendsperrungen der S-Bahn auf acht Linien sollten laut Plan in der Nacht gegen 01:30 Uhr enden. Der Deutsche Wetterdienst warnt für Berlin und Brandenburg vereinzelt vor Glätte, dazu kommen in den nächsten Tagen Nebel und Sprühregen. Bundesinnenminister Alexander Dobrindt besucht um 11:30 Uhr die Bundespolizei am Ostbahnhof.",
-          "source": "Polizei Berlin (Allgemeinverfügung), 6.12.",
-          "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1748204.php"
+          "tag": "Wetter · Verkehr · Mitte",
+          "title": "Drei Glätteunfälle am Morgen – Pariser Platz von 14 bis 20 Uhr gesperrt, Ringbahn weiter unterbrochen",
+          "text": "Wegen überfrierender Nässe gab es am Montagmorgen in Berlin laut rbb drei Unfälle mit zwei Leichtverletzten; der Deutsche Wetterdienst hatte vor Glätte gewarnt, im Tagesverlauf steigen die Temperaturen, ab Dienstag werden 4 bis 7 Grad erwartet. Für das Chanukka-Lichterzünden am Brandenburger Tor, zu dem Bundeskanzler Friedrich Merz erwartet wird, gilt von 14 bis 20 Uhr eine Allgemeinverfügung der Polizei für Pariser Platz, Platz des 18. März und Unter den Linden bis zur Wilhelmstraße: keine Versammlungen, keine abgestellten Autos, Fahrräder und E-Roller. Auf der Ringbahn (S41, S42, S46) gibt es laut rbb bis 11. Dezember Sperrungen mit Ersatzbussen, unter anderem zwischen Halensee und Westend sowie zwischen Schöneweide und Neukölln. Auf der S25 im Norden führten laut Tagesspiegel Wildschweine an der Strecke zu Ausfällen und Verspätungen.",
+          "source": "rbb24 (Glätte, 10:40 Uhr), 7.12.",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-brandenburg-glaette-warnung-wetterdienst-wetter-polizei.html"
         },
         {
           "tag": "Landespolitik · Koalition",
-          "title": "Rot-Grün-Rot: Koalitionsvertrag soll am 4. Januar stehen – SPD-Mitglieder entscheiden, Gruppe um Giffey gegen das Bündnis",
-          "text": "SPD, Grüne und Linke verhandeln weiter über eine Koalition; der Vertrag soll laut taz am 4. Januar fertig sein, danach stimmen die rund 18.000 SPD-Mitglieder in einem Basisentscheid ab. Laut Berliner Morgenpost will eine Gruppe um Franziska Giffey das Bündnis mit der Linken verhindern. Im jüngsten BerlinTrend des rbb bevorzugen 52 % der SPD-Anhänger eine Koalition aus CDU, Grünen und SPD, 39 % einen von der Linken geführten Senat. Verständigt haben sich die drei Parteien bereits darauf, stärker gegen Geldwäsche und Steuerhinterziehung vorzugehen; schwierige Gespräche stehen beim Haushalt an.",
-          "source": "taz (BerlinTrend, Zeitplan), 3.12.",
-          "url": "https://taz.de/Neuer-Berlin-Trend/!6235670/"
+          "title": "Rot-Grün-Rot stellt Berlin auf Sparkurs ein – Debatte über Vergesellschaftung verunsichert laut rbb Investoren",
+          "text": "Linke, Grüne und SPD verhandeln weiter über eine Koalition; Grünen-Verhandler Werner Graf kündigte laut taz für fünf Jahre einen sehr harten Ausgabenpfad an, die Finanzierung großer Projekte sei noch nicht gesichert. Die designierte Regierende Bürgermeisterin Elif Eralp (Linke) nannte auf der Einnahmenseite bisher nur ein schärferes Vorgehen gegen Steuerhinterziehung. Der rbb berichtet, dass Teile der Bauwirtschaft wegen der Debatte über die Vergesellschaftung großer Wohnungskonzerne Projekte zurückstellen; Banken melden demnach keine auffälligen Kreditabsagen, sehen aber vorsichtigere Investoren, und die Zahl der Baugenehmigungen ist bisher nicht eingebrochen. Der Koalitionsvertrag soll am 4. Januar stehen, danach entscheiden die SPD-Mitglieder.",
+          "source": "rbb24 (Vergesellschaftung), 6.12.",
+          "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-vergesellschaftung-enteignung-wohnen-mieten.html"
         },
         {
-          "tag": "Polizei · Feuerwehr",
-          "title": "Drei lebensgefährlich Verletzte nach Verfolgungsfahrt in Kreuzberg – Toter bei Wohnmobilbrand in Friedrichshagen",
-          "text": "In Kreuzberg ist am Samstagabend ein Auto nach einer Verfolgungsfahrt mit der Polizei gegen einen Brückenpfeiler geprallt, drei Insassen kamen mit lebensgefährlichen Verletzungen ins Krankenhaus. In Friedrichshagen barg die Feuerwehr am Samstagabend einen Mann tot aus einem ausgebrannten Wohnmobil, das Landeskriminalamt ermittelt wegen des Verdachts der fahrlässigen Brandstiftung; die 63-Jährige, die dort am Freitagabend von einem Auto überrollt worden war, ist gestorben. In Weißensee überfielen zwei Maskierte am Samstag einen Supermarkt und brachen eine Kasse mit einer Axt auf. Neue Polizeimeldungen aus der Nacht zu Montag lagen in den ausgewerteten Quellen bis zum Morgen nicht vor.",
-          "source": "rbb24 (Unfall in Kreuzberg), 6.12.",
-          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-kreuzberg-oberbaumbruecke-unfall-verletzte.html"
+          "tag": "Sicherheit · City West",
+          "title": "Breitscheidplatz: Dauerhafter Zufahrtsschutz auf der Südseite frühestens 2029 – Kosten rund 14 Mio. €",
+          "text": "Fast zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt wird der Breitscheidplatz weiter mit provisorischen Pollern und Betonblöcken gesichert. Die dauerhafte Lösung für die Südseite soll laut rbb erst 2029 fertig sein und rund 14 Mio. € kosten, für die Nordseite gibt es noch keine Entwürfe. Als Grund für die Verzögerungen nennt der Bericht Uneinigkeit zwischen den beteiligten Behörden über Gestaltung und Umsetzung.",
+          "source": "rbb24, 7.12.",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/breitscheidplatz-zufahrtsschutz-poller-umbau-anschlag.html"
         },
         {
-          "tag": "Wochenende · Sport",
-          "title": "Hertha verspielt in Hannover den Sieg in der Nachspielzeit – Union verliert spät gegen den HSV, Eisbären unterliegen Köln",
-          "text": "Zweitliga-Tabellenführer Hertha BSC kam im Topspiel bei Hannover 96 nur zu einem 3:3: Hannovers Torwart Leo Weinkauf traf in der Nachspielzeit zum Ausgleich, zehn Minuten zuvor hatten die Berliner noch mit zwei Toren geführt. Der 1. FC Union verlor beim Debüt von Trainer Jess Thorup in der Schlussphase gegen den Hamburger SV, die Eisbären unterlagen den Kölner Haien zu Hause mit 1:4.",
-          "source": "rbb24 (Hertha), 6.12.",
-          "url": "https://www.rbb24.de/sport/beitrag/2026/12/berlin-fussball-hertha-bsc-hannover-96-audio-stream-liveticker-spielbericht.html"
+          "tag": "Polizei",
+          "title": "Bundespolizei nimmt sieben mutmaßliche Sprayer fest – zwei Verdächtige nach Schüssen in Neukölln in Untersuchungshaft",
+          "text": "In der Nacht zu Sonntag nahm die Bundespolizei am Bahnhof Spandau und an einer S-Bahn-Abstellanlage in Prenzlauer Berg sieben Jugendliche und junge Männer im Alter von 15 bis 19 Jahren vorläufig fest; sie sollen eine Schallschutzwand auf rund 15 und eine S-Bahn auf rund 40 Quadratmetern besprüht haben. Nach den Schüssen auf ein Lokal im Neuköllner Körnerkiez sitzen laut dpa zwei Tatverdächtige in Untersuchungshaft. Bei dem Unfall nach einer Verfolgungsfahrt in Kreuzberg am Samstagabend wurden drei Menschen lebensgefährlich verletzt; der minderjährige Fahrer soll laut Tagesspiegel zuvor Drogen genommen haben. In Spandau wurde ein junger Mann mit Stich- und Schnittverletzungen vor einem Wohnhaus im Grünhofer Weg gefunden.",
+          "source": "Bundespolizei via Presseportal, 7.12.",
+          "url": "https://www.presseportal.de/blaulicht/pm/70238/6404760"
         }
       ]
     },
@@ -108,38 +108,38 @@
       "items": [
         {
           "tag": "Israel · Regierungsbildung",
-          "title": "Eisenkot will Minderheitsregierung bilden – Vertrauensabstimmung in der Knesset voraussichtlich am Mittwoch",
-          "text": "Gadi Eisenkot hat Präsident Isaac Herzog am Sonntagabend mitgeteilt, dass er der Knesset eine Regierung vorstellen will, die die Koalition von Benjamin Netanjahu ablöst; zunächst soll es eine Notstandsregierung sein. Zu dem Bündnis gehören seine Partei Jaschar, Israel Beitenu, die Demokraten und Jair Lapids Zukunftspartei, zusammen 47 der 120 Abgeordneten. Die Vertrauensabstimmung wird nach dpa-Angaben voraussichtlich am Mittwoch stattfinden; Eisenkot ist dafür auf arabische Abgeordnete oder das Vereinigte Tora-Judentum angewiesen. Bundespräsident Frank-Walter Steinmeier mahnte bei seinem Besuch in Israel eine Zweistaatenlösung an.",
-          "source": "tagesschau.de (Koalition, Sitze), 6.12.",
-          "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
+          "title": "Vertrauensabstimmung über Regierung Eisenkot laut Medien frühestens am Donnerstag – Streit über Wehrpflicht",
+          "text": "Die Abstimmung in der Knesset über die geplante Minderheitsregierung von Gadi Eisenkot findet israelischen Medienberichten zufolge frühestens am Donnerstag statt und nicht wie zunächst vorgesehen am Mittwoch; spätestens bis Sonntag muss er sie ansetzen. Grund sind die andauernden Gespräche mit dem Vereinigten Tora-Judentum: Eisenkot will eine allgemeine Dienstpflicht mit Militär- oder Zivildienst, die strengreligiöse Partei verlangt weiter Ausnahmen für ultraorthodoxe Männer, und auch im eigenen Bündnis gibt es Widerstand gegen Zugeständnisse. Sein Bündnis aus Jaschar, Israel Beitenu, den Demokraten und der Zukunftspartei kommt auf 47 von 120 Sitzen und ist auf Unterstützung oder Duldung weiterer Abgeordneter angewiesen.",
+          "source": "dpa via news.de (09:53 Uhr), 7.12.",
+          "url": "https://www.news.de/politik/860249572/medien-vertrauensabstimmung-in-israel-fruehestens-donnerstag-schwierige-regierungsbildung-news-der-dpa-aktuell-zu-wahl-innenpolitik-und-regierung/1/"
         },
         {
-          "tag": "Iran · Golf · Jemen",
-          "title": "Tanker vor Fudschaira angegriffen, Ölpreis steigt – US-Jet laut Centcom von eigenem Flugzeug abgeschossen",
-          "text": "Vor dem Umschlagplatz Fudschaira in den Vereinigten Arabischen Emiraten wurden laut Marktberichten vom Montagmorgen Tanker angegriffen; die iranischen Revolutionsgarden sprechen von fünf brennenden Schiffen, unabhängig bestätigt ist das nicht. US-Kräfte setzten nach eigenen Angaben einen Tanker außer Gefecht, der die Blockade iranischer Häfen durchbrechen wollte. Brent verteuerte sich um rund 1,4 % auf etwa 93 $ je Fass. Die saudisch geführte Koalition meldete einen Huthi-Angriff auf ein Kraftwerk auf der Insel Farasan, nachdem am Sonntag in Riad der Al-Faisalijah-Turm von einer Drohne getroffen worden war. Den Absturz einer F-16 nahe der Straße von Hormus führt das US-Regionalkommando vorläufig auf eine fehlerhafte Zielerfassung durch ein anderes US-Flugzeug zurück; der Pilot ist wohlauf.",
-          "source": "investingLive (Fudschaira, Ölpreis), 7.12.",
-          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/"
+          "tag": "Iran · Golf",
+          "title": "Tanker vor Fudschaira getroffen, Brent bei rund 93 $ – USA setzen Tanker im Golf von Oman außer Gefecht",
+          "text": "Vor dem Umschlagplatz Fudschaira an der Ostküste der Vereinigten Arabischen Emirate ist laut Marktberichten ein Tanker unter indischer Flagge von einem nicht identifizierten Geschoss getroffen worden; die iranischen Revolutionsgarden sprechen von mehreren brennenden Schiffen, unabhängig bestätigt ist das nicht. Brent notierte am Morgen bei knapp 93 $ je Fass, WTI bei gut 84 $. Das US-Regionalkommando Centcom teilte mit, im Golf von Oman den unter angolanischer Flagge fahrenden Tanker „Fogas“ mit Präzisionsmunition außer Gefecht gesetzt zu haben, weil er die Blockade iranischer Häfen durchbrechen wollte; die Besatzung sei gewarnt worden und unverletzt. Außenminister Johann Wadephul warb in Peking für eine enge Abstimmung mit China bei der Suche nach diplomatischen Lösungen für die Kriege in der Ukraine und in Iran.",
+          "source": "EconoTimes (Fudschaira, Ölpreis), 7.12.",
+          "url": "https://econotimes.com/Oil-Prices-Rise-as-Fujairah-Tanker-Strike-Revives-Hormuz-Risk-1784064"
         },
         {
           "tag": "Südkorea · Cyberangriff",
-          "title": "LG Energy Solution stoppt nach Cyberangriff die Batterieproduktion an allen Standorten weltweit",
-          "text": "Der südkoreanische Batteriehersteller hat den Angriff nach eigenen Angaben am frühen Sonntagmorgen entdeckt und die Netzwerke im In- und Ausland vorsorglich getrennt. Die Produktion soll erst nach Sicherheitsprüfungen an jedem Standort schrittweise wieder anlaufen, einen Zeitplan gibt es nicht. Auf die betroffenen Bereiche entfallen laut Börsenmitteilung rund 7,66 Billionen Won Umsatz, 32,4 % des Konzernumsatzes 2025. Die Aktie fiel in Seoul zeitweise auf den tiefsten Stand seit dem 23. November und lag zuletzt 2,25 % im Minus.",
-          "source": "Investing.com (Aktie, Börsenmitteilung), 7.12.",
-          "url": "https://ph.investing.com/news/stock-market-news/lg-energy-solution-shares-hit-2week-low-after-cyberattack-halts-global-production-2738293"
+          "title": "LG Energy Solution fährt nach Cyberangriff 7 von 15 Werken wieder hoch",
+          "text": "Der südkoreanische Batteriehersteller hat am Montag nach abgeschlossenen Systemprüfungen die Produktion an sieben seiner 15 Standorte wieder aufgenommen; die übrigen acht sollen nach weiteren Sicherheitsprüfungen schrittweise folgen. Das Unternehmen hatte am frühen Sonntag einen Angriff von außen entdeckt und seine Systeme weltweit vom Netz genommen. Die IT-Tochter LG CNS meldete einen mutmaßlichen Einbruch in cloudbasierte Systeme, die mehrere Konzerngesellschaften nutzen; Hinweise auf abgeflossene Personen- oder Kundendaten gibt es demnach nicht. Auf die betroffenen Werke entfällt fast ein Drittel des Vorjahresumsatzes, die finanziellen Folgen sind noch nicht beziffert.",
+          "source": "Euronews (11:08 Uhr), 7.12.",
+          "url": "https://de.euronews.com/2026/12/07/lg-energy-solution-produktion-in-sieben-werken-nach-cyberangriff-wieder-angelaufen"
         },
         {
-          "tag": "Rüstung · Ukraine",
-          "title": "Sipri: Rüstungskonzerne mit Rekordumsatz von 766 Mrd. $ – Krim-Plattform tagt heute in London",
-          "text": "Die 100 größten Rüstungshersteller der Welt setzten laut dem Stockholmer Friedensforschungsinstitut Sipri 766 Mrd. $ um, so viel wie nie zuvor; 85 der 100 Unternehmen steigerten ihren Umsatz, auf US-Firmen entfielen 358 Mrd. $. In London findet heute der Gipfel der „Krim-Plattform“ mit dem ukrainischen Präsidenten Wolodymyr Selenskyj statt. Armeechef Mychajlo Drapatyj sagte, an der Front sei eine gewisse Stabilisierung erreicht, die Lage sei nicht kritisch; der russische Vormarsch im Osten habe sich deutlich verlangsamt.",
-          "source": "ZDFheute-Ticker (Sipri, 05:52 Uhr), 7.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "tag": "Ukraine · Rüstung",
+          "title": "Krim-Plattform tagt in London, Selenskyj kündigt bilaterale Beschlüsse an – Sipri meldet Rekordumsatz der Rüstungskonzerne",
+          "text": "In London findet heute der fünfte parlamentarische Gipfel der Internationalen Krim-Plattform statt. Der ukrainische Präsident Wolodymyr Selenskyj ist seit Sonntag in Großbritannien, auf dem Programm stehen Gespräche mit Premierminister Andy Burnham und ein Treffen mit ukrainischen Piloten in der Ausbildung; er kündigte wichtige bilaterale Entscheidungen an, Einzelheiten sind noch nicht bekannt. Die 100 größten Rüstungshersteller der Welt setzten laut dem Friedensforschungsinstitut Sipri im vergangenen Jahr 766 Mrd. $ um, so viel wie nie zuvor; 85 von ihnen steigerten den Umsatz, auf US-Firmen entfielen 358 Mrd. $.",
+          "source": "EU Today (London), 7.12.",
+          "url": "https://eutoday.net/zelensky-london-crimea-european-security/"
         },
         {
           "tag": "Kurz notiert",
-          "title": "Gaza: Israel meldet Tötung von Hamas-Militärchef Sabih – Gambias Präsident Barrow wiedergewählt – Schumer hört 2028 auf",
-          "text": "Israel hat nach eigenen Angaben in der Nacht zu Sonntag den Chef des militärischen Flügels der Hamas, Nafez Sabih, bei einem Luftangriff in Gaza-Stadt getötet; die Agentur Wafa meldete sechs Tote. In Gambia sicherte sich Präsident Adama Barrow mit rund 39 % der Stimmen eine dritte Amtszeit. In Ecuador verlängerte das Oberste Wahlgericht die Suspendierung der Partei von Ex-Präsident Rafael Correa um 15 Monate. Der Mehrheitsführer der US-Demokraten im Senat, Chuck Schumer, will 2028 nicht mehr antreten. In Stockholm hat die Nobelwoche begonnen.",
-          "source": "BBC (Sabih), 6.12.",
-          "url": "https://www.bbc.com/news/articles/cmkgk17zkgqeo"
+          "title": "Nordzypern: Opposition gewinnt Parlamentswahl – UN brauchen 37 Mrd. $ für Nothilfe – neue Suche nach MH370",
+          "text": "In der international nicht anerkannten Türkischen Republik Nordzypern liegt die oppositionelle CTP von Präsident Tufan Erhürman nach Auszählung fast aller Stimmen mit 40,3 % vorn. Das UN-Nothilfebüro OCHA beziffert den Bedarf für 2027 auf 37 Mrd. $ für 148 Millionen Menschen in 41 Ländern; für das laufende Jahr kamen bis Ende November nur rund 45 % der erbetenen Summe zusammen. Bei einem weiteren US-Angriff auf ein mutmaßliches Drogenboot in der Karibik wurden laut US-Südkommando zwei Menschen getötet. Im südlichen Indischen Ozean hat die Firma Ocean Infinity eine neue, auf 60 Tage angelegte Suche nach dem Wrack von Flug MH370 begonnen. Bundespräsident Frank-Walter Steinmeier beendet seine Nahost-Reise mit einer Konferenz zum humanitären Völkerrecht in Jordanien.",
+          "source": "ZDFheute-Ticker, 7.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
     },
@@ -149,61 +149,61 @@
       "items": [
         {
           "tag": "Markt",
-          "title": "Bitcoin steigt am Morgen auf rund 47.700 $ – Stimmungsindex bleibt bei „extremer Angst“",
-          "text": "CoinGecko zeigte gegen 06:40 Uhr MEZ 47.665 $ für Bitcoin (+8,7 % in 24 Stunden) und 1.486 $ für Ether (+7,3 %); über sieben Tage liegt Ether 11,6 % im Minus. Reuters nannte am frühen Morgen noch 46.070 $ und für die Vorwoche einen Verlust von knapp 22 %. Am Samstag hatte Bitcoin mit unter 41.000 $ den tiefsten Stand seit fast drei Jahren markiert. Der Fear-&-Greed-Index steht laut KuCoin bei 8 von 100 Punkten.",
-          "source": "CoinGecko (Bitcoin, ca. 06:40 Uhr MEZ), 7.12.",
+          "title": "Bitcoin hält sich am Mittag bei rund 47.600 $ – Wochenschluss bei 46.390 $ nach Dreijahrestief am Samstag",
+          "text": "CoinGecko zeigte gegen 11:45 Uhr MEZ 47.616 $ für Bitcoin (+6,6 % in 24 Stunden) und 1.487 $ für Ether (+5,5 %). Am Samstag war Bitcoin auf rund 40.800 $ gefallen, den tiefsten Stand seit fast drei Jahren und 68 % unter dem Rekordhoch von 126.200 $ vom Oktober 2025; die Wochenkerze schloss laut Cointelegraph bei 46.390 $. Technische Indikatoren wie der RSI auf Tagesbasis erreichten dabei Extremwerte. Die gesamte Marktkapitalisierung der Kryptowerte lag am Morgen bei rund 1,81 Billionen $.",
+          "source": "CoinGecko (Bitcoin, ca. 11:45 Uhr MEZ), 7.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Die Erholung holt bisher nur einen Teil des Wochenverlusts auf und entstand überwiegend im dünnen Wochenendhandel. Ob sie trägt, zeigt sich, wenn heute ETF- und Aktienhandel in den USA wieder laufen."
+          "impact": "Die Erholung vom Samstagstief hält, der Kurs liegt aber weiter deutlich unter dem Niveau von rund 60.000 $ zu Beginn der Vorwoche. Wie belastbar sie ist, zeigt sich mit dem Start des US-Handels am Nachmittag."
+        },
+        {
+          "tag": "ETF-Flüsse",
+          "title": "Vermögen der US-Bitcoin-ETFs sinkt binnen einer Woche um 21 % auf 56 Mrd. $ – tiefster Stand seit Oktober 2024",
+          "text": "Das Nettovermögen der US-Spot-Bitcoin-ETFs fiel laut SoSoValue bis Freitag von 71,34 auf 56 Mrd. $. Anleger zogen in der Woche netto 1,8 Mrd. $ ab, der zweithöchste Wochenabfluss seit Bestehen der Fonds; 1,54 Mrd. $ davon entfielen laut Farside auf den BlackRock-Fonds IBIT, ein Rekord. Über sechs Wochen in Folge summieren sich die Abflüsse auf 7,8 Mrd. $, seit Jahresbeginn auf 7,2 Mrd. $. Nach Daten von Glassnode lagen am Samstag mehr als 12 Millionen Bitcoin im Verlust.",
+          "source": "Cointelegraph (ETF-Vermögen), 7.12.",
+          "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears",
+          "impact": "Die ETFs waren zuletzt Netto-Verkäufer statt Käufer. Zahlen zum heutigen Handelstag gibt es erst nach US-Börsenschluss; sie zeigen, ob die Abflüsse nach der Kurserholung nachlassen."
         },
         {
           "tag": "Verschlüsselung · KI",
-          "title": "Bitcoin-Entwickler wollen bis Ende Januar quantensichere Signaturen vorschlagen – Ethereum-Forscher warnen vor Kurve BN254",
-          "text": "Neun Bitcoin-Entwickler planen laut KuCoin-Tagesbericht, bis Ende Januar 2027 einen Vorschlag für ein quantenresistentes Signaturverfahren vorzulegen; Ethereum richtet seinen Fahrplan auf hashbasierte Verfahren aus, bei Zcash soll ein solches Verfahren binnen Wochen starten. Die Ethereum Foundation rät, die Kurve BN254 als unsicher zu behandeln, Nutzer von Tornado Cash sollen Guthaben geordnet abziehen. OpenAI und Anthropic hatten am Samstag erklärt, die von ihren Forschern gefundenen Schwächen in Teilen der Internet-Kryptografie seien keine unmittelbare Bedrohung. Die NSA erwägt Berichten zufolge breite Beschränkungen für KI-Forschung zur Kryptografie.",
-          "source": "KuCoin (Tagesbericht), 7.12.",
-          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-7-2026",
-          "impact": "Die Sorge um die Sicherheit der Verschlüsselung war der Auslöser des Kurssturzes. Konkrete Zeitpläne für eine Umstellung können beruhigen, die Umsetzung dauert bei Bitcoin aber erfahrungsgemäß lange; welche Verfahren die KI-Firmen meinen, ist weiter offen."
-        },
-        {
-          "tag": "ETF-Flüsse · Kredite",
-          "title": "Bitcoin-ETFs verloren in der Vorwoche 1,8 Mrd. $ – Glassnode schätzt realisierte Verluste auf rund 4 Mrd. $",
-          "text": "Aus den US-Spot-Bitcoin-ETFs flossen in der Woche bis 4. Dezember netto rund 1,8 Mrd. $ ab, davon laut SoSoValue 1,54 Mrd. $ aus dem BlackRock-Fonds IBIT; aus den Ether-ETFs waren es 364,6 Mio. $. Der Datenanbieter Glassnode schätzt die Verluste, die Käufer bei den Panikverkäufen realisiert haben, auf etwa 4 Mrd. $; zugleich hätten Adressen aller Größen zugekauft. Laut Bloomberg wurden in den sieben Tagen bis Samstag mit Bitcoin besicherte Kredite über 636 Mio. $ zwangsweise aufgelöst, ein Rekord seit Beginn der Aufzeichnungen 2020.",
-          "source": "Bitcoin Magazine (ETF-Flüsse, Kredite), 6.12.",
-          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
-          "impact": "Mit ETFs und kreditfinanzierten Haltern fielen zuletzt wichtige Käufergruppen aus. Neue Daten zu den ETF-Flüssen gibt es erst nach dem US-Handel am heutigen Montag."
+          "title": "Yale-Forscher zeigen quantenresistente Bitcoin-Transaktion – Binance verlegt Bestände auf neue Cold-Wallet-Adressen",
+          "text": "Forscher der Universität Yale haben laut Cointelegraph mit einem Verfahren namens PQSB eine quantenresistente Transaktion auf der Bitcoin-Blockchain ausgeführt; die Einbindung in gängige Wallets und Verwahrsysteme steht noch aus. Binance kündigte an, Bitcoin-Bestände in den kommenden Tagen schrittweise auf neue Cold-Wallet-Adressen zu übertragen, Nutzer müssten nichts unternehmen. OpenAI und Anthropic hatten am Samstag erklärt, die von ihren Forschern gefundenen Schwächen in Teilen der Internet-Kryptografie beträfen nicht die Post-Quanten-Standards des NIST und seien keine unmittelbare Bedrohung; welche Verfahren gemeint sind, nannten sie nicht. Ethereum-Mitgründer Vitalik Buterin rechnet mit einem einmaligen Schock, auf den eine neue Normalität folgt. Die NSA hatte am 2. Dezember zu einem schnelleren Umstieg auf Post-Quanten-Kryptografie aufgerufen.",
+          "source": "Cointelegraph (Yale, PQSB), 7.12.",
+          "url": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week",
+          "impact": "Die Sorge um die Sicherheit der Verschlüsselung war der Auslöser des Kurssturzes. Machbarkeitsnachweise und Umstellungspläne können beruhigen, eine Umstellung des Bitcoin-Protokolls braucht aber Konsens und Zeit."
         },
         {
           "tag": "Fed · Börsen",
-          "title": "Asiens Börsen starten schwächer in die Fed-Woche – Zinserhöhung am Mittwoch voll eingepreist, US-Rendite über 5 %",
-          "text": "Der Nikkei gab am Montag rund 0,3 bis 0,5 % nach, Taiwans Leitindex verlor am Vormittag mehr als 4 %, der Kospi drehte nach schwachem Start fast ins Plus. Die Futures auf den Nasdaq lagen etwa 0,5 % im Minus, die auf den S&P 500 0,2 %; am Sonntagabend hatten sie noch leicht zugelegt. Der Terminmarkt preist für Mittwoch eine Erhöhung des US-Leitzinses um einen Viertelpunkt vollständig ein und bis Juli insgesamt 89 Basispunkte; die Rendite zehnjähriger US-Staatsanleihen liegt bei gut 5,0 %, der Euro mit 1,082 $ nahe einem 19-Monats-Tief. Nvidia will am Mittwoch den verschobenen Quartalsbericht einreichen, Konzernchef Jensen Huang sagt am Donnerstag hinter verschlossenen Türen im Geheimdienstausschuss des Repräsentantenhauses aus.",
-          "source": "Reuters via Business Standard (Asien, Fed, Devisen), 7.12.",
-          "url": "https://business-standard.com/amp/markets/news/asian-stocks-slip-as-nvidia-selloff-and-rate-decisions-weigh-on-sentiment-126120700054_1.html",
-          "impact": "Steigende Zinsen, ein fester Dollar und schwache Technologiewerte sind für Kryptowerte üblicherweise Gegenwind. Zinsentscheid und Projektionen der Fed am Mittwoch sowie die US-Inflationsdaten am Donnerstag sind die nächsten Makro-Impulse."
+          "title": "Europas Börsen leichter vor der Fed-Woche – FedWatch zeigt 96,6 % für Zinserhöhung, Trump fordert „riesige“ Senkung",
+          "text": "Der STOXX 600 gab im frühen Handel 0,2 % nach, der DAX rund 0,4 %; die Futures auf den Nasdaq 100 lagen etwa 0,6 % im Minus, die auf den S&P 500 0,3 %. Für Mittwoch zeigt CME FedWatch 96,6 % Wahrscheinlichkeit für eine Erhöhung des US-Leitzinses um einen Viertelpunkt und 3,4 % für einen halben Punkt. Präsident Donald Trump nannte die Zinsen am Sonntag viel zu hoch und verlangte eine „riesige“ Senkung; der PCE-Preisindex stieg im Oktober um 3,8 % zum Vorjahr. Der Dollar-Index erreichte am Freitag mit 105,3 den höchsten Stand seit März 2025, der Euro notiert bei rund 1,083 $. Für die EZB-Sitzung am 17. Dezember ist eine Erhöhung um einen Viertelpunkt nahezu eingepreist, Ratsmitglied Emmanuel Moulin hält sie für wahrscheinlich nötig. Nvidia muss bis Mittwoch den verschobenen Quartalsbericht einreichen.",
+          "source": "Investing.com via Yahoo Finance (Europa), 7.12.",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-nvidia-jitters-083500716.html",
+          "impact": "Steigende Zinsen, ein fester Dollar und schwache Technologiewerte sind für Kryptowerte üblicherweise Gegenwind. Da die Erhöhung eingepreist ist, dürften Projektionen und Tonlage der Fed am Mittwoch sowie die US-Inflationsdaten am Donnerstag den Ausschlag geben."
         },
         {
           "tag": "Termin",
-          "title": "Mo 7.12.: Industrieaufträge, Urteil in Hamburg, Chanukka-Lichterzünden am Pariser Platz, Krim-Plattform in London",
-          "text": "8 Uhr Auftragseingang der Industrie, 10 Uhr Urteil im „White Tiger“-Prozess und Statements der Fraktionschefs in Magdeburg, 10:30 Uhr Sentix, 15 Uhr Statement von Wirtschaftsministerin Reiche. Von 14 bis 20 Uhr gilt rund um den Pariser Platz eine Allgemeinverfügung der Polizei. Aktien- und ETF-Handel in den USA laufen wieder, um 21 Uhr kommen die US-Verbraucherkredite.",
+          "title": "Mo 7.12.: Chanukka-Lichterzünden am Pariser Platz, Statement von Ministerin Reiche, US-Handel",
+          "text": "Von 14 bis 20 Uhr gilt rund um den Pariser Platz eine Allgemeinverfügung der Polizei. Um 15 Uhr äußert sich Wirtschaftsministerin Reiche, um 16 Uhr tagen die Bundestagsfraktionen von SPD und Grünen. Aktien- und ETF-Handel in den USA laufen wieder, um 21 Uhr kommen die US-Verbraucherkredite.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "Di 8.12.: Ministerpräsidentenwahl in Sachsen-Anhalt",
-          "text": "Der Magdeburger Landtag wählt; antreten sollen Ulrich Siegmund (AfD), Tamara Zieschang (CDU, noch nicht offiziell bestätigt), Petra Grimm-Benne (SPD und Grüne) und Eva von Angern (Linke), am Morgen sind Demonstrationen angemeldet. Australiens Notenbank entscheidet um 04:30 Uhr MEZ, die zweitägige Sitzung der Fed beginnt.",
+          "text": "Der Magdeburger Landtag wählt; für die AfD tritt Ulrich Siegmund an, als Gegenkandidatinnen sind Tamara Zieschang (CDU, noch nicht offiziell bestätigt), Petra Grimm-Benne (SPD) und Eva von Angern (Linke) im Gespräch. Am Morgen sind Demonstrationen angemeldet, die Bundestagsfraktionen von SPD, Grünen und Linken reisen an. Die zweitägige Sitzung der Fed beginnt.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "9.–10.12.: Zinsentscheid der Fed, US-Verbraucherpreise",
-          "text": "Die Fed entscheidet am Mittwoch, 9. Dezember, um 20:00 Uhr MEZ und legt neue Projektionen vor; der Markt erwartet eine Erhöhung um einen Viertelpunkt. Am Mittwoch reicht Nvidia seinen Quartalsbericht ein, in Israel wird die Vertrauensabstimmung über die Regierung Eisenkot erwartet, auch die Notenbanken Kanadas und Neuseelands entscheiden. Am Donnerstag, 10. Dezember, folgen die US-Verbraucherpreise für November, die Schweizerische Nationalbank und die Anhörung von Nvidia-Chef Huang.",
+          "text": "Die Fed entscheidet am Mittwoch, 9. Dezember, um 20:00 Uhr MEZ und legt neue Projektionen vor; der Markt erwartet eine Erhöhung um einen Viertelpunkt. Am Mittwoch läuft auch die Frist für den Quartalsbericht von Nvidia ab. Am Donnerstag, 10. Dezember, folgen die US-Verbraucherpreise für November und die Anhörung von Nvidia-Chef Huang; die Vertrauensabstimmung in der Knesset findet laut Medien frühestens an diesem Tag statt.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "14.–18.12.: G20-Gipfel in Miami, Räumungstermin in der Rigaer Straße, Zinsentscheid der EZB",
-          "text": "Am 14. und 15. Dezember tagt die G20 in Miami, Russland wird von Außenminister Lawrow vertreten. Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße geräumt werden, es wird mit einem Großeinsatz der Polizei gerechnet. Die EZB entscheidet am 17. Dezember über die Zinsen.",
+          "text": "Am 14. und 15. Dezember tagt die G20 in Miami, Russland wird von Außenminister Lawrow vertreten. Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße geräumt werden, es wird mit einem Großeinsatz der Polizei gerechnet. Die EZB entscheidet am 17. Dezember über die Zinsen, eine Erhöhung um einen Viertelpunkt ist nahezu eingepreist.",
           "source": "",
           "url": ""
         },

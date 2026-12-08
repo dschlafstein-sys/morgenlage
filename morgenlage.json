@@ -6,13 +6,13 @@
   {
    "label": "Bitcoin",
    "value": "46.647 $",
-   "change": "−0,66 % in 24 h (Stand 8.12., ca. 16:55 MEZ · BTC-Echo (42.999 €); −21,6 % in sieben Tagen)",
+   "change": "−0,66 % in 24 h (Stand 8.12., ca. 16:40 MEZ · BTC-Echo (42.999 €); −21,6 % in sieben Tagen)",
    "dir": "down"
   },
   {
    "label": "Ether",
    "value": "1.414 $",
-   "change": "−2,60 % in 24 h (Stand 8.12., ca. 16:55 MEZ · BTC-Echo (1.414,05 $; 1.303,47 €))",
+   "change": "−2,60 % in 24 h (Stand 8.12., ca. 16:40 MEZ · BTC-Echo (1.414,05 $; 1.303,47 €))",
    "dir": "down"
   },
   {
@@ -30,7 +30,7 @@
  ],
  "brief": [
   "Bund und Wirtschaft: Ulrich Siegmund ist im zweiten Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten von Sachsen-Anhalt gewählt und vereidigt worden – er ist der erste AfD-Regierungschef eines Bundeslandes; Kanzler Merz spricht von einer „tiefen Zäsur“. Das Treffen der Kommunen im Kanzleramt endete ohne Finanzzusagen, Städtetagspräsident Jung nennt das Ergebnis „desaströs“. Der Dax gab seine Gewinne ab und lag am frühen Nachmittag bei rund 25.813 Punkten (+0,05 %).",
-  "Krypto und Märkte: Bitcoin ist am Nachmittag auf 46.647 $ gefallen (−0,66 % in 24 Stunden, BTC-Echo, ca. 16:55 Uhr MEZ), Ether auf 1.414 $ (−2,60 %). Die Wall Street eröffnete leicht im Plus; das US-Handelsdefizit stieg im Oktober auf 120,3 Mrd. $, ADP meldet im Wochenschnitt nur noch 9.000 neue Stellen. Die Fed-Sitzung hat begonnen, für Mittwoch 20:00 Uhr MEZ ist eine Zinserhöhung um einen Viertelpunkt nahezu vollständig eingepreist.",
+  "Krypto und Märkte: Bitcoin ist am Nachmittag auf 46.647 $ gefallen (−0,66 % in 24 Stunden, BTC-Echo, ca. 16:40 Uhr MEZ), Ether auf 1.414 $ (−2,60 %). Die Wall Street eröffnete leicht im Plus; das US-Handelsdefizit stieg im Oktober auf 120,3 Mrd. $, ADP meldet im Wochenschnitt nur noch 9.000 neue Stellen. Die Fed-Sitzung hat begonnen, für Mittwoch 20:00 Uhr MEZ ist eine Zinserhöhung um einen Viertelpunkt nahezu vollständig eingepreist.",
   "Berlin und Welt: Der Berliner Senat hat eine Absichtserklärung für die Bewerbung um die Expo 2035 beschlossen, favorisiert wird Buchholz Nord in Pankow; nach den Randalen in Mitte mit acht beschädigten Geschäften ermittelt der Staatsschutz. Katar behält sich nach dem Angriff auf einen Flüssiggastanker eine Reaktion vor, Iran schließt am Mittwoch landesweit Behörden, Brent kostet rund 89,50 $. Im US-Haushaltsstreit läuft die Frist am Freitag ab; Trumps Drohung mit einem Stopp der Ukraine-Hilfe werten Analysten überwiegend als Verhandlungstaktik."
  ],
  "sections": [
@@ -150,8 +150,8 @@
     {
      "tag": "Markt",
      "title": "Bitcoin fällt am Nachmittag auf rund 46.650 $, Ether auf 1.414 $ – Optionsmarkt preist weiter hohe Schwankungen ein",
-     "text": "BTC-Echo zeigte gegen 16:55 Uhr MEZ 46.647 $ für Bitcoin (−0,66 % in 24 Stunden, −21,6 % in sieben Tagen) und 1.414,05 $ für Ether (−2,60 % in 24 Stunden, −14,7 % in sieben Tagen; rund 2 % Minus allein in der letzten Stunde). Am Mittag hatte Bitcoin laut finanzen.ch noch 47.810 $ gekostet (12:31 Uhr), auf Coinbase um 14:06 Uhr MEZ 47.533 $. Laut CoinDesk liegt die kurzfristige implizite Volatilität über 80 %, Verkaufsoptionen sind teurer als Kaufoptionen; das offene Interesse sank um 3,3 % auf 92,6 Mrd. $, die Liquidationen gingen auf 399 Mio. $ zurück. Die Stimmungsindizes stehen je nach Anbieter bei 4 bis 7 von 100 („extreme Angst“).",
-     "source": "BTC-Echo (Bitcoin, ca. 16:55 Uhr MEZ), 8.12.",
+     "text": "BTC-Echo zeigte gegen 16:40 Uhr MEZ 46.647 $ für Bitcoin (−0,66 % in 24 Stunden, −21,6 % in sieben Tagen) und 1.414,05 $ für Ether (−2,60 % in 24 Stunden, −14,7 % in sieben Tagen; rund 2 % Minus allein in der letzten Stunde). Am Mittag hatte Bitcoin laut finanzen.ch noch 47.810 $ gekostet (12:31 Uhr), auf Coinbase um 14:06 Uhr MEZ 47.533 $. Laut CoinDesk liegt die kurzfristige implizite Volatilität über 80 %, Verkaufsoptionen sind teurer als Kaufoptionen; das offene Interesse sank um 3,3 % auf 92,6 Mrd. $, die Liquidationen gingen auf 399 Mio. $ zurück. Die Stimmungsindizes stehen je nach Anbieter bei 4 bis 7 von 100 („extreme Angst“).",
+     "source": "BTC-Echo (Bitcoin, ca. 16:40 Uhr MEZ), 8.12.",
      "url": "https://www.btc-echo.de/kurs/bitcoin",
      "impact": "Die Erholung vom Vormittag ist wieder abgegeben, Ether bleibt schwächer als Bitcoin. Sinkendes offenes Interesse bei wenigen Zwangsliquidationen deutet laut CoinDesk darauf, dass Händler vor dem Fed-Entscheid Positionen abbauen, statt neue Wetten einzugehen."
     },

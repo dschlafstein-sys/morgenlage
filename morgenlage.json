@@ -1,220 +1,220 @@
 {
-  "date": "Dienstag, 8. Dezember 2026",
-  "stand": "11:54",
-  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
-  "tiles": [
+ "date": "Dienstag, 8. Dezember 2026",
+ "stand": "16:44",
+ "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
+ "tiles": [
+  {
+   "label": "Bitcoin",
+   "value": "46.647 $",
+   "change": "−0,66 % in 24 h (Stand 8.12., ca. 16:55 MEZ · BTC-Echo (42.999 €); −21,6 % in sieben Tagen)",
+   "dir": "down"
+  },
+  {
+   "label": "Ether",
+   "value": "1.414 $",
+   "change": "−2,60 % in 24 h (Stand 8.12., ca. 16:55 MEZ · BTC-Echo (1.414,05 $; 1.303,47 €))",
+   "dir": "down"
+  },
+  {
+   "label": "US-Leitzins (Fed)",
+   "value": "3,75–4,00 %",
+   "change": "Erhöhung am 9.12. erwartet (Terminmärkte preisen einen Viertelpunkt auf 4,00–4,25 % zu rund 95 % ein · Entscheid 9.12., 20:00 MEZ, Pressekonferenz 20:30 MEZ)",
+   "dir": "warn"
+  },
+  {
+   "label": "US-Stellen November",
+   "value": "−6.000",
+   "change": "erwartet +86.000 (veröffentlicht 4.12., 14:30 MEZ · Arbeitslosenquote 4,0 %; ADP-Wochenschnitt bis 21.11. nur noch +9.000 (gemeldet 8.12.))",
+   "dir": "warn"
+  }
+ ],
+ "brief": [
+  "Bund und Wirtschaft: Ulrich Siegmund ist im zweiten Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten von Sachsen-Anhalt gewählt und vereidigt worden – er ist der erste AfD-Regierungschef eines Bundeslandes; Kanzler Merz spricht von einer „tiefen Zäsur“. Das Treffen der Kommunen im Kanzleramt endete ohne Finanzzusagen, Städtetagspräsident Jung nennt das Ergebnis „desaströs“. Der Dax gab seine Gewinne ab und lag am frühen Nachmittag bei rund 25.813 Punkten (+0,05 %).",
+  "Krypto und Märkte: Bitcoin ist am Nachmittag auf 46.647 $ gefallen (−0,66 % in 24 Stunden, BTC-Echo, ca. 16:55 Uhr MEZ), Ether auf 1.414 $ (−2,60 %). Die Wall Street eröffnete leicht im Plus; das US-Handelsdefizit stieg im Oktober auf 120,3 Mrd. $, ADP meldet im Wochenschnitt nur noch 9.000 neue Stellen. Die Fed-Sitzung hat begonnen, für Mittwoch 20:00 Uhr MEZ ist eine Zinserhöhung um einen Viertelpunkt nahezu vollständig eingepreist.",
+  "Berlin und Welt: Der Berliner Senat hat eine Absichtserklärung für die Bewerbung um die Expo 2035 beschlossen, favorisiert wird Buchholz Nord in Pankow; nach den Randalen in Mitte mit acht beschädigten Geschäften ermittelt der Staatsschutz. Katar behält sich nach dem Angriff auf einen Flüssiggastanker eine Reaktion vor, Iran schließt am Mittwoch landesweit Behörden, Brent kostet rund 89,50 $. Im US-Haushaltsstreit läuft die Frist am Freitag ab; Trumps Drohung mit einem Stopp der Ukraine-Hilfe werten Analysten überwiegend als Verhandlungstaktik."
+ ],
+ "sections": [
+  {
+   "id": "deutschland",
+   "title": "Deutschland",
+   "items": [
     {
-      "label": "Bitcoin",
-      "value": "47.530 $",
-      "change": "−0,75 % in 24 h (Stand 8.12., 11:29 MEZ · BTC-Echo (43.782 €); 24-Stunden-Umsatz 36 Mrd. €)",
-      "dir": "down"
+     "tag": "Länder · Sachsen-Anhalt",
+     "title": "Siegmund im zweiten Wahlgang gewählt: erster AfD-Ministerpräsident vereidigt, Kabinett ernannt – Merz spricht von „tiefer Zäsur“",
+     "text": "Ulrich Siegmund (AfD) hat im zweiten Wahlgang um 12:35 Uhr 44 von 83 Stimmen erhalten, nötig waren 42; die AfD-Fraktion hat 39 Sitze. Tamara Zieschang (CDU) kam auf 25 Stimmen, Eva von Angern (Linke) auf 9, fünf Abgeordnete enthielten sich. Siegmund wurde um 13:06 Uhr trotz eines Feueralarms vereidigt; die SPD-Fraktion verließ den Saal, Grüne und Linke waren zuvor gegangen. Am Nachmittag ernannte er sein Kabinett, das im Landtag vereidigt wurde; ihm gehört keine Frau an. Bundeskanzler Friedrich Merz nannte die Wahl eine „tiefe Zäsur“, die Demokratie sei aber nicht abgewählt, und er erwarte, dass sich die Landesregierung an die Regeln des Rechtsstaats hält. Bundespräsident Steinmeier mahnte in einem Schreiben die Achtung des Bundesrechts an. Woher die zusätzlichen Stimmen kamen, ist offen: Das BSW bestreitet, für Siegmund gestimmt zu haben, CDU-Generalsekretär Hoppermann forderte mögliche Abweichler auf, sich zu melden. Vor der Staatskanzlei kam es zu Rangeleien zwischen Demonstranten und Polizei.",
+     "source": "LTO-Liveticker (Wahlgänge, Vereidigung, Kabinett, Stand 16:24 Uhr), 8.12.",
+     "url": "https://www.lto.de/recht/nachrichten/n/ministerpraesident-wahl-landtag-sachsen-anhalt-siegmund-afd-wahlgang-live"
     },
     {
-      "label": "Ether",
-      "value": "1.445 $",
-      "change": "−3,23 % in 24 h (Stand 8.12., 11:29 MEZ · BTC-Echo (1.444,75 $; 1.330,81 €))",
-      "dir": "down"
+     "tag": "Bund · Kommunen · Rente",
+     "title": "Kommunal-Dialog im Kanzleramt endet ohne Finanzzusage – Städtetag: „Das Ergebnis ist desaströs“",
+     "text": "Nach mehr als zwei Stunden im Kanzleramt haben die kommunalen Spitzenverbände keine konkreten Finanzzusagen erhalten. Städtetagspräsident Burkhard Jung (SPD) sagte, es gebe kein Ergebnis; ohne Bewegung bei Einnahmen und Ausgaben liefen die Kommunen gegen die Wand. Landkreistagspräsident Achim Brötel (CDU) berichtete, Merz wolle das Problem über die Ausgabenseite lösen und die Einnahmen der Kommunen nicht verbessern. Das Finanzierungsdefizit der Kommunen liegt bei mehr als 30 Mrd. €. Weiter Thema bleibt das Rentenpaket: Es wird laut dpa erst 2027 zusammen mit der Kapitalrente beschlossen, die am 1. Januar 2028 starten soll.",
+     "source": "dpa-AFX via Ariva (Kommunen, 13:31 Uhr), 8.12.",
+     "url": "https://www.ariva.de/news/kommunen-nach-merz-treffen-ohne-konkrete-finanzzusage-12234284"
     },
     {
-      "label": "US-Leitzins (Fed)",
-      "value": "3,75–4,00 %",
-      "change": "Erhöhung am 9.12. erwartet (Laut Reuters-Umfrage rechnen alle 93 befragten Ökonomen mit einem Viertelpunkt auf 4,00–4,25 % · Entscheid 9.12., 20:00 MEZ, Pressekonferenz 20:30 MEZ)",
-      "dir": "warn"
+     "tag": "Justiz · Steuern",
+     "title": "Karlsruhe erklärt Verrechnungsbeschränkung für Aktienverluste für verfassungswidrig – Neuregelung bis Ende 2027",
+     "text": "Der Zweite Senat des Bundesverfassungsgerichts hat die Regel im Einkommensteuergesetz beanstandet, nach der Verluste aus Aktienverkäufen nur mit Gewinnen aus Aktienverkäufen verrechnet werden dürfen, nicht aber mit anderen Kapitalerträgen etwa aus Fonds, Anleihen oder Zertifikaten. Das verstößt nach Auffassung des Gerichts gegen den Gleichheitssatz. Die bisherige Vorschrift gilt weiter, bis der Gesetzgeber sie ersetzt, längstens bis 31. Dezember 2027. Ausgangspunkt war die Klage eines Ehepaars aus Schleswig-Holstein; der Bundesfinanzhof hatte den Fall 2020 vorgelegt.",
+     "source": "dpa via Handelsblatt, 8.12.",
+     "url": "https://www.handelsblatt.com/politik/deutschland/bundesverfassungsgericht-steuerregelung-zu-aktienverlusten-verfassungswidrig/100275948.html"
     },
     {
-      "label": "US-Stellen November",
-      "value": "−6.000",
-      "change": "erwartet +86.000 (veröffentlicht 4.12., 14:30 MEZ · Arbeitslosenquote 4,0 % (Oktober 4,1 %); Vormonate um 78.000 nach unten revidiert)",
-      "dir": "warn"
+     "tag": "Wirtschaft · Konjunktur · Börse",
+     "title": "Dax gibt Gewinne ab und stagniert bei 25.813 Punkten – Industrieproduktion im Oktober −2,8 %, Thyssenkrupp und Dürr brechen ein",
+     "text": "Der Dax lag am frühen Nachmittag nur noch 0,05 % im Plus bei rund 25.813 Punkten, der MDax drehte mit 0,56 % ins Minus auf 30.223 Punkte. Anleger warten laut CMC Markets auf den Fed-Entscheid am Mittwoch. Infineon führte den Dax mit +2,1 % an; Thyssenkrupp verlor nach dem schwachen Ausblick für 2026/27 8,8 %, Dürr fiel nach gekappten Zielen um 14,5 % auf den tiefsten Stand seit 2012. Am Morgen hatte das Statistische Bundesamt gemeldet, dass die Produktion im Oktober um 2,8 % zum Vormonat sank (erwartet −0,1 %), in der Autoindustrie um 12,3 %. Das Institut IWH hatte gewarnt, Sachsen-Anhalt verliere unter einer AfD-Regierung als Standort an Attraktivität; laut CDU-Politiker Sven Schulze prüfen Firmen Investitionen in anderen Ländern.",
+     "source": "dpa-AFX via finanzen.net (Dax, 14:50 Uhr), 8.12.",
+     "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-dax-stagniert-weitere-erholung-steht-auf-der-kippe-16107768"
     }
-  ],
-  "brief": [
-    "Bund und Wirtschaft: In Magdeburg hat AfD-Kandidat Ulrich Siegmund die Wahl zum Ministerpräsidenten im ersten Wahlgang mit 41 von 83 Stimmen um eine Stimme verfehlt; Tamara Zieschang (CDU) erhielt 26, Eva von Angern (Linke) 10 Stimmen, die Sitzung ist bis 12 Uhr unterbrochen. Das Bundesverfassungsgericht hat die eingeschränkte Verrechnung von Aktienverlusten für verfassungswidrig erklärt, der Gesetzgeber muss bis Ende 2027 nachbessern. Die deutsche Produktion sank im Oktober um 2,8 % statt der erwarteten 0,1 %.",
-    "Krypto und Märkte: Bitcoin steht laut BTC-Echo um 11:29 Uhr MEZ bei 47.530 $ (−0,75 % in 24 Stunden), Ether bei 1.445 $ (−3,23 %). Die US-Bitcoin-ETFs verzeichneten am Montag laut Farside erstmals wieder einen Nettozufluss von 214 Mio. $, getragen vom Fidelity-Fonds, während BlackRocks IBIT weiter Mittel verlor. Heute beginnt die Fed-Sitzung, für Mittwoch wird eine Zinserhöhung um einen Viertelpunkt erwartet; der Dax lag am Vormittag 0,6 % im Plus.",
-    "Berlin und Welt: In Berlin-Mitte haben 20 bis 30 Vermummte in der Weinmeisterstraße Schaufenster beschädigt, die Polizei prüft einen Bezug zur geplanten Räumung in der Rigaer Straße 94; der Senat will heute die Bewerbung für die Expo 2035 beschließen. US-Präsident Trump droht, bei einer Haushaltssperre ab Samstag die Ukraine-Hilfe zu streichen und Truppen abzuziehen. Katar wirft Iran einen Angriff auf einen Flüssiggastanker vor, Brent kostet rund 89 $."
-  ],
-  "sections": [
+   ]
+  },
+  {
+   "id": "berlin",
+   "title": "Berlin",
+   "items": [
     {
-      "id": "deutschland",
-      "title": "Deutschland",
-      "items": [
-        {
-          "tag": "Länder · Sachsen-Anhalt",
-          "title": "Siegmund (AfD) verfehlt Wahl zum Ministerpräsidenten im ersten Wahlgang um eine Stimme – Sitzung bis 12 Uhr unterbrochen",
-          "text": "Im Landtag von Sachsen-Anhalt hat Ulrich Siegmund (AfD) im ersten Wahlgang 41 von 83 Stimmen erhalten, nötig waren 42. Das sind zwei Stimmen mehr, als die AfD-Fraktion Sitze hat. Die geschäftsführende Innenministerin Tamara Zieschang (CDU) kam auf 26 Stimmen, obwohl CDU, SPD und Grüne zusammen 31 Sitze haben; Eva von Angern (Linke) erhielt 10 Stimmen, sechs Abgeordnete enthielten sich. Die Sitzung wurde bis 12 Uhr unterbrochen. Die AfD-Fraktion will laut Siegmund einen zweiten Wahlgang, CDU-Fraktionschef Sven Schulze berät mit SPD und Grünen über das weitere Vorgehen. Erreicht auch im zweiten Wahlgang niemand 42 Stimmen, stimmt der Landtag laut ZDF zunächst über seine Auflösung ab; erst danach wäre ein dritter Wahlgang mit einfacher Mehrheit möglich. Vor dem Landtag demonstrierten laut Veranstaltern rund 1.500 Menschen.",
-          "source": "ZDFheute (Ergebnis erster Wahlgang, 10:25 Uhr), 8.12.",
-          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
-        },
-        {
-          "tag": "Justiz · Steuern",
-          "title": "Karlsruhe erklärt Verrechnungsbeschränkung für Aktienverluste für verfassungswidrig – Neuregelung bis Ende 2027",
-          "text": "Der Zweite Senat des Bundesverfassungsgerichts hat die Regel im Einkommensteuergesetz beanstandet, nach der Verluste aus Aktienverkäufen nur mit Gewinnen aus Aktienverkäufen verrechnet werden dürfen, nicht aber mit anderen Kapitalerträgen etwa aus Fonds, Anleihen oder Zertifikaten. Das verstößt nach Auffassung des Gerichts gegen den Gleichheitssatz des Grundgesetzes; einen sachlichen Grund für die Ungleichbehandlung sah der Senat nicht. Die bisherige Vorschrift gilt weiter, bis der Gesetzgeber sie ersetzt, längstens bis 31. Dezember 2027. Ausgangspunkt war die Klage eines Ehepaars aus Schleswig-Holstein, das für 2012 rund 4.819 € Aktienverlust mit anderen Kapitalerträgen verrechnen wollte; der Bundesfinanzhof hatte den Fall 2020 vorgelegt.",
-          "source": "dpa via Handelsblatt, 8.12.",
-          "url": "https://www.handelsblatt.com/politik/deutschland/bundesverfassungsgericht-steuerregelung-zu-aktienverlusten-verfassungswidrig/100275948.html"
-        },
-        {
-          "tag": "Wirtschaft · Konjunktur",
-          "title": "Industrieproduktion bricht im Oktober um 2,8 % ein, Autobranche −12,3 % – Dax trotzdem im Plus, Thyssenkrupp und Dürr unter Druck",
-          "text": "Die Produktion im produzierenden Gewerbe sank laut Statistischem Bundesamt im Oktober um 2,8 % zum Vormonat; Volkswirte hatten mit einem Minus von 0,1 % gerechnet. Zum Vorjahresmonat lag sie kalenderbereinigt 2,4 % niedriger. Die Autoindustrie produzierte 12,3 % weniger, der Maschinenbau 2,5 % mehr. Der Dax stieg in der ersten Handelsstunde dennoch um 0,61 % auf 25.957 Punkte, der MDax trat bei 30.400 Punkten auf der Stelle. Thyssenkrupp meldete ein bereinigtes Ebit von 804 Mio. € (+26 %) und 28 Mio. € Jahresüberschuss; der Ausblick von 600 Mio. bis 1 Mrd. € für 2026/27 blieb unter den Erwartungen, die Aktie verlor rund 6 %. Dürr senkte die Margenprognose für 2026 auf 4–5 % und kappte die Ziele für 2030, der Kurs fiel um etwa 11 % auf den tiefsten Stand seit 2012.",
-          "source": "Dow Jones via finanzen.net (Produktion), 8.12.",
-          "url": "https://www.finanzen.net/nachricht/aktien/deutsche-produktion-im-oktober-deutlich-schwaecher-als-erwartet-16107035"
-        },
-        {
-          "tag": "Bund · Rente · Kommunen",
-          "title": "Rentenpaket erst 2027: Junge Union spricht von „Witz“, SPD verweist auf vereinbartes Verfahren – Kommunen heute im Kanzleramt",
-          "text": "Die Bundesregierung beschließt ihre Rentenreform nicht mehr vor Weihnachten, sondern 2027 als Gesamtpaket mit der Kapitalrente; das berichtet dpa unter Berufung auf Regierungskreise. Die Kapitalrente soll weiter am 1. Januar 2028 starten, zunächst mit 0,5 % und später 2 % des Bruttoeinkommens. JU-Chef Johannes Winkel nannte es einen Witz, dass die großen Punkte erst im kommenden Jahr beschlossen werden; die SPD-Abgeordnete Annika Klose entgegnete, das zweistufige Verfahren sei so vereinbart gewesen. Im Kanzleramt empfängt Friedrich Merz heute die kommunalen Spitzenverbände; der Städtetag fordert 30 Mrd. € Soforthilfe, die Regierung hat Finanzzusagen offen gelassen.",
-          "source": "dpa via Tagesspiegel (05:19 Uhr), 8.12.",
-          "url": "https://tagesspiegel.de/politik/dpa-grossreform-zeitplan-gekippt-rentenpaket-erst-nachstes-jahr-16379595.html"
-        }
-      ]
+     "tag": "Senat · Wirtschaft",
+     "title": "Senat beschließt Absichtserklärung für Expo 2035 – Buchholz Nord in Pankow als Standort im Gespräch, Entscheidung fällt 2028",
+     "text": "Der Senat hat am Dienstag eine Absichtserklärung für die Bewerbung um die Weltausstellung 2035 beschlossen. Es ist der erste Schritt: Formell muss die Bundesregierung die Bewerbung beim Bureau International des Expositions in Paris einreichen, dessen Generalversammlung 2028 über den Zuschlag entscheidet. Als Standort ist ein Gewerbegebiet in Buchholz Nord in Pankow im Gespräch, wo auf 200 Hektar Länderpavillons und drei Themenwelten entstehen könnten; laut rbb überschneidet sich das Gebiet mit Potenzialflächen für Windenergie. Kosten nennt die Mitteilung nicht. Die IHK spricht von einer Jahrhundertchance. In der Oranienburger Straße hat Apple sein erstes europäisches Zentrum für App-Entwickler eröffnet.",
+     "source": "berlin.de (Senatsbeschluss), 8.12.",
+     "url": "https://www.berlin.de/aktuelles/10807115-958090-berlin-will-expo-2035-ausrichten.html"
     },
     {
-      "id": "berlin",
-      "title": "Berlin",
-      "items": [
-        {
-          "tag": "Polizei · Mitte",
-          "title": "Vermummte beschädigen Schaufenster in der Weinmeisterstraße – Polizei prüft Bezug zur Räumung in der Rigaer Straße 94",
-          "text": "Eine Gruppe von 20 bis 30 Vermummten hat in der Weinmeisterstraße in Mitte Schaufenster eingeworfen, Fassaden beschmiert und Pyrotechnik gezündet. Als die Polizei eintraf, hatte sich die Gruppe zerstreut; Festnahmen gab es nicht. Die Ermittler prüfen einen Zusammenhang mit der linksextremen Szene und der bevorstehenden Räumung mehrerer Wohnungen in der Rigaer Straße 94 in Friedrichshain.",
-          "source": "rbb24 (09:46 Uhr), 8.12.",
-          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-mitte-weinmeisterstrasse-randale-polizei-linksextremismus-rigaer94.html"
-        },
-        {
-          "tag": "Senat · Wirtschaft",
-          "title": "Senat will heute Bewerbung für die Expo 2035 beschließen, Standort in Pankow kollidiert mit Windkraftplänen – Apple eröffnet Entwicklerzentrum in Mitte",
-          "text": "Der Senat will am Dienstag die Bewerbung Berlins für die Weltausstellung 2035 offiziell beschließen. Als Hauptstandort wird laut rbb das Gebiet Buchholz Nord in Pankow favorisiert, das sich mit ausgewiesenen Potenzialflächen für Windenergie überschneidet; der Senat müsste seine Windkraftplanung dort wohl ändern. Tegel scheidet wegen der Stadtentwicklungspläne aus, gegen Schönefeld gibt es Widerstand der Brandenburger Landesregierung. In der Oranienburger Straße eröffnet Apple heute sein erstes europäisches Zentrum für App-Entwickler mit Workshops und Vernetzungstreffen; es ist weltweit das fünfte nach Standorten in Indien, China, Singapur und den USA.",
-          "source": "rbb24 (Expo, 06:25 Uhr), 8.12.",
-          "url": "https://www.rbb24.de/politik/beitrag/2026/12/expoplaene-kollidieren-mit-windkraft-ausbau.html"
-        },
-        {
-          "tag": "Wetter · Verkehr · Versammlungen",
-          "title": "Nach Glatteis-Montag: mehr als 40 Sturzopfer im Unfallkrankenhaus, heute 4 bis 7 Grad – Ringbahn abends unterbrochen, am Abend Kundgebungen",
-          "text": "Das Unfallkrankenhaus Berlin behandelte am Montag mehr als 40 Menschen nach Stürzen auf Glatteis, die Feuerwehr versorgte 23 Verletzte. Der Rettungsdienst lief am Montag von 7:38 bis 14:26 Uhr in der höchsten Auslastungsstufe, bei der stadtweit höchstens zehn Rettungswagen frei sind. Für heute erwartet der Deutsche Wetterdienst 4 bis 7 Grad; Glätte ist ab dem Abend nur noch in Ostbrandenburg möglich. Auf der Ringbahn (S41, S42, S46) gibt es laut rbb bis 11. Dezember abendliche Sperrungen mit Ersatzverkehr. Die Versammlungsbehörde führt für heute ab 17 Uhr Kundgebungen an der Schloßstraße in Steglitz und am Stephanplatz, ab 17:30 Uhr am Frankfurter Tor, am Hermann-Ehlers-Platz und am Zeltinger Platz sowie ab 18:40 Uhr am Potsdamer Platz; Teilnehmerzahlen nennt die Liste nicht.",
-          "source": "Tagesspiegel (Glätte, 08:38 Uhr), 8.12.",
-          "url": "https://www.tagesspiegel.de/berlin/glatte-in-berlin-mehr-als-20-patienten-werden-nach-sturzen-im-unfallkrankenhaus-behandelt-16376222.html"
-        },
-        {
-          "tag": "Soziales · Tarif · Justiz",
-          "title": "Schöneberger Wohnungslosenunterkunft muss schließen – Charité-Tarifgespräche abgebrochen, Verdi kündigt Streiks an",
-          "text": "Nach einem Tagesspiegel-Bericht über Kakerlaken und Asbest beenden die Bezirke die Zusammenarbeit mit dem Betreiber der Unterkunft „Erfurter Obdach“ in Schöneberg. In Kreuzberg hat der erste nächtliche Schutzraum für wohnungslose queere Menschen geöffnet. An der Charité sind die Tarifgespräche mit Verdi über die Entlastung der Pflege abgebrochen; die Gewerkschaft kündigt weitere Streiks an, Termine stehen noch aus. Das Landgericht hat einen 32-Jährigen wegen Körperverletzung mit Todesfolge zu fünf Jahren und vier Monaten Haft verurteilt; er hatte im März vor einer Bar in Moabit einen Mann bewusstlos geschlagen. Die Polizei sucht weiter nach einer 23-Jährigen, die mit ihrem Neugeborenen das Virchow-Klinikum verlassen hat.",
-          "source": "Tagesspiegel (Unterkunft), 8.12.",
-          "url": "https://www.tagesspiegel.de/berlin/nach-tagesspiegel-bericht-uber-kakerlaken-und-asbest-schoneberger-unterkunft-fur-wohnungslose-muss-schliessen-16378576.html"
-        }
-      ]
+     "tag": "Polizei · Mitte · Friedrichshain",
+     "title": "Randale in der Weinmeisterstraße: acht Geschäfte beschädigt, Staatsschutz ermittelt – Polizei erwartet Großeinsatz bei Räumung in der Rigaer 94",
+     "text": "In der Nacht zum Dienstag zogen 20 bis 30 Vermummte durch die Weinmeisterstraße in Mitte, warfen Schaufenster ein, beschmierten Fassaden und zündeten Pyrotechnik. Acht Geschäfte wurden beschädigt, Festnahmen gab es nicht; der Staatsschutz im Landeskriminalamt ermittelt und prüft einen Bezug zur linksextremen Szene. Am 15. Dezember soll eine Gerichtsvollzieherin mehrere Wohnungen im Seitenflügel und Hinterhaus der Rigaer Straße 94 räumen; die Polizei bereitet die Amtshilfe vor und rechnet mit einem Großeinsatz. Bereits am 27. November hatten etwa 50 Vermummte die Kreuzung Rigaer/Liebigstraße blockiert, 23 Personen wurden festgenommen.",
+     "source": "Berliner Zeitung (11:54 Uhr), 8.12.",
+     "url": "https://www.berliner-zeitung.de/article/haemmer-steine-pyrotechnik-wie-die-rigaer-94-sich-auf-die-raeumung-vorbereitet-10678850"
     },
     {
-      "id": "welt",
-      "title": "Welt",
-      "items": [
-        {
-          "tag": "USA · Ukraine",
-          "title": "Trump droht bei Haushaltssperre mit Stopp der Ukraine-Hilfe und Truppenabzug – Hegseth hat laut WSJ Befehl vorbereitet",
-          "text": "US-Präsident Donald Trump hat am Montag auf Truth Social erklärt, ohne Haushaltseinigung könnten die USA keine Auslandshilfe mehr leisten, auch nicht an die Ukraine; betroffen wären auch Japan und Südkorea. Laut „Wall Street Journal“ hat Verteidigungsminister Pete Hegseth einen noch nicht unterzeichneten Befehl entworfen, der Geheimdienst-, Logistik- und Munitionshilfe für Kiew stoppen und Tausende Soldaten aus Europa abziehen würde. Die Frist für eine Einigung im Kongress läuft in der Nacht zu Samstag ab. Wie weit die Drohung trägt, ist offen, weil ein Teil der Mittel über mehrjährige Zusagen des Kongresses gedeckt ist. Großbritannien liefert Kiew ab Januar weitere Storm-Shadow-Marschflugkörper.",
-          "source": "Canadian Affairs (Trump, Hegseth), 8.12.",
-          "url": "https://www.canadianaffairs.news/2026/12/08/trump-threatens-troop-withdrawals-ukraine-aid-cuts-if-u-s-government-shuts-down/"
-        },
-        {
-          "tag": "Iran · Golf · Öl",
-          "title": "Katar wirft Iran Angriff auf Flüssiggastanker vor, Teheran spricht von Mine – US-Kommando soll „Sieg“ definieren, Brent bei 89 $",
-          "text": "Katar hat Iran für einen Angriff auf den Flüssiggastanker „Umm Salal“ verantwortlich gemacht und von einer gefährlichen Eskalation gesprochen; Irans Marine erklärte dagegen, ein Tanker sei nahe der Straße von Hormus auf eine Mine gelaufen. Einem Bericht zufolge hat der Chef des US-Zentralkommandos, Admiral Brad Cooper, seinen Stab angewiesen, mehrere Fassungen eines „Sieges“ in dem seit mehr als neun Monaten laufenden Krieg auszuarbeiten. Reuters berichtet, chinesische Ingenieure hätten in einer iranischen Fabrik mit Bezug zur Raketen- und Drohnenproduktion Anlagen installiert. US-Finanzminister Scott Bessent hatte am Montag erklärt, Iran verliere bis Monatsende sämtliche Öleinnahmen. Brent kostete am Morgen 89,44 $ je Fass.",
-          "source": "Times of Israel (Liveblog, Katar 10:49 Uhr Ortszeit), 8.12.",
-          "url": "https://timesofisrael.com/liveblog-december-08-2026"
-        },
-        {
-          "tag": "Israel · Regierungsbildung",
-          "title": "Führender Rabbiner gibt grünes Licht für Gespräche mit Eisenkot – Vereidigung der Regierung laut Berichten am Donnerstag angestrebt",
-          "text": "Rabbi Dov Lando, geistliches Oberhaupt der Fraktion Degel HaTora im Vereinigten Tora-Judentum, hat die Abgeordneten der Partei angewiesen, die Koalitionsgespräche mit Gadi Eisenkots Partei Jaschar voranzutreiben. Laut Berichten laufen abschließende Verhandlungen über Bildungsfinanzierung und einen Rahmen für die Wehrdienstbefreiung von Jeschiwa-Studenten; Jaschar strebt die Vereidigung am Donnerstag an. Die Knesset muss bis 14. Dezember abstimmen. Eisenkots Bündnis kommt bislang auf 47 von 120 Sitzen.",
-          "source": "Times of Israel (Liveblog), 8.12.",
-          "url": "https://timesofisrael.com/liveblog-december-08-2026"
-        },
-        {
-          "tag": "China · Asien · Märkte",
-          "title": "Chinas Exporte steigen im November um 30,2 %, Überschuss nach elf Monaten bei 1,16 Billionen $ – Asiens Börsen fester",
-          "text": "Chinas Ausfuhren lagen im November laut Zolldaten 30,2 % über dem Vorjahr, die Einfuhren stiegen um 41,8 %. Der Handelsüberschuss summiert sich nach elf Monaten auf den Rekord von 1,16 Billionen $ und ist damit fast so hoch wie im gesamten Vorjahr. Nikkei und Hang Seng legten am Dienstag zu. Australiens Notenbank ließ den Leitzins bei 4,85 %. An der Wall Street hatten am Montag Tesla (−10,4 %) und Nvidia (−5,7 % auf 130,87 $) die Kurse gedrückt.",
-          "source": "Reuters via KFGO (China-Handel), 8.12.",
-          "url": "https://kfgo.com/2026/12/07/chinas-november-exports-grow-30-2-y-y-trade-surplus-hits-1-16-trillion/"
-        },
-        {
-          "tag": "Kurz notiert",
-          "title": "133 Staaten bekennen sich zum humanitären Völkerrecht – Rüstungsumsätze auf Rekord – Nato warnt vor KI-Angriffen auf Verschlüsselung",
-          "text": "Vertreter von 133 Staaten haben in Jordanien eine Erklärung zur Einhaltung des humanitären Völkerrechts verabschiedet; Israel und Myanmar unterzeichneten nicht. Die 100 größten Rüstungskonzerne setzten laut Friedensforschungsinstitut Sipri 2025 den Rekordwert von 766 Mrd. $ um, 7,7 % mehr als im Vorjahr; europäische Hersteller legten um 13 % zu. Nato-Generalsekretär Mark Rutte warnte, KI könne Verschlüsselung früher gefährden als erwartet. Im Gazastreifen hat ein Wintersturm mehr als 103.000 Zelte überflutet oder beschädigt, betroffen sind über 220.000 Menschen. In Zhuhai hat Chinas Luftfahrtschau mit mehr als 1.100 Ausstellern begonnen.",
-          "source": "10 Things Global News, 8.12.",
-          "url": "https://www.10things.news/p/10-things-global-news-8th-december-2e2"
-        }
-      ]
+     "tag": "Verkehr · Wetter · Versammlungen",
+     "title": "Ringbahn abends weiter unterbrochen, Kundgebungen ab 17 Uhr – nach Glatteis-Montag heute 4 bis 7 Grad",
+     "text": "Auf der Ringbahn (S41, S42, S46) gibt es laut rbb bis 11. Dezember abendliche Sperrungen mit Ersatzverkehr. Die Versammlungsbehörde führt für heute ab 17 Uhr Kundgebungen an der Schloßstraße in Steglitz und am Stephanplatz, ab 17:30 Uhr am Frankfurter Tor, am Hermann-Ehlers-Platz und am Zeltinger Platz sowie ab 18:40 Uhr am Potsdamer Platz; Teilnehmerzahlen nennt die Liste nicht. Nach dem Glatteis vom Montag, als das Unfallkrankenhaus mehr als 40 Sturzopfer behandelte, erwartet der Deutsche Wetterdienst heute 4 bis 7 Grad; Glätte ist ab dem Abend nur noch in Ostbrandenburg möglich.",
+     "source": "rbb24 (Ringbahn), 7.12.",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/11/berlin-ringbahn-unterbrechung-s41-s42-s46.html"
     },
     {
-      "id": "krypto",
-      "title": "Krypto & Finanzen",
-      "items": [
-        {
-          "tag": "Markt",
-          "title": "Bitcoin am Vormittag bei rund 47.500 $, Ether gibt auf 1.445 $ nach – Stimmungsindex bei 7 von 100",
-          "text": "BTC-Echo zeigte um 11:29 Uhr MEZ 47.530 $ für Bitcoin (−0,75 % in 24 Stunden, −20,1 % in sieben Tagen) und 1.444,75 $ für Ether (−3,23 % in 24 Stunden, −13,0 % in sieben Tagen). Die Tagesspanne von Bitcoin lag laut CoinGecko zwischen rund 46.160 und 48.700 $. Der Fear-and-Greed-Index steht bei 7 nach 6 am Montag („extreme Angst“); Bitcoin notiert rund 62 % unter dem Rekord vom Oktober 2025. BTC-Echo berichtet außerdem, dass seit Tagen Mining-Erträge aus den ersten beiden Bitcoin-Jahren im Wert von 648 Mio. $ auf neue Adressen übertragen werden; ob Verkäufe dahinterstehen, ist nicht belegt.",
-          "source": "BTC-Echo (Bitcoin, 11:29 Uhr MEZ), 8.12.",
-          "url": "https://www.btc-echo.de/kurs/bitcoin",
-          "impact": "Bitcoin hält sich in der Spanne der vergangenen Tage, Ether zeigt relative Schwäche. Die Stimmung bleibt laut Index extrem schwach; Bewegungen alter Bestände werden vom Markt aufmerksam verfolgt, ein Verkauf ist bislang nicht nachgewiesen."
-        },
-        {
-          "tag": "ETF-Flüsse",
-          "title": "Farside: US-Bitcoin-ETFs am Montag mit 214 Mio. $ Nettozufluss – Fidelity gleicht Abflüsse bei BlackRock aus",
-          "text": "Nach den Daten von Farside Investors flossen den US-Spot-Bitcoin-ETFs am Montag netto 214 Mio. $ zu. Fidelitys FBTC nahm 340,4 Mio. $ ein, ARK 21Shares 30 Mio. $ und VanEck 3,4 Mio. $; BlackRocks IBIT verlor 119,6 Mio. $, der Morgan-Stanley-Fonds MSBT 40,2 Mio. $. An den beiden Handelstagen davor hatte es Abflüsse von 535,7 Mio. $ (4.12.) und 715,6 Mio. $ (3.12.) gegeben; für Dezember bleibt die Bilanz mit rund 1,16 Mrd. $ negativ. In der Vorwoche hatten die Fonds 1,8 Mrd. $ verloren. Der Analysedienst Lookonchain hatte zuvor für denselben Tag sinkende Bestände gemeldet; er misst Bestandsveränderungen, die zeitlich von den gemeldeten Tagesflüssen abweichen.",
-          "source": "Coinpaper (Farside-Daten, 10:18 Uhr MEZ), 8.12.",
-          "url": "https://coinpaper.com/40061/bitcoin-et-fs-see-214-million-rebound-but-black-rock-investors-keep-selling",
-          "impact": "Ein einzelner Zuflusstag nach einer Serie hoher Abflüsse ist noch keine Trendwende, zumal der größte Fonds weiter Mittel verliert. Ob die Nachfrage über ETFs zurückkehrt, dürfte sich erst nach Fed-Entscheid und Inflationsdaten zeigen."
-        },
-        {
-          "tag": "Fed · Börsen",
-          "title": "Fed-Sitzung beginnt heute, alle 93 befragten Ökonomen erwarten Zinserhöhung – Dax und US-Futures im Plus",
-          "text": "Die US-Notenbank berät heute und morgen; die Entscheidung fällt am Mittwoch um 20:00 Uhr MEZ, Fed-Chef Kevin Warsh spricht ab 20:30 Uhr. In einer Reuters-Umfrage rechnen alle 93 Ökonomen mit einer Erhöhung um 25 Basispunkte auf 4,00–4,25 %. Die Rendite zehnjähriger US-Staatsanleihen liegt bei 5,0 %. Nach dem schwachen Montag (S&P 500 −1,02 % auf 7.222,54, Nasdaq Composite −1,49 %) lagen die Futures am Morgen im Plus (S&P 500 rund +0,3 %, Nasdaq 100 rund +0,8 %); der Dax gewann in der ersten Handelsstunde 0,61 %. Der Euro kostet 1,087 $, Gold 3.813 $ je Unze. Um 14:15 Uhr MEZ kommen die ADP-Beschäftigungsdaten, um 14:30 Uhr die US-Handelsbilanz. Die EZB entscheidet am 17. Dezember; erwartet wird eine Anhebung des Einlagensatzes von 2,50 auf 2,75 %.",
-          "source": "aktiencheck.de (Reuters-Umfrage, Futures, Rohstoffe), 8.12.",
-          "url": "https://aktiencheck.de/artikel/boerse-heute-10-punkte-fuer-anleger-8-dezember-2026",
-          "impact": "Steigende Leitzinsen und Renditen um 5 % bleiben Gegenwind für Kryptowerte; die Erholung an den Aktienmärkten nimmt etwas Druck. Weil der Zinsschritt erwartet wird, dürften Projektionen und Tonlage am Mittwoch sowie die Inflationsdaten am Donnerstag den Ausschlag geben."
-        },
-        {
-          "tag": "Verschlüsselung · Unternehmen · Regulierung",
-          "title": "Krypto-Schwachstelle: US-Behörden sehen keine unmittelbare breite Gefahr – Strategy kauft 500 BTC, Ethereum-Upgrade für 26. Januar geplant",
-          "text": "Zu der von Anthropic und OpenAI gemeldeten Schwäche in der Elliptische-Kurven-Kryptografie erklärten die US-Behörden ONCD, NSA und CISA am 2. Dezember, es bestehe keine unmittelbare, breite Bedrohung; welcher Algorithmus betroffen ist, wurde nicht genannt, eine Gefährdung von Bitcoin ist damit nicht bestätigt. Die Standards für Post-Quanten-Verfahren sind laut den Firmen nicht berührt. Strategy kaufte laut Börsenmitteilung zwischen 30. November und 6. Dezember 500 BTC für 24,1 Mio. $ und hält nun 853.000 BTC zu einem Durchschnittspreis von 75.409 $; der Großteil der eingenommenen rund 319,7 Mio. $ floss in den Rückkauf von Vorzugsaktien. Ethereum-Entwickler peilen für das Upgrade Glamsterdam den 26. Januar 2027 an, abhängig von einem Testlauf am 15. Dezember. ICE Futures U.S. hat bei der CFTC beantragt, USDC als Sicherheitsleistung für Krypto-Futures zuzulassen.",
-          "source": "CoinGabbar (Tagesüberblick), 8.12.",
-          "url": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-market-moves-dec-8-2026",
-          "impact": "Die Sorge um die Verschlüsselung war Auslöser des Kurssturzes; die behördliche Einordnung dämpft sie, beseitigt die Unsicherheit aber nicht. Dass der größte Unternehmenskäufer nur noch kleine Mengen erwirbt, schwächt eine bisher wichtige Nachfragequelle."
-        },
-        {
-          "tag": "Termin",
-          "title": "Di 8.12.: Zweiter Wahlgang in Magdeburg, Beginn der Fed-Sitzung, US-Daten",
-          "text": "Der Landtag von Sachsen-Anhalt setzt seine Sitzung um 12 Uhr fort. Der Berliner Senat berät über die Expo-Bewerbung, im Kanzleramt tagt der Kommunal-Dialog. Um 14:15 Uhr MEZ kommt die ADP-Beschäftigung, um 14:30 Uhr die US-Handelsbilanz. Nach US-Börsenschluss berichten GameStop, Lululemon und Synopsys.",
-          "source": "",
-          "url": ""
-        },
-        {
-          "tag": "Termin",
-          "title": "Mi 9.12.: Zinsentscheid der Fed",
-          "text": "Die Fed entscheidet um 20:00 Uhr MEZ und legt neue Projektionen vor, um 20:30 Uhr spricht Fed-Chef Kevin Warsh; erwartet wird eine Erhöhung um einen Viertelpunkt. Auch die Bank of Canada und Neuseelands Notenbank entscheiden. Broadcom und Adobe legen Quartalszahlen vor; die Frist für den verschobenen Quartalsbericht von Nvidia läuft um 23:30 Uhr MEZ ab.",
-          "source": "",
-          "url": ""
-        },
-        {
-          "tag": "Termin",
-          "title": "Do 10.12.: US-Verbraucherpreise, Huang im Kongress, mögliche Vereidigung in Israel",
-          "text": "Um 14:30 Uhr MEZ kommen die US-Verbraucherpreise für November, dazu die wöchentlichen Erstanträge auf Arbeitslosenhilfe. Nvidia-Chef Jensen Huang sagt hinter verschlossenen Türen vor dem Geheimdienstausschuss des Repräsentantenhauses aus. Eisenkots Partei strebt laut Berichten die Vereidigung der israelischen Regierung an.",
-          "source": "",
-          "url": ""
-        },
-        {
-          "tag": "Termin",
-          "title": "Fr 11.12.: Frist im US-Haushaltsstreit, Ölmarktbericht der IEA",
-          "text": "Die laufende Finanzierung der US-Regierung endet in der Nacht zu Samstag; ohne Einigung im Kongress droht ein Shutdown. Die Internationale Energieagentur veröffentlicht ihren monatlichen Ölmarktbericht. In Berlin enden die abendlichen Sperrungen auf der Ringbahn.",
-          "source": "",
-          "url": ""
-        },
-        {
-          "tag": "Termin",
-          "title": "14.–21.12.: G20-Gipfel in Miami, Räumungstermin in der Rigaer Straße, EZB und Bank of Japan",
-          "text": "Am 14. und 15. Dezember tagt die G20 in Miami; bis 14. Dezember muss die Knesset über die Regierung Eisenkot abstimmen. Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße geräumt werden, am selben Tag steht der Ethereum-Testlauf für Glamsterdam an. Die EZB entscheidet am 17. Dezember um 14:15 Uhr MEZ, die Bank of Japan tagt am 17. und 18. Dezember. Am 21. Dezember wird Anthropic in den Nasdaq 100 aufgenommen.",
-          "source": "",
-          "url": ""
-        }
-      ]
+     "tag": "Polizei · Soziales · Tarif",
+     "title": "Bewaffneter Raub an Autofahrer zwischen Nollendorfplatz und Friedrichshain – Schöneberger Unterkunft muss schließen, Charité-Gespräche abgebrochen",
+     "text": "Drei Unbekannte haben laut Polizei in der Nacht zu Montag gegen 1:30 Uhr am Nollendorfplatz das Auto eines 25-Jährigen gestoppt, ihn und seinen Beifahrer mit Schusswaffe und Schlagstock bedroht und Bargeld, Geldbörse und später an der Boxhagener Straße ein Handy geraubt; der Fahrer erlitt eine Platzwunde. Am U-Bahnhof Kurfürstendamm schlug ein 33-Jähriger laut Polizei eine BVG-Mitarbeiterin und wehrte sich gegen seine Kontrolle. Nach einem Tagesspiegel-Bericht über Kakerlaken und Asbest beenden die Bezirke die Zusammenarbeit mit dem Betreiber der Wohnungslosenunterkunft „Erfurter Obdach“ in Schöneberg. An der Charité sind die Tarifgespräche über die Entlastung der Pflege abgebrochen; Verdi kündigt weitere Streiks an, Termine stehen noch aus.",
+     "source": "Polizeimeldung via news.de (Raub, 14:51 Uhr), 8.12.",
+     "url": "https://news.de/lokales/860255068/polizei-einsatz-berlin-raubueberfall-heute-am-08-12-2026/1"
     }
-  ]
+   ]
+  },
+  {
+   "id": "welt",
+   "title": "Welt",
+   "items": [
+    {
+     "tag": "USA · Ukraine",
+     "title": "Trump droht bei Haushaltssperre mit Stopp der Ukraine-Hilfe und Truppenabzug – Analysten sehen Verhandlungstaktik, Frist läuft Freitag ab",
+     "text": "US-Präsident Donald Trump hat auf Truth Social erklärt, bei einem Shutdown müssten die USA Truppen aus Asien, Europa und Afrika verlegen und könnten keine Auslandshilfe mehr leisten, auch nicht an die Ukraine. Laut Reuters hat Verteidigungsminister Pete Hegseth einen Entwurf vorbereitet, der die Unterstützung für Kiew beenden und Soldaten aus Europa abziehen würde. Die Finanzierung der Regierung läuft am Freitag aus; die Demokraten nutzen die Frist, um auf ein Ende des Iran-Kriegs zu dringen. Von Al Jazeera befragte Analysten werten die Drohung überwiegend als Verhandlungstaktik. Präsident Selenskyj ist in Finnland zu einem Gipfel über Schutzbunker eingetroffen; nach einem russischen Angriff in der Region Tschernihiw sind rund 285.000 Kunden ohne Strom.",
+     "source": "Al Jazeera (Einordnung), 8.12.",
+     "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid"
+    },
+    {
+     "tag": "Iran · Golf · Öl",
+     "title": "Katar behält sich Reaktion auf Tankerangriff vor, Golfrat verurteilt Iran – Teheran schließt am Mittwoch landesweit Behörden, Brent bei 89,50 $",
+     "text": "Katar macht Iran für den Angriff auf den Flüssiggastanker „Umm Salal“ verantwortlich und behält sich eine Reaktion vor; der Golf-Kooperationsrat verurteilte den Angriff. Der Eigner Nakilat meldete Schäden, aber keine Verletzten. Irans Revolutionsgarden sprechen dagegen von Tankern, die auf Seeminen gelaufen seien; das ist nicht unabhängig bestätigt. Die saudisch geführte Koalition fing nach eigenen Angaben eine Rakete über Riad ab. Iran hat für Mittwoch eine landesweite Schließung angeordnet, um Treibstoff zu sparen, und blieb einer Sitzung des UN-Sicherheitsrats zu seinem Atomprogramm fern. US-Vertreter dementierten laut Axios einen gemeinsamen Schlag mit Israel in dieser Woche. US-Finanzminister Bessent äußerte sich am Nachmittag zur Sanktionskampagne; neue Maßnahmen sind bislang nicht belegt. Brent fiel um 0,4 % auf 89,49 $, den vierten Tag in Folge.",
+     "source": "Gulf News (Überblick, 13:20 Uhr Ortszeit), 8.12.",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-9-things-uae-residents-need-to-know-today-december-8-1.500775334"
+    },
+    {
+     "tag": "Israel · Regierungsbildung",
+     "title": "Vereidigung der Regierung Eisenkot frühestens am Donnerstag – Gespräche mit Ultraorthodoxen laufen, Frist bis 14. Dezember",
+     "text": "Die Knesset stimmt nicht vor Donnerstag über die Regierung von Gadi Eisenkot ab; der Termin soll noch bekannt gegeben werden, spätestens am Montag, 14. Dezember, muss die Vertrauensabstimmung stattfinden. Hintergrund sind laufende Gespräche mit dem Vereinigten Tora-Judentum und seinen sieben Abgeordneten über Bildungsfinanzierung und die Wehrdienstregelung für Jeschiwa-Studenten. Rabbi Dov Lando hatte die Abgeordneten der Fraktion Degel HaTora angewiesen, die Verhandlungen voranzutreiben.",
+     "source": "Ynetnews (Verschiebung), 7.12.",
+     "url": "https://www.ynetnews.com/article/hjmkmk4lqg"
+    },
+    {
+     "tag": "China · Asien · Märkte",
+     "title": "Chinas Exporte steigen im November um 30,2 %, Überschuss nach elf Monaten bei 1,16 Billionen $ – Japans Wirtschaft schrumpft stärker",
+     "text": "Chinas Ausfuhren lagen im November laut Zolldaten 30,2 % über dem Vorjahr, die Einfuhren stiegen um 41,8 %. Der Handelsüberschuss summiert sich nach elf Monaten auf den Rekord von 1,16 Billionen $. Japans Bruttoinlandsprodukt für das dritte Quartal wurde auf ein annualisiertes Minus von 0,8 % revidiert. Australiens Notenbank ließ den Leitzins einstimmig bei 4,85 %. Der britische FTSE 100 markierte im frühen Handel ein Rekordhoch bei 11.025 Punkten.",
+     "source": "Reuters via KFGO (China-Handel), 8.12.",
+     "url": "https://kfgo.com/2026/12/07/chinas-november-exports-grow-30-2-y-y-trade-surplus-hits-1-16-trillion/"
+    },
+    {
+     "tag": "Kurz notiert",
+     "title": "133 Staaten bekennen sich zum humanitären Völkerrecht – Rüstungsumsätze auf Rekord – Nato warnt vor KI-Angriffen auf Verschlüsselung",
+     "text": "Vertreter von 133 Staaten haben in Jordanien eine Erklärung zur Einhaltung des humanitären Völkerrechts verabschiedet; Israel und Myanmar unterzeichneten nicht. Die 100 größten Rüstungskonzerne setzten laut Friedensforschungsinstitut Sipri 2025 den Rekordwert von 766 Mrd. $ um, 7,7 % mehr als im Vorjahr. Nato-Generalsekretär Mark Rutte warnte, KI könne Verschlüsselung früher gefährden als erwartet. Im Gazastreifen hat ein Wintersturm mehr als 103.000 Zelte überflutet oder beschädigt.",
+     "source": "10 Things Global News, 8.12.",
+     "url": "https://www.10things.news/p/10-things-global-news-8th-december-2e2"
+    }
+   ]
+  },
+  {
+   "id": "krypto",
+   "title": "Krypto & Finanzen",
+   "items": [
+    {
+     "tag": "Markt",
+     "title": "Bitcoin fällt am Nachmittag auf rund 46.650 $, Ether auf 1.414 $ – Optionsmarkt preist weiter hohe Schwankungen ein",
+     "text": "BTC-Echo zeigte gegen 16:55 Uhr MEZ 46.647 $ für Bitcoin (−0,66 % in 24 Stunden, −21,6 % in sieben Tagen) und 1.414,05 $ für Ether (−2,60 % in 24 Stunden, −14,7 % in sieben Tagen; rund 2 % Minus allein in der letzten Stunde). Am Mittag hatte Bitcoin laut finanzen.ch noch 47.810 $ gekostet (12:31 Uhr), auf Coinbase um 14:06 Uhr MEZ 47.533 $. Laut CoinDesk liegt die kurzfristige implizite Volatilität über 80 %, Verkaufsoptionen sind teurer als Kaufoptionen; das offene Interesse sank um 3,3 % auf 92,6 Mrd. $, die Liquidationen gingen auf 399 Mio. $ zurück. Die Stimmungsindizes stehen je nach Anbieter bei 4 bis 7 von 100 („extreme Angst“).",
+     "source": "BTC-Echo (Bitcoin, ca. 16:55 Uhr MEZ), 8.12.",
+     "url": "https://www.btc-echo.de/kurs/bitcoin",
+     "impact": "Die Erholung vom Vormittag ist wieder abgegeben, Ether bleibt schwächer als Bitcoin. Sinkendes offenes Interesse bei wenigen Zwangsliquidationen deutet laut CoinDesk darauf, dass Händler vor dem Fed-Entscheid Positionen abbauen, statt neue Wetten einzugehen."
+    },
+    {
+     "tag": "ETF-Flüsse",
+     "title": "Farside: US-Bitcoin-ETFs am Montag mit 214 Mio. $ Nettozufluss – Fidelity gleicht Abflüsse bei BlackRock aus, Ether-ETFs verlieren",
+     "text": "Nach den Daten von Farside Investors flossen den US-Spot-Bitcoin-ETFs am Montag netto 214 Mio. $ zu, der erste Zufluss seit Mittwoch. Fidelitys FBTC nahm 340,4 Mio. $ ein, BlackRocks IBIT verlor 119,6 Mio. $. Für Dezember bleibt die Bilanz mit rund 1,2 Mrd. $ negativ; in der Vorwoche hatten die Fonds 1,8 Mrd. $ verloren. Die Ether-ETFs verzeichneten laut KuCoin-Meldung einen Nettoabfluss von 33,6 Mio. $. Zahlen für den heutigen Handelstag liegen erst am Mittwoch vor.",
+     "source": "CoinDesk (Farside-Daten), 8.12.",
+     "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+     "impact": "Ein einzelner Zuflusstag nach einer Serie hoher Abflüsse ist noch keine Trendwende, zumal der größte Fonds weiter Mittel verliert. Ob die Nachfrage über ETFs zurückkehrt, dürfte sich erst nach Fed-Entscheid und Inflationsdaten zeigen."
+    },
+    {
+     "tag": "Fed · US-Daten · Börsen",
+     "title": "Fed-Sitzung läuft, Zinserhöhung zu rund 95 % eingepreist – US-Handelsdefizit steigt auf 120,3 Mrd. $, ADP-Wochenwert sinkt auf 9.000",
+     "text": "Die US-Notenbank berät seit heute; die Entscheidung fällt am Mittwoch um 20:00 Uhr MEZ, die Pressekonferenz beginnt um 20:30 Uhr. Die Terminmärkte preisen eine Erhöhung um 25 Basispunkte auf 4,00–4,25 % zu rund 95 % ein. Das US-Handelsdefizit weitete sich im Oktober auf 120,3 Mrd. $ aus (September 104,5 Mrd. $, erwartet 119,5 Mrd. $). ADP meldete für die vier Wochen bis 21. November im Schnitt 9.000 neue Stellen pro Woche in der Privatwirtschaft, den niedrigsten der veröffentlichten Wochenwerte. Die Wall Street eröffnete leicht fester: Dow +0,18 % auf 50.510 Punkte, S&P 500 +0,2 %, Nasdaq +0,25 %. Die Rendite zehnjähriger US-Staatsanleihen liegt bei rund 5,0 %, der Dollar-Index stieg bis auf 104,85, der Euro kostet 1,085 $, Gold rund 3.800 $.",
+     "source": "Newsbeep (Handelsbilanz, US-Eröffnung), 8.12.",
+     "url": "https://www.newsbeep.com/au/991869/",
+     "impact": "Ein schwächerer Arbeitsmarkt bei gleichzeitig erwarteter Zinserhöhung ist für Risikoanlagen eine ungünstige Mischung; der feste Dollar und Renditen um 5 % bleiben Gegenwind. Weil der Zinsschritt eingepreist ist, dürften Projektionen und Tonlage am Mittwoch sowie die Inflationsdaten am Donnerstag den Ausschlag geben."
+    },
+    {
+     "tag": "Verschlüsselung · Unternehmen · Regulierung",
+     "title": "Krypto-Schwachstelle: US-Behörden sehen keine unmittelbare breite Gefahr – Strategy kauft 500 BTC, Nvidia will Quartalsbericht laut Bericht am Mittwoch einreichen",
+     "text": "Zu der von Anthropic und OpenAI gemeldeten Schwäche in der Elliptische-Kurven-Kryptografie erklärten die US-Behörden ONCD, NSA und CISA am 2. Dezember, es bestehe keine unmittelbare, breite Bedrohung; eine Gefährdung von Bitcoin ist damit nicht bestätigt. Strategy kaufte laut Börsenmitteilung zwischen 30. November und 6. Dezember 500 BTC für 24,1 Mio. $ und hält nun 853.000 BTC zu einem Durchschnittspreis von 75.409 $. Ethereum-Entwickler peilen für das Upgrade Glamsterdam den 26. Januar 2027 an. Nvidia plant laut Newsquawk, den verschobenen Quartalsbericht am Mittwoch einzureichen; einige Mitglieder des Verwaltungsrats wollen demnach mehr Zeit.",
+     "source": "CoinGabbar (Tagesüberblick), 8.12.",
+     "url": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-market-moves-dec-8-2026",
+     "impact": "Die Sorge um die Verschlüsselung war Auslöser des Kurssturzes; die behördliche Einordnung dämpft sie, beseitigt die Unsicherheit aber nicht. Der Nvidia-Bericht ist für die Stimmung bei Technologiewerten wichtig, mit denen Kryptowerte zuletzt eng zusammen liefen."
+    },
+    {
+     "tag": "Termin",
+     "title": "Di 8.12.: Kundgebungen in Berlin, Merz im ZDF, US-Quartalszahlen",
+     "text": "Ab 17 Uhr beginnen in Berlin mehrere Kundgebungen, unter anderem in Steglitz, am Frankfurter Tor und am Potsdamer Platz. Bundeskanzler Merz ist am Abend im ZDF angekündigt. Nach US-Börsenschluss berichten unter anderem Synopsys und Lululemon. Die Fed berät am ersten Tag ihrer Sitzung.",
+     "source": "",
+     "url": ""
+    },
+    {
+     "tag": "Termin",
+     "title": "Mi 9.12.: Zinsentscheid der Fed",
+     "text": "Die Fed entscheidet um 20:00 Uhr MEZ und legt neue Projektionen vor, um 20:30 Uhr spricht Fed-Chef Kevin Warsh; erwartet wird eine Erhöhung um einen Viertelpunkt. Auch die Bank of Canada und Neuseelands Notenbank entscheiden. Broadcom und Adobe legen Quartalszahlen vor; die Frist für den verschobenen Quartalsbericht von Nvidia läuft um 23:30 Uhr MEZ ab. Iran schließt landesweit Behörden, um Treibstoff zu sparen.",
+     "source": "",
+     "url": ""
+    },
+    {
+     "tag": "Termin",
+     "title": "Do 10.12.: US-Verbraucherpreise, Huang im Kongress, mögliche Vereidigung in Israel",
+     "text": "Um 14:30 Uhr MEZ kommen die US-Verbraucherpreise für November, dazu die wöchentlichen Erstanträge auf Arbeitslosenhilfe. Nvidia-Chef Jensen Huang sagt hinter verschlossenen Türen vor dem Geheimdienstausschuss des Repräsentantenhauses aus. Die Knesset könnte frühestens an diesem Tag über die Regierung Eisenkot abstimmen.",
+     "source": "",
+     "url": ""
+    },
+    {
+     "tag": "Termin",
+     "title": "Fr 11.12.: Frist im US-Haushaltsstreit, Ölmarktbericht der IEA",
+     "text": "Die laufende Finanzierung der US-Regierung endet in der Nacht zu Samstag; ohne Einigung im Kongress droht ein Shutdown. Die Internationale Energieagentur veröffentlicht ihren monatlichen Ölmarktbericht. In Berlin enden die abendlichen Sperrungen auf der Ringbahn.",
+     "source": "",
+     "url": ""
+    },
+    {
+     "tag": "Termin",
+     "title": "14.–21.12.: G20-Gipfel in Miami, Räumungstermin in der Rigaer Straße, EZB und Bank of Japan",
+     "text": "Am 14. und 15. Dezember tagt die G20 in Miami; bis 14. Dezember muss die Knesset über die Regierung Eisenkot abstimmen. Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße 94 geräumt werden, am selben Tag stehen der Ethereum-Testlauf für Glamsterdam und der nächste ADP-Wochenwert an. Die EZB entscheidet am 17. Dezember um 14:15 Uhr MEZ, die Bank of Japan tagt am 17. und 18. Dezember. Am 21. Dezember wird Anthropic in den Nasdaq 100 aufgenommen.",
+     "source": "",
+     "url": ""
+    }
+   ]
+  }
+ ]
 }

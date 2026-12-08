@@ -1,24 +1,24 @@
 {
-  "date": "Montag, 7. Dezember 2026",
-  "stand": "21:59",
+  "date": "Dienstag, 8. Dezember 2026",
+  "stand": "01:43",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "47.709 $",
-      "change": "+2,0 % in 24 h (Stand 7.12., 21:44 MEZ · CoinGecko; 24-Stunden-Spanne 45.612–48.702 $, Umsatz 48,6 Mrd. $)",
+      "value": "47.221 $",
+      "change": "+1,11 % in 24 h (Stand 8.12., 01:28 MEZ · BTC-Echo; 24-Stunden-Umsatz 44 Mrd. €)",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.460 $",
-      "change": "+0,4 % in 24 h (Stand 7.12., 21:44 MEZ · CoinGecko; 24-Stunden-Umsatz 14,7 Mrd. $)",
+      "value": "1.437 $",
+      "change": "+0,21 % in 24 h (Stand 8.12., abgerufen gegen 01:40 MEZ · MetaMask (1.436,97 $))",
       "dir": "up"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "3,75–4,00 %",
-      "change": "Erhöhung am 9.12. erwartet (Reuters rechnet mit einem Viertelpunkt auf 4,00–4,25 %; CME FedWatch zeigte laut Zacks rund 93 % Wahrscheinlichkeit (7.12.) · Entscheid 9.12., 20:00 MEZ)",
+      "change": "Erhöhung am 9.12. erwartet (Ein Viertelpunkt auf 4,00–4,25 % ist laut LSEG voll eingepreist; CME FedWatch zeigte 94,3 % für 25 und 5,7 % für 50 Basispunkte (7.12.) · Entscheid 9.12., 20:00 MEZ)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Bund und Wirtschaft: Vor der Ministerpräsidentenwahl in Sachsen-Anhalt am Dienstag hat Petra Grimm-Benne (SPD) ihre Kandidatur am Montagabend zurückgezogen; SPD und Grüne unterstützen jetzt die CDU-Kandidatin Tamara Zieschang gegen Ulrich Siegmund (AfD), Eva von Angern (Linke) tritt weiter an. Die Aufträge der Industrie sind im Oktober um 3,1 % gefallen, erwartet war ein Plus von 1,0 %. Der Audi-Aufsichtsrat hat die Pläne für ein Werk in den USA gebilligt.",
-    "Krypto und Märkte: Bitcoin steht laut CoinGecko um 21:44 Uhr MEZ bei 47.709 $ (+2,0 % in 24 Stunden), Ether bei 1.460 $ (+0,4 %). Die Wall Street fiel laut Reuters auf den tiefsten Stand seit Ende November, Tesla verlor nach dem Ende der Fusionsgespräche mit SpaceX rund 10,8 %, Nvidia etwa 6 %. Für Mittwoch wird eine Zinserhöhung der Fed um einen Viertelpunkt erwartet; die US-Bitcoin-ETFs verloren in der Vorwoche netto 1,8 Mrd. $.",
-    "Berlin und Welt: An der Charité sind die Tarifgespräche mit Verdi abgebrochen worden, die Gewerkschaft kündigt Streiks an; der Bundesgerichtshof hat das Mordurteil gegen einen früheren Stasi-Offizier bestätigt. Großbritannien liefert der Ukraine ab Januar neue Storm-Shadow-Marschflugkörper, Kiew hofft bis Ende der Woche auf einen Austausch von mehr als 1.000 Gefangenen. Brent notiert nach Angriffen auf Tanker vor Fudschaira bei rund 92 $; der Deutsche Wetterdienst warnt für Dienstag vor Glatteis."
+    "Bund und Wirtschaft: Der Landtag von Sachsen-Anhalt wählt heute ab 9:30 Uhr den Ministerpräsidenten: Tamara Zieschang (CDU), unterstützt von SPD und Grünen, tritt gegen Ulrich Siegmund (AfD) an, Eva von Angern (Linke) kandidiert im ersten Wahlgang. Im Kanzleramt treffen die Kommunen Kanzler Merz; sie fordern 30 Mrd. € Soforthilfe, die Regierung stellt vorerst keine Zusagen in Aussicht. Die Industrieaufträge sind im Oktober um 3,1 % gefallen.",
+    "Krypto und Märkte: Bitcoin steht laut BTC-Echo um 01:28 Uhr MEZ bei 47.221 $ (+1,1 % in 24 Stunden), Ether bei rund 1.437 $ (+0,2 %). Die Wall Street schloss im Minus (S&P 500 −1,02 %, Nasdaq −1,49 %), Tesla verlor 10,4 %, Nvidia 5,8 %; Nikkei und Kospi eröffneten am Dienstag tiefer. Heute beginnt die Fed-Sitzung, für Mittwoch ist eine Zinserhöhung um einen Viertelpunkt eingepreist; die US-Bitcoin-ETFs verzeichneten mit 1,8 Mrd. $ den zweitgrößten Wochenabfluss ihrer Geschichte.",
+    "Berlin und Welt: An der Charité sind die Tarifgespräche mit Verdi abgebrochen, die Gewerkschaft kündigt Streiks an; für heute gilt weiter eine Glatteis-Warnung, die Ringbahn ist abends unterbrochen. US-Finanzminister Bessent kündigt an, Iran werde bis Monatsende alle Öleinnahmen verlieren; Brent schloss bei 89,55 $ (−2,3 %). Großbritannien liefert der Ukraine ab Januar neue Storm-Shadow-Marschflugkörper, Kiew hofft bis Ende der Woche auf einen Austausch von mehr als 1.000 Gefangenen."
   ],
   "sections": [
     {
@@ -40,10 +40,10 @@
       "items": [
         {
           "tag": "Länder · Sachsen-Anhalt",
-          "title": "Grimm-Benne zieht zurück: SPD und Grüne unterstützen CDU-Kandidatin Zieschang – noch drei Bewerber für Dienstag",
-          "text": "Am Abend vor der Wahl des Ministerpräsidenten im Magdeburger Landtag hat die SPD-Politikerin Petra Grimm-Benne ihre Kandidatur zurückgezogen. SPD und Grüne unterstützen nun die geschäftsführende Innenministerin Tamara Zieschang (CDU), damit sich mehrere Fraktionen auf eine Bewerberin gegen den AfD-Kandidaten Ulrich Siegmund bündeln, wie die SPD-Fraktion mitteilte. Als dritte Kandidatin tritt weiter Eva von Angern (Linke) an; Linken-Chef Luigi Pantisano schloss Stimmen für Zieschang nicht aus. Das BSW hatte am Vormittag angekündigt, sich zu enthalten. In den ersten beiden Wahlgängen sind 42 der 83 Stimmen nötig, die AfD hat 39 Sitze; im dritten reicht die einfache Mehrheit. Das Bündnis „widersetzen“ plant zwei Demonstrationszüge und eine Kundgebung vor dem Landtag, blockieren will es ihn nicht.",
-          "source": "tagesschau.de (Stand 20:39 Uhr), 7.12.",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
+          "title": "Magdeburg wählt heute den Ministerpräsidenten: Zieschang (CDU) mit Stimmen von SPD und Grünen gegen Siegmund (AfD)",
+          "text": "Der Landtag von Sachsen-Anhalt wählt heute einen neuen Ministerpräsidenten. Gegen den AfD-Kandidaten Ulrich Siegmund tritt die geschäftsführende Innenministerin Tamara Zieschang (CDU) an, die seit Montagabend auch von SPD und Grünen unterstützt wird; Petra Grimm-Benne (SPD) hat ihre Kandidatur zurückgezogen. Eva von Angern (Linke) kandidiert im ersten Wahlgang, lässt den zweiten offen und will in einem dritten nach eigenen Worten definitiv nicht antreten; Linken-Chef Luigi Pantisano schloss Stimmen für Zieschang nicht aus. Das BSW will sich in allen Wahlgängen enthalten. In den ersten beiden Wahlgängen sind 42 der 83 Stimmen nötig, die AfD hat 39 Sitze, die CDU 15, Linke, SPD und Grüne je 8, das BSW 5; im dritten reicht die einfache Mehrheit. In Magdeburg sind mehrere Kundgebungen angekündigt, ein Bündnis rechnet mit Tausenden Teilnehmern ab 7 Uhr.",
+          "source": "Tagesspiegel-Liveblog (von Angern, BSW, Proteste), 7.12.",
+          "url": "https://tagesspiegel.de/politik/liveblog/gegen-afd-politiker-ulrich-siegmund-linken-kandidatin-von-angern-tritt-im-ersten-wahlgang-an-16376138.html"
         },
         {
           "tag": "Wirtschaft · Konjunktur",
@@ -61,10 +61,10 @@
         },
         {
           "tag": "Bund · Kommunen · Justiz",
-          "title": "Kommunen fordern vor Treffen mit Merz am Dienstag 30 Mrd. € Soforthilfe – neuneinhalb Jahre Jugendstrafe im „White Tiger“-Prozess",
-          "text": "Vor dem Spitzentreffen bei Bundeskanzler Friedrich Merz am Dienstag verlangt Städtetagspräsident Burkhard Jung eine Soforthilfe von 30 Mrd. €; Landkreistagspräsident Achim Brötel fordert eine Zusage mit verbindlichem Zeitplan. Das Landgericht Hamburg hat den Angeklagten im Prozess um den Pädokriminellen „White Tiger“ wegen Mordes zu neuneinhalb Jahren Jugendstrafe verurteilt und die Sicherungsverwahrung vorbehalten; die Verteidigung hat Revision eingelegt. Der Bundesnachrichtendienst soll nach einem WDR-Bericht künftig militärische Ziele in Russland selbst aufklären. Der Deutsche Wetterdienst warnt in großen Teilen Deutschlands vor Glatteis und erwartet auch für Dienstag eine Warnlage.",
-          "source": "dpa-AFX via Ariva (Kommunen), 7.12.",
-          "url": "https://www.ariva.de/news/staedte-warnen-vor-finanzkollaps-bald-handlungsunfaehig-12232174"
+          "title": "Kommunal-Dialog heute im Kanzleramt: Städte fordern 30 Mrd. € Soforthilfe, Regierung stellt vorerst keine Zusagen in Aussicht",
+          "text": "Bundeskanzler Friedrich Merz empfängt heute die kommunalen Spitzenverbände. Regierungssprecher Stefan Kornelius dämpfte die Erwartungen: Das Treffen solle das Problem ordnen und Auswege besprechen, ob konkrete Finanzzusagen folgen, könne er noch nicht sagen. Haupttreiber der kommunalen Schulden seien Leistungsgesetze des Bundes, es gehe daher eher um entlastende Gesetzgebung als um neue Ausgleichstöpfe. Städtetagspräsident Burkhard Jung verlangt 30 Mrd. € Soforthilfe und warnt, die Städte seien sonst in Kürze handlungsunfähig. Das Landgericht Hamburg hat den Angeklagten im „White Tiger“-Prozess am Montag wegen Mordes zu neuneinhalb Jahren Jugendstrafe verurteilt, die Verteidigung hat Revision eingelegt. Der Deutsche Wetterdienst erwartet auch für heute Glatteis in großen Teilen Deutschlands.",
+          "source": "dts via ad-hoc-news.de (Kornelius), 7.12.",
+          "url": "https://www.ad-hoc-news.de/politik/kommunal-dialog-merz-stellt-vorerst-keine-finanzhilfen-in-aussicht/70654379"
         }
       ]
     },
@@ -80,9 +80,9 @@
           "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-charite-tarifgespraeche-abgebrochen-gewerkschaft-verdi-mitte-virchow-benjamin-franklin.html"
         },
         {
-          "tag": "Verkehr · Wetter · BVG",
-          "title": "Glatteis-Warnung auch für Dienstag – Ringbahn bis 11. Dezember abends unterbrochen, Sperrung am Pariser Platz beendet",
-          "text": "Der Deutsche Wetterdienst warnt in großen Teilen Deutschlands vor Glatteis und rechnet auch am Dienstag mit einer Warnlage; am Montag hatte es vor allem im Osten Glätteunfälle gegeben, in Berlin drei mit zwei Leichtverletzten. Auf der Ringbahn (S41, S42, S46) gibt es laut rbb bis 11. Dezember Sperrungen mit Ersatzverkehr, am späten Abend unter anderem zwischen Westend und Beusselstraße. Die Allgemeinverfügung der Polizei für das Chanukka-Lichterzünden am Pariser Platz galt bis 20 Uhr. Die BVG kennzeichnet an weiteren U-Bahnhöfen Notrufsäulen mit farbigen Bodenmarkierungen.",
+          "tag": "Verkehr · Wetter · Versammlungen",
+          "title": "Glatteis-Warnung gilt auch heute – Ringbahn bis 11. Dezember abends unterbrochen, am Abend mehrere Kundgebungen",
+          "text": "Der Deutsche Wetterdienst rechnet auch am Dienstag mit Glatteis in großen Teilen Deutschlands; am Montag hatte es vor allem im Osten Glätteunfälle gegeben, in Berlin drei mit zwei Leichtverletzten. Auf der Ringbahn (S41, S42, S46) gibt es laut rbb bis 11. Dezember Sperrungen mit Ersatzverkehr, am späten Abend unter anderem zwischen Westend und Beusselstraße. Für heute sind bei der Versammlungsbehörde vor allem kleinere Kundgebungen angemeldet, darunter Chanukka-Veranstaltungen ab 17:30 Uhr am Frankfurter Tor und am Hermann-Ehlers-Platz, Kundgebungen an der Schloßstraße in Steglitz ab 17 Uhr sowie ein Aufzug zur Verkehrsberuhigung im Stephankiez; Teilnehmerzahlen nennt die Liste nicht. Die BVG kennzeichnet an weiteren U-Bahnhöfen Notrufsäulen mit farbigen Bodenmarkierungen.",
           "source": "rbb24 (Ringbahn), 7.12.",
           "url": "https://www.rbb24.de/panorama/beitrag/2026/11/berlin-ringbahn-unterbrechung-s41-s42-s46.html"
         },
@@ -122,17 +122,17 @@
         },
         {
           "tag": "Iran · Golf · Öl",
-          "title": "Tanker vor Fudschaira getroffen, Brent bei rund 92 $ – Pentagon: F-16 nahe Iran durch eigenes Flugzeug abgeschossen",
-          "text": "Seit Freitag sind laut Bloomberg mindestens drei Schiffe in den Gewässern vor Fudschaira getroffen worden, dem wichtigsten Öl-Umschlagplatz der Vereinigten Arabischen Emirate außerhalb der Straße von Hormus. Brent notierte laut AP am Nachmittag bei 92,17 $ je Fass (+0,6 %). Das Pentagon teilte nach Angaben der Times of Israel mit, ein in der vergangenen Woche nahe Iran abgestürzter US-Kampfjet vom Typ F-16 sei durch eine falsche Zielzuweisung eines anderen US-Flugzeugs getroffen worden. Irans Außenminister sagte, bei einem Abkommen seien nun die USA am Zug. Außenminister Johann Wadephul warb in Peking für chinesische Unterstützung bei Friedensbemühungen für die Ukraine.",
-          "source": "Bloomberg (Fudschaira), 7.12.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7"
+          "title": "Bessent: Iran verliert bis Monatsende alle Öleinnahmen – Brent schließt bei 89,55 $, Tanker vor Fudschaira getroffen",
+          "text": "US-Finanzminister Scott Bessent schrieb am Montag auf X, Iran werde bis Ende des Monats erstmals seit 47 Jahren sämtliche Öleinnahmen verlieren. Die Jerusalem Post ordnet das in die stockenden Gespräche zwischen Washington und Teheran und die im Juli wieder eingesetzte Seeblockade ein; Außenminister Abbas Araghtschi nennt sieben Bedingungen für eine Rückkehr zur Diplomatie, darunter das Ende der Blockade. Der Ölpreis gab im späten Handel nach: Brent schloss 2,27 % tiefer bei 89,55 $ je Fass, WTI bei 81,28 $ (−2,25 %); am Nachmittag hatte Brent laut AP noch bei rund 92 $ gelegen. Seit Freitag sind laut Bloomberg mindestens drei Schiffe vor Fudschaira getroffen worden. Das Pentagon teilte nach Angaben der Times of Israel mit, ein nahe Iran abgestürzter US-Kampfjet vom Typ F-16 sei durch eine falsche Zielzuweisung eines anderen US-Flugzeugs getroffen worden.",
+          "source": "Jerusalem Post (Bessent, 02:00 Uhr), 8.12.",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-917452"
         },
         {
           "tag": "Technologie · Asien · USA",
-          "title": "Tesla verliert nach geplatzten Fusionsgesprächen mit SpaceX rund 11 % – Taiwans Börse bricht ein, LG Energy Solution fährt Werke wieder hoch",
-          "text": "Die Tesla-Aktie fiel laut Reuters um 10,8 %, nachdem die Gespräche über einen Zusammenschluss mit SpaceX an der Bewertung gescheitert waren. Nvidia verlor etwa 6 % nach fast 8 % am Freitag; der Konzern hat seinen Quartalsbericht verschoben und nennt laut AP wesentliche Schwächen in der Finanzberichterstattung. Der Leitindex in Taipeh gab laut Reuters 4,1 % nach, nachdem die Regierung mitgeteilt hatte, mit US-Behörden bei Ermittlungen zu möglichen illegalen Weiterlieferungen von KI-Servern nach China zusammenzuarbeiten. LG Energy Solution hat nach dem am Sonntag entdeckten Cyberangriff die Produktion an sieben seiner 15 Standorte wieder aufgenommen.",
-          "source": "Reuters (Wall Street, Stand 21:26 Uhr MEZ), 7.12.",
-          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+          "title": "Tesla schließt 10,4 % tiefer, Nvidia 5,8 % – Nikkei und Kospi eröffnen am Dienstag im Minus",
+          "text": "Die Tesla-Aktie beendete den Montag nach den geplatzten Fusionsgesprächen mit SpaceX 10,37 % tiefer bei 368,08 $, Nvidia verlor 5,76 % auf 130,82 $; der Chipkonzern hat seinen Quartalsbericht verschoben und nennt laut AP wesentliche Schwächen in der Finanzberichterstattung. In Asien setzte sich die Schwäche am Dienstagmorgen fort: Der Nikkei 225 lag zur Eröffnung rund 0,95 % im Minus bei etwa 59.060 Punkten, der Kospi etwa 0,7 % tiefer. Am Montag hatte der Leitindex in Taipeh laut Reuters 4,1 % verloren, nachdem Taiwans Regierung die Zusammenarbeit mit US-Behörden bei Ermittlungen zu möglichen illegalen Weiterlieferungen von KI-Servern nach China bestätigt hatte. LG Energy Solution hat nach dem Cyberangriff die Produktion an sieben seiner 15 Standorte wieder aufgenommen.",
+          "source": "The Company Chronicle (US-Schlusskurse), 7.12.",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-1-percent-tesla-10-percent-nvidia-5-8-percent-december-7-2026"
         },
         {
           "tag": "Kurz notiert",
@@ -149,11 +149,11 @@
       "items": [
         {
           "tag": "Markt",
-          "title": "Bitcoin am Abend bei rund 47.700 $ – Tageshoch bei 48.700 $ nicht gehalten, Ether kaum verändert",
-          "text": "CoinGecko zeigte um 21:44 Uhr MEZ 47.709 $ für Bitcoin (+2,0 % in 24 Stunden) und 1.460 $ für Ether (+0,4 %); die 24-Stunden-Spanne von Bitcoin reicht von 45.612 bis 48.702 $. Am Samstag war Bitcoin auf rund 40.900 $ gefallen, binnen eines Monats hat der Kurs laut Fortune etwa 37 % verloren. Laut CryptoQuant sank das Open Interest an vier großen Börsen zwischen 4. und 5. Dezember um 3,65 Mrd. $ auf zuletzt 14,49 Mrd. $. Als technische Widerstände nennt crypto.news 48.413 $ und 50.000 $, als Unterstützung rund 45.000 $.",
-          "source": "CoinGecko (Bitcoin, 21:44 Uhr MEZ), 7.12.",
-          "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Die Erholung vom Samstagstief hält, kommt aber trotz der schwachen US-Börse nicht über die Marke von 48.400 $ hinaus. Weniger Hebel senkt das Risiko erzwungener Verkäufe; ob neue Nachfrage dazukommt, ist offen."
+          "title": "Bitcoin in der Nacht bei rund 47.200 $ – Erholung vom Samstagstief hält, Ether bei 1.437 $",
+          "text": "BTC-Echo zeigte um 01:28 Uhr MEZ 47.221 $ für Bitcoin (+1,11 % in 24 Stunden); MetaMask nannte für Ether 1.436,97 $ (+0,21 %). Am Montagabend hatte CoinGecko für Bitcoin 47.709 $ gezeigt, das Tageshoch lag bei 48.702 $. Am Samstag war der Kurs auf rund 40.900 $ gefallen, binnen eines Monats hat er laut Fortune etwa 37 % verloren. Laut CryptoQuant sank das Open Interest an vier großen Börsen zwischen 4. und 5. Dezember um 3,65 Mrd. $ auf zuletzt 14,49 Mrd. $. Als technische Widerstände nennt crypto.news 48.413 $ und 50.000 $, als Unterstützung rund 45.000 $.",
+          "source": "BTC-Echo (Bitcoin, 01:28 Uhr MEZ), 8.12.",
+          "url": "https://www.btc-echo.de/kurs/bitcoin/",
+          "impact": "Der Kurs hält sich über 47.000 $, obwohl die US-Börse schwach schloss und Asien im Minus eröffnet. Über die Marke von 48.400 $ ist er bisher nicht gekommen; weniger Hebel senkt das Risiko erzwungener Verkäufe, ob neue Nachfrage dazukommt, ist offen."
         },
         {
           "tag": "Verschlüsselung · KI",
@@ -165,38 +165,38 @@
         },
         {
           "tag": "Fed · Börsen",
-          "title": "Wall Street auf tiefstem Stand seit Ende November: Tesla und Nvidia belasten – Fed-Zinserhöhung am Mittwoch erwartet",
-          "text": "Die großen US-Indizes fielen laut Reuters am Montag auf den tiefsten Stand seit Ende November; AP nannte am Nachmittag ein Minus von 1,7 % für den Nasdaq. Tesla verlor 10,8 %, Nvidia etwa 6 %, während Kommunikationswerte wie Meta und Alphabet stützten. Schlussstände lagen bei Redaktionsschluss noch nicht vor. Für Mittwoch wird eine Erhöhung des US-Leitzinses um 25 Basispunkte erwartet; CME FedWatch zeigte dafür laut Zacks rund 93 %. Die Rendite zehnjähriger US-Staatsanleihen stieg laut AP auf 5,02 %. Für die Verbraucherpreise am Donnerstag wird eine Jahresrate von etwa 3,7 % erwartet.",
-          "source": "Reuters (Stand 21:26 Uhr MEZ), 7.12.",
-          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
-          "impact": "Steigende Zinsen, hohe Anleiherenditen und schwache Technologiewerte sind für Kryptowerte üblicherweise Gegenwind. Da der Zinsschritt weitgehend eingepreist ist, dürften Ausblick und Tonlage der Fed am Mittwoch sowie die Inflationsdaten am Donnerstag den Ausschlag geben."
+          "title": "Wall Street schließt im Minus: S&P 500 −1,0 %, Nasdaq −1,5 % – Fed-Sitzung beginnt heute, Zinserhöhung am Mittwoch erwartet",
+          "text": "Der S&P 500 schloss am Montag 1,02 % tiefer bei 7.222,54 Punkten, der Nasdaq Composite verlor 1,49 % auf 23.826,04 und der Dow Jones 0,67 % auf 50.420,61. Tesla (−10,37 %) und Nvidia (−5,76 %) belasteten. Die Rendite zehnjähriger US-Staatsanleihen lag bei etwa 5,00 % nach 5,02 % am Freitag; der Dollar-Index gab 0,21 % auf 104,68 nach, der Euro stieg auf 1,0872 $. Heute beginnt die zweitägige Sitzung der Fed. Für Mittwoch ist eine Erhöhung um 25 Basispunkte auf 4,00–4,25 % laut LSEG vollständig eingepreist; eine Momentaufnahme von CME FedWatch zeigte 94,3 % für 25 und 5,7 % für 50 Basispunkte. Am Donnerstag folgen die US-Verbraucherpreise für November.",
+          "source": "The Company Chronicle (US-Schlusskurse), 7.12.",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-1-percent-tesla-10-percent-nvidia-5-8-percent-december-7-2026",
+          "impact": "Steigende Zinsen, hohe Anleiherenditen und schwache Technologiewerte sind für Kryptowerte üblicherweise Gegenwind, der etwas schwächere Dollar wirkt dem leicht entgegen. Da der Zinsschritt eingepreist ist, dürften Ausblick und Tonlage der Fed am Mittwoch sowie die Inflationsdaten am Donnerstag den Ausschlag geben."
         },
         {
           "tag": "ETF-Flüsse",
-          "title": "US-Bitcoin-ETFs: 1,8 Mrd. $ Abfluss in der Vorwoche, davon 536 Mio. $ am Freitag – Ether-Fonds verlieren 365 Mio. $",
-          "text": "Aus den US-Spot-Bitcoin-ETFs flossen laut Farside in den fünf Handelstagen bis 4. Dezember netto rund 1,80 Mrd. $ ab, aus den Ether-Fonds 364,7 Mio. $. Am Freitag waren es bei Bitcoin 535,7 Mio. $, davon 528,4 Mio. $ beim BlackRock-Fonds IBIT, und bei Ether 70 Mio. $; Donnerstag und Freitag zusammen kamen beide Fondsgruppen auf knapp 1,48 Mrd. $. Die Deutsche Bank nennt laut Crypto Briefing drei Belastungen zugleich: die straffere Geldpolitik der Fed, die ETF-Abflüsse und die Konkurrenz um Kapital durch Investitionen in KI-Infrastruktur.",
-          "source": "Investors King (Farside-Daten), 7.12.",
-          "url": "https://investorsking.com/2026/12/07/u-s-spot-bitcoin-and-ether-etfs-post-605-7-million-in-friday-net-outflows/",
-          "impact": "Die ETFs waren zuletzt Netto-Verkäufer. Zahlen zum Montag kommen erst nach US-Börsenschluss; die Deutsche Bank nennt ein Ende der Abflüsse als eines der Signale für eine Stabilisierung."
+          "title": "US-Bitcoin-ETFs: 1,8 Mrd. $ Abfluss in der Vorwoche, zweithöchster Wochenwert überhaupt – Ether-Fonds zehn Wochen in Folge im Minus",
+          "text": "Aus den US-Spot-Bitcoin-ETFs flossen in der Woche bis 4. Dezember netto rund 1,8 Mrd. $ ab. Laut The Block ist das der zweitgrößte Wochenabfluss seit dem Start der Fonds; mehr waren es nur in der letzten Februarwoche 2025 mit 2,6 Mrd. $. Auf den BlackRock-Fonds IBIT entfielen 1,54 Mrd. $, sein bisher höchster Wochenabfluss; der Donnerstag war mit 715,6 Mio. $ der stärkste Abflusstag seit Mai 2026, am Freitag folgten laut Farside 535,7 Mio. $. Die Ether-Fonds verloren 364,6 Mio. $ und verzeichneten die zehnte Abflusswoche in Folge. Die Deutsche Bank nennt laut Crypto Briefing drei Belastungen zugleich: die straffere Geldpolitik der Fed, die ETF-Abflüsse und die Konkurrenz um Kapital durch Investitionen in KI-Infrastruktur.",
+          "source": "The Block (Wochenbilanz), 7.12.",
+          "url": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+          "impact": "Die ETFs waren zuletzt Netto-Verkäufer. Bestätigte Zahlen für Montag lagen in der Nacht noch nicht vor; die Deutsche Bank nennt ein Ende der Abflüsse als eines der Signale für eine Stabilisierung."
         },
         {
           "tag": "Termin",
           "title": "Di 8.12.: Ministerpräsidentenwahl in Sachsen-Anhalt, Kommunen bei Merz",
-          "text": "Der Magdeburger Landtag tritt um 9:30 Uhr zusammen; es kandidieren Ulrich Siegmund (AfD), Tamara Zieschang (CDU) und Eva von Angern (Linke). Vor dem Landtag sind Kundgebungen angekündigt. Im Kanzleramt geht es beim Spitzentreffen mit den Kommunalverbänden um die Finanzen der Städte und Kreise. Die zweitägige Fed-Sitzung beginnt, Australiens Notenbank entscheidet über die Zinsen. Der Wetterdienst erwartet Glatteis.",
+          "text": "Der Magdeburger Landtag tritt um 9:30 Uhr zusammen; es kandidieren Ulrich Siegmund (AfD), Tamara Zieschang (CDU) und im ersten Wahlgang Eva von Angern (Linke). Vor dem Landtag sind Kundgebungen angekündigt. Im Kanzleramt geht es beim Kommunal-Dialog um die Finanzen der Städte und Kreise. Die zweitägige Fed-Sitzung beginnt; Australiens Notenbank entscheidet um 4:30 Uhr MEZ, erwartet wird ein unveränderter Leitzins von 4,85 %. Der Wetterdienst erwartet Glatteis.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "Mi 9.12.: Zinsentscheid der Fed",
-          "text": "Die Fed entscheidet um 20:00 Uhr MEZ und legt neue Projektionen vor; erwartet wird eine Erhöhung um einen Viertelpunkt. Am selben Tag entscheiden die Notenbanken Kanadas und Neuseelands, und die Frist für den Quartalsbericht von Nvidia läuft ab.",
+          "text": "Die Fed entscheidet um 20:00 Uhr MEZ und legt neue Projektionen vor; erwartet wird eine Erhöhung um einen Viertelpunkt. Neuseelands Notenbank entscheidet um 2:00 Uhr MEZ, die Bank of Canada um 15:45 Uhr MEZ; bei beiden wird ebenfalls ein Viertelpunkt mehr erwartet. Am selben Tag läuft die Frist für den Quartalsbericht von Nvidia ab.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "Do 10.12.: US-Verbraucherpreise, Huang im Kongress",
-          "text": "Um 14:30 Uhr MEZ kommen die US-Verbraucherpreise für November. Nvidia-Chef Jensen Huang sagt hinter verschlossenen Türen vor dem Geheimdienstausschuss des Repräsentantenhauses aus; die Vertrauensabstimmung in der Knesset findet laut Medien frühestens an diesem Tag statt.",
+          "text": "Um 14:30 Uhr MEZ kommen die US-Verbraucherpreise für November, um 9:30 Uhr MEZ entscheidet die Schweizerische Nationalbank. Nvidia-Chef Jensen Huang sagt hinter verschlossenen Türen vor dem Geheimdienstausschuss des Repräsentantenhauses aus; die Vertrauensabstimmung in der Knesset findet laut Medien frühestens an diesem Tag statt.",
           "source": "",
           "url": ""
         },

@@ -1,18 +1,18 @@
 {
  "date": "Donnerstag, 10. Dezember 2026",
- "stand": "06:44",
+ "stand": "11:43",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "48.694 $",
-   "change": "+2,15 % in 24 h (Stand 10.12., 06:29 MEZ · BTC-Echo (44.741 €; 24-h-Wert des Euro-Kurses); −17,69 % in sieben Tagen)",
-   "dir": "up"
+   "value": "47.833 $",
+   "change": "−1,72 % in 24 h (Stand 10.12., 11:28 MEZ · BTC-Echo (44.004 €; 24-h-Wert des Euro-Kurses); −19,05 % in sieben Tagen)",
+   "dir": "down"
   },
   {
    "label": "Ether",
-   "value": "1.479 $",
-   "change": "+4,20 % in 24 h (Stand 10.12., 06:19 MEZ · BTC-Echo (1.479,43 $; 1.359,18 €; 24-h-Wert des Euro-Kurses); −10,46 % in sieben Tagen)",
+   "value": "1.464 $",
+   "change": "+1,11 % in 24 h (Stand 10.12., 11:28 MEZ · BTC-Echo (1.463,78 $; 1.346,61 €; 24-h-Wert des Euro-Kurses); −11,29 % in sieben Tagen)",
    "dir": "up"
   },
   {
@@ -24,14 +24,14 @@
   {
    "label": "US-Inflation (CPI)",
    "value": "3,7 %",
-   "change": "Ziel der Fed: 2,0 % (zuletzt gemeldete Jahresrate (Oktober) · November-Wert am 10.12., 14:30 MEZ; erwartet 3,7 %, Kernrate 2,9 % (investingLive))",
+   "change": "Ziel der Fed: 2,0 % (zuletzt gemeldete Jahresrate (Oktober) · November-Wert am 10.12., 14:30 MEZ; Kernrate zum Vormonat erwartet +0,2 % nach +0,3 % (investingLive))",
    "dir": "warn"
   }
  ],
  "brief": [
-  "Bund und Wirtschaft: Heute nimmt mit Sachsen-Anhalts Ministerpräsident Ulrich Siegmund erstmals ein AfD-Politiker an der Ministerpräsidentenkonferenz teil; es geht um Verwaltungsmodernisierung, Finanzen und Energie. Der Bundestag hat mit 355 zu 211 Stimmen die Widerspruchslösung bei der Organspende beschlossen, Manuela Schwesig kandidiert für den SPD-Vorsitz. EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt, der 2029 kommen soll.",
-  "Krypto und Märkte: Bitcoin ist nach der Zinserhöhung der Fed auf 4,00–4,25 % wieder unter 50.000 $ gefallen: 48.694 $ (+2,15 % in 24 Stunden, BTC-Echo, 06:29 Uhr MEZ), Ether 1.479 $ (+4,20 %). Asiens Börsen legten überwiegend zu, die US-Futures lagen im Minus; Nvidia hält hohe Strafen wegen Lieferungen nach Taiwan für möglich. Heute um 14:30 Uhr MEZ folgen die US-Verbraucherpreise, erwartet werden 3,7 % und eine Kernrate von 2,9 %.",
-  "Berlin und Welt: Im US-Senat ist das Haushaltspaket der Republikaner mit 45 zu 50 Stimmen an der ersten Verfahrenshürde gescheitert; die Frist endet in der Nacht zu Samstag. In Israel stellt sich Gadi Eisenkot heute um 16:30 Uhr MEZ der Vertrauensabstimmung. Bernau hat nach dem Ausfall mit rund 30.000 Betroffenen wieder vollständig Strom, Schulen und Kitas bleiben heute aber zu; die Chefin des Berliner IT-Dienstleisters ITDZ wirft dem Senat schlechtes Krisenmanagement nach dem Hackerangriff vor."
+  "Bund und Wirtschaft: Bei der Ministerpräsidentenkonferenz sitzt heute mit Sachsen-Anhalts Regierungschef Ulrich Siegmund erstmals ein AfD-Politiker am Tisch. Laut einer BR-Recherche waren über Sicherheitslücken in den Visa-Systemen mehrerer Staaten Passdaten deutscher Spitzenpolitiker abrufbar, darunter die von Bundespräsident Steinmeier. Die Inflation in Deutschland lag im November endgültig bei 2,6 %, der Dax gab am Vormittag um rund 0,2 % auf 25.931 Punkte nach.",
+  "Krypto und Märkte: Bitcoin steht nach der Zinserhöhung der Fed auf 4,00–4,25 % wieder unter Druck: 47.833 $ (−1,72 % in 24 Stunden, BTC-Echo, 11:28 Uhr MEZ), Ether 1.464 $ (+1,11 %). Europas Börsen eröffneten schwächer, die Nasdaq-Futures lagen rund 1 % im Minus; die Schweizerische Nationalbank ließ ihren Leitzins bei 0 %. Um 14:30 Uhr MEZ folgen die US-Verbraucherpreise, bei der Kernrate wird ein Monatsplus von 0,2 % erwartet.",
+  "Berlin und Welt: Berlins Polizei hat 2025 deutlich mehr Organisierte Kriminalität registriert, der Schaden für das Land stieg auf fast 53 Mio. €; die Sondereinheit „Ferrum“ durchsuchte am Morgen 13 Objekte. In der Nacht zu Freitag drohen Frost, Schnee und Glätte. Im US-Haushaltsstreit bereitet Senatsführer Thune laut Politico die Abstimmung über den Übergangsetat des Repräsentantenhauses vor, die Frist endet in der Nacht zu Samstag; in Israel stimmt die Knesset um 16:30 Uhr MEZ über die Regierung Eisenkot ab."
  ],
  "sections": [
   {
@@ -40,31 +40,31 @@
    "items": [
     {
      "tag": "Länder · AfD · SPD",
-     "title": "Erste Ministerpräsidentenkonferenz mit AfD-Regierungschef Siegmund – Schwesig will SPD-Vorsitzende werden",
-     "text": "Kurz nach seiner Vereidigung nimmt Sachsen-Anhalts Ministerpräsident Ulrich Siegmund heute als erster AfD-Politiker an der Konferenz der Länderchefs teil. Auf der Tagesordnung stehen laut tagesschau.de Verwaltungsmodernisierung, die Finanzen der Länder und Energiepolitik, ein AfD-Verbot ist kein Thema; rechtsverbindliche Beschlüsse kann die Runde nicht fassen. Kanzler Friedrich Merz hatte Siegmunds Wahl im Bundestag eine Zäsur genannt, bei seiner Befragung kam es zu Tumulten. Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig kandidiert für den SPD-Vorsitz; der Parteitag wählt Mitte Januar, zuvor hatte nur Hubertus Heil seine Bewerbung erklärt. Zehn Länder wollen im Bundesrat am 18. Dezember eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens beantragen.",
+     "title": "Erste Ministerpräsidentenkonferenz mit AfD-Regierungschef Siegmund – CDU will Mohring ausschließen, auch Brandenburg für Prüfung eines AfD-Verbots",
+     "text": "Kurz nach seiner Vereidigung nimmt Sachsen-Anhalts Ministerpräsident Ulrich Siegmund heute als erster AfD-Politiker an der Konferenz der Länderchefs beim Kanzler teil; auf der Tagesordnung stehen laut tagesschau.de Verwaltungsmodernisierung, Länderfinanzen und Energiepolitik. Der frühere Thüringer CDU-Landeschef Mike Mohring wird Staatssekretär in Siegmunds Regierung; die CDU will ihn deshalb ausschließen, er selbst will Mitglied bleiben. Brandenburgs Koalition aus SPD und CDU hat entschieden, sich an dem Vorstoß mehrerer Länder zu beteiligen, im Bundesrat die Prüfung eines AfD-Verbotsverfahrens anzuschieben. Manuela Schwesig begründete ihre Kandidatur für den SPD-Vorsitz in den tagesthemen damit, die Partei müsse wieder Orientierung geben.",
      "source": "tagesschau.de (Ministerpräsidentenkonferenz), 10.12.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"
     },
     {
+     "tag": "Sicherheit · Datenschutz",
+     "title": "BR-Recherche: Passdaten von Steinmeier, Wadephul und Scholz über Lücken in ausländischen Visa-Systemen abrufbar",
+     "text": "Wegen schwerer Sicherheitslücken in den Einreisesystemen von Äthiopien, Fidschi, Ghana, Nigeria, Sambia und Sri Lanka waren Millionen Visa- und Passdaten zugänglich, allein in Nigeria von rund 5,2 Millionen Reisenden. Betroffen sind laut Bayerischem Rundfunk unter anderem Bundespräsident Steinmeier, Bundestagspräsidentin Klöckner, Außenminister Wadephul und Altkanzler Scholz, insgesamt 21 aktive und frühere Bundestagsabgeordnete und etwa 100 Bundesbedienstete. Entdeckt hat die Lücken der US-Sicherheitsforscher Eaton Zveare; es gibt Hinweise, dass vor ihm bereits Unbefugte im System waren. Der Verfassungsschutz geht davon aus, dass solche Daten für ausländische Nachrichtendienste von Interesse sind; das Auswärtige Amt steht nach eigenen Angaben mit Nigeria in Kontakt.",
+     "source": "tagesschau.de (BR-Recherche, Stand 09:00 Uhr), 10.12.",
+     "url": "https://www.tagesschau.de/investigativ/br-recherche/einreise-sicherheitsluecken-100.html"
+    },
+    {
+     "tag": "Wirtschaft · Inflation · Börse",
+     "title": "Inflation im November endgültig bei 2,6 % – Dax gibt nach dem Fed-Entscheid leicht nach, EZB-Erhöhung nächste Woche erwartet",
+     "text": "Das Statistische Bundesamt hat die Teuerungsrate von 2,6 % bestätigt, nach 2,8 % im Oktober und 3,3 % im September; gedämpft haben Tankrabatt und schwächerer Energiepreisauftrieb, Eier kosteten dagegen 15,6 % mehr als vor einem Jahr. Weil die Senkung der Energiesteuer zum Jahresende ausläuft, rechnen Ökonomen für Januar mit mehr als 3 %. Der Dax lag am Vormittag laut tagesschau.de rund 0,2 % tiefer bei 25.931 Punkten, nach 25.975 Punkten zum Mittwochsschluss. Für die EZB-Sitzung am 17. Dezember wird eine Erhöhung des Leitzinses auf 2,75 % erwartet. Volkswagen hatte am Mittwoch seine Prognose erneut gesenkt.",
+     "source": "tagesschau.de (Inflation, Stand 10:49 Uhr), 10.12.",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-endgueltig-100.html"
+    },
+    {
      "tag": "Bundestag · Gesundheit · Energie",
-     "title": "Bundestag beschließt Widerspruchslösung bei der Organspende mit 355 zu 211 Stimmen – Regelung soll ab 2030 gelten",
-     "text": "Künftig kommt jeder als Organspender in Frage, der zu Lebzeiten nicht ausdrücklich widersprochen hat; bisher war eine Zustimmung nötig. Die Abstimmung war namentlich und ohne Fraktionszwang, laut Ärzteblatt gab es 14 Enthaltungen. Gesundheitsminister Carsten Linnemann (CDU) verwies darauf, dass im vergangenen Jahr 633 Menschen auf der Warteliste gestorben seien; Kritiker wie der CDU-Abgeordnete Michael Brand halten es für falsch, Schweigen als Zustimmung zu werten. Rund 8.200 Menschen warten in Deutschland auf ein Organ, 2025 gab es 985 Spender. Außerdem soll die 12-Uhr-Regel für Preiserhöhungen an Tankstellen zum Jahreswechsel entfallen.",
-     "source": "tagesschau.de (Organspende), 9.12.",
-     "url": "https://www.tagesschau.de/eilmeldung/widerspruchsloesung-organspende-102.html"
-    },
-    {
-     "tag": "Bundeswehr · Verteidigung",
-     "title": "Pistorius stellt neue Bundeswehr-Struktur vor: bis zu 150 neue Einheiten, Ziel 230.000 Soldaten",
-     "text": "Verteidigungsminister Boris Pistorius (SPD) hat in Berlin die künftige Struktur der Bundeswehr vorgestellt. Laut tagesschau.de sollen in den nächsten drei Jahren bis zu 150 neue Einheiten entstehen, 15 bestehende Standorte ausgebaut werden und fünf neue hinzukommen; die Truppe soll auf 230.000 Soldaten wachsen. Zweifel gibt es daran, ob sich die Posten angesichts vieler unbesetzter Stellen und des freiwilligen Wehrdienstes besetzen lassen; die Linke fordert stattdessen Investitionen in zivile Bereiche.",
-     "source": "tagesschau.de (Stand 19:56 Uhr), 9.12.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/pistorius-bundeswehrstruktur-100.html"
-    },
-    {
-     "tag": "Wirtschaft · Unternehmen · Börse",
-     "title": "Dax schließt 0,8 % höher bei 25.975 Punkten – VW senkt Prognose erneut, Unternehmer Hans Peter Stihl gestorben",
-     "text": "Der Dax beendete den Handel vor dem Fed-Entscheid laut Dow Jones Newswires 0,8 % im Plus bei 25.975 Punkten, der MDax gewann 1,6 %. Volkswagen erwartet für 2026 laut tagesschau.de nur noch rund 310 Mrd. € Umsatz und eine operative Marge von etwa 1 % statt 4,0 bis 5,5 %; Grund sind vor allem die Kosten des Personalabbaus. Hans Peter Stihl, der den Motorsägenhersteller Stihl zum Weltmarktführer machte, ist mit 94 Jahren gestorben. Die deutschen Exporte fielen im Oktober laut Statistischem Bundesamt um 2,1 % zum Vormonat.",
-     "source": "Dow Jones via finanzen.net (Xetra-Schluss), 9.12.",
-     "url": "https://www.finanzen.net/nachricht/aktien/xetra-schluss-dax-steigt-vor-fed-entscheidung-richtung-26-000-punkte-16110499"
+     "title": "Nach dem Organspende-Beschluss: Ärzte begrüßen die Widerspruchslösung, Patientenschützer üben Kritik",
+     "text": "Der Bundestag hatte am Mittwoch mit 355 zu 211 Stimmen beschlossen, dass künftig jeder als Organspender in Frage kommt, der zu Lebzeiten nicht ausdrücklich widersprochen hat. Ärztevertreter sprechen laut tagesschau.de von einer wegweisenden Entscheidung, Patientenschützer Eugen Brysch kritisiert den Beschluss. Rund 8.200 Menschen warten in Deutschland auf ein Organ. Außerdem entfällt zum Jahreswechsel die 12-Uhr-Regel für Preiserhöhungen an Tankstellen.",
+     "source": "tagesschau.de (Reaktionen), 10.12.",
+     "url": "https://www.tagesschau.de/inland/organspende-reaktionen-100.html"
     }
    ]
   },
@@ -73,32 +73,32 @@
    "title": "Berlin",
    "items": [
     {
-     "tag": "Umland · S-Bahn · Wetter",
-     "title": "Bernau hat wieder vollständig Strom – Schulen und Kitas bleiben am Donnerstag trotzdem zu",
-     "text": "Nach dem großflächigen Ausfall von Strom, Wasser und Mobilfunk am Mittwoch ist ganz Bernau laut rbb24 wieder am Netz; Ursache war nach Angaben des Netzbetreibers eine Störung in einem Umspannwerk, Hinweise auf eine Straftat gibt es nicht. Rund 30.000 Menschen waren betroffen, die S2 war zeitweise eingestellt, das Immanuel Klinikum musste seine Notaufnahme vorübergehend abmelden. Auf der Berliner Ringbahn (S41, S42, S46) gibt es noch bis 11. Dezember abendliche Sperrungen mit Ersatzverkehr; der Deutsche Wetterdienst warnt vor Glätte und Nebel.",
-     "source": "rbb24 (Bernau, Stand 06:24 Uhr), 10.12.",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/stromausfall-bernau-barnim-dezember-2026.html"
+     "tag": "Polizei · Innenverwaltung",
+     "title": "Lagebild 2025: Deutlich mehr Organisierte Kriminalität in Berlin – „Ferrum“-Razzia mit 200 Einsatzkräften",
+     "text": "Innenverwaltung und Polizei haben am Donnerstag das Lagebild für 2025 vorgelegt: 67 große Ermittlungskomplexe (2024: 55) mit 465 Tatverdächtigen, der ermittelte Schaden für das Land stieg von knapp 6,9 auf fast 53 Mio. €, die kriminellen Erträge auf mehr als 155 Mio. €; solche Werte schwanken allerdings stark. Schwerpunkt bleibt der Rauschgifthandel, Gewalt spielte in 37 Komplexen eine Rolle. Innensenatorin Iris Spranger (SPD) nannte die Gewaltkriminalität „absolut inakzeptabel“. Am Morgen durchsuchte die Sondereinheit „Ferrum“ mit 200 Einsatzkräften 13 Wohnungen und Gewerbebetriebe, stellte eine Schusswaffe sicher und vollstreckte einen Haftbefehl.",
+     "source": "rbb24 (Lagebild, Stand 11:22 Uhr), 10.12.",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-lagebild-deutlich-mehr-organisierte-kriminalitaet-2025.html"
+    },
+    {
+     "tag": "Wetter · Verkehr · Umland",
+     "title": "Frost, Schnee und Glätte ab der Nacht zu Freitag – Notruf 112 in drei Brandenburger Landkreisen gestört",
+     "text": "Nach einem regnerischen Donnerstag mit 7 bis 9 Grad sinken die Temperaturen laut Deutschem Wetterdienst in der Nacht auf 2 bis 0 Grad, stellenweise wird es glatt; am Freitag sind Schneeschauer und einzelne Gewitter möglich. In Oberhavel, Barnim und Uckermark ist der Notruf 112 gestört (Stand 11:28 Uhr); erreichbar sind 03334-30480 und 03334-19222 sowie der Polizeinotruf 110. Bernau hat nach dem Ausfall vom Mittwoch wieder Strom, Schulen und Kitas bleiben heute aber geschlossen. Auf der Ringbahn (S41, S42, S46) gibt es noch bis 11. Dezember abendliche Sperrungen mit Ersatzverkehr.",
+     "source": "rbb24 (Wetter, Stand 08:23 Uhr), 10.12.",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/wetter-berlin-brandenburg-frost-glaette-schnee-gewitter.html"
     },
     {
      "tag": "Senat · Verwaltung · IT",
      "title": "ITDZ-Chefin wirft dem Senat schlechtes Krisenmanagement nach dem Hackerangriff vor",
-     "text": "Maria Borelli, Chefin des landeseigenen IT-Dienstleisters ITDZ, kritisiert laut rbb24 den Umgang des Senats mit dem Cyberangriff auf die Berliner Verwaltung im Sommer. Sie hat Datenschutzbedenken gegen die eingesetzte Forensik-Software des US-Anbieters Crowdstrike und verweist auf eigene Werkzeuge nach europäischen Standards; außerdem bemängelt sie unklare Zuständigkeiten, die bei einem nächsten Vorfall schaden könnten. Der Senat hat die akute Krise für beendet erklärt; auch um Geld wird gestritten.",
-     "source": "rbb24 (ITDZ, Stand 06:35 Uhr), 10.12.",
+     "text": "Maria Borelli, Chefin des landeseigenen IT-Dienstleisters ITDZ, kritisiert laut rbb24 den Umgang des Senats mit dem Cyberangriff auf die Berliner Verwaltung im Sommer. Sie hat Datenschutzbedenken gegen die eingesetzte Forensik-Software des US-Anbieters Crowdstrike und bemängelt unklare Zuständigkeiten, die bei einem nächsten Vorfall schaden könnten. Der Senat hat die akute Krise für beendet erklärt; auch um Geld wird gestritten.",
+     "source": "rbb24 (ITDZ), 10.12.",
      "url": "https://www.rbb24.de/politik/beitrag/2026/12/streit-um-crowdstrike-software.html"
     },
     {
      "tag": "Bezirke · Landespolitik · Stadtentwicklung",
      "title": "Urban Aykal wird erster grüner Bürgermeister von Steglitz-Zehlendorf – Senat startet Bewerbung um die Expo 2035",
-     "text": "Die Bezirksverordneten haben Urban Aykal (Grüne) zum Bürgermeister von Steglitz-Zehlendorf gewählt; getragen wird er von einer grün-rot-roten Zählgemeinschaft. Der Senat hat beschlossen, das Bewerbungsverfahren für die Weltausstellung 2035 einzuleiten; als Gelände ist das Gewerbegebiet Buchholz-Nord in Pankow vorgesehen, die Entscheidung über den Ausrichter fällt 2028. Nach einem weiteren rbb24-Bericht sieht der Senat Russland hinter einem Versuch, vor der Berlin-Wahl 2026 Einfluss zu nehmen.",
+     "text": "Die Bezirksverordneten haben Urban Aykal (Grüne) zum Bürgermeister von Steglitz-Zehlendorf gewählt; getragen wird er von einer grün-rot-roten Zählgemeinschaft. Der Senat hat beschlossen, das Bewerbungsverfahren für die Weltausstellung 2035 einzuleiten, als Gelände ist das Gewerbegebiet Buchholz-Nord in Pankow vorgesehen. Nach einem weiteren rbb24-Bericht sieht der Senat Russland hinter einem Versuch, vor der Berlin-Wahl 2026 Einfluss zu nehmen.",
      "source": "rbb24 (Steglitz-Zehlendorf), 9.12.",
      "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-steglitz-zehlendorf-urban-aykal-buergermeister-wahl.html"
-    },
-    {
-     "tag": "Feuerwehr · Justiz · Polizei",
-     "title": "68-Jähriger bei Hochhausbrand in Spandau lebensgefährlich verletzt – Anklage nach tödlichem Stoß in den Gropiuspassagen",
-     "text": "Bei einem Brand in einem Hochhaus im Falkenhagener Feld hat ein 68 Jahre alter Mann eine lebensgefährliche Rauchvergiftung erlitten; die Polizei ermittelt wegen fahrlässiger oder vorsätzlicher Brandstiftung. Die Staatsanwaltschaft hat einen 71-Jährigen wegen Körperverletzung mit Todesfolge angeklagt, der Anfang November in den Gropiuspassagen einen gleichaltrigen Mann gestoßen haben soll. Motorroller-Diebstähle nehmen in Berlin laut einer rbb24-Recherche zu. Für den 15. Dezember ist die Räumung in der Rigaer Straße 94 angesetzt.",
-     "source": "rbb24 (Brand), 9.12.",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-spandau-hochhausbrand-mann-lebensgefaehrlich-verletzt.html"
     }
    ]
   },
@@ -108,38 +108,38 @@
    "items": [
     {
      "tag": "USA · Haushalt",
-     "title": "US-Senat: Haushaltspaket der Republikaner scheitert mit 45 zu 50 Stimmen an der ersten Hürde – Shutdown-Frist in der Nacht zu Samstag",
-     "text": "Für den Verfahrensschritt wären 60 Stimmen nötig gewesen; die Demokraten lehnten das noch unfertige Großpaket ab, das den Haushalt unter anderem mit dem Verteidigungsetat und einem Agrargesetz verbindet. Das Repräsentantenhaus hatte zuvor mit 344 zu 74 Stimmen einen schlankeren Übergangsetat gebilligt, der die Regierung bis 19. März finanziert; ob Mehrheitsführer John Thune ihn im Senat aufgreift, ist offen. Präsident Trump hat laut Yahoo News gedroht, bei einem Shutdown Auslandshilfen zu stoppen, auch für die Ukraine. Ohne gleichlautenden Beschluss beider Kammern läuft die Finanzierung mit Ablauf des Freitags aus.",
-     "source": "GSM Global News (Senatsabstimmung), 9.12.",
-     "url": "https://gsmglobalnews.com/article/d20261209-rt1625-senatecr1.html"
+     "title": "US-Haushaltsstreit: Thune bereitet Abstimmung über den Übergangsetat des Repräsentantenhauses vor – Frist in der Nacht zu Samstag",
+     "text": "Nachdem das Großpaket der Republikaner im Senat mit 45 zu 50 Stimmen an der ersten Verfahrenshürde gescheitert war, hat Mehrheitsführer John Thune laut Politico und NPR erste Schritte eingeleitet, um den schlankeren Übergangsetat des Repräsentantenhauses aufzugreifen. Dieser war dort mit 344 zu 74 Stimmen gebilligt worden und finanziert die Regierung bis 19. März. Ein umfassendes Jahresendpaket gilt wegen des Streits um Auflagen für die Finanzierung des Iran-Kriegs als kaum noch erreichbar; Präsident Trump lehnt die von den Demokraten verlangten Beschränkungen ab. Ohne Beschluss beider Kammern läuft die Finanzierung mit Ablauf des Freitags aus.",
+     "source": "Politico (Thune), 9.12.",
+     "url": "https://www.politico.com/news/2026/12/09/shutdown-senate-iran-stalemate-01203676"
     },
     {
      "tag": "Israel · Knesset",
      "title": "Machtwechsel in Israel möglich: Knesset stimmt heute um 16:30 Uhr MEZ über Regierung Eisenkot ab",
-     "text": "Gadi Eisenkot hat sich mit der Partei Vereinigtes Thora-Judentum geeinigt und kommt laut tagesschau.de auf 54 der 120 Sitze; für die Vertrauensabstimmung genügt eine einfache Mehrheit, es wäre eine Minderheitsregierung. Den Ultraorthodoxen sagte er einen neuen Gesetzentwurf zum Wehrdienst zu; außerdem will er das Regierungsversagen beim Hamas-Angriff vom Oktober 2023 untersuchen lassen und die Siedlungspolitik ändern. Die Abstimmung ist laut Times of Israel für 17:30 Uhr Ortszeit angesetzt. Zuvor hatte das Parlament mit 65 zu 44 Stimmen wesentliche Teile der Justizreform zurückgenommen.",
+     "text": "Gadi Eisenkot hat sich mit der Partei Vereinigtes Thora-Judentum geeinigt und kommt laut tagesschau.de auf 54 der 120 Sitze; für die Vertrauensabstimmung genügt eine einfache Mehrheit, es wäre eine Minderheitsregierung, die vor schwierigen Kompromissen stünde. Den Ultraorthodoxen sagte er einen neuen Gesetzentwurf zum Wehrdienst zu. Die Abstimmung ist laut Times of Israel für 17:30 Uhr Ortszeit angesetzt; Premier Netanjahu würde damit nach Jahren an der Macht abgelöst.",
      "source": "tagesschau.de (Abstimmung), 10.12.",
      "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"
     },
     {
-     "tag": "Saudi-Arabien · Iran · Golf",
-     "title": "Nach Huthi-Angriff auf Riad mit 13 Verletzten: Saudi-Arabien zeigt Schäden am Kingdom Tower, Tankerbrand in der Straße von Hormus",
-     "text": "Ein Geschoss der Huthi hatte in der Nacht zu Mittwoch den Kingdom-Centre-Turm in Riad getroffen; 13 Menschen wurden verletzt. Saudi-Arabien veröffentlichte laut The National Bilder der Schäden, Katar und Ägypten verurteilten den Angriff. Iran meldete laut Al Jazeera, ein Öltanker sei in der Straße von Hormus auf eine Mine gelaufen und in Brand geraten; The National berichtet zudem von einem US-Angriff auf eine iranische Seedrohne, die dort Minen gelegt haben soll. Die USA hatten zuvor neue Sanktionen gegen Iran verhängt. Nordseeöl der Sorte Brent notierte am Donnerstagmorgen laut investingLive wenig verändert nahe 90 $ je Fass.",
-     "source": "The National (Liveblog), 9.12.",
-     "url": "https://www.thenationalnews.com/news/mena/2026/12/09/live-latest-images-saudi-arabia-kingdom-tower-riyadh-houthi-attack/"
+     "tag": "Iran · Saudi-Arabien · Golf",
+     "title": "Trump droht Iran erneut mit Angriffen auf Atomanlagen – Lage in der Straße von Hormus bleibt angespannt",
+     "text": "US-Präsident Trump hat laut investingLive seine Drohungen gegen iranische Atomanlagen bekräftigt und erklärt, die USA würden sich nicht zurückziehen, bevor Iran am Bau von Atomwaffen gehindert sei. In der Straße von Hormus gibt es weiter Angriffe und Zwischenfälle. Saudi-Arabien hatte nach dem Huthi-Angriff auf den Kingdom-Centre-Turm in Riad mit 13 Verletzten Bilder der Schäden veröffentlicht. US-Rohöl pendelt laut investingLive nahe der Marke von 80 $ je Fass; die Märkte reagieren auf die Zwischenfälle kaum noch.",
+     "source": "investingLive (Öl, Iran), 10.12.",
+     "url": "https://investinglive.com/commodities/crude-oil-remains-rangebound-as-trump-renews-threats-against-iran-while-growth-concerns-increase/"
     },
     {
-     "tag": "Libanon",
-     "title": "Hisbollah-Anhänger legen Verkehr in Beirut für Stunden lahm",
-     "text": "Im Streit um von der Regierung beschlagnahmten Sprengstoff haben Anhänger der Hisbollah mit brennenden Barrikaden Hauptstraßen in weiten Teilen Beiruts blockiert, Schulen blieben geschlossen. Nach rund vier Stunden räumten Soldaten die Straßen, berichtet tagesschau.de.",
-     "source": "tagesschau.de, 9.12.",
-     "url": "https://www.tagesschau.de/ausland/libanon-hisbollah-verkehr-beirut-100.html"
+     "tag": "Klima · Wissenschaft",
+     "title": "EU-Klimadienst: November global erstmals mehr als zwei Grad über vorindustriellem Niveau – Nobelpreise werden verliehen",
+     "text": "Die globale Durchschnittstemperatur lag im November laut dem EU-Klimadienst Copernicus um 2,05 Grad über dem vorindustriellen Referenzwert; in Deutschland war der Monat dagegen kalt. In Stockholm und Oslo werden heute die Nobelpreise überreicht, unter den Geehrten sind mit Georg Nagel und Peter Hegemann zwei Deutsche.",
+     "source": "tagesschau.de (Copernicus), 10.12.",
+     "url": "https://www.tagesschau.de/wissen/klima/eu-klimadienst-copernicus-klima-100.html"
     },
     {
      "tag": "Kurz notiert",
-     "title": "KI-gestützte Angriffe treffen Arbeitslosensysteme in mindestens 17 US-Bundesstaaten – WHO meldet mehr Malaria-Fälle, Hongkong erhöht Leitzins",
-     "text": "Laut einem von investingLive zitierten AP-Bericht haben KI-gestützte Cyberangriffe die Systeme der Arbeitslosenversicherung in mindestens 17 US-Bundesstaaten getroffen. Die Weltgesundheitsorganisation verzeichnet einen starken Anstieg der Malaria-Fälle, besonders in Äthiopien und Nigeria; Reporter ohne Grenzen zählt weltweit deutlich weniger getötete Journalisten. Hongkongs Währungsbehörde zog mit der Fed gleich und hob ihren Leitzins auf 4,50 % an; in Japan stiegen die Großhandelspreise im November um 7,7 % zum Vorjahr.",
-     "source": "investingLive (Asien-Überblick), 10.12.",
-     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/"
+     "title": "Hisbollah-Anhänger blockieren Beirut für Stunden – WHO meldet mehr Malaria-Fälle, Hongkong erhöht Leitzins",
+     "text": "Im Streit um beschlagnahmten Sprengstoff haben Anhänger der Hisbollah Hauptstraßen in Beirut mit brennenden Barrikaden blockiert, bis Soldaten nach rund vier Stunden räumten. Die Weltgesundheitsorganisation verzeichnet einen starken Anstieg der Malaria-Fälle, besonders in Äthiopien und Nigeria. Hongkongs Währungsbehörde zog mit der Fed gleich und hob ihren Leitzins auf 4,50 % an; laut einem von investingLive zitierten AP-Bericht trafen KI-gestützte Cyberangriffe die Arbeitslosensysteme in mindestens 17 US-Bundesstaaten.",
+     "source": "tagesschau.de (Beirut), 9.12.",
+     "url": "https://www.tagesschau.de/ausland/libanon-hisbollah-verkehr-beirut-100.html"
     }
    ]
   },
@@ -149,54 +149,54 @@
    "items": [
     {
      "tag": "Fed · Inflation · Börsen",
-     "title": "Nach der Fed-Erhöhung auf 4,00–4,25 %: Asiens Börsen überwiegend im Plus, US-Futures schwächer – heute US-Verbraucherpreise",
-     "text": "Die US-Notenbank hat den Leitzins am Mittwoch mit 12 zu 0 Stimmen um 25 Basispunkte angehoben und im Mittel zwei weitere Schritte für 2027 signalisiert; der Dow Jones schloss bei 50.735,17 Punkten (−0,01 %). In Asien stieg der Nikkei laut investingLive um rund 1 % auf etwa 59.940 Punkte, der Kospi um rund 2 %, der Hang Seng blieb fast unverändert; die Futures auf den Nasdaq 100 lagen etwa 1 %, die auf den S&P 500 etwa 0,7 % im Minus, Gold fiel um rund 1 % auf etwa 3.790 $. Für die US-Verbraucherpreise im November (14:30 Uhr MEZ) werden −0,1 % zum Vormonat und unverändert 3,7 % zum Vorjahr erwartet, bei der Kernrate +0,2 % und ein Anstieg auf 2,9 % nach 2,6 %. Die Terminmärkte preisen eine weitere Erhöhung im Januar mit etwa 77 % ein.",
-     "source": "investingLive (Asien-Überblick), 10.12.",
-     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/",
-     "impact": "Die Kernrate entscheidet, ob der Markt eine Zinserhöhung im Januar vollständig einpreist. Ein Monatswert von 0,3 % oder mehr würde laut investingLive Renditen und Dollar stützen, was Risikoanlagen wie Krypto üblicherweise belastet; ein schwächerer Wert würde Druck nehmen."
+     "title": "Nach der Fed-Erhöhung: Europas Börsen starten schwächer, Nasdaq-Futures 1 % im Minus – SNB bleibt bei 0 %, heute US-Verbraucherpreise",
+     "text": "Die US-Notenbank hatte den Leitzins am Mittwoch auf 4,00–4,25 % angehoben und für 2027 mindestens einen weiteren halben Prozentpunkt signalisiert; Präsident Trump reagierte laut tagesschau.de mit einer Schimpftirade gegen den von ihm selbst ausgewählten Fed-Chef Kevin Warsh. Zum Handelsstart lagen Euro Stoxx und Dax laut investingLive je 0,4 % im Minus, die Futures auf den S&P 500 um 0,7 % und auf den Nasdaq um 1,0 %. Die Schweizerische Nationalbank ließ ihren Leitzins wie erwartet bei 0 % und hob ihre Inflationsprognose für 2027 und 2028 leicht auf 0,9 % an. Bei den US-Verbraucherpreisen (14:30 Uhr MEZ) wird für die Kernrate ein Monatsplus von 0,2 % nach 0,3 % erwartet; die Gesamtrate dürfte wegen gefallener Rohstoffpreise nachgeben.",
+     "source": "investingLive (Europa-Eröffnung), 10.12.",
+     "url": "https://investinglive.com/stocks/european-stock-market-open-tech-jitters-keep-investors-on-edge-after-the-fed/",
+     "impact": "Die monatliche Kernrate ist der nächste Impuls: Laut investingLive würde ein Wert von 0,3 % oder mehr die Erwartung weiterer Zinserhöhungen stützen und Bitcoin voraussichtlich belasten, 0,2 % oder weniger könnte kurzfristig entlasten. Schwache Tech-Futures drücken zusätzlich auf die Risikostimmung."
     },
     {
      "tag": "Markt",
-     "title": "Bitcoin wieder unter 50.000 $ – zuletzt 48.694 $, Ether bei 1.479 $",
-     "text": "BTC-Echo zeigte um 06:29 Uhr MEZ 48.694 $ (44.741 €) für Bitcoin; der Euro-Kurs lag 2,15 % über dem Stand vor 24 Stunden und 17,69 % unter dem vor sieben Tagen, die Spanne der letzten 24 Stunden reichte von 43.591 € bis 46.851 €. Ether stand um 06:19 Uhr bei 1.479,43 $ (1.359,18 €), 4,20 % höher in 24 Stunden und 10,46 % tiefer in sieben Tagen. Um 01:28 Uhr hatte Bitcoin noch bei 50.066 $ gelegen. Binnen 24 Stunden bis Mittwochabend wurden laut aktiencheck.de Krypto-Positionen im Wert von mehr als 471 Mio. $ zwangsaufgelöst, überwiegend Wetten auf fallende Kurse.",
-     "source": "BTC-Echo (Bitcoin, 06:29 Uhr MEZ), 10.12.",
+     "title": "Bitcoin fällt auf 47.833 $ – Ether bei 1.464 $, Wochenverlust bleibt hoch",
+     "text": "BTC-Echo zeigte um 11:28 Uhr MEZ 47.833 $ (44.004 €) für Bitcoin; der Euro-Kurs lag 1,72 % unter dem Stand vor 24 Stunden und 19,05 % unter dem vor sieben Tagen, die Spanne der letzten 24 Stunden reichte von 43.709 € bis 46.909 €. Ether stand bei 1.463,78 $ (1.346,61 €), 1,11 % höher in 24 Stunden und 11,29 % tiefer in sieben Tagen. Laut investingLive hatte sich Bitcoin zuvor erholt, weil die Sorgen um Quantencomputer nachließen und Leerverkäufer ihre Positionen eindeckten; nach dem Fed-Entscheid ist der kurzfristige Aufwärtstrend im Vier-Stunden-Chart aber gebrochen.",
+     "source": "BTC-Echo (Bitcoin, 11:28 Uhr MEZ), 10.12.",
      "url": "https://www.btc-echo.de/kurs/bitcoin/",
-     "impact": "Die Marke von 50.000 $ hat nach dem Fed-Entscheid nicht gehalten, der Kurs liegt aber weiter über dem Stand vom Vortag. Der Wochenverlust bleibt deutlich; die US-Verbraucherpreise um 14:30 Uhr MEZ sind der nächste Impuls."
-    },
-    {
-     "tag": "Tech · KI · Nasdaq",
-     "title": "Nvidia hält hohe Strafen wegen Taiwan-Lieferungen für möglich – Broadcom mit starkem Ausblick, Nscale bremst Rechenzentrumsbau",
-     "text": "Nvidia warnt im Quartalsbericht vor möglichen hohen Strafen wegen Lieferungen an einen nicht genannten Kunden in Taiwan, die gegen US-Exportkontrollen verstoßen könnten; der Umsatz in Taiwan hat sich laut tagesschau.de in neun Monaten auf 69,3 Mrd. $ mehr als verdoppelt. Der Konzern räumt Schwächen bei internen Kontrollen ein und kürzt das Gehalt von Chef Jensen Huang auf einen Dollar; Huang soll heute vor US-Abgeordneten erscheinen. Broadcom meldete 35,4 Mrd. $ Quartalsumsatz (+97 %) und stellt laut investingLive rund 38,7 Mrd. $ für das laufende Quartal in Aussicht. Der KI-Infrastrukturanbieter Nscale fährt den Bau eines Rechenzentrums in West Virginia zurück, bis die Finanzierung steht, und gab eine Übernahme für 1,65 Mrd. $ auf.",
-     "source": "tagesschau.de (Nvidia), 10.12.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
-     "impact": "Krypto bewegt sich häufig mit den Tech-Werten. Zweifel an der Finanzierung des KI-Ausbaus und die Ermittlungen bei Nvidia drücken auf die Nasdaq-Futures und damit auf die Risikostimmung, Broadcoms Zahlen wirken dem entgegen."
+     "impact": "Das Umfeld bleibt nach der straffen Fed-Entscheidung belastet. investingLive nennt 46.000 $ als nächste Unterstützung und 38.500 $ als Marke darunter; für eine dauerhafte Wende bräuchte es demnach eine weniger straffe Fed oder ein Ende des Iran-Kriegs."
     },
     {
      "tag": "ETF-Flüsse · Regulierung",
-     "title": "Digitaler Euro soll 2029 kommen – Bitcoin-ETFs mit 418 Mio. $ Zufluss am Dienstag, USA öffnen 401(k)-Pläne für Krypto-Fonds",
-     "text": "EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt: Er soll das Bargeld ergänzen, im ganzen Euroraum angenommen werden und auch ohne Internetverbindung funktionieren; die EZB plant für nächstes Jahr ein Pilotprojekt. Die US-Spot-Bitcoin-ETFs verzeichneten am Dienstag laut The Block Nettozuflüsse von 418,13 Mio. $ nach 213,88 Mio. $ am Montag; Zahlen für Mittwoch, den Tag des Fed-Entscheids, lagen am Morgen noch nicht vor. Das US-Arbeitsministerium hat seine Regel finalisiert, nach der Arbeitgeber in 401(k)-Plänen auch aktiv gemanagte Fonds mit digitalen Vermögenswerten anbieten können. Anthropic untersagt den Einsatz von Claude für neue Angriffe auf verbreitete Kryptografie.",
-     "source": "tagesschau.de (Digitaler Euro), 10.12.",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-digitaler-euro-100.html",
-     "impact": "Der digitale Euro ist staatliches Zentralbankgeld und kein Krypto-Asset, er zielt auf den Zahlungsverkehr und die Unabhängigkeit von US-Anbietern. Für den Markt wichtiger sind kurzfristig die ETF-Daten vom Mittwoch: Sie zeigen, ob die Rückkehr institutioneller Käufer den strafferen Zinsausblick übersteht."
+     "title": "Bitcoin-ETFs mit drittem Zuflusstag in Folge: 177,1 Mio. $ am Mittwoch – Digitaler Euro soll 2029 kommen",
+     "text": "Die US-Spot-Bitcoin-ETFs verzeichneten laut Coinpaper am Mittwoch, dem Tag des Fed-Entscheids, Nettozuflüsse von 177,1 Mio. $, davon 130,1 Mio. $ beim Fidelity-Fonds; an drei Tagen kamen rund 809 Mio. $ zusammen, die Dezember-Bilanz bleibt aber negativ. EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt, der 2029 kommen und Europa unabhängiger von US-Anbietern wie Visa oder PayPal machen soll. Das US-Arbeitsministerium hat seine Regel finalisiert, nach der 401(k)-Pläne auch Fonds mit digitalen Vermögenswerten anbieten können.",
+     "source": "Coinpaper (ETF-Flüsse), 10.12.",
+     "url": "https://coinpaper.com/40173/bitcoin-etf-inflows-continue-for-third-day-but-btc-price-faces-a-critical-test",
+     "impact": "Die Zuflüsse zeigen, dass institutionelle Käufer auch am Tag der Zinserhöhung nicht ausgestiegen sind; sie fielen aber kleiner aus als am Dienstag (418 Mio. $). Der digitale Euro ist staatliches Zentralbankgeld und kein Krypto-Asset."
+    },
+    {
+     "tag": "Tech · KI · Nasdaq",
+     "title": "Nvidia hält hohe Strafen wegen Taiwan-Lieferungen für möglich – Broadcom übertrifft Erwartungen",
+     "text": "Nvidia prüft laut seinem verspäteten Quartalsbericht Lieferungen exportkontrollierter Produkte nach Taiwan und warnt vor möglichen Geldbußen; Chef Jensen Huang erhält bis Ende des Geschäftsjahres 2028 nur einen Dollar Jahresgehalt, nach knapp 50 Mio. $ Gesamtvergütung 2025. Huang soll heute vor US-Abgeordneten erscheinen. Broadcom steigerte den Quartalsumsatz um 97 % auf 35,4 Mrd. $ und den operativen Gewinn auf 23,6 Mrd. $; für das laufende Quartal stellt der Konzern rund 38,7 Mrd. $ in Aussicht, Analysten hatten 37,21 Mrd. $ erwartet.",
+     "source": "tagesschau.de (Nvidia), 10.12.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
+     "impact": "Krypto bewegt sich häufig mit den Tech-Werten. Die Unsicherheit um Nvidia und die Finanzierung des KI-Ausbaus belastet die Nasdaq-Futures, Broadcoms Zahlen wirken dem entgegen."
     },
     {
      "tag": "Termin",
      "title": "Do 10.12.: US-Verbraucherpreise, Vertrauensabstimmung in Israel, Länderchefs beim Kanzler",
-     "text": "Die Schweizerische Nationalbank entscheidet um 09:30 Uhr MEZ; erwartet wird ein unveränderter Leitzins von 0 %. Um 14:30 Uhr MEZ kommen die US-Verbraucherpreise für November und die wöchentlichen Erstanträge auf Arbeitslosenhilfe. Die Knesset stimmt laut Times of Israel um 16:30 Uhr MEZ über die Regierung Eisenkot ab. Die Ministerpräsidentenkonferenz tagt erstmals mit Ulrich Siegmund, Nvidia-Chef Huang soll vor US-Abgeordneten erscheinen. In Bernau bleiben Schulen und Kitas geschlossen.",
+     "text": "Um 14:30 Uhr MEZ kommen die US-Verbraucherpreise für November und die wöchentlichen Erstanträge auf Arbeitslosenhilfe. Die Knesset stimmt laut Times of Israel um 16:30 Uhr MEZ über die Regierung Eisenkot ab. Die Ministerpräsidentenkonferenz tagt erstmals mit Ulrich Siegmund, Nvidia-Chef Huang soll vor US-Abgeordneten erscheinen, in Stockholm und Oslo werden die Nobelpreise verliehen. In Bernau bleiben Schulen und Kitas geschlossen.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
      "title": "Fr 11.12.: Frist im US-Haushaltsstreit, Fed-Redner, Optionsverfall",
-     "text": "Die laufende Finanzierung der US-Regierung endet in der Nacht zu Samstag; ohne Einigung von Repräsentantenhaus und Senat droht ein Shutdown. Die Fed-Vertreter Goolsbee, Barkin, Waller und Cook äußern sich erstmals nach Zinsentscheid und Inflationsdaten. Am Kryptomarkt laufen Optionen aus. In Berlin enden die abendlichen Sperrungen auf der Ringbahn.",
+     "text": "Die laufende Finanzierung der US-Regierung endet in der Nacht zu Samstag; ohne Beschluss von Repräsentantenhaus und Senat droht ein Shutdown. Mehrere Fed-Vertreter äußern sich erstmals nach Zinsentscheid und Inflationsdaten. Am Kryptomarkt laufen Optionen aus. In Berlin enden die abendlichen Sperrungen auf der Ringbahn; der Wetterdienst erwartet Schneeschauer und einzelne Gewitter.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
      "title": "14.–18.12.: Räumungstermin in der Rigaer Straße, EZB, Bank of Japan, Bundesrat",
-     "text": "Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße 94 geräumt werden. Die EZB entscheidet am 17. Dezember; von der Bank of Japan erwarten laut einer Reuters-Umfrage alle 70 befragten Ökonomen am 18. Dezember eine Erhöhung auf 1,5 %. Am 18. Dezember befasst sich der Bundesrat mit dem Länderantrag zur Prüfung eines AfD-Verbotsverfahrens.",
+     "text": "Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße 94 geräumt werden. Die EZB entscheidet am 17. Dezember; erwartet wird laut tagesschau.de eine Erhöhung des Leitzinses auf 2,75 %. Von der Bank of Japan erwarten laut einer Reuters-Umfrage alle 70 befragten Ökonomen am 18. Dezember eine Erhöhung auf 1,5 %. Am 18. Dezember befasst sich der Bundesrat mit dem Länderantrag zur Prüfung eines AfD-Verbotsverfahrens.",
      "source": "",
      "url": ""
     }

@@ -1,18 +1,18 @@
 {
  "date": "Donnerstag, 10. Dezember 2026",
- "stand": "01:44",
+ "stand": "06:44",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "50.066 $",
-   "change": "+5,42 % in 24 h (Stand 10.12., 01:28 MEZ · BTC-Echo (46.001 €; 24-h-Wert des Euro-Kurses); −15,38 % in sieben Tagen)",
+   "value": "48.694 $",
+   "change": "+2,15 % in 24 h (Stand 10.12., 06:29 MEZ · BTC-Echo (44.741 €; 24-h-Wert des Euro-Kurses); −17,69 % in sieben Tagen)",
    "dir": "up"
   },
   {
    "label": "Ether",
-   "value": "1.501 $",
-   "change": "+4,68 % in 24 h (Stand 10.12., 01:28 MEZ · BTC-Echo (1.500,99 $; 1.379,13 €; 24-h-Wert des Euro-Kurses); −9,14 % in sieben Tagen)",
+   "value": "1.479 $",
+   "change": "+4,20 % in 24 h (Stand 10.12., 06:19 MEZ · BTC-Echo (1.479,43 $; 1.359,18 €; 24-h-Wert des Euro-Kurses); −10,46 % in sieben Tagen)",
    "dir": "up"
   },
   {
@@ -24,14 +24,14 @@
   {
    "label": "US-Inflation (CPI)",
    "value": "3,7 %",
-   "change": "Ziel der Fed: 2,0 % (zuletzt gemeldete Jahresrate laut tagesschau.de (9.12.) · November-Wert am 10.12., 14:30 MEZ)",
+   "change": "Ziel der Fed: 2,0 % (zuletzt gemeldete Jahresrate (Oktober) · November-Wert am 10.12., 14:30 MEZ; erwartet 3,7 %, Kernrate 2,9 % (investingLive))",
    "dir": "warn"
   }
  ],
  "brief": [
-  "Bund und Wirtschaft: Der Bundestag hat mit 355 zu 211 Stimmen die Widerspruchslösung bei der Organspende beschlossen; sie soll ab 2030 gelten. Manuela Schwesig kandidiert für den SPD-Vorsitz, nach der Wahl des AfD-Ministerpräsidenten Siegmund kam es bei der Befragung von Kanzler Merz zu Tumulten. Verteidigungsminister Pistorius will die Bundeswehr auf 230.000 Soldaten vergrößern. Der Dax schloss 0,8 % höher bei 25.975 Punkten.",
-  "Krypto und Märkte: Nach der Zinserhöhung der Fed auf 4,00–4,25 % hat sich Bitcoin über 50.000 $ zurückgekämpft: 50.066 $ (+5,42 % in 24 Stunden, BTC-Echo, 01:28 Uhr MEZ), Ether 1.501 $ (+4,68 %). Die Wall Street schloss nach starken Schwankungen fast unverändert, der Dow bei 50.735 Punkten. Broadcom meldete nachbörslich 97 % mehr Umsatz. Heute um 14:30 Uhr MEZ folgen die US-Verbraucherpreise.",
-  "Berlin und Welt: Im US-Senat ist das Haushaltspaket der Republikaner mit 45 zu 50 Stimmen an der ersten Verfahrenshürde gescheitert; die Frist endet in der Nacht zu Samstag. In Israel stellt sich Gadi Eisenkot heute um 16:30 Uhr MEZ der Vertrauensabstimmung. Nach dem Strom- und Wasserausfall in Bernau mit rund 30.000 Betroffenen bleiben Schulen und Kitas dort heute geschlossen."
+  "Bund und Wirtschaft: Heute nimmt mit Sachsen-Anhalts Ministerpräsident Ulrich Siegmund erstmals ein AfD-Politiker an der Ministerpräsidentenkonferenz teil; es geht um Verwaltungsmodernisierung, Finanzen und Energie. Der Bundestag hat mit 355 zu 211 Stimmen die Widerspruchslösung bei der Organspende beschlossen, Manuela Schwesig kandidiert für den SPD-Vorsitz. EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt, der 2029 kommen soll.",
+  "Krypto und Märkte: Bitcoin ist nach der Zinserhöhung der Fed auf 4,00–4,25 % wieder unter 50.000 $ gefallen: 48.694 $ (+2,15 % in 24 Stunden, BTC-Echo, 06:29 Uhr MEZ), Ether 1.479 $ (+4,20 %). Asiens Börsen legten überwiegend zu, die US-Futures lagen im Minus; Nvidia hält hohe Strafen wegen Lieferungen nach Taiwan für möglich. Heute um 14:30 Uhr MEZ folgen die US-Verbraucherpreise, erwartet werden 3,7 % und eine Kernrate von 2,9 %.",
+  "Berlin und Welt: Im US-Senat ist das Haushaltspaket der Republikaner mit 45 zu 50 Stimmen an der ersten Verfahrenshürde gescheitert; die Frist endet in der Nacht zu Samstag. In Israel stellt sich Gadi Eisenkot heute um 16:30 Uhr MEZ der Vertrauensabstimmung. Bernau hat nach dem Ausfall mit rund 30.000 Betroffenen wieder vollständig Strom, Schulen und Kitas bleiben heute aber zu; die Chefin des Berliner IT-Dienstleisters ITDZ wirft dem Senat schlechtes Krisenmanagement nach dem Hackerangriff vor."
  ],
  "sections": [
   {
@@ -39,18 +39,18 @@
    "title": "Deutschland",
    "items": [
     {
+     "tag": "Länder · AfD · SPD",
+     "title": "Erste Ministerpräsidentenkonferenz mit AfD-Regierungschef Siegmund – Schwesig will SPD-Vorsitzende werden",
+     "text": "Kurz nach seiner Vereidigung nimmt Sachsen-Anhalts Ministerpräsident Ulrich Siegmund heute als erster AfD-Politiker an der Konferenz der Länderchefs teil. Auf der Tagesordnung stehen laut tagesschau.de Verwaltungsmodernisierung, die Finanzen der Länder und Energiepolitik, ein AfD-Verbot ist kein Thema; rechtsverbindliche Beschlüsse kann die Runde nicht fassen. Kanzler Friedrich Merz hatte Siegmunds Wahl im Bundestag eine Zäsur genannt, bei seiner Befragung kam es zu Tumulten. Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig kandidiert für den SPD-Vorsitz; der Parteitag wählt Mitte Januar, zuvor hatte nur Hubertus Heil seine Bewerbung erklärt. Zehn Länder wollen im Bundesrat am 18. Dezember eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens beantragen.",
+     "source": "tagesschau.de (Ministerpräsidentenkonferenz), 10.12.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html"
+    },
+    {
      "tag": "Bundestag · Gesundheit · Energie",
      "title": "Bundestag beschließt Widerspruchslösung bei der Organspende mit 355 zu 211 Stimmen – Regelung soll ab 2030 gelten",
      "text": "Künftig kommt jeder als Organspender in Frage, der zu Lebzeiten nicht ausdrücklich widersprochen hat; bisher war eine Zustimmung nötig. Die Abstimmung war namentlich und ohne Fraktionszwang, laut Ärzteblatt gab es 14 Enthaltungen. Gesundheitsminister Carsten Linnemann (CDU) verwies darauf, dass im vergangenen Jahr 633 Menschen auf der Warteliste gestorben seien; Kritiker wie der CDU-Abgeordnete Michael Brand halten es für falsch, Schweigen als Zustimmung zu werten. Rund 8.200 Menschen warten in Deutschland auf ein Organ, 2025 gab es 985 Spender. Außerdem soll die 12-Uhr-Regel für Preiserhöhungen an Tankstellen zum Jahreswechsel entfallen.",
      "source": "tagesschau.de (Organspende), 9.12.",
      "url": "https://www.tagesschau.de/eilmeldung/widerspruchsloesung-organspende-102.html"
-    },
-    {
-     "tag": "SPD · Sachsen-Anhalt · AfD",
-     "title": "Schwesig will SPD-Vorsitzende werden – nach der Siegmund-Wahl Tumulte bei der Befragung von Kanzler Merz",
-     "text": "Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig kandidiert für den SPD-Vorsitz; der Parteitag wählt Mitte Januar die gesamte Spitze neu, bisher hatte nur Hubertus Heil seine Bewerbung erklärt. In den tagesthemen sagte sie, die SPD müsse wieder Orientierung geben und den Vormarsch der AfD aufhalten. Kanzler Friedrich Merz nannte die Wahl des AfD-Ministerpräsidenten Ulrich Siegmund in Sachsen-Anhalt im Bundestag eine Zäsur und wies Vorwürfe der Linken zu CDU-Stimmen für Siegmund zurück; es kam zu Tumulten. Zehn Länder wollen im Bundesrat am 18. Dezember eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens beantragen.",
-     "source": "tagesschau.de (Schwesig), 9.12.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html"
     },
     {
      "tag": "Bundeswehr · Verteidigung",
@@ -74,24 +74,24 @@
    "items": [
     {
      "tag": "Umland · S-Bahn · Wetter",
-     "title": "Strom- und Wasserausfall in Bernau: rund 30.000 Menschen betroffen, Schulen und Kitas bleiben am Donnerstag zu",
-     "text": "Nach einem technischen Defekt in einem Umspannwerk sind in und um Bernau am Mittwoch Strom, Wasser und Mobilfunk großflächig ausgefallen; die Polizei sieht laut rbb24 keine Hinweise auf eine Straftat. Die Versorgung ist teilweise wiederhergestellt, einige Gebiete waren in der Nacht aber weiter ohne Strom, ein Krisenstab ist eingerichtet. Die S2 nach Bernau war zeitweise eingestellt. Auf der Berliner Ringbahn (S41, S42, S46) gibt es noch bis 11. Dezember abendliche Sperrungen mit Ersatzverkehr; der Deutsche Wetterdienst warnt vor Glätte und Nebel.",
-     "source": "rbb24 (Bernau, Stand 00:21 Uhr), 10.12.",
+     "title": "Bernau hat wieder vollständig Strom – Schulen und Kitas bleiben am Donnerstag trotzdem zu",
+     "text": "Nach dem großflächigen Ausfall von Strom, Wasser und Mobilfunk am Mittwoch ist ganz Bernau laut rbb24 wieder am Netz; Ursache war nach Angaben des Netzbetreibers eine Störung in einem Umspannwerk, Hinweise auf eine Straftat gibt es nicht. Rund 30.000 Menschen waren betroffen, die S2 war zeitweise eingestellt, das Immanuel Klinikum musste seine Notaufnahme vorübergehend abmelden. Auf der Berliner Ringbahn (S41, S42, S46) gibt es noch bis 11. Dezember abendliche Sperrungen mit Ersatzverkehr; der Deutsche Wetterdienst warnt vor Glätte und Nebel.",
+     "source": "rbb24 (Bernau, Stand 06:24 Uhr), 10.12.",
      "url": "https://www.rbb24.de/panorama/beitrag/2026/12/stromausfall-bernau-barnim-dezember-2026.html"
     },
     {
-     "tag": "Bezirke · Landespolitik",
-     "title": "Urban Aykal wird erster grüner Bürgermeister von Steglitz-Zehlendorf",
-     "text": "Die Bezirksverordneten haben Urban Aykal (Grüne) zum Bürgermeister von Steglitz-Zehlendorf gewählt; getragen wird er von einer grün-rot-roten Zählgemeinschaft. Der Senat sieht nach einem weiteren rbb24-Bericht Russland hinter einem Versuch, vor der Berlin-Wahl 2026 Einfluss zu nehmen. Berlins früherer Finanzsenator Peter Kurth ist laut rbb24 jetzt Minister in der neuen Landesregierung von Sachsen-Anhalt.",
-     "source": "rbb24 (Steglitz-Zehlendorf), 9.12.",
-     "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-steglitz-zehlendorf-urban-aykal-buergermeister-wahl.html"
+     "tag": "Senat · Verwaltung · IT",
+     "title": "ITDZ-Chefin wirft dem Senat schlechtes Krisenmanagement nach dem Hackerangriff vor",
+     "text": "Maria Borelli, Chefin des landeseigenen IT-Dienstleisters ITDZ, kritisiert laut rbb24 den Umgang des Senats mit dem Cyberangriff auf die Berliner Verwaltung im Sommer. Sie hat Datenschutzbedenken gegen die eingesetzte Forensik-Software des US-Anbieters Crowdstrike und verweist auf eigene Werkzeuge nach europäischen Standards; außerdem bemängelt sie unklare Zuständigkeiten, die bei einem nächsten Vorfall schaden könnten. Der Senat hat die akute Krise für beendet erklärt; auch um Geld wird gestritten.",
+     "source": "rbb24 (ITDZ, Stand 06:35 Uhr), 10.12.",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/streit-um-crowdstrike-software.html"
     },
     {
-     "tag": "Senat · Stadtentwicklung",
-     "title": "Senat bringt Bewerbung um die Weltausstellung Expo 2035 auf den Weg",
-     "text": "Der Berliner Senat hat beschlossen, das Bewerbungsverfahren für die Expo 2035 einzuleiten. Die Bewerbung muss beim Bureau International des Expositions in Paris eingereicht werden und braucht die Unterstützung des Bundes; die Entscheidung über den Ausrichter fällt 2028. Als Gelände ist das Gewerbegebiet Buchholz-Nord in Pankow vorgesehen, Brandenburg hatte sich laut rbb24 zuvor aus der Bewerbung zurückgezogen.",
-     "source": "rbb24 (Expo), 9.12.",
-     "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-expo-2035-senat-beschluss-ausrichtung-pankow.html"
+     "tag": "Bezirke · Landespolitik · Stadtentwicklung",
+     "title": "Urban Aykal wird erster grüner Bürgermeister von Steglitz-Zehlendorf – Senat startet Bewerbung um die Expo 2035",
+     "text": "Die Bezirksverordneten haben Urban Aykal (Grüne) zum Bürgermeister von Steglitz-Zehlendorf gewählt; getragen wird er von einer grün-rot-roten Zählgemeinschaft. Der Senat hat beschlossen, das Bewerbungsverfahren für die Weltausstellung 2035 einzuleiten; als Gelände ist das Gewerbegebiet Buchholz-Nord in Pankow vorgesehen, die Entscheidung über den Ausrichter fällt 2028. Nach einem weiteren rbb24-Bericht sieht der Senat Russland hinter einem Versuch, vor der Berlin-Wahl 2026 Einfluss zu nehmen.",
+     "source": "rbb24 (Steglitz-Zehlendorf), 9.12.",
+     "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-steglitz-zehlendorf-urban-aykal-buergermeister-wahl.html"
     },
     {
      "tag": "Feuerwehr · Justiz · Polizei",
@@ -109,23 +109,23 @@
     {
      "tag": "USA · Haushalt",
      "title": "US-Senat: Haushaltspaket der Republikaner scheitert mit 45 zu 50 Stimmen an der ersten Hürde – Shutdown-Frist in der Nacht zu Samstag",
-     "text": "Für den Verfahrensschritt wären 60 Stimmen nötig gewesen; abgestimmt wurde am Mittwoch um 17:48 Uhr Ostküstenzeit (23:48 Uhr MEZ). Die Demokraten bemängeln unter anderem, dass es keine Einigung über Grenzen für die Mittel des Iran-Kriegs gibt. Mehrheitsführer John Thune will an einem eigenen Senatspaket festhalten und ließ offen, ob er den schlankeren Übergangsetat aufgreift, den das Repräsentantenhaus zuvor mit 344 zu 74 Stimmen gebilligt hatte und der die Regierung bis 19. März finanziert. Ohne gleichlautenden Beschluss beider Kammern läuft die Finanzierung mit Ablauf des Freitags aus.",
+     "text": "Für den Verfahrensschritt wären 60 Stimmen nötig gewesen; die Demokraten lehnten das noch unfertige Großpaket ab, das den Haushalt unter anderem mit dem Verteidigungsetat und einem Agrargesetz verbindet. Das Repräsentantenhaus hatte zuvor mit 344 zu 74 Stimmen einen schlankeren Übergangsetat gebilligt, der die Regierung bis 19. März finanziert; ob Mehrheitsführer John Thune ihn im Senat aufgreift, ist offen. Präsident Trump hat laut Yahoo News gedroht, bei einem Shutdown Auslandshilfen zu stoppen, auch für die Ukraine. Ohne gleichlautenden Beschluss beider Kammern läuft die Finanzierung mit Ablauf des Freitags aus.",
      "source": "GSM Global News (Senatsabstimmung), 9.12.",
      "url": "https://gsmglobalnews.com/article/d20261209-rt1625-senatecr1.html"
     },
     {
      "tag": "Israel · Knesset",
-     "title": "Eisenkot einigt sich mit Ultraorthodoxen – Vertrauensabstimmung heute um 16:30 Uhr MEZ",
-     "text": "Gadi Eisenkot hat eine Koalitionsvereinbarung mit der Partei Vereinigtes Thora-Judentum unterzeichnet; sein Lager kommt damit laut tagesschau.de auf 54 der 120 Sitze, das Lager von Benjamin Netanjahu auf 46. Für die Vertrauensabstimmung genügt eine einfache Mehrheit, die arabischen Parteien haben Unterstützung signalisiert. Die Abstimmung ist laut Times of Israel für Donnerstag, 17:30 Uhr Ortszeit, angesetzt. Zuvor hatte das Parlament mit 65 zu 44 Stimmen wesentliche Teile der Justizreform zurückgenommen.",
-     "source": "tagesschau.de (Koalition), 9.12.",
-     "url": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html"
+     "title": "Machtwechsel in Israel möglich: Knesset stimmt heute um 16:30 Uhr MEZ über Regierung Eisenkot ab",
+     "text": "Gadi Eisenkot hat sich mit der Partei Vereinigtes Thora-Judentum geeinigt und kommt laut tagesschau.de auf 54 der 120 Sitze; für die Vertrauensabstimmung genügt eine einfache Mehrheit, es wäre eine Minderheitsregierung. Den Ultraorthodoxen sagte er einen neuen Gesetzentwurf zum Wehrdienst zu; außerdem will er das Regierungsversagen beim Hamas-Angriff vom Oktober 2023 untersuchen lassen und die Siedlungspolitik ändern. Die Abstimmung ist laut Times of Israel für 17:30 Uhr Ortszeit angesetzt. Zuvor hatte das Parlament mit 65 zu 44 Stimmen wesentliche Teile der Justizreform zurückgenommen.",
+     "source": "tagesschau.de (Abstimmung), 10.12.",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"
     },
     {
      "tag": "Saudi-Arabien · Iran · Golf",
-     "title": "Nach Huthi-Angriff auf Riad mit 13 Verletzten: Katar und Ägypten verurteilen den Beschuss, Iran meldet Tankerbrand in der Straße von Hormus",
-     "text": "Ein Geschoss hatte in der Nacht zu Mittwoch einen Wolkenkratzer in Riad getroffen; 13 Menschen wurden verletzt. Katar und Ägypten verurteilten den Angriff. Iran meldete laut Al Jazeera, ein Öltanker sei in der Straße von Hormus auf eine Mine gelaufen und in Brand geraten. Irans oberster Führer Modschtaba Chamenei warf den USA und Israel vor, Zwietracht im Land zu säen; die USA hatten zuvor neue Sanktionen verhängt. Der Preis für Nordseeöl der Sorte Brent fiel am Mittwoch um 1,2 % auf 89,70 $ je Fass.",
-     "source": "Gulf News (Überblick), 9.12.",
-     "url": "https://gulfnews.com/uae/middle-east-war-8-things-uae-residents-need-to-know-tonight-december-9-1.500777389"
+     "title": "Nach Huthi-Angriff auf Riad mit 13 Verletzten: Saudi-Arabien zeigt Schäden am Kingdom Tower, Tankerbrand in der Straße von Hormus",
+     "text": "Ein Geschoss der Huthi hatte in der Nacht zu Mittwoch den Kingdom-Centre-Turm in Riad getroffen; 13 Menschen wurden verletzt. Saudi-Arabien veröffentlichte laut The National Bilder der Schäden, Katar und Ägypten verurteilten den Angriff. Iran meldete laut Al Jazeera, ein Öltanker sei in der Straße von Hormus auf eine Mine gelaufen und in Brand geraten; The National berichtet zudem von einem US-Angriff auf eine iranische Seedrohne, die dort Minen gelegt haben soll. Die USA hatten zuvor neue Sanktionen gegen Iran verhängt. Nordseeöl der Sorte Brent notierte am Donnerstagmorgen laut investingLive wenig verändert nahe 90 $ je Fass.",
+     "source": "The National (Liveblog), 9.12.",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/09/live-latest-images-saudi-arabia-kingdom-tower-riyadh-houthi-attack/"
     },
     {
      "tag": "Libanon",
@@ -136,10 +136,10 @@
     },
     {
      "tag": "Kurz notiert",
-     "title": "WHO meldet starken Anstieg der Malaria-Fälle – weniger getötete Journalisten, Chinas Inflation bei 0,6 %",
-     "text": "Die Weltgesundheitsorganisation verzeichnet einen starken Anstieg der Malaria-Fälle, besonders in Äthiopien und Nigeria. Reporter ohne Grenzen zählt weltweit deutlich weniger getötete Journalisten, vor allem weil im Gazastreifen weniger Medienschaffende starben. In China ging die Jahresrate der Verbraucherpreise im November wie erwartet auf 0,6 % zurück.",
-     "source": "tagesschau.de (WHO), 9.12.",
-     "url": "https://www.tagesschau.de/ausland/europa/who-weltmalariareport-100.html"
+     "title": "KI-gestützte Angriffe treffen Arbeitslosensysteme in mindestens 17 US-Bundesstaaten – WHO meldet mehr Malaria-Fälle, Hongkong erhöht Leitzins",
+     "text": "Laut einem von investingLive zitierten AP-Bericht haben KI-gestützte Cyberangriffe die Systeme der Arbeitslosenversicherung in mindestens 17 US-Bundesstaaten getroffen. Die Weltgesundheitsorganisation verzeichnet einen starken Anstieg der Malaria-Fälle, besonders in Äthiopien und Nigeria; Reporter ohne Grenzen zählt weltweit deutlich weniger getötete Journalisten. Hongkongs Währungsbehörde zog mit der Fed gleich und hob ihren Leitzins auf 4,50 % an; in Japan stiegen die Großhandelspreise im November um 7,7 % zum Vorjahr.",
+     "source": "investingLive (Asien-Überblick), 10.12.",
+     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/"
     }
    ]
   },
@@ -148,55 +148,55 @@
    "title": "Krypto & Finanzen",
    "items": [
     {
-     "tag": "Fed · Zinsen · Börsen",
-     "title": "Fed erhöht Leitzins auf 4,00–4,25 % und signalisiert zwei weitere Schritte für 2027 – Wall Street schließt nach Schwankungen fast unverändert",
-     "text": "Die US-Notenbank hat den Leitzins mit 12 zu 0 Stimmen um 25 Basispunkte angehoben, die zweite Erhöhung seit September; im Mittel erwarten die Notenbanker Ende 2027 einen Leitzins von 4,6 %. Der S&P 500 lag danach zeitweise bis zu 1,4 % im Minus, erholte sich aber bis Handelsschluss: Der Dow Jones schloss bei 50.735,17 Punkten (−0,01 %), der S&P 500 praktisch unverändert, der Nasdaq Composite rund 0,2 % höher; die zehnjährige US-Rendite lag zuletzt bei etwa 4,94 %. Nach Börsenschluss meldete Broadcom einen Quartalsumsatz von 35,4 Mrd. $ (+97 %), davon 22,3 Mrd. $ mit KI-Halbleitern; die Adobe-Aktie fiel laut aktiencheck.de nachbörslich um rund 7 %. Präsident Trump kritisierte die Erhöhung und verlangte erneut eine Senkung.",
-     "source": "aktiencheck.de (Handelsschluss), 9.12.",
-     "url": "https://aktiencheck.de/artikel/dow-jones-check-zum-handelsschluss-cisco-nike-und-nvidia-trotzen-der-fed",
-     "impact": "Der Zinsschritt war erwartet, der straffere Pfad für 2027 belastet Risikoanlagen grundsätzlich. Dass Aktien die Verluste aufholten und der Dollar nach anfänglichem Anstieg drehte, nahm aber Druck vom Kryptomarkt. Die nächste Fed-Sitzung ist am 27. Januar 2027."
+     "tag": "Fed · Inflation · Börsen",
+     "title": "Nach der Fed-Erhöhung auf 4,00–4,25 %: Asiens Börsen überwiegend im Plus, US-Futures schwächer – heute US-Verbraucherpreise",
+     "text": "Die US-Notenbank hat den Leitzins am Mittwoch mit 12 zu 0 Stimmen um 25 Basispunkte angehoben und im Mittel zwei weitere Schritte für 2027 signalisiert; der Dow Jones schloss bei 50.735,17 Punkten (−0,01 %). In Asien stieg der Nikkei laut investingLive um rund 1 % auf etwa 59.940 Punkte, der Kospi um rund 2 %, der Hang Seng blieb fast unverändert; die Futures auf den Nasdaq 100 lagen etwa 1 %, die auf den S&P 500 etwa 0,7 % im Minus, Gold fiel um rund 1 % auf etwa 3.790 $. Für die US-Verbraucherpreise im November (14:30 Uhr MEZ) werden −0,1 % zum Vormonat und unverändert 3,7 % zum Vorjahr erwartet, bei der Kernrate +0,2 % und ein Anstieg auf 2,9 % nach 2,6 %. Die Terminmärkte preisen eine weitere Erhöhung im Januar mit etwa 77 % ein.",
+     "source": "investingLive (Asien-Überblick), 10.12.",
+     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/",
+     "impact": "Die Kernrate entscheidet, ob der Markt eine Zinserhöhung im Januar vollständig einpreist. Ein Monatswert von 0,3 % oder mehr würde laut investingLive Renditen und Dollar stützen, was Risikoanlagen wie Krypto üblicherweise belastet; ein schwächerer Wert würde Druck nehmen."
     },
     {
      "tag": "Markt",
-     "title": "Bitcoin wieder über 50.000 $ – zuletzt 50.066 $, Ether bei 1.501 $",
-     "text": "BTC-Echo zeigte um 01:28 Uhr MEZ 50.066 $ (46.001 €) für Bitcoin; der Euro-Kurs lag 5,42 % über dem Stand vor 24 Stunden und 15,38 % unter dem vor sieben Tagen. Ether stand bei 1.500,99 $ (1.379,13 €), 4,68 % höher in 24 Stunden und 9,14 % tiefer in sieben Tagen. Direkt nach dem Fed-Entscheid war Bitcoin unter 50.000 $ gefallen und stieg laut CoinDesk während der Pressekonferenz und zum US-Börsenschluss wieder darüber. Binnen 24 Stunden wurden laut aktiencheck.de Krypto-Positionen im Wert von mehr als 471 Mio. $ zwangsaufgelöst, überwiegend Wetten auf fallende Kurse; die Aktien von Strategy und Coinbase legten je rund 9 % zu.",
-     "source": "BTC-Echo (Bitcoin, 01:28 Uhr MEZ), 10.12.",
+     "title": "Bitcoin wieder unter 50.000 $ – zuletzt 48.694 $, Ether bei 1.479 $",
+     "text": "BTC-Echo zeigte um 06:29 Uhr MEZ 48.694 $ (44.741 €) für Bitcoin; der Euro-Kurs lag 2,15 % über dem Stand vor 24 Stunden und 17,69 % unter dem vor sieben Tagen, die Spanne der letzten 24 Stunden reichte von 43.591 € bis 46.851 €. Ether stand um 06:19 Uhr bei 1.479,43 $ (1.359,18 €), 4,20 % höher in 24 Stunden und 10,46 % tiefer in sieben Tagen. Um 01:28 Uhr hatte Bitcoin noch bei 50.066 $ gelegen. Binnen 24 Stunden bis Mittwochabend wurden laut aktiencheck.de Krypto-Positionen im Wert von mehr als 471 Mio. $ zwangsaufgelöst, überwiegend Wetten auf fallende Kurse.",
+     "source": "BTC-Echo (Bitcoin, 06:29 Uhr MEZ), 10.12.",
      "url": "https://www.btc-echo.de/kurs/bitcoin/",
-     "impact": "Die Erholung vom Rutsch der Vorwoche hat den Fed-Entscheid überstanden, ein Teil des Anstiegs geht aber auf aufgelöste Short-Positionen zurück. Der Wochenverlust bleibt deutlich; die US-Verbraucherpreise heute um 14:30 Uhr MEZ sind der nächste Impuls."
+     "impact": "Die Marke von 50.000 $ hat nach dem Fed-Entscheid nicht gehalten, der Kurs liegt aber weiter über dem Stand vom Vortag. Der Wochenverlust bleibt deutlich; die US-Verbraucherpreise um 14:30 Uhr MEZ sind der nächste Impuls."
     },
     {
-     "tag": "ETF-Flüsse",
-     "title": "Bitcoin-ETFs nahmen am Dienstag 418 Mio. $ ein, größter Tageszufluss seit 21. Oktober – Ether-ETFs mit Abflüssen",
-     "text": "Die US-Spot-Bitcoin-ETFs verzeichneten am Dienstag laut The Block Nettozuflüsse von 418,13 Mio. $; Fidelitys FBTC nahm 298,19 Mio. $ ein, BlackRocks IBIT 135,86 Mio. $. Am Montag waren es 213,88 Mio. $, nach Abflüssen von 715,61 Mio. $ am 3. und 535,6 Mio. $ am 4. Dezember. Aus den Ether-ETFs flossen am Dienstag netto 10,4 Mio. $ ab. Im November hatten die Bitcoin-ETFs mit rund 6,2 Mrd. $ einen Rekordabfluss verbucht. Zahlen für Mittwoch, den Tag des Fed-Entscheids, liegen noch nicht vor.",
-     "source": "The Block, 9.12.",
-     "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
-     "impact": "Zwei Zuflusstage in Folge zeigen, dass institutionelle Käufer vor dem Fed-Entscheid zurückkamen. Ob das nach dem strafferen Zinsausblick anhält, zeigen erst die Mittwochsdaten."
+     "tag": "Tech · KI · Nasdaq",
+     "title": "Nvidia hält hohe Strafen wegen Taiwan-Lieferungen für möglich – Broadcom mit starkem Ausblick, Nscale bremst Rechenzentrumsbau",
+     "text": "Nvidia warnt im Quartalsbericht vor möglichen hohen Strafen wegen Lieferungen an einen nicht genannten Kunden in Taiwan, die gegen US-Exportkontrollen verstoßen könnten; der Umsatz in Taiwan hat sich laut tagesschau.de in neun Monaten auf 69,3 Mrd. $ mehr als verdoppelt. Der Konzern räumt Schwächen bei internen Kontrollen ein und kürzt das Gehalt von Chef Jensen Huang auf einen Dollar; Huang soll heute vor US-Abgeordneten erscheinen. Broadcom meldete 35,4 Mrd. $ Quartalsumsatz (+97 %) und stellt laut investingLive rund 38,7 Mrd. $ für das laufende Quartal in Aussicht. Der KI-Infrastrukturanbieter Nscale fährt den Bau eines Rechenzentrums in West Virginia zurück, bis die Finanzierung steht, und gab eine Übernahme für 1,65 Mrd. $ auf.",
+     "source": "tagesschau.de (Nvidia), 10.12.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
+     "impact": "Krypto bewegt sich häufig mit den Tech-Werten. Zweifel an der Finanzierung des KI-Ausbaus und die Ermittlungen bei Nvidia drücken auf die Nasdaq-Futures und damit auf die Risikostimmung, Broadcoms Zahlen wirken dem entgegen."
     },
     {
-     "tag": "Regulierung · Verschlüsselung",
-     "title": "USA öffnen betriebliche Altersvorsorge für Fonds mit Krypto-Bezug – Anthropic schränkt Claude bei Kryptografie-Angriffen ein",
-     "text": "Das US-Arbeitsministerium hat seine Regel zu alternativen Anlagen in 401(k)-Plänen finalisiert; Arbeitgeber können damit auch aktiv gemanagte Fonds mit digitalen Vermögenswerten anbieten, müssen aber unter anderem Liquidität und Bewertung prüfen. Anthropic hat seine Nutzungsrichtlinie geändert und untersagt den Einsatz von Claude für neue Angriffe auf verbreitete Kryptografie. Die BaFin verlangt von Finanzunternehmen bis 30. Juni 2027 einen Fahrplan für quantensichere Verschlüsselung.",
-     "source": "BTC-Echo (401(k)-Regel), 9.12.",
-     "url": "https://www.btc-echo.de/news/usa-oeffnen-die-betriebliche-altersvorsorge-fuer-bitcoin-fonds-242279/",
-     "impact": "Die 401(k)-Regel öffnet langfristig einen großen Kapitalpool, es geht aber um regulierte Fonds und nicht um Direktkäufe. Die Sorge um die Verschlüsselung, Auslöser des Kurssturzes der Vorwoche, bleibt ein offenes Thema."
+     "tag": "ETF-Flüsse · Regulierung",
+     "title": "Digitaler Euro soll 2029 kommen – Bitcoin-ETFs mit 418 Mio. $ Zufluss am Dienstag, USA öffnen 401(k)-Pläne für Krypto-Fonds",
+     "text": "EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt: Er soll das Bargeld ergänzen, im ganzen Euroraum angenommen werden und auch ohne Internetverbindung funktionieren; die EZB plant für nächstes Jahr ein Pilotprojekt. Die US-Spot-Bitcoin-ETFs verzeichneten am Dienstag laut The Block Nettozuflüsse von 418,13 Mio. $ nach 213,88 Mio. $ am Montag; Zahlen für Mittwoch, den Tag des Fed-Entscheids, lagen am Morgen noch nicht vor. Das US-Arbeitsministerium hat seine Regel finalisiert, nach der Arbeitgeber in 401(k)-Plänen auch aktiv gemanagte Fonds mit digitalen Vermögenswerten anbieten können. Anthropic untersagt den Einsatz von Claude für neue Angriffe auf verbreitete Kryptografie.",
+     "source": "tagesschau.de (Digitaler Euro), 10.12.",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-digitaler-euro-100.html",
+     "impact": "Der digitale Euro ist staatliches Zentralbankgeld und kein Krypto-Asset, er zielt auf den Zahlungsverkehr und die Unabhängigkeit von US-Anbietern. Für den Markt wichtiger sind kurzfristig die ETF-Daten vom Mittwoch: Sie zeigen, ob die Rückkehr institutioneller Käufer den strafferen Zinsausblick übersteht."
     },
     {
      "tag": "Termin",
-     "title": "Do 10.12.: US-Verbraucherpreise, Vertrauensabstimmung in Israel",
-     "text": "Um 14:30 Uhr MEZ kommen die US-Verbraucherpreise für November, dazu die wöchentlichen Erstanträge auf Arbeitslosenhilfe. Die Knesset stimmt laut Times of Israel um 16:30 Uhr MEZ über die Regierung Eisenkot ab. In Bernau bleiben Schulen und Kitas geschlossen.",
+     "title": "Do 10.12.: US-Verbraucherpreise, Vertrauensabstimmung in Israel, Länderchefs beim Kanzler",
+     "text": "Die Schweizerische Nationalbank entscheidet um 09:30 Uhr MEZ; erwartet wird ein unveränderter Leitzins von 0 %. Um 14:30 Uhr MEZ kommen die US-Verbraucherpreise für November und die wöchentlichen Erstanträge auf Arbeitslosenhilfe. Die Knesset stimmt laut Times of Israel um 16:30 Uhr MEZ über die Regierung Eisenkot ab. Die Ministerpräsidentenkonferenz tagt erstmals mit Ulrich Siegmund, Nvidia-Chef Huang soll vor US-Abgeordneten erscheinen. In Bernau bleiben Schulen und Kitas geschlossen.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
-     "title": "Fr 11.12.: Frist im US-Haushaltsstreit, Optionsverfall",
-     "text": "Die laufende Finanzierung der US-Regierung endet in der Nacht zu Samstag; ohne Einigung von Repräsentantenhaus und Senat droht ein Shutdown. Am Kryptomarkt laufen Optionen aus. In Berlin enden die abendlichen Sperrungen auf der Ringbahn.",
+     "title": "Fr 11.12.: Frist im US-Haushaltsstreit, Fed-Redner, Optionsverfall",
+     "text": "Die laufende Finanzierung der US-Regierung endet in der Nacht zu Samstag; ohne Einigung von Repräsentantenhaus und Senat droht ein Shutdown. Die Fed-Vertreter Goolsbee, Barkin, Waller und Cook äußern sich erstmals nach Zinsentscheid und Inflationsdaten. Am Kryptomarkt laufen Optionen aus. In Berlin enden die abendlichen Sperrungen auf der Ringbahn.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
-     "title": "14.–18.12.: Räumungstermin in der Rigaer Straße, EZB, Bundesrat",
-     "text": "Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße 94 geräumt werden. Die EZB entscheidet am 17. Dezember, die Bank of Japan tagt am 17. und 18. Dezember. Am 18. Dezember befasst sich der Bundesrat mit dem Länderantrag zur Prüfung eines AfD-Verbotsverfahrens.",
+     "title": "14.–18.12.: Räumungstermin in der Rigaer Straße, EZB, Bank of Japan, Bundesrat",
+     "text": "Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße 94 geräumt werden. Die EZB entscheidet am 17. Dezember; von der Bank of Japan erwarten laut einer Reuters-Umfrage alle 70 befragten Ökonomen am 18. Dezember eine Erhöhung auf 1,5 %. Am 18. Dezember befasst sich der Bundesrat mit dem Länderantrag zur Prüfung eines AfD-Verbotsverfahrens.",
      "source": "",
      "url": ""
     }

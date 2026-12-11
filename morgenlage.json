@@ -1,18 +1,18 @@
 {
  "date": "Freitag, 11. Dezember 2026",
- "stand": "01:43",
+ "stand": "06:48",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "46.859 $",
-   "change": "−5,58 % in 24 h (Stand 11.12., 01:28 MEZ · BTC-Echo (43.460 €); −11,27 % in sieben Tagen)",
+   "value": "46.699 $",
+   "change": "−3,00 % in 24 h (Stand 11.12., 06:29 MEZ · BTC-Echo (43.341 €); −11,51 % in sieben Tagen)",
    "dir": "down"
   },
   {
    "label": "Ether",
    "value": "1.449 $",
-   "change": "−2,55 % in 24 h (Stand 11.12., 01:28 MEZ · BTC-Echo (1.448,86 $; 1.344,09 €); −10,10 % in sieben Tagen)",
+   "change": "−0,97 % in 24 h (Stand 11.12., ca. 06:40 MEZ · BTC-Echo (1.449,02 $; 1.344,83 €); −10,06 % in sieben Tagen)",
    "dir": "down"
   },
   {
@@ -29,9 +29,9 @@
   }
  ],
  "brief": [
-  "Krypto und Märkte: Die Wall Street hat am Donnerstag den schwächsten Tag seit Anfang November erlebt: Der Dow schloss 3,13 % tiefer bei 49.148,59 Punkten (−1.587 Punkte), der S&P 500 verlor 2,91 % und der Nasdaq 3,03 %. Auslöser waren die Zinserhöhung der Fed, die weiter hohe Inflation und Zweifel an der Finanzierung des KI-Ausbaus. Bitcoin fiel in der Nacht auf ein neues 24-Stunden-Tief und stand um 01:28 Uhr MEZ bei 46.859 $ (−5,58 %, BTC-Echo), Ether bei 1.449 $ (−2,55 %).",
-  "Bund und Wirtschaft: SPD-Chef Lars Klingbeil hat nach ARD-Informationen Bremens Bürgermeister Bovenschulte eine Kandidatur für den Parteivorsitz beim Parteitag im Januar angetragen; Manuela Schwesig hatte ihre Kandidatur bereits am Mittwochabend erklärt. Nach der ersten Ministerpräsidentenkonferenz mit einem AfD-Regierungschef sprach Kanzler Merz von einem Treffen, das „normal und unnormal zugleich“ gewesen sei. Der Dax schloss 1,43 % tiefer bei 25.605 Punkten.",
-  "Berlin und Welt: Israels neuer Premier Gadi Eisenkot ist nach dem 58-zu-50-Votum der Knesset vereidigt; Merz, Macron und von der Leyen sprachen von einem Neuanfang in den Beziehungen, Netanjahu kündigte an, die Regierung aus der Opposition heraus zu Fall bringen zu wollen. Der US-Senat stimmt am Freitag über den Übergangsetat ab, auch Demokraten-Chef Schumer nannte ihn einen gangbaren Weg. In Berlin ist nach den Schüssen von Tegel ein 30-Jähriger gefasst; in der Nacht drohen Frost und Glätte, am Freitag Schneeschauer."
+  "Krypto und Märkte: Der Kursrutsch der Wall Street (Dow −3,13 %, S&P 500 −2,91 %, Nasdaq −3,03 %) hat am Freitagmorgen Asien erfasst: Der Nikkei fiel laut AP um 3 % auf 58.020 Punkte, der Kospi um 4,3 %, Taiwans Leitindex um 5,1 %. Bitcoin stand um 06:29 Uhr MEZ bei 46.699 $ (−3,00 % in 24 Stunden, BTC-Echo), Ether bei 1.449 $ (−0,97 %). Die Bitcoin-ETFs verzeichneten am Donnerstag nach vorläufigen Farside-Daten erstmals seit drei Tagen Abflüsse (−86,3 Mio. $, noch ohne BlackRock).",
+  "Bund und Wirtschaft: Der Bundestag stimmt heute über die Pflegereform ab: Der Beitragssatz bleibt bei 3,6 %, Kinderlose sollen 4,5 % zahlen, die beitragsfreie Mitversicherung von Ehepartnern endet 2028. SPD-Chef Klingbeil hat nach ARD-Informationen Bremens Bürgermeister Bovenschulte die Kandidatur für den Parteivorsitz angetragen. Laut WDR und NDR ermittelt die Europäische Staatsanwaltschaft gegen den AfD-Europaabgeordneten Arno Bausemer aus Sachsen-Anhalt; er weist die Vorwürfe zurück.",
+  "Berlin und Welt: Israels neue Regierung unter Gadi Eisenkot hat in ihrer ersten Sitzung ein achtköpfiges Sicherheitskabinett gebilligt; US-Präsident Trump gratulierte telefonisch. Der US-Senat stimmt heute über den Übergangsetat ab, die Finanzierung läuft um Mitternacht Washingtoner Zeit aus. In Berlin-Gesundbrunnen mussten nach einem Wohnungsbrand 32 Menschen ihr Haus verlassen; für heute sagt der Wetterdienst Schneeregen und Schneeschauer voraus, in der Nacht zu Samstag kann es glatt werden."
  ],
  "sections": [
   {
@@ -39,30 +39,30 @@
    "title": "Deutschland",
    "items": [
     {
+     "tag": "Bundestag · Pflege",
+     "title": "Bundestag stimmt heute über die Pflegereform ab – Kinderlose sollen 4,5 % zahlen",
+     "text": "Das Pflegeneuordnungsgesetz soll ab 2027 die Beiträge stabilisieren und ein für 2027 erwartetes Defizit von 7,6 Mrd. € ausgleichen. Der allgemeine Beitragssatz bleibt laut tagesschau bei 3,6 %, für Kinderlose steigt er auf 4,5 %; die Beitragsbemessungsgrenze wird angehoben, und Arbeitgeber zahlen künftig auch für Minijobber ein. Die beitragsfreie Mitversicherung von Ehepartnern endet 2028, dann fällt ein Zuschlag von 0,52 % an. Am Donnerstag hatte der Bundestag bereits das neue Baurecht mit verlängertem „Bau-Turbo“ bis 2033, die EEG-Reform mit dem Netzpaket und mehr Lärmschutz an Flughäfen beschlossen.",
+     "source": "tagesschau.de (Pflegereform, 05:15 Uhr), 11.12.",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html"
+    },
+    {
      "tag": "SPD · Parteien",
      "title": "ARD: Klingbeil trägt Bovenschulte die Kandidatur für den SPD-Vorsitz an – Schwesig tritt bereits an",
-     "text": "SPD-Chef Lars Klingbeil erwägt nach Informationen des ARD-Hauptstadtstudios einen Rückzug vom Parteivorsitz und hat Bremens Bürgermeister Andreas Bovenschulte angeboten, beim Parteitag im Januar zu kandidieren. Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig hatte ihre Kandidatur am Mittwochabend erklärt; ob beide gemeinsam antreten, ist laut Tagesspiegel offen. Dem Bericht zufolge könnte der Vorstoß auch darauf zielen, Hubertus Heil als Nachfolger zu verhindern. Klingbeil selbst hat sich öffentlich nicht geäußert. Der frühere Thüringer CDU-Chef Mike Mohring wehrt sich unterdessen gegen den von seiner Partei angestrebten Ausschluss, nachdem er Staatssekretär in Siegmunds Regierung geworden ist.",
+     "text": "SPD-Chef Lars Klingbeil erwägt nach Informationen des ARD-Hauptstadtstudios einen Rückzug vom Parteivorsitz und hat Bremens Bürgermeister Andreas Bovenschulte angeboten, beim Parteitag im Januar zu kandidieren. Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig hatte ihre Kandidatur am Mittwochabend erklärt; ob beide gemeinsam antreten, ist laut Tagesspiegel offen. Dem Bericht zufolge könnte der Vorstoß auch darauf zielen, Hubertus Heil als Nachfolger zu verhindern. Klingbeil selbst hat sich öffentlich nicht geäußert.",
      "source": "tagesschau.de (Klingbeil), 10.12.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html"
     },
     {
      "tag": "Länder · AfD",
-     "title": "Merz nach der ersten Ministerpräsidentenkonferenz mit AfD-Regierungschef: „normal und unnormal zugleich“ – 15 von 16 Ländern einig",
-     "text": "Beim Treffen im Kanzleramt fragte Sachsen-Anhalts Ministerpräsident Ulrich Siegmund (AfD) laut Euronews nach den Positionen zur Ukraine, was zu einem kurzen Schlagabtausch führte; Merz sprach danach von einer guten Konferenz unter schwierigen Umständen. Bei den Sachthemen waren sich 15 der 16 Länderchefs einig, unter anderem soll Deutschland eine einheitliche Stromgebotszone behalten. Rheinland-Pfalz’ Regierungschef Gordon Schnieder (CDU) sagte in den tagesthemen, Konferenzen mit AfD-Beteiligung dürften nicht zur Normalität werden. Die AfD-Fraktion in Magdeburg hat beantragt, sieben Rundfunkstaatsverträge zum 31. Dezember 2029 zu kündigen; sie hält 39 von 83 Sitzen und braucht dafür Stimmen anderer Fraktionen. Finanzminister Peter Kurth hat eine Haushaltssperre verhängt.",
-     "source": "Euronews (Treffen mit Merz), 10.12.",
-     "url": "https://de.euronews.com/2026/12/10/merz-trifft-auf-siegmund-streit-uber-ukraine-hilfe"
-    },
-    {
-     "tag": "Bundestag · Bauen · Energie",
-     "title": "Bundestag beschließt neues Baurecht sowie EEG-Reform und Netzpaket",
-     "text": "Mit den Stimmen der schwarz-roten Koalition hat der Bundestag das Baurecht geändert: Kommunen können neuen Wohnungen Vorrang vor Belangen des Naturschutzes geben, Umweltprüfungen sollen schneller gehen, und der „Bau-Turbo“ wird bis 2033 verlängert. Ebenfalls verabschiedet wurden nach monatelangen Verhandlungen in der Koalition die Reform des Erneuerbare-Energien-Gesetzes und das Netzpaket mit neuen Regeln für Wind- und Solarstrom; kleine Solaranlagen werden laut tagesschau weiter gefördert.",
-     "source": "tagesschau.de (Baurecht), 10.12.",
-     "url": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html"
+     "title": "WDR/NDR: Europäische Staatsanwaltschaft ermittelt gegen AfD-Europaabgeordneten Bausemer – erste Ministerpräsidentenkonferenz mit Siegmund",
+     "text": "Nach Recherchen von WDR und NDR sollen der sachsen-anhaltische AfD-Europaabgeordnete Arno Bausemer und ein weiterer AfD-Abgeordneter Mitarbeiter wechselseitig angestellt haben; ein Mitarbeiter soll formal bei dem Kollegen beschäftigt gewesen sein, tatsächlich aber für Bausemer gearbeitet haben. Die Europäische Staatsanwaltschaft ermittelt, Bausemer nennt die Vorwürfe unbegründet. Bei der ersten Ministerpräsidentenkonferenz mit Sachsen-Anhalts Regierungschef Ulrich Siegmund (AfD) waren sich am Donnerstag 15 der 16 Länder in den Sachfragen einig; Kanzler Merz sprach von einem Treffen, das „normal und unnormal zugleich“ gewesen sei. Die AfD-Fraktion in Magdeburg will sieben Rundfunkstaatsverträge kündigen, Finanzminister Peter Kurth hat eine Haushaltssperre verhängt.",
+     "source": "tagesschau.de (Bausemer, 06:00 Uhr), 11.12.",
+     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/afd-sachsen-anhalt-vetternwirtschaft-102.html"
     },
     {
      "tag": "Wirtschaft · Börse · Justiz",
-     "title": "Dax schließt 1,43 % tiefer bei 25.605 Punkten – Anklage fordert 13 Jahre Haft für Ex-Wirecard-Chef Braun",
-     "text": "Zins- und KI-Sorgen haben den Dax am Donnerstag auf 25.605,05 Punkte gedrückt (−1,43 %), der MDax verlor 0,99 % auf 30.319,86 Punkte; nach dem Frankfurter Handelsschluss weiteten die US-Börsen ihre Verluste noch auf rund drei Prozent aus. Schwächster Dax-Wert war SAP mit −3,4 % nach einem vorsichtigen Ausblick von Adobe. Im Wirecard-Prozess verlangt die Staatsanwaltschaft 13 Jahre Haft für den früheren Vorstandschef Markus Braun. Die Mercedes-Beschäftigten haben dem „Zukunftspaket“ zugestimmt: befristet 37,5 statt 35 Wochenstunden ohne Lohnausgleich, im Gegenzug bleiben alle deutschen Werke erhalten.",
+     "title": "Dax schloss 1,43 % tiefer bei 25.605 Punkten, Asiens Börsen geben am Morgen deutlich nach – 13 Jahre Haft für Ex-Wirecard-Chef Braun gefordert",
+     "text": "Zins- und KI-Sorgen haben den Dax am Donnerstag auf 25.605,05 Punkte gedrückt (−1,43 %), der MDax verlor 0,99 % auf 30.319,86 Punkte; schwächster Dax-Wert war SAP mit −3,4 %. Nach dem Frankfurter Handelsschluss weiteten die US-Börsen ihre Verluste auf rund drei Prozent aus, am Freitagmorgen fielen der Nikkei um 3 % und der Kospi um 4,3 %. Im Wirecard-Prozess verlangt die Staatsanwaltschaft 13 Jahre Haft für den früheren Vorstandschef Markus Braun. Die Mercedes-Beschäftigten haben dem „Zukunftspaket“ zugestimmt: befristet 37,5 statt 35 Wochenstunden ohne Lohnausgleich, im Gegenzug bleiben alle deutschen Werke erhalten.",
      "source": "onvista/dpa-AFX (Börsenschluss), 10.12.",
      "url": "https://www.onvista.de/news/2026/12-10-roundup-aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-0-10-26590336"
     }
@@ -73,25 +73,25 @@
    "title": "Berlin",
    "items": [
     {
-     "tag": "Polizei",
-     "title": "Schüsse in Tegel: 30-Jähriger in Mecklenburg-Vorpommern gefasst, Haftbefehl erlassen – zweite Festnahme nach Schusswaffentaten",
-     "text": "Eine Woche nach den Schüssen am Buddeplatz in Tegel, bei denen am 3. Dezember zwei Männer verletzt wurden, haben Fahnder einen 30-jährigen Verdächtigen im Landkreis Ludwigslust-Parchim festgenommen; ermittelt wird wegen eines versuchten Tötungsdelikts. Bereits am Donnerstagvormittag war in Nordrhein-Westfalen ein 24-Jähriger gefasst worden, der am 18. November in Schöneberg auf einen Mann geschossen und eine unbeteiligte 19-Jährige verletzt haben soll. Das Lagebild für 2025 zählt 67 große Ermittlungskomplexe der Organisierten Kriminalität (2024: 55).",
-     "source": "rbb24 (Tegel), 10.12.",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/festnahme-parchim-nach-schuessen-berlin-tegel-zwei-verletzte.html"
+     "tag": "Feuerwehr · Polizei",
+     "title": "Wohnungsbrand in Gesundbrunnen: 32 Menschen müssen Haus verlassen – nach Schüssen in Tegel 30-Jähriger gefasst",
+     "text": "Am Donnerstagabend stand in Gesundbrunnen eine Wohnung im fünften Stock eines achtgeschossigen Hauses in Vollbrand. Die Feuerwehr brachte laut t-online sieben Bewohner mit Fluchthauben ins Freie, zwei Menschen kamen leicht verletzt ins Krankenhaus; insgesamt mussten 32 Bewohner das Haus verlassen und kamen in einem Hotel unter. 56 Einsatzkräfte waren vor Ort, die Ursache ist unklar. Eine Woche nach den Schüssen am Buddeplatz in Tegel mit zwei Verletzten wurde ein 30-jähriger Verdächtiger im Landkreis Ludwigslust-Parchim festgenommen, ein Haftbefehl ist erlassen. Das Lagebild für 2025 zählt 67 große Ermittlungskomplexe der Organisierten Kriminalität (2024: 55).",
+     "source": "t-online (Brand, 03:29 Uhr), 11.12.",
+     "url": "https://berlin.t-online.de/region/berlin/id_101571978/wohnung-im-vollbrand-32-menschen-muessen-haus-in-berlin-verlassen.html"
+    },
+    {
+     "tag": "Wetter · Verkehr · Demos",
+     "title": "Schneeregen und Schneeschauer am Freitag, Glättegefahr in den Nächten – Großdemo am Samstag am Brandenburger Tor",
+     "text": "Der Deutsche Wetterdienst erwartet für Freitag in Berlin und Brandenburg 3 bis 5 Grad mit zeitweise Regen, Schneeregen und Schneeschauern, am Nachmittag und Abend sind einzelne Gewitter möglich. In der Nacht zu Samstag sinken die Werte auf 0 bis −2 Grad, es kann glatt werden; am Samstag sind 1 bis 3 Grad und weitere Schneeschauer vorhergesagt, am Sonntag Schnee und Schneeregen mit Glätte. Am Morgen zeigte rbb24 für Berlin 2 Grad. Auf der Ringbahn gibt es laut Berliner Kurier noch bis 11. Dezember abendliche Sperrungen. Für Samstag haben Campact und Fridays for Future am Brandenburger Tor eine Kundgebung gegen die Wahl Siegmunds mit 5.000 Teilnehmern angemeldet.",
+     "source": "Tagesspiegel/dpa (Wetter, 06:26 Uhr), 11.12.",
+     "url": "https://tagesspiegel.de/berlin/dpa-wettervorhersage-schnee-und-schneeregen-zum-dritten-advent-16394556.html"
     },
     {
      "tag": "Bezirke · Senat",
      "title": "Neue Bezirksbürgermeister: Filips (Linke) in Treptow-Köpenick, Aykal (Grüne) in Steglitz-Zehlendorf – Gutachten gegen Abriss des NS-Bunkers",
-     "text": "Die Bezirksverordneten von Treptow-Köpenick haben Guido Filips (Linke) mit 32 Ja- gegen 14 Nein-Stimmen bei acht Enthaltungen zum Bürgermeister gewählt; er folgt auf Oliver Igel (SPD), der das Amt 15 Jahre innehatte. In Steglitz-Zehlendorf wählte eine Zählgemeinschaft aus Grünen, SPD und Linken bereits am Mittwochabend den 52-jährigen Urban Aykal (Grüne), obwohl die CDU dort stärkste Kraft ist; deren Kandidat Tim Richter fiel bei der Wahl zum Stellvertreter mit 9 Ja- gegen 23 Nein-Stimmen durch. Der Verein Berliner Unterwelten hat ein Rechtsgutachten vorgelegt, nach dem der geplante Abriss des Bunkers unter der früheren Reichskanzlei rechtswidrig wäre; die Senatsbauverwaltung lehnt einen Erhalt ab.",
+     "text": "Die Bezirksverordneten von Treptow-Köpenick haben Guido Filips (Linke) mit 32 Ja- gegen 14 Nein-Stimmen bei acht Enthaltungen zum Bürgermeister gewählt; er folgt auf Oliver Igel (SPD), der das Amt 15 Jahre innehatte. In Steglitz-Zehlendorf wählte eine Zählgemeinschaft aus Grünen, SPD und Linken am Mittwochabend den 52-jährigen Urban Aykal (Grüne), obwohl die CDU dort stärkste Kraft ist. Der Verein Berliner Unterwelten hat ein Rechtsgutachten vorgelegt, nach dem der geplante Abriss des Bunkers unter der früheren Reichskanzlei rechtswidrig wäre; die Senatsbauverwaltung lehnt einen Erhalt ab. Berlin und Brandenburg wollen sich im Bundesrat dem Antrag anschließen, ein AfD-Verbotsverfahren prüfen zu lassen.",
      "source": "rbb24 (Treptow-Köpenick), 10.12.",
      "url": "https://www.rbb24.de/politik/berlin-wahl-2026/bvv/treptow-koepenick-guido-filips-linke-neuer-bezirksbuergermeister.html"
-    },
-    {
-     "tag": "Wetter · Verkehr · Demos",
-     "title": "Frost und Glätte in der Nacht, Schneeschauer am Freitag – Großdemo am Samstag am Brandenburger Tor",
-     "text": "Nach dem Regen sinken die Temperaturen in der Nacht zu Freitag laut Vorhersage auf bis zu null Grad, es kann glatt werden; rbb24 zeigte für Berlin in der Nacht 3 Grad, am Freitag sind Schneeschauer möglich. Auf der Ringbahn gibt es laut Berliner Kurier noch bis 11. Dezember abendliche Sperrungen. Bernau hat wieder Strom, Polizei und Techniker schließen Sabotage aus. Für Samstag haben Campact und Fridays for Future am Brandenburger Tor eine Kundgebung gegen die Wahl Siegmunds mit 5.000 Teilnehmern angemeldet. Berlin und Brandenburg wollen sich im Bundesrat dem Antrag anschließen, ein AfD-Verbotsverfahren prüfen zu lassen.",
-     "source": "Tagesspiegel/dpa (Wetter), 10.12.",
-     "url": "https://www.tagesspiegel.de/berlin/dpa-frost-und-schneefall-fur-berlin-und-brandenburg-vorausgesagt-16390292.html"
     },
     {
      "tag": "Justiz · Gesellschaft",
@@ -108,17 +108,17 @@
    "items": [
     {
      "tag": "Israel · Regierungswechsel",
-     "title": "Eisenkot als Premier vereidigt: Merz, Macron und von der Leyen sprechen von Neuanfang – Netanjahu will die Regierung stürzen",
-     "text": "Die Knesset hat die Regierung von Gadi Eisenkot mit 58 zu 50 Stimmen bestätigt; laut Axios enthielten sich elf Abgeordnete, darunter die arabische Vereinte Liste, während die Ra’am-Partei zustimmte und in den kommenden Wochen in die Koalition eintreten soll. Eisenkot kündigte an, binnen Tagen eine staatliche Untersuchungskommission zum 7. Oktober einzusetzen, Trumps Gaza-Plan umzusetzen und die Spaltung des Landes zu überwinden. Benjamin Netanjahu sprach von einer „Betrugsregierung“ und will sie als Oppositionsführer zu Fall bringen. Kanzler Merz, Frankreichs Präsident Macron und EU-Kommissionspräsidentin von der Leyen erklärten, sie setzten auf ein neues Kapitel in den Beziehungen; die US-Botschaft gratulierte und mahnte Fortschritte beim Gaza-Plan an, die Hamas kündigte an, ihren Kampf fortzusetzen.",
-     "source": "Axios (Vereidigung, Stand 22:21 Uhr MEZ), 10.12.",
-     "url": "https://www.axios.com/2026/12/10/israel-eisenkot-new-government-sworn-in"
+     "title": "Eisenkots Regierung billigt achtköpfiges Sicherheitskabinett – Trump gratuliert, Netanjahu kündigt Widerstand an",
+     "text": "Nach dem 58-zu-50-Votum der Knesset hat die Regierung von Gadi Eisenkot laut Times of Israel in ihrer ersten Sitzung ein achtköpfiges Sicherheitskabinett gebilligt; Außenminister Jair Lapid telefonierte erstmals mit US-Außenminister Marco Rubio. US-Präsident Trump gratulierte Eisenkot und sagte, er habe ihn ins Weiße Haus eingeladen; die israelische Mitteilung erwähnt keine Einladung, Al Jazeera berichtet von einem erwarteten Treffen in Mar-a-Lago bis Jahresende. Die Hamas verlangt, dass die neue Regierung Waffenruhe, Abzug und Hilfslieferungen vollständig einhält; die Palästinensische Autonomiebehörde hofft auf einen „echten Partner“ für eine Zweistaatenlösung. Benjamin Netanjahu will die Regierung als Oppositionsführer zu Fall bringen.",
+     "source": "Times of Israel (Liveblog), 11.12.",
+     "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
     },
     {
-     "tag": "USA · Haushalt · Handel",
-     "title": "US-Haushaltsstreit: Senat stimmt am Freitag über den Übergangsetat ab – Schumer nennt ihn einen gangbaren Weg",
-     "text": "Nachdem das größere Haushaltspaket im Senat mit 45 zu 50 Stimmen gescheitert war, lässt Mehrheitsführer John Thune am Freitag über den Übergangsetat des Repräsentantenhauses abstimmen, den die Kammer mit 344 zu 74 Stimmen beschlossen hatte; er reicht bis 19. März. Demokraten-Chef Chuck Schumer nannte den Entwurf laut HNGN „alles andere als perfekt“, aber einen gangbaren Weg, den der Senat nehmen solle. Ohne Einigung aller Senatoren auf einen Zeitplan könnte sich die Schlussabstimmung bis kurz vor Fristende ziehen: Die Finanzierung läuft in der Nacht zu Samstag um Mitternacht Washingtoner Zeit aus. Präsident Trump will laut tagesschau zudem die Zollpause mit China verlängern.",
-     "source": "Yahoo News (Senat, 22:08 Uhr MEZ), 10.12.",
-     "url": "https://www.yahoo.com/news/politics/articles/thune-scuttles-megabill-senate-votes-210824299.html"
+     "tag": "USA · Haushalt · Iran",
+     "title": "US-Senat stimmt heute über den Übergangsetat ab – Repräsentantenhaus fordert mit 213 zu 208 ein Ende des Iran-Kriegs",
+     "text": "Nachdem das größere Haushaltspaket im Senat mit 45 zu 50 Stimmen gescheitert war, lässt Mehrheitsführer John Thune heute über den Übergangsetat des Repräsentantenhauses abstimmen, den die Kammer mit 344 zu 74 Stimmen beschlossen hatte; er reicht bis 19. März. Die Finanzierung läuft in der Nacht zu Samstag um Mitternacht Washingtoner Zeit aus; verzögert sich die Abstimmung bis Samstag, wäre eine kurze formale Lücke möglich. Präsident Trump zeigte sich optimistisch, dass ein Stillstand vermieden wird. Das Repräsentantenhaus verabschiedete laut Times of Israel mit 213 zu 208 Stimmen eine nicht bindende Resolution, die ein Ende des Kriegs gegen Iran fordert, und lehnte mit 197 zu 224 eine Verfahrensregel für den Verteidigungshaushalt ab.",
+     "source": "NewsLantern/CBS News (Senat), 11.12.",
+     "url": "https://newslantern.com/news/27529/2026-12-11/senate-set-to-vote-on-house-passed-spending-bill-to-avert-government"
     },
     {
      "tag": "Russland · Ukraine",
@@ -130,16 +130,16 @@
     {
      "tag": "EU",
      "title": "Von der Leyen schließt dritte Amtszeit aus – EU verschiebt Haushaltsgipfel auf Januar",
-     "text": "EU-Kommissionspräsidentin Ursula von der Leyen steht nach eigenen Worten für eine dritte Amtszeit nicht zur Verfügung und will 2029 aufhören; sie wolle mehr Zeit mit Kindern und Enkeln verbringen. Die Entscheidung über den nächsten mehrjährigen EU-Haushalt, bei dem es um bis zu zwei Billionen Euro geht, fällt nicht mehr in diesem Jahr: Der Gipfel wurde auf die zweite Januarhälfte verlegt. Außerdem einigte sich die EU darauf, dass Militärtransporte im Krisenfall Vorrang auf der Schiene bekommen.",
+     "text": "EU-Kommissionspräsidentin Ursula von der Leyen steht nach eigenen Worten für eine dritte Amtszeit nicht zur Verfügung und will 2029 aufhören. Die Entscheidung über den nächsten mehrjährigen EU-Haushalt, bei dem es um bis zu zwei Billionen Euro geht, fällt nicht mehr in diesem Jahr: Der Gipfel wurde auf die zweite Januarhälfte verlegt. Außerdem einigte sich die EU darauf, dass Militärtransporte im Krisenfall Vorrang auf der Schiene bekommen.",
      "source": "tagesschau.de (von der Leyen), 10.12.",
      "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html"
     },
     {
      "tag": "Kurz notiert",
-     "title": "Trump droht Iran erneut – Kolumbiens Präsident entgeht offenbar Drohnenanschlag, November erstmals über zwei Grad",
-     "text": "US-Präsident Trump hat laut investingLive seine Drohungen gegen iranische Atomanlagen bekräftigt. In der kolumbianischen Stadt Pasto explodierte nahe dem Hubschrauberlandeplatz von Präsident Abelardo de la Espriella eine Drohne, eine Frau wurde getötet. Die globale Durchschnittstemperatur lag im November laut dem EU-Klimadienst Copernicus erstmals mehr als zwei Grad über dem vorindustriellen Niveau. In Stockholm und Oslo wurden die Nobelpreise verliehen, unter den Geehrten sind zwei Deutsche.",
-     "source": "investingLive (Öl, Iran), 10.12.",
-     "url": "https://investinglive.com/commodities/crude-oil-remains-rangebound-as-trump-renews-threats-against-iran-while-growth-concerns-increase/"
+     "title": "„American Pie“-Sänger Don McLean gestorben – Drohnenexplosion in Kolumbien, November erstmals über zwei Grad",
+     "text": "Der US-Musiker Don McLean, bekannt durch „American Pie“, ist im Alter von 81 Jahren in Kalifornien gestorben. In der kolumbianischen Stadt Pasto explodierte nahe dem Hubschrauberlandeplatz von Präsident Abelardo de la Espriella eine Drohne, eine Frau wurde getötet. Die globale Durchschnittstemperatur lag im November laut dem EU-Klimadienst Copernicus erstmals mehr als zwei Grad über dem vorindustriellen Niveau. In Stockholm und Oslo wurden die Nobelpreise verliehen, unter den Geehrten sind zwei Deutsche.",
+     "source": "tagesschau.de (McLean), 11.12.",
+     "url": "https://www.tagesschau.de/kultur/tod-don-mclean-100.html"
     }
    ]
   },
@@ -149,40 +149,40 @@
    "items": [
     {
      "tag": "Börsen · Fed · Inflation",
-     "title": "Wall-Street-Schluss: Dow verliert 1.587 Punkte (−3,13 %), S&P 500 −2,91 %, Nasdaq −3,03 %",
-     "text": "Der Dow Jones schloss am Donnerstag bei 49.148,59 Punkten (−1.586,58 Punkte, −3,13 %), der S&P 500 bei 7.046,57 Punkten (−2,91 %), der Nasdaq Composite bei 23.334,34 Punkten (−3,03 %) und der Nebenwerteindex Russell 2000 bei 2.653,03 Punkten (−2,99 %). Laut AP gaben fast 95 % der Aktien im S&P 500 nach, der Index liegt nun rund 9,9 % unter seinem Rekordhoch und auf Wochensicht 3,4 % im Minus. Die Fed hatte am Mittwoch den Leitzins erhöht und weitere Schritte signalisiert; die Verbraucherpreise vom Donnerstag (Jahresrate 3,7 %, Kernrate 2,9 %) gaben keinen Anlass für eine Pause. Die Rendite zehnjähriger US-Staatsanleihen lag laut ABC News am späten Abend bei 4,92 %, Gold fiel um 3,2 % auf 3.712 $ je Unze, Brent-Öl kostete 90,17 $.",
-     "source": "Yahoo Finance/AP (Schlusskurse), 10.12.",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html",
-     "impact": "Steigende Renditen und die Aussicht auf weitere Zinsschritte belasten Risikoanlagen insgesamt. Bitcoin ist dem Kursrutsch der Aktien nach US-Börsenschluss gefolgt und in der Nacht unter sein bisheriges Tagestief gefallen."
+     "title": "Asiens Börsen folgen der Wall Street: Nikkei −3 %, Kospi −4,3 %, Taiwan −5,1 %",
+     "text": "Nach dem Kursrutsch in New York (Dow −3,13 % auf 49.148,59 Punkte, S&P 500 −2,91 %, Nasdaq −3,03 %) fiel der Nikkei am Freitag laut AP um 3 % auf 58.020,32 Punkte, der Kospi um 4,3 % auf 5.120,72 Punkte und Taiwans Taiex um 5,1 %; in Seoul wurde der Programmhandel laut investingLive kurzzeitig unterbrochen. Hang Seng und Shanghai Composite verloren 1,2 % und 1 %, auch die US-Futures gaben nach. Der Dollar hält sich nahe einem 21-Monats-Hoch und kostet rund 161,6 Yen, Brent-Öl fiel um 2,1 % auf 88,33 $, Gold rutschte unter 3.660 $ je Unze. Auslöser bleiben die Zinserhöhung der Fed vom Mittwoch mit dem Signal zweier weiterer Schritte 2027, die Inflationsrate von 3,7 % und Zweifel an der Finanzierung des KI-Ausbaus.",
+     "source": "WSLS/AP (Asien, 05:41 Uhr MEZ), 11.12.",
+     "url": "https://www.wsls.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
+     "impact": "Die Verluste haben sich über Nacht auf Asien ausgeweitet, Risikoanlagen stehen weltweit unter Druck. Ein starker Dollar und die Aussicht auf weitere Zinsschritte belasten erfahrungsgemäß auch Bitcoin und Ether."
     },
     {
      "tag": "Markt",
-     "title": "Bitcoin fällt in der Nacht auf 46.859 $, Ether auf 1.449 $ – beide am unteren Ende ihrer 24-Stunden-Spanne",
-     "text": "BTC-Echo zeigte um 01:28 Uhr MEZ 46.859 $ (43.460 €) für Bitcoin, 5,58 % weniger als vor 24 Stunden, 11,27 % weniger als vor sieben Tagen und 34,15 % weniger als vor einem Monat; die Spanne der letzten 24 Stunden reichte von 43.457 € bis 46.265 €. Ether stand bei 1.448,86 $ (1.344,09 €), 2,55 % unter dem Vortag und 10,10 % unter dem Stand von vor einer Woche. Damit liegt Bitcoin unter dem Tief vom Donnerstagmorgen, das Bitcoin Magazine mit 47.462 $ angab; das Magazin zählt neun Verlustwochen in Folge. Der Fear-and-Greed-Index lag laut Crypto Times am Donnerstagmorgen bei 5 von 100 Punkten.",
-     "source": "BTC-Echo (Bitcoin, 01:28 Uhr MEZ), 11.12.",
+     "title": "Bitcoin am Morgen bei 46.699 $, Ether bei 1.449 $ – Tagesverlust am Donnerstag rund 7 %",
+     "text": "BTC-Echo zeigte um 06:29 Uhr MEZ 46.699 $ (43.341 €) für Bitcoin, 3,00 % weniger als vor 24 Stunden, 11,51 % weniger als vor sieben Tagen und 34,33 % weniger als vor einem Monat; die Spanne der letzten 24 Stunden reichte von 43.080 € bis 45.337 €. Ether stand bei 1.449,02 $ (1.344,83 €), 0,97 % unter dem Vortag und 10,06 % unter dem Stand von vor einer Woche. Den Donnerstag beendete Bitcoin nach einer Auswertung von The Library bei rund 46.920 $ und damit etwa 7 % tiefer; an dem Tag wurden gehebelte Positionen über 206 Mio. $ aufgelöst, davon 173,1 Mio. $ Wetten auf steigende Kurse. Der Fear-and-Greed-Index steht dem Bericht zufolge bei 5 von 100 Punkten.",
+     "source": "BTC-Echo (Bitcoin, 06:29 Uhr MEZ), 11.12.",
      "url": "https://www.btc-echo.de/kurs/bitcoin/",
-     "impact": "Bitcoin notiert praktisch auf seinem 24-Stunden-Tief, die Stabilisierung vom Donnerstagabend hat nicht gehalten. Das Tief vom 4. Dezember bei rund 42.000 $ liegt noch etwa zehn Prozent darunter."
+     "impact": "Bitcoin hält sich knapp über dem Nachttief, eine Erholung ist bisher ausgeblieben. Das Tief vom 4. Dezember bei rund 42.000 $ liegt noch etwa zehn Prozent darunter."
     },
     {
      "tag": "ETF-Flüsse · Regulierung",
-     "title": "Bitcoin-ETFs mit drittem Zuflusstag in Folge: 177,1 Mio. $ am Mittwoch – Daten für Donnerstag stehen noch aus",
-     "text": "Die US-Spot-Bitcoin-ETFs verzeichneten laut Farside-Daten am Mittwoch Nettozuflüsse von 177,1 Mio. $, davon 130,1 Mio. $ beim Fidelity-Fonds und 60,9 Mio. $ bei BlackRock; an drei Tagen kamen 809,3 Mio. $ zusammen. Für den Dezember steht dennoch ein Minus von rund 566 Mio. $, im November waren 6,2 Mrd. $ abgeflossen. Die Zahlen für den Donnerstag mit dem Kursrutsch an der Wall Street lagen in der Nacht noch nicht vor. EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt, der 2029 kommen soll; das US-Arbeitsministerium hat seine Regel finalisiert, nach der 401(k)-Pläne auch Fonds mit digitalen Vermögenswerten anbieten können.",
-     "source": "Bitcoin Magazine (ETF-Flüsse), 10.12.",
-     "url": "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000",
-     "impact": "Die Zuflüsse zeigen, dass institutionelle Käufer am Tag der Zinserhöhung nicht ausgestiegen sind; ob das nach dem Kursrutsch vom Donnerstag so bleibt, zeigen erst die nächsten Daten. Der digitale Euro ist staatliches Zentralbankgeld und kein Krypto-Asset."
+     "title": "Bitcoin-ETFs: Vorläufig 86,3 Mio. $ Abflüsse am Donnerstag – Zuflussserie von drei Tagen endet",
+     "text": "Für den Donnerstag weist Farside bei den US-Spot-Bitcoin-ETFs vorläufig Nettoabflüsse von 86,3 Mio. $ aus, darunter 41,2 Mio. $ beim Fidelity-Fonds und 31,3 Mio. $ bei Grayscale; der Wert für BlackRocks IBIT fehlte am Morgen noch, die Summe kann sich also ändern. An den drei Handelstagen zuvor waren 809,3 Mio. $ zugeflossen, zuletzt 177,1 Mio. $ am Mittwoch. EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt, der 2029 kommen soll; das US-Arbeitsministerium hat seine Regel finalisiert, nach der 401(k)-Pläne auch Fonds mit digitalen Vermögenswerten anbieten können.",
+     "source": "Farside (ETF-Tabelle), 11.12.",
+     "url": "https://farside.co.uk/btc/",
+     "impact": "Am Tag des Kursrutsches haben erstmals in dieser Woche mehr Anleger ETF-Anteile zurückgegeben als gekauft. Wie groß der Abfluss wirklich war, zeigt erst die vollständige Tabelle mit dem größten Fonds."
     },
     {
      "tag": "Tech · KI · Nasdaq",
-     "title": "KI-Sorgen: Nscale pausiert Rechenzentrum für Anthropic, Nvidia unter Druck – Costco übertrifft nachbörslich die Erwartungen",
-     "text": "Der Rechenzentrumsbetreiber Nscale hat den Bau eines Standorts in West Virginia wegen der Finanzierungskosten angehalten; damit steht laut Yahoo Finance eine Zusage von Anthropic über 45 Mrd. $ infrage. Nvidia lag kurz vor Handelsschluss 4,77 % im Minus, nachdem der verspätete Quartalsbericht unter anderem eine Vorladung einer Grand Jury offengelegt hatte; Broadcom gehörte nach starken Zahlen zu den wenigen Gewinnern. Nach Börsenschluss meldete Costco einen Gewinn je Aktie von 5,66 $ bei erwarteten rund 4,94 $, wovon laut aktiencheck.de etwa 0,73 $ auf Einmaleffekte entfielen; die Aktie legte nachbörslich leicht zu. RH verlor nach einer erneut gesenkten Prognose rund 11 %, Planet Labs rund 17 %.",
-     "source": "Yahoo Finance (Marktüberblick), 10.12.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
+     "title": "KI-Sorgen: Nvidia verliert 5,5 %, Chipwerte in Asien brechen ein – Nscale pausiert Rechenzentrum für Anthropic",
+     "text": "Nvidia schloss am Donnerstag laut AP 5,5 % tiefer; Konzernchef Jensen Huang wurde drei Stunden lang hinter verschlossenen Türen vom Geheimdienstausschuss des Repräsentantenhauses befragt, es geht um den Verdacht, dass Chips nach China gelangt sind. In Seoul fielen SK Hynix um mehr als 7 % und Samsung Electronics um rund 5 %. Der Rechenzentrumsbetreiber Nscale hat den Bau eines Standorts in West Virginia wegen der Finanzierungskosten angehalten; damit steht laut Yahoo Finance eine Zusage von Anthropic über 45 Mrd. $ infrage. Broadcom legte um 2 % zu, Ciena verlor 11,6 %; GameStop will bis zu 600 Mio. Aktien verkaufen und gab nachbörslich rund 14 % nach. Costco übertraf mit 5,66 $ Gewinn je Aktie die Erwartungen, wovon etwa 0,73 $ auf Einmaleffekte entfielen.",
+     "source": "WSLS/AP (Nvidia, Einzelwerte), 11.12.",
+     "url": "https://www.wsls.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
      "impact": "Krypto bewegt sich häufig mit den Tech-Werten. Zweifel an der Finanzierung des KI-Ausbaus treffen den Nasdaq in einer Phase steigender Zinsen und drücken die Risikobereitschaft."
     },
     {
      "tag": "Termin",
-     "title": "Fr 11.12.: Abstimmung im US-Senat, ETF-Daten, Fed-Redner",
-     "text": "Der US-Senat stimmt über den Übergangsetat des Repräsentantenhauses ab; die laufende Finanzierung endet um Mitternacht Washingtoner Zeit, also am Samstagmorgen deutscher Zeit. Im Lauf des Tages werden die ETF-Flüsse vom Donnerstag veröffentlicht. Mehrere Fed-Vertreter äußern sich erstmals nach Zinsentscheid und Inflationsdaten. In Berlin enden die abendlichen Sperrungen auf der Ringbahn; der Wetterdienst erwartet Schneeschauer.",
+     "title": "Fr 11.12.: Abstimmung im US-Senat, Pflegereform im Bundestag, ETF-Daten",
+     "text": "Der US-Senat stimmt über den Übergangsetat des Repräsentantenhauses ab; die laufende Finanzierung endet um Mitternacht Washingtoner Zeit, also am Samstagmorgen deutscher Zeit. Der Bundestag entscheidet über das Pflegeneuordnungsgesetz. Im Lauf des Tages werden die vollständigen ETF-Flüsse vom Donnerstag erwartet. In Berlin enden die abendlichen Sperrungen auf der Ringbahn; der Wetterdienst sagt Schneeregen und Schneeschauer voraus.",
      "source": "",
      "url": ""
     },
@@ -195,8 +195,8 @@
     },
     {
      "tag": "Termin",
-     "title": "14.–18.12.: Räumungstermin in der Rigaer Straße, EZB, Scheuer-Urteil, Bank of Japan, Bundesrat",
-     "text": "Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße 94 geräumt werden; am selben Tag endet die Haltefrist für rund 303 Mio. Anthropic-Aktien. Die EZB entscheidet am 17. Dezember, erwartet wird laut tagesschau.de eine Erhöhung des Leitzinses auf 2,75 %; für denselben Tag wird das Urteil im Berliner Prozess gegen Ex-Minister Scheuer erwartet. Von der Bank of Japan erwarten laut einer Reuters-Umfrage alle 70 befragten Ökonomen am 18. Dezember eine Erhöhung auf 1,5 %. Am 18. Dezember befasst sich der Bundesrat mit dem Länderantrag zur Prüfung eines AfD-Verbotsverfahrens.",
+     "title": "14.–18.12.: Räumungstermin in der Rigaer Straße, EZB, Bank of England, Scheuer-Urteil, Bank of Japan, Bundesrat",
+     "text": "Am 15. Dezember sollen in Berlin-Friedrichshain mehrere Wohnungen in der Rigaer Straße 94 geräumt werden; am selben Tag endet die Haltefrist für rund 303 Mio. Anthropic-Aktien. Die EZB entscheidet am 17. Dezember, erwartet wird laut tagesschau.de eine Erhöhung des Leitzinses auf 2,75 %; am selben Tag entscheidet die Bank of England, Micron legt Zahlen vor, und im Berliner Prozess gegen Ex-Minister Scheuer wird das Urteil erwartet. Von der Bank of Japan erwarten laut einer Reuters-Umfrage alle 70 befragten Ökonomen am 18. Dezember eine Erhöhung auf 1,5 %. Am 18. Dezember befasst sich der Bundesrat mit dem Länderantrag zur Prüfung eines AfD-Verbotsverfahrens.",
      "source": "",
      "url": ""
     }

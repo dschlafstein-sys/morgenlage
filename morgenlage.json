@@ -1,18 +1,18 @@
 {
   "date": "Samstag, 12. Dezember 2026",
-  "stand": "11:43",
+  "stand": "16:50",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "47.681 $",
-      "change": "+2,43 % in 24 h (Stand 12.12., 11:28 MEZ · BTC-Echo (44.214 €); +5,24 % in sieben Tagen)",
+      "value": "48.156 $",
+      "change": "+4,38 % in 24 h (Stand 12.12., 16:29 MEZ · BTC-Echo (44.655 €); +12,55 % in sieben Tagen)",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.461 $",
-      "change": "+0,72 % in 24 h (Stand 12.12., 11:19 MEZ · BTC-Echo (1.461,13 $; 1.354,52 €); +2,89 % in sieben Tagen)",
+      "value": "1.474 $",
+      "change": "+3,31 % in 24 h (Stand 12.12., 16:29 MEZ · BTC-Echo (1.473,54 $; 1.366,42 €); +11,50 % in sieben Tagen)",
       "dir": "up"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Bund und Wirtschaft: Lars Klingbeil tritt auf dem Parteitag im Januar nicht wieder als SPD-Vorsitzender an, will aber Vizekanzler und Finanzminister bleiben; Manuela Schwesig und Hubertus Heil bewerben sich um die Spitze. Der Bundestag hat Pflegereform, Spritpreisdeckel und Wohngeldreform beschlossen. Der Dax schloss am Freitag 1,13 % tiefer bei 25.315,60 Punkten und verlor auf Wochensicht rund 2,3 %.",
-    "Krypto und Märkte: Bitcoin stand um 11:28 Uhr MEZ bei 47.681 $ (+2,43 % in 24 Stunden, BTC-Echo), Ether bei 1.461 $ (+0,72 %). TD Cowen hat sein Bitcoin-Kursziel für Ende 2027 um rund 35 % auf 104.038 $ gesenkt. Aus den US-Bitcoin-ETFs flossen am Freitag netto 197,2 Mio. $ ab, die Woche endet laut Farside dennoch mit 571,3 Mio. $ Nettozufluss. Die Wall Street schloss uneinheitlich (Nasdaq 100 +1,28 %, Dow Jones −0,31 %); der US-Shutdown ist abgewendet, die Unterschrift von Präsident Trump stand zuletzt noch aus.",
-    "Berlin und Welt: In Tegel brennt seit dem Morgen ein Bürotrakt an den Borsigwerken, die Feuerwehr warnt Anwohner vor Rauch. Am Brandenburger Tor ist von 14 bis 17 Uhr die Kundgebung gegen die AfD-Regierung in Sachsen-Anhalt angemeldet (5.000 Teilnehmer), der U-Bahnhof kann zeitweise schließen; am Wochenende drohen Schneeregen und Glätte. Bei Explosionen in einer Sprengstofffabrik nahe Belgrad gab es mehrere Tote und rund 700 Verletzte. Russlands Präsident Putin hat nach Angaben von US-Präsident Trump zwei Feuerpausen in der Ukraine (31.12.–2.1. und 6.–8.1.) zugesagt, Präsident Selenskyj unterstützt sie. Carles Puigdemont ist nach gut neun Jahren im Exil nach Barcelona zurückgekehrt."
+    "Bund und Wirtschaft: Das SPD-Präsidium hat Manuela Schwesig einstimmig als Teil einer Doppelspitze nominiert; sie darf ihren Co-Vorsitzenden selbst vorschlagen, Hubertus Heil gilt laut tagesschau in den Gremien als nicht mehrheitsfähig. Bundesweit protestieren Tausende gegen die AfD-Regierung in Sachsen-Anhalt. Der Dax schloss am Freitag 1,13 % tiefer bei 25.315,60 Punkten und verlor auf Wochensicht rund 2,3 %.",
+    "Krypto und Märkte: Bitcoin stand um 16:29 Uhr MEZ bei 48.156 $ (+4,38 % in 24 Stunden, BTC-Echo), Ether bei 1.474 $ (+3,31 %); auf Sicht von sieben Tagen liegen beide rund 12 % im Plus. Die US-Bitcoin-ETFs beendeten die Woche laut Farside mit 571,3 Mio. $ Nettozufluss, trotz 197,2 Mio. $ Abfluss am Freitag. In der kommenden Woche entscheiden EZB, Bank of England und Bank of Japan über die Zinsen.",
+    "Berlin und Welt: Am Brandenburger Tor demonstrierten laut Polizei um 16:20 Uhr etwa 8.000 Menschen gegen die AfD, die Veranstalter sprachen von 30.000. Der Großbrand an den Borsigwerken in Tegel ist gelöscht, die Rauchwarnung aufgehoben. Bei den Explosionen in einer Sprengstofffabrik nahe Belgrad starben mindestens elf Menschen, mehr als 1.600 wurden verletzt; Sabotage wird nicht ausgeschlossen. Belgiens Regierung unter Premier De Wever ist nach gescheiterten Haushaltsverhandlungen zurückgetreten."
   ],
   "sections": [
     {
@@ -40,29 +40,29 @@
       "items": [
         {
           "tag": "SPD · Bundespolitik",
-          "title": "Klingbeil kandidiert nicht wieder als SPD-Chef – Schwesig und Heil bewerben sich",
-          "text": "Lars Klingbeil hat am Freitag in einem Video angekündigt, auf dem Parteitag im Januar in Bremen nicht erneut für den SPD-Vorsitz anzutreten; Vizekanzler und Finanzminister will er bleiben und die neue Führung unterstützen. Für die Spitze, die nach dem Rücktritt von Co-Chefin Bärbel Bas neu gewählt wird, haben Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig und Ex-Arbeitsminister Hubertus Heil ihre Kandidatur erklärt. Bremens Bürgermeister Andreas Bovenschulte sagte ab und stellte sich hinter Schwesig. Klingbeil warnte vor Macht- und Flügelkämpfen; bei seiner Wiederwahl im Juni 2025 hatte er 64,9 % erhalten.",
-          "source": "tagesschau.de (Klingbeil, 18:19 Uhr), 11.12.",
-          "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
+          "title": "SPD-Präsidium nominiert Schwesig einstimmig – sie darf ihren Co-Chef selbst vorschlagen",
+          "text": "Präsidium und Parteivorstand der SPD haben Manuela Schwesig am Samstagvormittag einstimmig als Teil einer Doppelspitze nominiert. Sie soll gemeinsam mit dem scheidenden Vorsitzenden Lars Klingbeil die Gespräche über das Team für den Parteitag im Januar in Bremen führen; das Vorschlagsrecht für den zweiten Vorsitz liegt bei ihr. Hubertus Heil hat seine Kandidatur erklärt, gilt laut tagesschau in den Gremien aber als nicht mehrheitsfähig. Andreas Bovenschulte und Anke Rehlinger haben abgesagt, Boris Pistorius soll erneut abgewinkt haben. Klingbeil will Vizekanzler und Finanzminister bleiben.",
+          "source": "tagesschau.de (SPD-Präsidium, 12:59 Uhr), 12.12.",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html"
+        },
+        {
+          "tag": "AfD · Sachsen-Anhalt · Sicherheit",
+          "title": "Bundesweite Proteste gegen AfD-Regierung in Magdeburg – Verfassungsschutz soll Akten liefern, Verdachtsfall in Köln",
+          "text": "Vier Tage nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten gibt es am Samstag in vielen Städten Kundgebungen, laut dpa unter anderem in Berlin, Magdeburg, Stuttgart, Frankfurt, Mainz und Potsdam; gefordert wird die Vorbereitung eines AfD-Verbotsverfahrens. Mehrere Länder wollen die Aussichten eines solchen Verfahrens über den Bundesrat prüfen lassen. In Sachsen-Anhalt soll der Verfassungsschutz laut MDR bis Donnerstag alle Akten zum AfD-Beobachtungsverfahren an den Innenminister liefern; eine tagesschau-Analyse beschreibt, dass sich nach der Wahl die Stimmung in der CDU gegenüber Kanzler Merz verändert. In Köln sitzt ein 38-jähriger Iraker in Langzeitgewahrsam, der an Planungen für einen Anschlag auf einen Weihnachtsmarkt beteiligt gewesen sein soll; für eine Festnahme reicht der Verdacht laut Polizei bisher nicht.",
+          "source": "Tagesspiegel/dpa (Proteste, 16:22 Uhr), 12.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-demonstration-am-brandenburger-tor-menschen-protestieren-gegen-afd-16401041.html"
         },
         {
           "tag": "Bundestag · Verkehr · Wohnen · Pflege",
           "title": "Bundestag beschließt Spritpreisdeckel, Wohngeldreform und Pflegereform – Tankrabatt endet an Silvester",
-          "text": "Der Bundestag hat am Freitag die gesetzliche Grundlage für einen Höchstpreis an Tankstellen beschlossen. Tankrabatt (16,7 Cent Steuervorteil je Liter) und 12-Uhr-Regel laufen laut tagesschau an Silvester um Mitternacht aus, der Deckel könnte erstmals am 6. Januar greifen; Verstöße können bis zu 100.000 € kosten. Mit den Stimmen von Union und SPD wurde außerdem die Wohngeldreform verabschiedet: Die für Januar 2027 vorgesehene Erhöhung fällt einmalig aus. Die Pflegereform wurde mit 305 zu 269 Stimmen angenommen; der allgemeine Beitragssatz bleibt bei 3,6 %, für Kinderlose steigt er auf 4,5 %, und die beitragsfreie Mitversicherung von Ehepartnern endet 2028. Der Bundesrat befasst sich am 18. Dezember mit Spritpreisdeckel und Wohngeld.",
+          "text": "Der Bundestag hat am Freitag die gesetzliche Grundlage für einen Höchstpreis an Tankstellen beschlossen. Tankrabatt (16,7 Cent Steuervorteil je Liter) und 12-Uhr-Regel laufen laut tagesschau an Silvester um Mitternacht aus, der Deckel könnte erstmals am 6. Januar greifen. Mit den Stimmen von Union und SPD wurde außerdem die Wohngeldreform verabschiedet: Die für Januar 2027 vorgesehene Erhöhung fällt einmalig aus. Die Pflegereform wurde mit 305 zu 269 Stimmen angenommen; der allgemeine Beitragssatz bleibt bei 3,6 %, für Kinderlose steigt er auf 4,5 %. Der Bundesrat befasst sich am 18. Dezember mit Spritpreisdeckel und Wohngeld.",
           "source": "tagesschau.de (Spritpreisdeckel), 11.12.",
           "url": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html"
         },
         {
-          "tag": "Sicherheit · AfD · CDU",
-          "title": "Köln: Mann wegen mutmaßlicher Anschlagsplanung in Gewahrsam – AfD-Regierung in Magdeburg fordert Verfassungsschutzakten an",
-          "text": "Die Kölner Polizei hat nach einem Hinweis aus Sicherheitskreisen einen 38-jährigen Iraker in Langzeitgewahrsam genommen; er soll Bezüge zum „Islamischen Staat“ haben und an Planungen für einen Anschlag mit einem Fahrzeug auf einen Weihnachtsmarkt beteiligt gewesen sein. Ob es konkrete Pläne gab, ist offen: Für eine Festnahme reicht der Verdacht laut Polizei bisher nicht, auch eine gezielte Falschbeschuldigung wird nicht ausgeschlossen; das Sicherheitskonzept der Märkte bleibt unverändert. In Sachsen-Anhalt soll der Verfassungsschutz laut MDR bis Donnerstag alle Akten zum AfD-Beobachtungsverfahren an den Innenminister der neuen AfD-Regierung liefern. Der CDU-Bundesvorstand hat den Parteiausschluss von Mike Mohring auf den Weg gebracht, der dort Staatssekretär geworden ist.",
-          "source": "tagesschau.de/WDR (Köln, 17:40 Uhr), 11.12.",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/weihnachtsmarkt-koeln-verhaftung-anschlagsplanung-100.html"
-        },
-        {
-          "tag": "Wirtschaft · Börse",
-          "title": "Dax schließt 1,13 % tiefer bei 25.315,60 Punkten – Wochenminus von rund 2,3 %",
-          "text": "Der Dax hat seine Verluste am Nachmittag eingegrenzt, nachdem er am Vormittag bis auf 24.890,77 Punkte gefallen war, und ging laut dpa-AFX mit 25.315,60 Punkten (−1,13 %) aus dem Handel. Der MDax schloss nahezu unverändert bei 30.329,56 Punkten (+0,03 %), der EuroStoxx 50 verlor 0,74 % auf 6.075,43 Punkte. Schwächster Dax-Wert war die Deutsche Börse mit −2,8 %, an der Spitze stand BMW mit +2,8 %; Lufthansa gewann 4,5 %, Infineon gab nur noch 0,4 % nach. VW will laut tagesschau ab den 2030er-Jahren in der Gläsernen Manufaktur in Dresden eigene Chips entwickeln. Bei Cyberangriffen wurden laut tagesschau persönliche Daten von mehr als 575.000 Passagieren von Ryanair, Wizz Air und Jet2 gestohlen; bei Ryanair und Jet2 war der Londoner Zahlungsdienstleister Apexx betroffen, Wizz Air rät seinen Kunden zum Passwortwechsel.",
+          "tag": "Wirtschaft · Börse · Unternehmen",
+          "title": "Dax schließt 1,13 % tiefer bei 25.315,60 Punkten – Cyberangriff auf Airlines, Bahn zwischen Hamburg und Berlin oft unpünktlich",
+          "text": "Der Dax ging laut dpa-AFX am Freitag mit 25.315,60 Punkten (−1,13 %) aus dem Handel und verlor auf Wochensicht rund 2,3 %; der MDax schloss nahezu unverändert bei 30.329,56 Punkten, der EuroStoxx 50 gab 0,74 % auf 6.075,43 Punkte nach. Bei Cyberangriffen wurden laut tagesschau persönliche Daten von mehr als 575.000 Passagieren von Ryanair, Wizz Air und Jet2 gestohlen; Wizz Air rät seinen Kunden zum Passwortwechsel. Auf der generalsanierten Bahnstrecke Hamburg–Berlin ist laut tagesschau weiterhin fast jeder zweite Zug unpünktlich. Bei Mercedes meldet die tagesschau eine Tarifeinigung mit Lohnverzicht und kleinerem Vorstand, die deutschen Werke bleiben erhalten.",
           "source": "ariva.de/dpa-AFX (Aktien Frankfurt Schluss, 18:06 Uhr), 11.12.",
           "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-12239006"
         }
@@ -73,32 +73,32 @@
       "title": "Berlin",
       "items": [
         {
-          "tag": "Feuerwehr · Wetter",
-          "title": "Großbrand an den Borsigwerken in Tegel: Feuerwehr warnt vor Rauch – Schneeregen und Glätte am Wochenende",
-          "text": "In einem Bürotrakt über einer Lagerhalle im Sirius Business Park Borsigwerke an der Egellstraße brennt seit dem frühen Samstagmorgen eine Fläche von 500 bis 600 Quadratmetern; rund 100 Feuerwehrleute löschen seit 6:44 Uhr. Die Feuerwehr hat eine amtliche Warnung herausgegeben: Anwohner in Tegel sollen das Gebiet meiden, Fenster und Türen schließen und Lüftungen abschalten. Menschen waren nach ersten Erkenntnissen nicht im Gebäude, ein Übergreifen auf Nachbargebäude droht laut Feuerwehr nicht; der Einsatz sollte nach Angaben von 9:45 Uhr noch mehrere Stunden dauern, die Ursache ist offen. Zum dritten Advent bringt das Wetter laut dpa Schnee, Regen und Schneeregen, stellenweise kann es glatt werden.",
-          "source": "Tagesspiegel (Brand in Tegel, 09:49 Uhr), 12.12.",
-          "url": "https://www.tagesspiegel.de/berlin/bis-zu-600-quadratmeter-in-flammen-grossbrand-in-berlin-tegel--feuerwehr-gibt-amtliche-rauchwarnung-aus-16400486.html"
+          "tag": "Demonstration · Mitte",
+          "title": "Brandenburger Tor: Polizei zählt etwa 8.000 Teilnehmer bei Protest gegen die AfD, Veranstalter sprechen von 30.000",
+          "text": "Bei der Kundgebung von Campact und Fridays for Future am Brandenburger Tor waren laut einem Polizeisprecher um 16:20 Uhr etwa 8.000 Menschen, eine Moderatorin nannte 30.000; angemeldet waren 5.000. Zuvor hatte um 14 Uhr die Kundgebung der Initiative „Prüf“ für die Prüfung eines AfD-Verbotsverfahrens begonnen, bei der die Polizei um 15 Uhr 1.600 Teilnehmer zählte. Es sprachen unter anderem die Publizistin Carolin Emcke, Campact-Geschäftsführer Christoph Bautz, Luisa Neubauer und Verdi-Chef Frank Werneke; die Stimmung war laut Tagesspiegel ruhig. In Potsdam kamen laut Polizei rund 600 Menschen auf dem Platz der Einheit zusammen.",
+          "source": "Tagesspiegel (Liveticker, 16:30 Uhr), 12.12.",
+          "url": "https://www.tagesspiegel.de/berlin/8000-teilnehmer-bei-anti-afd-protest-in-berlin-wir-konnen-zeigen-ob-wir-etwas-gelernt-haben-aus-der-geschichte-16400814.html"
         },
         {
-          "tag": "Verkehr · Demos · BVG · S-Bahn",
-          "title": "Samstag: sechs Demonstrationen zwischen 12 und 22 Uhr, Kundgebung am Brandenburger Tor ab 14 Uhr – vier Tramlinien umgeleitet",
-          "text": "Die Verkehrsinformationszentrale rechnet laut Berliner Kurier am Samstag mit sechs Demonstrationen, vor allem in Mitte. Zur Kundgebung am Brandenburger Tor (14–17 Uhr) werden mehrere tausend Menschen erwartet, der U-Bahnhof Brandenburger Tor kann zeitweise schließen; ab 15 Uhr fährt zudem ein Motorradkorso mit mehreren hundert Teilnehmern von Lankwitz durch die Innenstadt. Um 13 Uhr spielt Hertha BSC im Olympiastadion gegen Darmstadt, die Sophienstraße ist wegen des Weihnachtsmarkts bis Sonntag, 22 Uhr, gesperrt. Die Tramlinien 18, 27, M8 und M17 werden bis 21. Dezember in Lichtenberg umgeleitet; in der Nacht zu Montag fährt die S46 von 22 bis 1:30 Uhr nicht zwischen Südkreuz und Westend, die Ringbahn dort nur alle 20 Minuten.",
-          "source": "Berliner Kurier (Verkehr am Wochenende, 18:30 Uhr), 11.12.",
-          "url": "https://www.berliner-kurier.de/article/berlin-verkehr-6-demos-sperrungen-osten-10692738"
+          "tag": "Feuerwehr · Energie",
+          "title": "Großbrand an den Borsigwerken in Tegel gelöscht, Rauchwarnung aufgehoben – Knallgeräusche kamen vom Kraftwerk Reuter West",
+          "text": "Der Brand in einem Bürotrakt über einer Halle im Sirius Business Park an der Egellsstraße ist laut Feuerwehr gelöscht und unter Kontrolle; die Warnung an die Anwohner wurde am Mittag aufgehoben. Zeitweise waren mehr als 100 Kräfte im Einsatz, verletzt wurde niemand, die Ursache ist offen. Am Samstagmittag gingen bei der Polizei zahlreiche Notrufe wegen lauter, donnerähnlicher Geräusche ein: Auslöser war laut der Berliner Energie und Wärme GmbH ein Problem beim Hochfahren einer Anlage im Kraftwerk Reuter West in Spandau, eine Gefahr für die Bevölkerung bestehe nicht. Zum dritten Advent bringt das Wetter laut dpa Schnee, Regen und Schneeregen, stellenweise kann es glatt werden.",
+          "source": "rbb24 (Brand in Tegel, 13:48 Uhr), 12.12.",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/brand-industriegebie-berlin-reinickendorf.html"
         },
         {
-          "tag": "Polizei · Sperrungen · Justiz",
-          "title": "Rigaer Straße 94: Sperrungen und Parkverbot ab Montag, 12 Uhr – Kugelbomben von Schöneberg: 13 Beschuldigte ermittelt",
-          "text": "Vor der für Dienstag, 15. Dezember, angesetzten Räumung mehrerer Wohnungen in der Rigaer Straße 94 sperrt die Polizei per Allgemeinverfügung die Rigaer Straße zwischen Liebigstraße und Proskauer Straße, die Liebigstraße zwischen Rigaer Straße und Bänschstraße sowie einen Abschnitt der Zellestraße. Von Montagmittag bis Dienstag um Mitternacht sind dort keine Versammlungen im Freien erlaubt, ab Montag, 12 Uhr, dürfen weder Autos noch Fahrräder oder E-Fahrzeuge abgestellt werden; Anwohner kommen mit Ausweis hinein. In Reinickendorf wurde am Donnerstag ein 45-Jähriger festgenommen, der laut Staatsanwaltschaft die Tötung von zwei Menschen in Auftrag gegeben haben soll, die sich gegen Schutzgelderpressung gewandt hatten; 220 Einsatzkräfte durchsuchten 13 Adressen in Berlin und Hennigsdorf. Zu den Kugelbomben-Explosionen in Schöneberg in der Silvesternacht 2024/2025 sind laut Staatsanwaltschaft alle mutmaßlichen Beteiligten identifiziert: Ermittelt wird gegen 13 Männer, das Landeskriminalamt wertet noch Datenträger aus, eine Anklage steht aus.",
-          "source": "Tagesspiegel/dpa (Rigaer Straße, 19:17 Uhr), 11.12.",
+          "tag": "Landespolitik · Verkehr · Koalition",
+          "title": "Rot-Grün-Rot sieht wenig Perspektiven für die Tangentialverbindung Ost – CDU spricht von „Schlag ins Gesicht“",
+          "text": "Linke, Grüne und SPD sehen nach ihrer Verhandlungsrunde zum Verkehr wenig Chancen für den Bau der rund sieben Kilometer langen Tangentialverbindung Ost zwischen Marzahn und Köpenick. Laut Linken-Chef Maximilian Schirmer stehen dafür keine Bundesmittel bereit; der Bund will nur gut 22 Mio. € Planungskosten zuschießen, die Gesamtkosten werden auf mehr als 630 Mio. € geschätzt. CDU-Chef Stefan Evers sprach von einem Schlag ins Gesicht der Menschen im Berliner Osten. In der inneren Sicherheit sind nach Tagesspiegel-Recherchen rund 20 Streitpunkte offen. Für die Windkraft-Vorgabe des Bundes braucht Berlin laut Senatsverwaltung die Gatower Rieselfelder in Spandau zumindest teilweise.",
+          "source": "rbb24 (Tangentiale Ost, 15:52 Uhr), 12.12.",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-rot-gruen-rot-wenig-perspektiven-bau-tagentialverbindung-ost.html"
+        },
+        {
+          "tag": "Polizei · Sperrungen · BVG · S-Bahn",
+          "title": "Rigaer Straße 94: Sperrungen und Parkverbot ab Montag, 12 Uhr – Tramlinien umgeleitet, S46 nachts unterbrochen",
+          "text": "Vor der für Dienstag, 15. Dezember, angesetzten Räumung mehrerer Wohnungen in der Rigaer Straße 94 sperrt die Polizei die Rigaer Straße zwischen Liebigstraße und Proskauer Straße, die Liebigstraße zwischen Rigaer Straße und Bänschstraße sowie einen Abschnitt der Zellestraße. Ab Montag, 12 Uhr, dürfen dort weder Autos noch Fahrräder abgestellt werden, Versammlungen im Freien sind bis Dienstag um Mitternacht untersagt; Anwohner kommen mit Ausweis hinein. Die Tramlinien 18, 27, M8 und M17 werden bis 21. Dezember in Lichtenberg umgeleitet; in der Nacht zu Montag fährt die S46 von 22 bis 1:30 Uhr nicht zwischen Südkreuz und Westend, die Ringbahn dort nur alle 20 Minuten. Zu den Kugelbomben-Explosionen in Schöneberg in der Silvesternacht 2024/2025 wird laut Staatsanwaltschaft gegen 13 Männer ermittelt.",
+          "source": "Tagesspiegel/dpa (Rigaer Straße), 11.12.",
           "url": "https://www.tagesspiegel.de/berlin/dpa-diese-einschrankungen-und-sperrungen-veranlasst-die-polizei-in-der-rigaer-strasse-16399315.html"
-        },
-        {
-          "tag": "Landespolitik · Energie · Koalition",
-          "title": "Senat: Windkraft-Vorgabe nur mit den Gatower Rieselfeldern erreichbar – Rot-Grün-Rot bei innerer Sicherheit zerstritten",
-          "text": "Um die Bundesvorgabe von 223 Hektar Windpotenzialfläche bis Ende 2027 zu erfüllen, braucht Berlin nach Angaben der Senatsverwaltung für Stadtentwicklung die knapp 115 Hektar großen Gatower Rieselfelder in Spandau zumindest teilweise; ein Wechsel auf andere Flächen sei nicht zu erwarten. Eine Anwohnerinitiative, der Nabu und Bezirksbürgermeister Frank Bewig (CDU) lehnen den Standort ab. Für die vier geprüften Flächen in Pankow, Treptow-Köpenick und Spandau endet am Samstag die öffentliche Beteiligung. In den Koalitionsverhandlungen von Linken, Grünen und SPD hat die Fachgruppe Inneres nach Tagesspiegel-Recherchen rund 20 ungelöste Streitpunkte an die Dachgruppe übergeben, die sie am Freitag ebenfalls nicht ausräumen konnte. Strittig sind unter anderem Ausweiskontrollen und Videoüberwachung an Freibädern, Teile des Polizeigesetzes und der Wunsch der Linken, Antifaschismus als Staatsziel in die Landesverfassung zu schreiben. Linken-Spitzenkandidatin Elif Eralp sagte der taz, die Haushaltslage sei schlechter als vor der Wahl angenommen und nicht alle versprochenen Projekte könnten kommen; der Koalitionsvertrag könnte Anfang Januar vorliegen.",
-          "source": "rbb24 (Windräder in Gatow, 09:53 Uhr), 12.12.",
-          "url": "https://www.rbb24.de/politik/beitrag/2026/12/berlin-windkraft-standort-spandau-gatow-rieselfelder.html"
         }
       ]
     },
@@ -108,38 +108,38 @@
       "items": [
         {
           "tag": "Serbien · Unglück",
-          "title": "Serbien: Explosionen in Sprengstofffabrik bei Belgrad – mehrere Tote, rund 700 Verletzte",
-          "text": "Im Werk Prva Iskra in Baric, rund 30 Kilometer von Belgrad entfernt, hat sich nach Angaben des serbischen Katastrophenschutzes kurz nach 3 Uhr eine schwere Explosion ereignet, der weitere Detonationen folgten. Behördenchef Luka Causic sprach von mehreren Todesopfern und bislang etwa 700 Verletzten; Häuser im Umkreis von mehreren Hundert Metern seien schwer beschädigt oder zerstört. Der Ort mit 6.600 Einwohnern wird evakuiert, der Notstand ist ausgerufen, die Ursache ist unklar. EU-Kommissionspräsidentin von der Leyen bot Hilfe an.",
-          "source": "tagesschau.de (Serbien, 11:13 Uhr), 12.12.",
+          "title": "Serbien: Mindestens elf Tote und mehr als 1.600 Verletzte bei Explosionen in Sprengstofffabrik – Sabotage nicht ausgeschlossen",
+          "text": "Bei den Explosionen im Werk Prva Iskra in Baric südwestlich von Belgrad sind nach Regierungsangaben mindestens elf Menschen getötet und mehr als 1.600 verletzt worden; 122 mussten ins Krankenhaus, unter den Verletzten sind 41 Kinder. Die Ursache ist unklar, der geschäftsführende Verteidigungsminister Bratislav Gasic schließt Sabotage nicht aus. Der Ort mit 6.600 Einwohnern wurde evakuiert, der Notstand ausgerufen; das Leitungswasser soll nicht getrunken werden. Die Gefahr, dass das Feuer auf den zweiten Block des Werks übergreift, ist laut Katastrophenschutz gebannt. EU-Kommissionspräsidentin von der Leyen, Kanzler Merz und Außenminister Wadephul boten Hilfe an.",
+          "source": "tagesschau.de (Serbien, 14:50 Uhr), 12.12.",
           "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
+        },
+        {
+          "tag": "Belgien · Regierung",
+          "title": "Belgien: Regierung von Premier De Wever tritt nach gescheiterten Haushaltsverhandlungen zurück",
+          "text": "König Philippe hat das Rücktrittsangebot von Premierminister Bart De Wever angenommen, die Regierung bleibt geschäftsführend im Amt. Die Fünf-Parteien-Koalition konnte sich nicht auf den Haushalt 2027 einigen; gestritten wurde über ein Sparpaket von rund zehn Mrd. € bis 2029, zuletzt nannte De Wever einen Bedarf von 13 Mrd. €. Widerstand kam vor allem von den flämischen Sozialdemokraten, die höhere Steuern für Vermögende fordern. Ob es Neuwahlen gibt, ist offen: Löst der König das Parlament mit Zustimmung einer Mehrheit der Abgeordneten auf, müsste binnen 40 Tagen gewählt werden.",
+          "source": "tagesschau.de (Belgien, 16:33 Uhr), 12.12.",
+          "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html"
         },
         {
           "tag": "Russland · Ukraine · USA",
           "title": "Trump: Putin sagt zwei Feuerpausen zum Jahreswechsel zu – Selenskyj unterstützt Waffenruhe an neun Tagen",
-          "text": "US-Präsident Trump hat nach einem Telefonat mit Wladimir Putin mitgeteilt, die Kämpfe in der Ukraine sollten vom 31. Dezember bis 2. Januar und erneut vom 6. bis 8. Januar ruhen; eine Waffenruhe vom 24. bis 26. Dezember werde von beiden Seiten erwogen. Präsident Selenskyj erklärte nach einem eigenen Telefonat mit Trump, die Ukraine unterstütze den Vorschlag für alle drei Zeiträume, zusammen neun Tage. Außerdem seien die Details eines in Abu Dhabi vereinbarten Austauschs von 3.404 Gefangenen geklärt worden, je zur Hälfte aus beiden Ländern. Der Kreml bestätigte das 45-minütige Gespräch; laut Putin lassen die USA zudem einen Anfang Dezember in Washington festgenommenen Korrespondenten des russischen Staatsfernsehens frei. Am Freitag waren bei russischen Angriffen auf Busse in Saporischschja nach Angaben des Militärgouverneurs mindestens 25 Menschen getötet worden; in Kiew starben vier Menschen bei der Explosion eines Autos.",
-          "source": "tagesschau.de (Feuerpausen, 22:31 Uhr), 11.12.",
+          "text": "US-Präsident Trump hat nach einem Telefonat mit Wladimir Putin mitgeteilt, die Kämpfe in der Ukraine sollten vom 31. Dezember bis 2. Januar und erneut vom 6. bis 8. Januar ruhen; eine Waffenruhe vom 24. bis 26. Dezember werde erwogen. Präsident Selenskyj erklärte, die Ukraine unterstütze den Vorschlag für alle drei Zeiträume. Außerdem seien die Details eines Austauschs von 3.404 Gefangenen geklärt worden. Am Freitag waren bei russischen Angriffen auf Busse in Saporischschja nach Angaben des Militärgouverneurs mindestens 25 Menschen getötet worden. Wegen russischer Angriffe auf Frachtschiffe kann die Ukraine laut tagesschau kaum noch Getreide exportieren.",
+          "source": "tagesschau.de (Feuerpausen), 11.12.",
           "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
         },
         {
-          "tag": "USA · Haushalt",
-          "title": "US-Senat verabschiedet Übergangsetat mit 82 zu 14 Stimmen – Shutdown abgewendet",
-          "text": "Der Senat hat am späten Freitagabend (Ortszeit) den Übergangsetat gebilligt, der die meisten Bundesbehörden bis 19. März auf dem bisherigen Niveau finanziert; das Repräsentantenhaus hatte zuvor zugestimmt. Der Republikaner Rick Scott hatte seinen Einspruch nach Gesprächen mit Präsident Trump und Mehrheitsführer Thune zurückgezogen, verlangt aber bis Jahresende eine Abstimmung über sein Gesetz für eine ganzjährige Sommerzeit. Das Gesetz muss noch von Trump unterzeichnet werden; er hat laut tagesschau signalisiert, das rasch zu tun. Nicht enthalten sind die Verlängerung des Verteidigungshaushaltsgesetzes, ein Agrargesetz und schärfere Exportkontrollen; ein Antrag der Demokraten, die Finanzierung offensiver Militäreinsätze im Iran zu beenden, wurde von den Republikanern blockiert. Laut tagesschau überträgt das Gesetz dem Präsidenten zudem die Kontrolle über das US-Urheberrechtsamt.",
+          "tag": "USA · Haushalt · Handel",
+          "title": "US-Kongress wendet Shutdown ab: Übergangsetat bis 19. März – Trump will Zollpause mit China verlängern",
+          "text": "Nach dem Repräsentantenhaus hat am späten Freitagabend (Ortszeit) auch der Senat mit 82 zu 14 Stimmen den Übergangsetat gebilligt, der die meisten Bundesbehörden bis 19. März finanziert. Das Gesetz muss noch von Präsident Trump unterzeichnet werden; er hat laut tagesschau signalisiert, das rasch zu tun, eine Bestätigung der Unterschrift lag in den ausgewerteten Meldungen noch nicht vor. Das Gesetz überträgt dem Präsidenten zudem die Kontrolle über das US-Urheberrechtsamt. Laut tagesschau will Trump die Zollpause mit China verlängern, weitere Verhandlungen sind geplant. Den G20-Gipfel richtet er laut Tagesspiegel in seinem Golfklub bei Miami aus.",
           "source": "tagesschau.de (Shutdown abgewendet, 04:46 Uhr), 12.12.",
           "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html"
         },
         {
-          "tag": "Israel · Regierungswechsel",
-          "title": "Eisenkot und Netanjahu treffen sich zur Amtsübergabe – Trump: „Es war an der Zeit“",
-          "text": "Israels neuer Premier Gadi Eisenkot und sein Vorgänger Benjamin Netanjahu haben sich laut Times of Israel zu einem 90-minütigen Übergabegespräch getroffen. US-Präsident Trump sagte dem Portal Axios, der Wechsel sei an der Zeit gewesen. Verteidigungsminister Avigdor Liberman kündigte an, gegen Siedlergewalt wieder Verwaltungshaft auch für jüdische Israelis einzusetzen. Für Samstag hat Netanjahu zu einer Protestkundgebung gegen die neue Regierung aufgerufen; die tagesschau beschreibt in einer Analyse einen anderen Ton, aber noch keinen Kurswechsel.",
-          "source": "Times of Israel (Liveblog), 11.12.",
-          "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
-        },
-        {
-          "tag": "Spanien · USA · Kurz notiert",
-          "title": "Puigdemont nach gut neun Jahren zurück in Barcelona – Milwaukee: Angriff vor islamischem Zentrum",
-          "text": "Der katalanische Separatistenführer Carles Puigdemont ist am Samstag aus dem belgischen Exil nach Spanien zurückgekehrt und fuhr vom Flughafen Barcelona zum Regionalparlament, wo Anhänger auf ihn warteten. Spaniens Oberster Gerichtshof hatte das Verfahren gegen ihn am 23. November endgültig eingestellt. In Milwaukee im US-Bundesstaat Wisconsin hat ein 19-Jähriger, der ein Hakenkreuz auf seiner Schutzausrüstung trug, vor einem islamischen Zentrum eine Person erschossen und eine weitere verletzt; ein bewaffneter Passant schoss auf ihn, er starb im Krankenhaus. Die Polizei spricht von einem gezielten Angriff auf Muslime, das FBI ist beteiligt. Mit den neuen EU-Sanktionen dürfen russische Mannschaften künftig nicht mehr bei Wettbewerben in der EU antreten, für Einzelsportler soll es Ausnahmen geben.",
-          "source": "tagesschau.de (Puigdemont, 11:31 Uhr), 12.12.",
-          "url": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html"
+          "tag": "Israel · Spanien · USA · Kurz notiert",
+          "title": "Trump lädt Israels neuen Premier Eisenkot ein – Puigdemont zurück in Barcelona, Angriff in Milwaukee",
+          "text": "US-Präsident Trump hat Israels neuen Regierungschef Gadi Eisenkot laut tagesschau in die USA eingeladen; im Wahlkampf hatte er noch Benjamin Netanjahu unterstützt, der für Samstag zu einer Protestkundgebung gegen die neue Regierung aufgerufen hat. Der katalanische Separatistenführer Carles Puigdemont ist nach gut neun Jahren aus dem belgischen Exil nach Barcelona zurückgekehrt. In Milwaukee hat ein 19-Jähriger vor einem islamischen Zentrum eine Person erschossen und eine weitere verletzt; die Polizei spricht von einem gezielten Angriff auf Muslime. Die Britin Ethel Caterham, der älteste Mensch der Welt, ist mit 117 Jahren gestorben.",
+          "source": "tagesschau.de (Trump und Eisenkot), 12.12.",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html"
         }
       ]
     },
@@ -148,62 +148,55 @@
       "title": "Krypto & Finanzen",
       "items": [
         {
-          "tag": "Börsen · Fed · EZB",
-          "title": "Wall Street schließt uneinheitlich: Nasdaq 100 +1,28 %, Dow −0,31 % – Wochenminus von 3,5 % im Dow",
-          "text": "Nach dem Einbruch vom Donnerstag (Dow −3,13 %, S&P 500 −2,91 %, Nasdaq −3,03 %) fiel die Erholung am Freitag verhalten aus. Laut dpa-AFX schloss der Nasdaq 100 bei 26.312,85 Punkten (+1,28 %), der S&P 500 bei 7.066,17 Punkten (+0,28 %); der Dow Jones gab um 0,31 % auf 48.993,88 Punkte nach, weil ein deutlicher Ölpreisrückgang Chevron (−5,5 %) und andere Ölwerte belastete. Auf Wochensicht verlor der Dow 3,5 %, der Nasdaq 100 noch 2,2 %. Der Dax hatte 1,13 % tiefer bei 25.315,60 Punkten geschlossen. Händler veranschlagen laut CME FedWatch die Wahrscheinlichkeit einer weiteren Fed-Zinserhöhung im Januar auf 76 %; in der kommenden Woche entscheiden EZB, Bank of England und Bank of Japan.",
-          "source": "finanzen.net/dpa-AFX (Aktien New York Schluss, 22:40 Uhr), 11.12.",
-          "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-nasdaq-erholt-sich-etwas-dow-schwaechelt-16114845",
-          "impact": "Die Tech-Werte haben sich stabilisiert, der breite Markt aber kaum; die Sorge vor weiter steigenden Zinsen besteht laut dpa-AFX fort. Für Bitcoin und Ether bleibt die Aussicht auf höhere Leitzinsen in den USA, im Euroraum und in Großbritannien die Hauptbelastung."
-        },
-        {
           "tag": "Markt · Prognosen",
-          "title": "Bitcoin am Vormittag bei 47.681 $, Ether bei 1.461 $ – TD Cowen senkt Bitcoin-Kursziel für Ende 2027 auf 104.038 $",
-          "text": "BTC-Echo zeigte um 11:28 Uhr MEZ 47.681 $ (44.214 €) für Bitcoin, 2,43 % mehr als vor 24 Stunden; die Spanne der letzten 24 Stunden reichte von 42.353 € bis 44.307 €. Auf Sicht von sieben Tagen steht ein Plus von 5,24 %, auf Monatssicht ein Minus von 33,54 %. Ether stand um 11:19 Uhr bei 1.461,13 $ (1.354,52 €), 0,72 % über dem Vortag und 2,89 % über dem Stand von vor einer Woche. Die US-Investmentbank TD Cowen hat ihre Bitcoin-Prognose für Ende 2027 laut BTC-Echo um etwa 35 % auf 104.038 $ gesenkt und das Ether-Kursziel um 18,5 % auf 2.579 $; eine Erholung hänge vor allem von Fortschritten bei quantenresistenten Sicherheitslösungen ab. Drei seit mehr als zehn Jahren inaktive Ethereum-Adressen haben laut BTC-Echo 90.293 ETH im Wert von 133 Mio. $ bewegt.",
-          "source": "BTC-Echo (Bitcoin, 11:28 Uhr MEZ), 12.12.",
+          "title": "Bitcoin am Nachmittag bei 48.156 $, Ether bei 1.474 $ – beide auf Wochensicht rund 12 % im Plus",
+          "text": "BTC-Echo zeigte um 16:29 Uhr MEZ 48.156 $ (44.655 €) für Bitcoin, 4,38 % mehr als vor 24 Stunden; die Spanne der letzten 24 Stunden reichte von 43.057 € bis 44.691 €. Auf Sicht von sieben Tagen steht ein Plus von 12,55 %, auf Monatssicht ein Minus von 30,78 %. Ether stand bei 1.473,54 $ (1.366,42 €), 3,31 % über dem Vortag und 11,50 % über dem Stand von vor einer Woche. Die US-Investmentbank TD Cowen hat ihre Bitcoin-Prognose für Ende 2027 laut BTC-Echo um etwa 35 % auf 104.038 $ gesenkt.",
+          "source": "BTC-Echo (Bitcoin, 16:29 Uhr MEZ), 12.12.",
           "url": "https://www.btc-echo.de/kurs/bitcoin/",
-          "impact": "Bitcoin liegt rund 160 $ über dem Stand von 06:29 Uhr (47.523 $), Ether rund 3 $ darüber; in der letzten Stunde bewegten sich beide kaum (+0,16 % und −0,15 %). Bitcoin notiert nahe dem oberen Ende seiner 24-Stunden-Spanne. Die gesenkten Analystenziele liegen weiter deutlich über dem aktuellen Kurs, zeigen aber die Verunsicherung nach dem Rückgang auf zeitweise 41.000 $ in der Vorwoche."
+          "impact": "Bitcoin liegt rund 475 $ über dem Stand von 11:28 Uhr (47.681 $), Ether rund 13 $ darüber; in der letzten Stunde bewegten sich beide kaum (+0,15 % und +0,08 %). Bitcoin notiert nahe dem oberen Ende seiner 24-Stunden-Spanne, bleibt aber auf Monatssicht fast ein Drittel im Minus."
         },
         {
-          "tag": "ETF-Flüsse · Regulierung",
-          "title": "Bitcoin-ETFs: 197,2 Mio. $ Nettoabfluss am Freitag – Wochenbilanz dennoch 571,3 Mio. $ im Plus",
-          "text": "Die Farside-Tabelle weist für Freitag Nettoabflüsse von 197,2 Mio. $ aus den US-Spot-Bitcoin-ETFs aus: 121,4 Mio. $ beim Fidelity-Fonds und 75,8 Mio. $ bei BlackRocks IBIT, die übrigen Fonds blieben unverändert. Am Donnerstag waren bereits 40,8 Mio. $ abgeflossen, an den drei Handelstagen zuvor zusammen 809,3 Mio. $ zugeflossen; für die Woche ergibt das einen Nettozufluss von 571,3 Mio. $. In der Vorwoche hatten die Fonds an vier von fünf Handelstagen Abflüsse verzeichnet. EU-Parlament und Mitgliedstaaten haben sich auf den Rechtsrahmen für den digitalen Euro geeinigt, der 2029 kommen soll.",
-          "source": "Farside (ETF-Tabelle, abgerufen 12.12., 06:40 Uhr MEZ), 11.12.",
+          "tag": "ETF-Flüsse",
+          "title": "Bitcoin-ETFs: Woche endet mit 571,3 Mio. $ Nettozufluss – trotz 197,2 Mio. $ Abfluss am Freitag",
+          "text": "Die Farside-Tabelle weist für Freitag Nettoabflüsse von 197,2 Mio. $ aus den US-Spot-Bitcoin-ETFs aus: 121,4 Mio. $ beim Fidelity-Fonds und 75,8 Mio. $ bei BlackRocks IBIT. Am Donnerstag waren 40,8 Mio. $ abgeflossen, an den drei Handelstagen zuvor zusammen 809,3 Mio. $ zugeflossen; für die Woche ergibt das einen Nettozufluss von 571,3 Mio. $, den auch BTC-Echo meldet. In der Vorwoche hatten die Fonds laut Bitcoin.com News 1,80 Mrd. $ verloren, den größten Wochenabfluss seit Februar 2025. Neue Daten gibt es erst nach dem Handel am Montag.",
+          "source": "Farside (ETF-Tabelle), 11.12.",
           "url": "https://farside.co.uk/btc/",
-          "impact": "Zum Wochenschluss zogen Anleger den zweiten Tag in Folge Geld aus den ETFs ab, diesmal auch aus den beiden größten Fonds. Die Woche endet dennoch mit Nettozuflüssen, nach deutlichen Abflüssen in der Vorwoche."
+          "impact": "Zum Wochenschluss zogen Anleger den zweiten Tag in Folge Geld aus den ETFs ab. Die Woche endet dennoch mit Nettozuflüssen, nach dem größten Wochenabfluss seit Februar 2025 in der Vorwoche."
         },
         {
-          "tag": "Tech · KI · Nasdaq",
-          "title": "Broadcom schließt 8,7 % im Plus, Micron 6,6 % – KI-Rechenzentrumsbetreiber verlieren erneut deutlich",
-          "text": "Laut dpa-AFX gewannen Broadcom nach Quartalszahlen 8,7 % und Micron 6,6 %; Micron legt am Donnerstag selbst Zahlen vor. Nvidia war nach Handelsbeginn auf ein Anderthalbjahrestief gefallen und schloss 1,5 % höher. Die Betreiber von KI-Rechenzentren gaben dagegen weiter nach: CoreWeave verlor 7,2 %, Nebius 6,6 % und Iren 12,2 %. Als Auslöser nennt die Agentur, dass der Nvidia-Partner Nscale den Bau eines Rechenzentrums in West Virginia wegen Finanzierungsengpässen gestoppt hat; Commerzbank-Chefvolkswirt Jörg Krämer verwies auf die rekordhohe Verschuldung der großen KI-Anbieter.",
+          "tag": "Regulierung · Sicherheit",
+          "title": "Ledger-Lücke bei Taproot, Stablecoin-Regel der FDIC, Coinbase-Urteil: die Branchenmeldungen des Tages",
+          "text": "Laut der Tagesübersicht von BitPredict hat der Wallet-Hersteller Ledger einen Fehler in älteren Versionen seiner Bitcoin-App bestätigt, durch den private Taproot-Schlüssel offengelegt werden können; Galaxy schätzt rund 1.211 BTC als gefährdet, Nutzer mit Versionen unter 2.6.0 sollen ihre Bestände verschieben. BTC-Echo berichtet über die Warnung eines Entwicklers vor der Lücke. Die US-Einlagensicherung FDIC hat demnach ihre finale Regel zum GENIUS Act verabschiedet: Stablecoins müssen 1:1 gedeckt sein, die Regel gilt ab Januar 2027. Ein Richter im US-Bundesstaat Washington hob eine Strafe von 4 Mio. $ gegen Coinbase auf und wertete das Staking-Angebot nicht als Wertpapier; Goldman Sachs zog den Antrag für einen Bitcoin-Premium-Income-ETF zurück.",
+          "source": "BitPredict (Tagesübersicht), 12.12.",
+          "url": "https://www.bitpredict.io/crypto-news/2026-12-12",
+          "impact": "Die Ledger-Lücke betrifft nach diesen Angaben eine begrenzte Zahl von Adressen, trifft aber auf einen Markt, der nach dem Kursrutsch der Vorwochen empfindlich auf Sicherheitsfragen reagiert. Die Stablecoin-Regel und das Coinbase-Urteil schaffen in den USA mehr rechtliche Klarheit."
+        },
+        {
+          "tag": "Börsen · Fed · EZB · Tech",
+          "title": "Wall Street schloss am Freitag uneinheitlich: Nasdaq 100 +1,28 %, Dow −0,31 % – Zinsentscheide in Europa und Japan stehen an",
+          "text": "Nach dem Einbruch vom Donnerstag fiel die Erholung am Freitag verhalten aus: Laut dpa-AFX schloss der Nasdaq 100 bei 26.312,85 Punkten (+1,28 %), der S&P 500 bei 7.066,17 Punkten (+0,28 %), der Dow Jones gab um 0,31 % auf 48.993,88 Punkte nach. Auf Wochensicht verlor der Dow 3,5 %, der Nasdaq 100 2,2 %. Broadcom gewann nach Quartalszahlen 8,7 %, die Betreiber von KI-Rechenzentren CoreWeave (−7,2 %), Nebius (−6,6 %) und Iren (−12,2 %) gaben erneut nach. Händler veranschlagen laut CME FedWatch die Wahrscheinlichkeit einer weiteren Fed-Zinserhöhung im Januar auf 76 %; in der kommenden Woche entscheiden EZB, Bank of England und Bank of Japan.",
           "source": "finanzen.net/dpa-AFX (Aktien New York Schluss, 22:40 Uhr), 11.12.",
           "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-new-york-schluss-nasdaq-erholt-sich-etwas-dow-schwaechelt-16114845",
-          "impact": "Krypto bewegt sich häufig mit den Tech-Werten, die Erholung dort ist aber ungleich verteilt. Die Sorge, dass steigende Zinsen die Finanzierung von KI-Projekten erschweren, bleibt ein Risikofaktor für alle zinsempfindlichen Anlagen."
+          "impact": "Krypto bewegt sich häufig mit den Tech-Werten, deren Erholung ungleich verteilt ist. Die Aussicht auf höhere Leitzinsen in den USA, im Euroraum, in Großbritannien und Japan bleibt die Hauptbelastung für zinsempfindliche Anlagen."
         },
         {
           "tag": "Termin",
-          "title": "Sa 12.12.: Demonstrationen gegen die AfD-Regierung in Sachsen-Anhalt, Hertha-Heimspiel, Kundgebungen in Israel",
-          "text": "Der US-Shutdown ist abgewendet: Der Senat hat den Übergangsetat in der Nacht verabschiedet, die Unterschrift von Präsident Trump stand am Morgen noch aus. Laut Campact sind bundesweit Kundgebungen an rund 40 Orten mit mehr als 100.000 erwarteten Teilnehmern geplant; in Berlin haben Campact und Fridays for Future am Brandenburger Tor 5.000 Teilnehmer angemeldet (14–17 Uhr). Hertha BSC spielt um 13 Uhr im Olympiastadion. In Israel hat Netanjahu zu einem Protest gegen die neue Regierung aufgerufen. In Berlin ist laut rbb24 der erste Schnee gefallen, nachts kann es glatt werden.",
+          "title": "So 13.12.: Eisbären-Heimspiel, Einschränkungen bei der S-Bahn",
+          "text": "Um 14 Uhr spielen die Eisbären Berlin in der Uber-Arena gegen Krefeld, rund um Warschauer Straße und Mühlenstraße ist mit dichtem Verkehr zu rechnen. In der Nacht zu Montag fährt die S46 von 22 bis 1:30 Uhr nicht zwischen Südkreuz und Westend, S41 und S42 verkehren zwischen Bundesplatz und Westend nur alle 20 Minuten. Am dritten Advent kann es laut dpa bei Schnee und Schneeregen glatt werden.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "So 13.12.: Eisbären-Heimspiel, Einschränkungen bei S-Bahn und Regionalverkehr",
-          "text": "Um 14 Uhr spielen die Eisbären Berlin in der Uber-Arena gegen Krefeld, rund um Warschauer Straße und Mühlenstraße ist mit dichtem Verkehr zu rechnen. In der Nacht zu Sonntag entfallen laut Berliner Kurier einzelne Fahrten des RE1 zwischen Ostbahnhof und Frankfurt (Oder). In der Nacht zu Montag fährt die S46 von 22 bis 1:30 Uhr nicht zwischen Südkreuz und Westend, S41 und S42 verkehren zwischen Bundesplatz und Westend nur alle 20 Minuten.",
-          "source": "",
-          "url": ""
-        },
-        {
-          "tag": "Termin",
-          "title": "14.–18.12.: Sperrungen und Räumung in der Rigaer Straße, EZB, Bank of England, Scheuer-Urteil, Bank of Japan, Bundesrat, G20, Micron-Zahlen",
-          "text": "Rund um die Rigaer Straße 94 gelten ab Montag, 14. Dezember, 12 Uhr Sperrungen und Parkverbote, die Räumung ist für Dienstag angesetzt. Die EZB entscheidet am 17. Dezember, erwartet wird laut tagesschau.de eine Erhöhung des Leitzinses auf 2,75 %; am selben Tag entscheidet die Bank of England, bei der eine Mehrheit der von Reuters befragten Ökonomen eine Erhöhung auf 4,25 % erwartet, und im Berliner Prozess gegen Ex-Minister Scheuer wird das Urteil erwartet. Von der Bank of Japan erwarten laut einer Reuters-Umfrage alle 70 befragten Ökonomen am 18. Dezember eine Erhöhung auf 1,5 %. Der Bundesrat befasst sich am 18. Dezember mit Spritpreisdeckel und Wohngeldreform. In der kommenden Woche findet zudem der G20-Gipfel statt. Am Donnerstag, 17. Dezember, legt außerdem der Chiphersteller Micron Quartalszahlen vor.",
+          "title": "14.–18.12.: Rigaer Straße, EZB, Bank of England, Bank of Japan, Bundesrat, Micron-Zahlen",
+          "text": "Rund um die Rigaer Straße 94 gelten ab Montag, 14. Dezember, 12 Uhr Sperrungen und Parkverbote, die Räumung ist für Dienstag angesetzt. Die EZB entscheidet am 17. Dezember, erwartet wird laut tagesschau.de eine Erhöhung des Leitzinses auf 2,75 %; am selben Tag entscheidet die Bank of England, bei der eine Mehrheit der von Reuters befragten Ökonomen eine Erhöhung auf 4,25 % erwartet, und im Berliner Prozess gegen Ex-Minister Scheuer wird das Urteil erwartet. Von der Bank of Japan erwarten laut einer Reuters-Umfrage alle 70 befragten Ökonomen am 18. Dezember eine Erhöhung auf 1,5 %. Der Bundesrat befasst sich am 18. Dezember mit Spritpreisdeckel und Wohngeldreform; bis Donnerstag soll Sachsen-Anhalts Verfassungsschutz die AfD-Akten liefern. Am Donnerstag, 17. Dezember, legt der Chiphersteller Micron Quartalszahlen vor.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "ab 31.12.: Feuerpausen in der Ukraine, Ende des Tankrabatts, SPD-Parteitag",
-          "text": "Die von Trump genannten Feuerpausen sollen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar gelten. An Silvester um Mitternacht enden Tankrabatt und 12-Uhr-Regel, der Spritpreisdeckel kann frühestens am 6. Januar greifen. Mitte Januar wählt die SPD in Bremen eine neue Parteispitze; die Fed tagt wieder am 27. Januar.",
+          "text": "Die von Trump genannten Feuerpausen sollen vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar gelten. An Silvester um Mitternacht enden Tankrabatt und 12-Uhr-Regel, der Spritpreisdeckel kann frühestens am 6. Januar greifen. Im Januar wählt die SPD in Bremen eine neue Parteispitze; die Fed tagt wieder am 27. Januar.",
           "source": "",
           "url": ""
         }

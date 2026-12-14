@@ -1,24 +1,24 @@
 {
   "date": "Montag, 14. Dezember 2026",
-  "stand": "06:48",
+  "stand": "11:43",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "47.307 $",
-      "change": "−2,33 % in 24 h (Stand 14.12., 06:30 MEZ · BTC-Echo (43.854 €); Wochenschluss 47.587 $)",
+      "value": "46.891 $",
+      "change": "−1,69 % in 24 h (Stand 14.12., abgerufen ca. 11:40 MEZ · CoinDesk (46.890,58 $); um 09:41 MEZ laut finanzen.ch 46.904,10 $)",
       "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.475 $",
-      "change": "−0,87 % in 24 h (Stand 14.12., abgerufen ca. 06:45 MEZ · MetaMask (1.474,62 $; Quelle nennt keine Uhrzeit))",
+      "value": "1.458 $",
+      "change": "−0,98 % in 24 h (Stand 14.12., abgerufen ca. 11:40 MEZ · CoinDesk (1.458,40 $); um 09:41 MEZ laut finanzen.ch 1.472,51 $)",
       "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "4,00–4,25 %",
-      "change": "+0,25 Punkte am 9.12. (einstimmig (12:0) · CME FedWatch: 76 % für weitere Erhöhung im Januar (Stand 13.12.) · nächste Sitzung 27.1.2027)",
+      "change": "+0,25 Punkte am 9.12. (Markt preist laut CoinDesk über 80 % für weitere Erhöhung im Januar (Stand 14.12.) · nächste Sitzung 27.1.2027)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Bund und Wirtschaft: Kanzler Merz hat am Vorabend des G20-Gipfels in Miami Chinas Staatschef Xi getroffen und ihn gebeten, im Ukraine-Krieg auf Moskau einzuwirken. In Berlin übergibt heute die Mietrechtskommission ihre Vorschläge an Justizministerin Hubig, Verteidigungsminister Pistorius eröffnet in Schwerin das erste neue Musterungszentrum. Die Merkur Privatbank wird mit 175 Mio. € gestützt; diese Woche folgen ZEW (Dienstag) und Ifo (Donnerstag).",
-    "Krypto und Märkte: Bitcoin ist nach dem ersten Wochenplus seit Oktober wieder gefallen: 47.307 $ um 6:30 Uhr MEZ, 2,33 % weniger als vor 24 Stunden (BTC-Echo); Ether stand laut MetaMask bei 1.474,62 $ (−0,87 %). Asiens Börsen starten dagegen fester (Nikkei +2,0 %, Reuters). Diese Woche: US-Erzeugerpreise am Dienstag, Bank of England und EZB am Donnerstag, Bank of Japan am Freitag.",
-    "Berlin und Welt: Der G20-Gipfel in Miami beginnt heute ohne die Ukraine und Südafrika; führende Europäer wollen die Videoschalte mit Putin für klare Worte zum Krieg nutzen. Die EU-Außenminister wollen das 22. Sanktionspaket gegen Russland beschließen. In Berlin gilt rund um die Rigaer Straße 94 ab 12 Uhr ein Versammlungsverbot, die Räumung ist für Dienstag angesetzt; im Berufsverkehr droht Glätte."
+    "Bund und Wirtschaft: Die Mietrechtskommission hat Justizministerin Hubig rund 30 Empfehlungen übergeben; Mietwucher soll leichter zu ahnden sein, ein Gesetzentwurf ist für Anfang 2027 angekündigt. Der Dax startete 0,2 % fester bei 25.376 Punkten, Puma brach nach einer Prognosesenkung um 12 % ein. Kanzler Merz ist beim G20-Gipfel in Miami, Verteidigungsminister Pistorius eröffnet in Schwerin das erste neue Musterungszentrum.",
+    "Krypto und Märkte: Bitcoin ist unter 47.000 $ gefallen: 46.891 $ gegen 11:40 Uhr MEZ, 1,69 % weniger als vor 24 Stunden; Ether stand bei 1.458 $ (−0,98 %, beide CoinDesk). Der Dollar-Index liegt knapp unter 106, der Markt preist über 80 % für eine weitere Fed-Erhöhung im Januar. Diese Woche: US-Erzeugerpreise am Dienstag, Bank of England und EZB am Donnerstag, Bank of Japan am Freitag.",
+    "Berlin und Welt: Die EU-Außenminister haben dem 22. Sanktionspaket gegen Russland zugestimmt, samt Ausschluss russischer Mannschaften von Sportwettbewerben in der EU. In Miami beginnt der G20-Gipfel, Israels Kabinett hat die Untersuchungskommission zum 7. Oktober beschlossen. In Berlin brannten vor der Räumung in der Rigaer Straße 94 in der Nacht vier Autos; ab 12 Uhr gilt dort ein Versammlungsverbot, die Tram 21 ist betroffen."
   ],
   "sections": [
     {
@@ -39,31 +39,31 @@
       "title": "Deutschland",
       "items": [
         {
-          "tag": "Kanzler · China · Bundespolitik",
-          "title": "Merz bittet Xi in Miami um Einfluss auf Moskau – Mietrechtskommission und erstes Musterungszentrum heute",
-          "text": "Bundeskanzler Friedrich Merz hat am Vorabend des G20-Gipfels in Miami Chinas Staatschef Xi Jinping getroffen. Er verwies laut dpa auf die Aussichtslosigkeit des russischen Krieges in der Ukraine und bat Xi, seinen Einfluss auf Moskau geltend zu machen. Nach Angaben aus Peking hofft Xi im Handelsstreit mit der EU darauf, dass Berlin in Brüssel für ein Entgegenkommen gegenüber China wirbt. In Deutschland übergibt heute die unabhängige Mietrechtskommission ihre Reformvorschläge an Justizministerin Stefanie Hubig (SPD). Verteidigungsminister Boris Pistorius (SPD) eröffnet in Schwerin das erste neue Musterungszentrum; bis 2027 sollen bundesweit 24 entstehen.",
+          "tag": "Mietrecht · Bundespolitik",
+          "title": "Mietrechtskommission übergibt rund 30 Empfehlungen: Mietwucher soll leichter geahndet werden",
+          "text": "Die unabhängige Mietrechtskommission hat ihre Vorschläge an Justizministerin Stefanie Hubig (SPD) übergeben. Laut Handelsblatt soll beim Mietwucher das Merkmal der Ausnutzung einer Zwangslage entfallen; maßgeblich wäre eine Miete von mehr als 30 % über der ortsüblichen Vergleichsmiete, das Bußgeld bliebe bei höchstens 50.000 €. Gewinnbringende Untervermietung soll verboten, Eigenbedarfskündigungen für Wohnungen ohne Nutzung als Lebensmittelpunkt sollen ausgeschlossen werden. Auf ein Bußgeld bei Verstößen gegen die Mietpreisbremse konnte sich die Kommission nicht einigen. Hubig kündigte einen Gesetzentwurf für Anfang 2027 an; der Eigentümerverband Haus & Grund sprach von einem Gesamtpaket, die Mieterseite fürchtet, dass die Ergebnisse nicht ins Gesetz einfließen.",
+          "source": "Handelsblatt (Mietrechtskommission, 11:00 Uhr), 14.12.",
+          "url": "https://www.handelsblatt.com/politik/deutschland/wohnungskrise-kommission-liefert-vorschlaege-zum-staerkeren-schutz-vor-mietwucher/100275957.html"
+        },
+        {
+          "tag": "Börse · Unternehmen · Konjunktur",
+          "title": "Dax startet 0,2 % fester in die Zinswoche – Puma bricht nach Prognosesenkung um 12 % ein",
+          "text": "Der Dax eröffnete laut dpa-AFX 0,2 % höher bei 25.376 Punkten, der MDax stieg um 0,3 % auf 30.416 Punkte; vor dem Wochenende war der Leitindex zeitweise bis auf 24.890 Punkte gefallen. Puma verlor rund 12 %, nachdem der Konzern seine Prognose gesenkt hatte, weil ein Lizenzpartner nicht zahlt. BMW legte nach einer positiven Analysteneinstufung knapp 2 % zu, Eon und Hannover Rück gaben bis zu 1,8 % nach. Die Merkur Privatbank wird nach Problemen im Bauträgergeschäft vom Einlagensicherungsfonds der privaten Banken mit 175 Mio. € gestützt. Diese Woche stehen die ZEW-Konjunkturerwartungen (Dienstag, 11 Uhr), das Ifo-Geschäftsklima (Donnerstag, 10 Uhr) und der EZB-Zinsentscheid (Donnerstag) an.",
+          "source": "ariva.de/dpa-AFX (Aktien Frankfurt Eröffnung, 10:02 Uhr), 14.12.",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-eroeffnung-solider-auftakt-in-12240144"
+        },
+        {
+          "tag": "Kanzler · G20 · Bundeswehr",
+          "title": "Merz bittet Xi in Miami um Einfluss auf Moskau – Pistorius eröffnet erstes neues Musterungszentrum",
+          "text": "Bundeskanzler Friedrich Merz hat am Vorabend des G20-Gipfels in Miami Chinas Staatschef Xi Jinping getroffen. Er verwies laut Regierungskreisen auf die Aussichtslosigkeit des russischen Krieges in der Ukraine und bat Xi, Druck auf Moskau auszuüben; nach Angaben aus Peking hofft Xi im Handelsstreit mit der EU auf Berlins Fürsprache. Verteidigungsminister Boris Pistorius (SPD) eröffnet heute in Schwerin das erste neue Musterungszentrum der Bundeswehr. Bis 2027 sollen bundesweit 24 entstehen, 16 an bestehenden Standorten und 8 in Städten, die neu Bundeswehr-Standort werden; gemustert werden ganze Jahrgänge 18-jähriger Männer.",
           "source": "ZDFheute (Newsticker: Merz/Xi, 05:33 Uhr), 14.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "Banken · Handel · Konjunktur",
-          "title": "Merkur Privatbank erhält 175 Mio. € vom Einlagensicherungsfonds – Dax-Futures leicht im Plus",
-          "text": "Die Merkur Privatbank wird nach Problemen im Bauträgergeschäft vom Einlagensicherungsfonds der privaten Banken mit 175 Mio. € gestützt; das deckt nach Angaben der Bank Abschreibungen von 146 Mio. €, zudem beteiligen sich maßgebliche Aktionäre. Der Nationale Normenkontrollrat empfiehlt, die Datenschutzaufsicht über Unternehmen von den Ländern auf den Bundesbeauftragten zu übertragen. Der Einzelhandel ist laut HDE-Umfrage vom Weihnachtsgeschäft enttäuscht (72 % der Händler unzufrieden mit der Woche vor dem dritten Advent). Die Dax-Futures lagen am frühen Montag laut Reuters 0,1 % im Plus; am Freitag hatte der Dax laut dpa-AFX bei 25.315,60 Punkten (−1,13 %) geschlossen. Diese Woche stehen die ZEW-Konjunkturerwartungen (Dienstag, 11 Uhr) und das Ifo-Geschäftsklima (Donnerstag, 10 Uhr) an.",
-          "source": "ZDFheute (Newsticker: Merkur Bank 21:16 Uhr, Normenkontrollrat 18:35 Uhr), 13.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
-          "tag": "Koalition · AfD · Länder",
-          "title": "Söder: Koalition „schwer im Wasser“, Zerfall keine Option – Streit um Ost-Ministerpräsidentenkonferenz",
-          "text": "CSU-Chef Markus Söder räumte im ZDF ein, die gesamte Koalition befinde sich „schwer im Wasser“; ein Zerfall sei aber keine Option, eine Zusammenarbeit mit der AfD schloss er erneut aus. Nach der Wahl von Ulrich Siegmund (AfD) zum Ministerpräsidenten von Sachsen-Anhalt ist laut tagesschau die Zukunft der Konferenz der ostdeutschen Regierungschefs offen: Brandenburgs Ministerpräsident Woidke stellt das Format infrage, Sachsens Regierungschef Kretschmer und Thüringens Ministerpräsident Voigt wollen daran festhalten. In Kiel demonstrierten am Sonntag laut Polizei 7.000 bis 8.000 Menschen gegen die AfD, die Veranstalter sprachen von über 13.000.",
-          "source": "ZDFheute (Newsticker: Söder 21:37 Uhr, Kiel 19:16 Uhr), 13.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
-          "tag": "SPD · Bundespolitik",
-          "title": "SPD-Arbeitnehmerflügel nominiert Heil einstimmig als Co-Chef neben Schwesig – Personaltableau bis Mittwoch",
-          "text": "Die Arbeitsgemeinschaft für Arbeit (AfA) hat Ex-Arbeitsminister Hubertus Heil am Sonntag einstimmig als Co-Vorsitzenden neben Manuela Schwesig nominiert. Heil ist laut ZDF der Einzige, der seine Kandidatur offiziell erklärt hat; gegen ihn gibt es Widerstand, mehrere SPD-Bürgermeister unterstützen Leipzigs Oberbürgermeister Burkhard Jung. Das Vorschlagsrecht liegt bei Schwesig. Bis Mittwoch soll das Personaltableau vorliegen, gewählt wird auf dem Parteitag im Januar in Bremen.",
-          "source": "ZDFheute (Newsticker: SPD, 22:45 Uhr), 13.12.",
+          "tag": "AfD · Koalition · SPD",
+          "title": "AfD-Verbotsverfahren: Streit um Abzug von V-Leuten – SPD will Personaltableau bis Mittwoch klären",
+          "text": "Hessens Ministerpräsident Boris Rhein (CDU) warnte in der „Bild“ davor, für ein AfD-Verbotsverfahren V-Leute abzuziehen; man wäre dann jahrelang „im Blindflug“. SPD-Fraktionsvize Sonja Eichwede widersprach: V-Leute könnten bleiben, beobachten lasse sich zudem auf anderen Wegen. CSU-Chef Markus Söder hatte am Sonntagabend im ZDF eingeräumt, die Koalition befinde sich „schwer im Wasser“, einen Zerfall aber ausgeschlossen. In der SPD hat der Arbeitnehmerflügel Ex-Arbeitsminister Hubertus Heil einstimmig als Co-Vorsitzenden neben Manuela Schwesig nominiert; bis Mittwoch soll das Personaltableau stehen, gewählt wird im Januar in Bremen.",
+          "source": "ZDFheute (Newsticker: V-Leute 06:15 Uhr; Söder und SPD am 13.12.), 14.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -74,10 +74,10 @@
       "items": [
         {
           "tag": "Rigaer Straße · Polizei · Sperrungen",
-          "title": "Rigaer Straße 94: Versammlungsverbot ab heute 12 Uhr – Räumung mit Großeinsatz am Dienstag",
-          "text": "Am Dienstag, 15. Dezember, sollen in der Rigaer Straße 94 in Friedrichshain mehrere Wohnungen geräumt werden; die Gerichtsvollzieherin hat die Polizei um Amtshilfe gebeten. Betroffen sind nach Gerichtsangaben neun Menschen, gegen die der Eigentümer geklagt hat; der Komplex hat rund 30 Wohnungen. Von heute, 12 Uhr, bis Dienstag um Mitternacht sind im Sperrbereich keine Versammlungen im Freien erlaubt; die Rigaer Straße zwischen Liebigstraße und Proskauer Straße sowie Abschnitte von Liebigstraße und Zellestraße werden gesperrt. Laut taz stehen Absperrungen bereits seit Freitagabend, Anwohner und Besucher müssen sich ausweisen. Am Sonntag zogen demnach rund 300 Menschen vom Boxhagener Platz zur Zellestraße, zwei Teilnehmer wurden festgenommen.",
-          "source": "Tagesspiegel/dpa (Großeinsatz), 13.12.",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-polizei-grosseinsatz-zur-raumung-von-linksextremem-haus-16401343.html"
+          "title": "Rigaer Straße 94: Vier Autos brennen in der Nacht – Versammlungsverbot ab 12 Uhr, Tram 21 betroffen",
+          "text": "Vor der für Dienstagfrüh geplanten Räumung in der Rigaer Straße 94 in Friedrichshain haben in der Nacht zu Montag in der Nähe des Hauses vier Autos gebrannt; ob ein Zusammenhang besteht, prüft die Polizei. Am Vormittag suchte ein Hubschrauber laut Berliner Zeitung die Dächer im Kiez nach Steindepots ab. Von heute, 12 Uhr, bis Dienstag um Mitternacht sind im Sperrbereich keine Versammlungen im Freien erlaubt; Autos, Fahrräder, E-Scooter und Container müssen dort entfernt werden. Gesperrt sind die Rigaer Straße zwischen Liebigstraße und Proskauer Straße, die Liebigstraße bis zur Bänschstraße und ein Teil der Zellestraße; Anwohner kommen nur mit Ausweis durch. Die Tramlinie 21 ist betroffen. Geräumt werden sollen bis zu acht der rund 30 Wohnungen; nach Gerichtsangaben geht es um neun Menschen.",
+          "source": "Tagesspiegel/dpa (Sperrungen, 08:44 Uhr), 14.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-polizei-sperrt-umfeld-der-rigaer-strasse-94-grossraumig-ab-tram-betroffen-16403740.html"
         },
         {
           "tag": "Landespolitik · Verwaltung",
@@ -88,17 +88,17 @@
         },
         {
           "tag": "Polizei · Charlottenburg · Tegel",
-          "title": "Schüsse an der Kantstraße: Mordkommission ermittelt weiter – 15-Jähriger fährt mit gestohlenem Reisebus durch die Stadt",
-          "text": "Nach den Schüssen an der Kantstraße nahe dem Savignyplatz am frühen Sonntagmorgen, bei denen ein 26-Jähriger starb und ein 31-Jähriger verletzt wurde, sind Täter und Motiv weiter unbekannt; eine Mordkommission ermittelt und sucht Zeugen. Neue Angaben zu Tatverdächtigen lagen in den ausgewerteten Quellen bis zum Montagmorgen nicht vor. Ein 15-Jähriger, der aus einer Jugendeinrichtung ausgerissen war, stahl laut Tagesspiegel in Tegel einen Reisebus und fuhr mehr als eine Stunde durch Berlin; die Polizei verfolgte ihn per GPS, die Fahrt endete am Ostbahnhof. Unfälle wurden laut rbb24 nicht gemeldet.",
+          "title": "Schüsse an der Kantstraße: Mordkommission ermittelt weiter – 15-Jähriger fuhr mit gestohlenem Reisebus durch die Stadt",
+          "text": "Nach den Schüssen an der Kantstraße nahe dem Savignyplatz am frühen Sonntagmorgen, bei denen ein 26-Jähriger starb und ein 31-Jähriger verletzt wurde, sind Täter und Motiv weiter unbekannt; eine Mordkommission ermittelt und sucht Zeugen. Neue Angaben zu Tatverdächtigen lagen in den ausgewerteten Quellen bis Montagmittag nicht vor. Ein 15-Jähriger, der aus einer Jugendeinrichtung ausgerissen war, stahl laut Tagesspiegel in Tegel einen Reisebus und fuhr mehr als eine Stunde durch Berlin; die Polizei verfolgte ihn per GPS, die Fahrt endete am Ostbahnhof. Unfälle wurden laut rbb24 nicht gemeldet.",
           "source": "Tagesspiegel (Kantstraße), 13.12.",
           "url": "https://www.tagesspiegel.de/berlin/ein-toter-und-ein-schwerverletzter-in-charlottenburg-16401374.html"
         },
         {
           "tag": "Wetter · Verkehr · A24",
-          "title": "Glättegefahr im Berufsverkehr – nach Flixbus-Unfall auf der A24 wird gegen den Fahrer ermittelt",
-          "text": "Nach dem Schneefall am dritten Advent erwartet der Deutsche Wetterdienst laut ZDF für Montag im Nordosten 0 bis 2 Grad, Frost und Glätte durch überfrierende Nässe; in der Nacht zu Dienstag kann gefrierender Regen im östlichen Brandenburg Glatteis bringen. Auf der A24 bei Hagenow war am Sonntagmorgen ein Flixbus aus Berlin auf schneebedeckter Fahrbahn umgekippt; zwei Menschen starben, das ZDF nennt 27 Verletzte, rbb24 mindestens 20. Gegen den 31-jährigen Fahrer wird laut ZDF wegen des Verdachts der fahrlässigen Tötung ermittelt. Seit Sonntag gilt der neue Bahn-Fahrplan; rbb24 hat die Änderungen für Berlin und Brandenburg zusammengestellt.",
-          "source": "ZDFheute (Glätte zum Wochenstart), 13.12.",
-          "url": "https://www.zdfheute.de/panorama/glaette-wetter-norden-osten-frost-100.html"
+          "title": "Winterlicher Wochenstart: Schnee und gefrierender Regen im Nordosten – Ermittlungen nach Flixbus-Unfall auf der A24",
+          "text": "Für den Nordosten und Osten sagt der Wetterbericht laut ZDF am Montag Schneefall und gefrierenden Regen bei Höchstwerten von minus 1 bis 3 Grad voraus; am Dienstag lassen die Niederschläge nach, es wird milder. In der Nacht zu Dienstag kann laut Deutschem Wetterdienst im östlichen Brandenburg Glatteis durch gefrierenden Regen entstehen. Auf der A24 bei Hagenow war am Sonntagmorgen ein Flixbus aus Berlin auf schneebedeckter Fahrbahn umgekippt; zwei Menschen starben, das ZDF nennt 27 Verletzte, rbb24 mindestens 20. Gegen den 31-jährigen Fahrer wird laut ZDF wegen des Verdachts der fahrlässigen Tötung ermittelt.",
+          "source": "ZDFheute (Newsticker: Wetter, 06:33 Uhr), 14.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
     },
@@ -107,39 +107,39 @@
       "title": "Welt",
       "items": [
         {
+          "tag": "EU · Russland · Sanktionen",
+          "title": "EU-Außenminister stimmen 22. Sanktionspaket zu: Russische Teams von Sportwettbewerben in der EU ausgeschlossen",
+          "text": "Die EU-Außenminister haben in Brüssel dem 22. Sanktionspaket gegen Russland zugestimmt; der formelle Beschluss gilt laut dpa als Formsache. Russische Mannschaften dürfen bei Sportwettbewerben in der EU nicht mehr antreten, Einzelsportler nur als neutrale Athleten. Die Wirtschaftssanktionen sollen künftig jeweils für 36 Monate verlängert werden, zuletzt waren es zwölf. Weitere Maßnahmen treffen russische Banken, Kryptoplattformen, den Energiesektor und die Schattenflotte; mehr als 70 Schiffe kommen neu auf die Liste. Hinzu kommt ein Einreiseverbot für Soldaten, die seit dem 24. Februar 2022 in den russischen Streitkräften gekämpft haben. Laut dpa könnte das Sportverbot Münchens Olympia-Bewerbung belasten, weil es der Linie des IOC widerspricht.",
+          "source": "news.de/dpa (Sanktionspaket, 11:23 Uhr), 14.12.",
+          "url": "https://www.news.de/politik/860269981/eu-aussenminister-stimmen-sport-sanktionen-gegen-russland-zu-strafmassnahmen-gegen-moskau-news-der-dpa-aktuell-zu-eu-diplomatie-und-krieg/1/"
+        },
+        {
           "tag": "G20 · USA · Russland · Ukraine",
           "title": "G20-Gipfel in Miami beginnt: Europäer wollen Putin in der Videoschalte die Stirn bieten",
-          "text": "US-Präsident Trump empfängt die G20 heute und am Dienstag in seinem Golfhotel in Doral bei Miami; die erste Arbeitssitzung gilt Wachstum und Deregulierung, weitere Sitzungen Innovation und Energieversorgung. Angereist sind laut dpa 35 Länder, darunter 17 Gastländer. Wladimir Putin wird per Video zugeschaltet, vor Ort vertritt ihn Außenminister Lawrow; die Ukraine ist nicht eingeladen, das G20-Mitglied Südafrika wurde ausgeschlossen. Der britische Premier Andy Burnham will die Schalte nutzen, um Russlands Invasion klar zu verurteilen und einen sofortigen Waffenstillstand zu fordern; EU-Kommissionspräsidentin von der Leyen und Frankreichs Präsident Macron wollen laut dpa ähnlich vorgehen. Am Dienstag gibt Trump ein Abendessen für Xi Jinping; im Mittelpunkt dürfte die Zollpause stehen, die am 10. Januar ausläuft.",
+          "text": "US-Präsident Trump empfängt die G20 heute und am Dienstag in seinem Golfhotel in Doral bei Miami; die erste Arbeitssitzung gilt Wachstum und Deregulierung. Angereist sind laut dpa 35 Länder, darunter 17 Gastländer. Wladimir Putin wird per Video zugeschaltet, vor Ort vertritt ihn Außenminister Lawrow; die Ukraine ist nicht eingeladen, das G20-Mitglied Südafrika wurde ausgeschlossen. Der britische Premier Andy Burnham will die Schalte nutzen, um Russlands Invasion klar zu verurteilen und einen sofortigen Waffenstillstand zu fordern; EU-Kommissionspräsidentin von der Leyen und Frankreichs Präsident Macron wollen laut dpa ähnlich vorgehen. Am Dienstag gibt Trump ein Abendessen für Xi Jinping; die Zollpause zwischen beiden Ländern läuft am 10. Januar aus.",
           "source": "ZDFheute (Newsticker: Europäer/Putin, 05:49 Uhr), 14.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "EU · Russland · Sanktionen",
-          "title": "EU-Außenminister wollen heute 22. Sanktionspaket beschließen – Sportverbot könnte Münchens Olympia-Bewerbung belasten",
-          "text": "Die EU-Außenminister wollen heute laut tagesschau und dpa ein 22. Sanktionspaket gegen Russland formell beschließen. Geplant ist, die Laufzeit der Wirtschaftssanktionen von 6 auf 36 Monate zu verlängern; weitere Maßnahmen zielen auf russische Banken, den Energiesektor und Ölexporte über die sogenannte Schattenflotte. Russische Mannschaften sollen zudem von Sportwettbewerben in der EU ausgeschlossen werden. Das dürfte laut dpa dem Kurs des Internationalen Olympischen Komitees widersprechen und könnte Münchens Olympia-Bewerbung gefährden; die Mitgliedstaaten wollen sich dem Druck nach Angaben von EU-Beamten nicht beugen.",
-          "source": "tagesschau.de (EU-Außenminister, 01:14 Uhr), 14.12.",
-          "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html"
+          "tag": "Golf · Iran · Öl",
+          "title": "Iran meldet Angriff auf US-Stützpunkt in Kuwait – Tanker nahe der Straße von Hormus getroffen, Ölpreis steigt",
+          "text": "Iran hat nach eigenen Angaben den US-Stützpunkt Ali Al Salem in Kuwait angegriffen und dies als Antwort auf einen US-Angriff auf eine Insel in der Straße von Hormus bezeichnet. Kuwait meldete die Abwehr feindlicher Drohnen; unabhängig überprüfen ließen sich die Angaben laut Handelsblatt nicht. Nahe der Meerenge wurde ein Tanker von einem nicht identifizierten Geschoss getroffen, es brannte, Verletzte wurden nicht gemeldet. Die Huthi berichten von 55 Toten bei saudischen Luftangriffen in Saada, eine Stellungnahme Riads lag nicht vor. Brent-Öl kostete am Morgen laut dpa-AFX 85,55 $ je Barrel, knapp 1 % mehr als am Freitag.",
+          "source": "Handelsblatt (Liveblog, Stand 10:55 Uhr), 14.12.",
+          "url": "https://handelsblatt.com/politik/international/iran-krieg-israel-setzt-untersuchungskommission-zum-7.-oktober-ein/100136895.html"
         },
         {
-          "tag": "Serbien · Unglück",
-          "title": "Serbien: 14 Tote nach Explosionen in Sprengstoffwerk – Schutz an Militär- und Industrieanlagen verschärft",
-          "text": "Nach den Explosionen im Werk in Baric bei Belgrad ist die Zahl der Toten auf 14 gestiegen; der geschäftsführende Innenminister Dacic meldete am Sonntagabend den Fund einer weiteren Leiche. Fast 1.800 Menschen wurden nach Behördenangaben verletzt. Serbien hat die Sicherheitsvorkehrungen an militärischen und industriellen Anlagen verschärft. Die Ursache ist weiter unklar; Verteidigungsminister Gasic schließt Sabotage nicht aus, nannte aber keine Anhaltspunkte. Seit Sonntag gilt eine dreitägige Staatstrauer.",
-          "source": "ZDFheute (Newsticker: 19:38 und 18:13 Uhr), 13.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "tag": "Israel · Gaza",
+          "title": "Israels Kabinett setzt Untersuchungskommission zum 7. Oktober ein – UN drängen auf Winterhilfe für Gaza",
+          "text": "Die israelische Regierung unter Premierminister Gadi Eisenkot hat nach Angaben seines Büros beschlossen, eine staatliche Untersuchungskommission zum Hamas-Überfall vom 7. Oktober 2023 einzusetzen. Sie soll die politische und militärische Verantwortung klären und binnen eines Jahres einen Zwischenbericht vorlegen; die Vorgängerregierung unter Benjamin Netanjahu hatte sich lange dagegen gewehrt. Außenminister Jair Lapid kündigte an, die Botschaften in Irland und Spanien wieder zu öffnen. UN-Nothilfekoordinator Tom Fletcher fordert, die Hilfe für den Gazastreifen vor dem Winter rasch auszuweiten; für Zelte, Baumaterial und schweres Gerät fehlten noch Genehmigungen.",
+          "source": "Handelsblatt (Liveblog, Stand 10:55 Uhr), 14.12.",
+          "url": "https://handelsblatt.com/politik/international/iran-krieg-israel-setzt-untersuchungskommission-zum-7.-oktober-ein/100136895.html"
         },
         {
-          "tag": "Israel · Regierung",
-          "title": "Israel: Kabinett stimmt heute über Kommission zum 7. Oktober ab – Botschaften in Irland und Spanien sollen wieder öffnen",
-          "text": "Die neue israelische Regierung unter Premierminister Gadi Eisenkot will eine staatliche Untersuchungskommission zum Hamas-Überfall vom 7. Oktober 2023 einsetzen, die das Versagen der politischen und militärischen Führung klären soll; das Kabinett soll heute abstimmen. Außenminister Jair Lapid kündigte an, die Botschaften in Irland und Spanien wieder zu öffnen; Irlands Regierung sprach von einem positiven Schritt. Eisenkot will laut dpa in den Tagen ab dem 20. Dezember US-Präsident Trump besuchen.",
-          "source": "ZDFheute (Newsticker: Botschaften 23:08 Uhr), 13.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
-          "tag": "Hormus · Haiti · Kolumbien",
-          "title": "USA weisen iranische Angaben zu Seeminen in der Straße von Hormus zurück – Tausende fliehen in Haiti vor Bandengewalt",
-          "text": "Das US-Zentralkommando hat iranische Angaben zurückgewiesen, wonach fünf Tanker in der Straße von Hormus auf Seeminen gelaufen seien; alle Hauptrouten seien geräumt und minenfrei. Brent-Öl kostete am frühen Montag laut Reuters 85,01 $ je Barrel (+0,3 %), nach einem Minus von 7,5 % in der Vorwoche. In Haiti wurden nach Gefechten zwischen Banden und Sicherheitskräften Tausende Menschen mit Booten aus der Gemeinde Carrefour nahe Port-au-Prince gebracht. In Kolumbien wurden bei einem Angriff mit einer Sprengstoffdrohne nahe der Grenze zu Venezuela sechs Soldaten getötet und vier verletzt.",
-          "source": "ZDFheute (Newsticker: Hormus 22:23 Uhr, Haiti 18:57 Uhr, Kolumbien 17:54 Uhr), 13.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "tag": "Serbien · Australien",
+          "title": "Serbien trauert um 14 Tote nach Explosionen in Sprengstoffwerk – Australien gedenkt der Opfer von Bondi Beach",
+          "text": "Nach den Explosionen im Werk in Baric bei Belgrad liegt die Zahl der Toten bei 14, fast 1.800 Menschen wurden nach Behördenangaben verletzt. Serbien hat die Sicherheitsvorkehrungen an militärischen und industriellen Anlagen verschärft; die Ursache ist weiter unklar, Verteidigungsminister Gasic schließt Sabotage nicht aus, nannte aber keine Anhaltspunkte. Bis Dienstag gilt Staatstrauer. Australien gedachte am Montag mit einer Schweigeminute des antisemitischen Anschlags am Bondi Beach vor einem Jahr, bei dem 15 Menschen getötet wurden.",
+          "source": "tagesschau.de (Serbien), 13.12.",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html"
         }
       ]
     },
@@ -149,40 +149,40 @@
       "items": [
         {
           "tag": "Markt · Wochenstart",
-          "title": "Bitcoin fällt zum Wochenstart auf 47.307 $ zurück – Stimmung weiter bei „extremer Angst“",
-          "text": "Nach dem Wochenschluss bei 47.587 $, der laut Cointelegraph die Serie von neun Verlustwochen beendete, hat Bitcoin am Montagmorgen nachgegeben: BTC-Echo zeigte um 6:30 Uhr MEZ 47.307 $ (43.854 €), 2,33 % weniger als vor 24 Stunden. Die Handelsspanne der vergangenen 24 Stunden lag laut Phemex (Stand 3:37 Uhr MEZ) zwischen 47.137,50 und 48.745,12 $. Ether stand laut MetaMask bei 1.474,62 $ (−0,87 %). Der Angst-und-Gier-Index wird je nach Quelle mit 5 (e27) oder 7 (Seoul Economic Daily) angegeben; die Finanzierungssätze der Terminkontrakte sind laut Phemex leicht negativ.",
-          "source": "BTC-Echo (Bitcoin, 06:29 Uhr MEZ), 14.12.",
-          "url": "https://www.btc-echo.de/kurs/bitcoin",
-          "impact": "Der Rücksetzer hat den Großteil des Wochenendanstiegs aufgezehrt, Bitcoin bleibt klar unter 50.000 $. Leicht negative Finanzierungssätze und der sehr niedrige Stimmungsindex zeigen, dass Händler weiter vorsichtig positioniert sind."
+          "title": "Bitcoin rutscht unter 47.000 $ – Dollar-Index knapp unter 106",
+          "text": "Bitcoin hat am Montagvormittag weiter nachgegeben: CoinDesk zeigte gegen 11:40 Uhr MEZ 46.890,58 $ (−1,69 % in 24 Stunden), finanzen.ch nannte für 9:41 Uhr 46.904,10 $ nach 47.620,21 $ am Vortag. In der Vorwoche hatte Bitcoin laut CoinDesk 2,5 % zugelegt, das erste Wochenplus seit zehn Wochen. Ether stand bei 1.458,40 $ (−0,98 %). Als Belastung nennt CoinDesk den starken Dollar und die Zinserwartungen: Der Markt preist mit über 80 % eine weitere Fed-Erhöhung im Januar ein. Seit Jahresbeginn liegt Bitcoin laut aktiencheck.de rund 46 % im Minus; das Tief vom 5./6. Dezember lag bei 40.952,89 $.",
+          "source": "CoinDesk (Bitcoin unter 47.000 $, 11:09 Uhr MEZ), 14.12.",
+          "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+          "impact": "Der Kurs hat den Wochenendanstieg vollständig abgegeben und liegt wieder unter der Marke von 47.000 $. Ein fester Dollar und die Aussicht auf weiter steigende US-Zinsen gelten als Gegenwind für Krypto."
         },
         {
-          "tag": "ETF-Flüsse",
+          "tag": "ETF-Flüsse · Krypto-Aktien",
           "title": "Bitcoin-ETFs: Erste Zuflusswoche nach sechs Abflusswochen – am Freitag aber 197 Mio. $ Abfluss",
-          "text": "Die US-Spot-Bitcoin-ETFs verbuchten in der Woche vom 7. bis 11. Dezember laut Farside 571,3 Mio. $ Nettozufluss, die erste positive Woche nach sechs Abflusswochen. Von Montag bis Mittwoch flossen zusammen rund 809 Mio. $ zu, am Donnerstag 40,8 Mio. $ und am Freitag 197,2 Mio. $ ab; am Freitag entfielen davon rund 121,4 Mio. $ auf den Fidelity-Fonds FBTC und 75,8 Mio. $ auf BlackRocks IBIT. Im November hatten die Fonds laut Cointelegraph netto 6,2 Mrd. $ verloren. Neue ETF-Zahlen gibt es erst nach dem US-Handel am Montagabend.",
-          "source": "Phemex (ETF-Daten nach Farside, 03:55 Uhr), 14.12.",
+          "text": "Die US-Spot-Bitcoin-ETFs verbuchten in der Woche vom 7. bis 11. Dezember laut Farside 571,3 Mio. $ Nettozufluss, die erste positive Woche nach sechs Abflusswochen. Am Freitag flossen allerdings 197,2 Mio. $ ab. In den 30 Tagen bis Anfang Dezember hatten die Fonds laut aktiencheck.de 6,8 Mrd. $ verloren. Die Aktie des Bitcoin-Halters Strategy schloss am Freitag bei 60,16 $ auf einem Jahrestief. Neue ETF-Zahlen gibt es erst nach dem US-Handel am Montagabend.",
+          "source": "Phemex (ETF-Daten nach Farside), 14.12.",
           "url": "https://phemex.com/blogs/bitcoin-price-analysis-dec-14-2026-etf-flows",
-          "impact": "Die Wochenbilanz ist erstmals seit Oktober positiv, nach der Fed-Entscheidung zogen Anleger aber an zwei Tagen in Folge Geld ab. Ob die Zuflüsse zurückkehren, zeigen frühestens die Daten von heute Abend."
+          "impact": "Die Wochenbilanz ist erstmals seit Oktober positiv, zum Wochenschluss zogen Anleger aber wieder Geld ab. Ob die Zuflüsse zurückkehren, zeigen frühestens die Daten von heute Abend."
         },
         {
-          "tag": "Börsen · Dollar · Tech",
-          "title": "Asiens Börsen erholen sich: Nikkei +2,0 %, US-Futures im Plus – Dollar bleibt stark",
-          "text": "Nach der Erholung an der Wall Street vom Freitag legten Asiens Börsen am frühen Montag laut Reuters zu: Der Nikkei stieg um 2,0 % (Vorwoche fast −4 %), Südkoreas Leitindex um 1,9 %. Die Futures auf den S&P 500 lagen 0,5 %, die auf den Nasdaq 0,3 % im Plus. Die Rendite zehnjähriger US-Staatsanleihen stand bei 4,903 %, der Dollar bei 161,45 Yen knapp unter einem Viermonatshoch, der Euro bei 1,0783 $ nahe einem 20-Monats-Tief. Gold kostete 3.744 $ je Unze (+0,4 %). Die Nvidia-Aktie hat sich seit ihrem Oktober-Hoch laut Reuters nahezu halbiert. Oracle legt heute nach US-Börsenschluss Zahlen vor, Micron am Donnerstag.",
-          "source": "Yahoo/Reuters (Asien-Börsen, 01:42 Uhr MEZ), 14.12.",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html",
-          "impact": "Krypto bewegt sich häufig mit den Tech-Werten; die Erholung der Aktienmärkte hat sich am Montagmorgen bislang nicht auf Bitcoin übertragen. Hohe Anleiherenditen und ein starker Dollar gelten als Gegenwind für zinslose Anlagen."
+          "tag": "Börsen · Dollar · Sanktionen",
+          "title": "Europas Börsen starten fester, Dollar nahe Zyklushoch – EU-Sanktionspaket trifft auch Kryptoplattformen",
+          "text": "Der Dax eröffnete laut dpa-AFX 0,2 % höher bei 25.376 Punkten; in Asien legten Nikkei (+2,1 %) und Kospi (+2 %) laut Saxo zu. Am Freitag hatte der Nasdaq 100 um 1,3 % und der S&P 500 um 0,3 % zugelegt. Die Rendite zehnjähriger US-Staatsanleihen lag am Morgen bei rund 4,90 %, der Euro bei 1,0780 $, der Dollar über 161,50 Yen; Gold fiel laut CoinDesk unter 3.700 $ je Unze. Oracle legt heute nach US-Börsenschluss Zahlen vor. Das 22. EU-Sanktionspaket gegen Russland, dem die Außenminister heute zustimmten, richtet sich laut dpa auch gegen Kryptoplattformen.",
+          "source": "ariva.de/dpa-AFX (Aktien Frankfurt Eröffnung, 10:02 Uhr), 14.12.",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-eroeffnung-solider-auftakt-in-12240144",
+          "impact": "Die Erholung der Aktienmärkte hat sich bislang nicht auf Bitcoin übertragen. Hohe Anleiherenditen und ein starker Dollar belasten zinslose Anlagen; die Sanktionen betreffen Plattformen mit Russland-Bezug, Details nannte die Quelle nicht."
         },
         {
           "tag": "Makro · Notenbanken",
           "title": "Woche der Notenbanken: Märkte erwarten Zinsschritte von EZB, Bank of England und Bank of Japan – US-Erzeugerpreise am Dienstag",
-          "text": "Nach der Fed-Erhöhung auf 4,00–4,25 % vom 9. Dezember stehen die nächsten Entscheide an: am Donnerstag die Bank of England (13 Uhr) und die EZB (14:15 Uhr, Pressekonferenz 14:45 Uhr), am Freitag die Bank of Japan. Laut Reuters wird von allen dreien eine Anhebung um 0,25 Punkte erwartet, bei der Bank of England gilt die Entscheidung als knapper. Aus den USA kommen am Dienstag um 14:30 Uhr die Erzeugerpreise für November (erwartet laut e27: −0,2 % nach +0,3 %) und am Mittwoch die Einzelhandelsumsätze. Heute um 17:30 Uhr stellt EZB-Präsidentin Lagarde das Design der neuen Euro-Banknoten vor.",
-          "source": "finanzen.net/dpa-AFX (Wochenvorschau), 13.12.",
-          "url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-18-dezember-2026-16103196",
+          "text": "Nach der Fed-Erhöhung auf 4,00–4,25 % vom 9. Dezember stehen die nächsten Entscheide an: am Donnerstag die Bank of England (13 Uhr) und die EZB (14:15 Uhr), am Freitag die Bank of Japan. Laut Saxo ist eine EZB-Erhöhung auf 2,75 % fast vollständig eingepreist, bei der Bank of England liegt die Wahrscheinlichkeit für 4,25 % bei rund 70 %, bei der Bank of Japan gilt ein Schritt auf 1,50 % als eingepreist. Aus den USA kommen am Dienstag um 14:30 Uhr die Erzeugerpreise für November und am Mittwoch die Einzelhandelsumsätze. Heute um 17:30 Uhr stellt EZB-Präsidentin Lagarde das Design der neuen Euro-Banknoten vor.",
+          "source": "Saxo (Market Quick Take), 14.12.",
+          "url": "https://www.home.saxo/content/articles/macro/market-quick-take---oracle-earnings-today-next-test-for-ai-trade---14-december-2026-14122026",
           "impact": "Die Daten beeinflussen, wie der Markt die Fed-Sitzung am 27. Januar einschätzt. Zinserhöhungen in Europa und Japan würden die weltweite Liquidität weiter verknappen, was riskante Anlagen wie Krypto tendenziell belastet."
         },
         {
           "tag": "Termin",
-          "title": "Heute 14.12.: G20-Gipfel in Miami, EU-Außenminister, Rigaer Straße, Euro-Design, Oracle",
-          "text": "In Miami beginnt der zweitägige G20-Gipfel mit Videoschalte zu Putin. Die EU-Außenminister wollen das 22. Sanktionspaket beschließen. Die Mietrechtskommission übergibt ihre Vorschläge, in Schwerin eröffnet das erste neue Musterungszentrum. Rund um die Rigaer Straße 94 gelten ab 12 Uhr Sperrungen und ein Versammlungsverbot. Israels Kabinett stimmt über die Untersuchungskommission zum 7. Oktober ab. Um 17:30 Uhr stellt die EZB das Design der neuen Euro-Banknoten vor. Am Abend kommen die ersten ETF-Zahlen der Woche und nach US-Börsenschluss die Oracle-Zahlen.",
+          "title": "Heute 14.12.: G20-Gipfel in Miami, Rigaer Straße, Euro-Design, Oracle",
+          "text": "In Miami läuft der erste Tag des G20-Gipfels mit Videoschalte zu Putin. Rund um die Rigaer Straße 94 gelten ab 12 Uhr Sperrungen und ein Versammlungsverbot. In Schwerin eröffnet das erste neue Musterungszentrum. Um 17:30 Uhr stellt die EZB das Design der neuen Euro-Banknoten vor. Am Abend kommen die ersten ETF-Zahlen der Woche und nach US-Börsenschluss die Oracle-Zahlen.",
           "source": "",
           "url": ""
         },

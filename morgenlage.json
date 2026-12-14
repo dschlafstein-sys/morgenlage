@@ -1,206 +1,206 @@
 {
- "date": "Sonntag, 13. Dezember 2026",
- "stand": "21:43",
- "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
- "tiles": [
-  {
-   "label": "Bitcoin",
-   "value": "47.966 $",
-   "change": "+0,32 % in 24 h (Stand 13.12., 21:29 MEZ · BTC-Echo (44.471 €); +0,14 % in der letzten Stunde)",
-   "dir": "up"
-  },
-  {
-   "label": "Ether",
-   "value": "1.477 $",
-   "change": "+0,89 % in 24 h (Stand 13.12., 21:29 MEZ · BTC-Echo (1.477,08 $; 1.369,45 €); +0,18 % in der letzten Stunde)",
-   "dir": "up"
-  },
-  {
-   "label": "US-Leitzins (Fed)",
-   "value": "4,00–4,25 %",
-   "change": "+0,25 Punkte am 9.12. (einstimmig (12:0) · CME FedWatch: 76 % für weitere Erhöhung im Januar · nächste Sitzung 27.1.2027)",
-   "dir": "warn"
-  },
-  {
-   "label": "US-Inflation (CPI)",
-   "value": "3,7 %",
-   "change": "−0,1 % zum Vormonat (Jahresrate November, veröffentlicht 10.12., 14:30 MEZ · Kernrate 2,9 % (Oktober: 2,6 %), +0,2 % zum Vormonat · Ziel der Fed: 2,0 %)",
-   "dir": "warn"
-  }
- ],
- "brief": [
-  "Bund und Wirtschaft: Kanzler Merz ist zum G20-Gipfel nach Miami gereist und fordert auf X, die Ukraine und Europa müssten bei Friedensgesprächen mit am Tisch sitzen. Beim Flixbus-Unfall auf der A24 bei Hagenow starben zwei Menschen, 20 wurden verletzt; zum Wochenstart warnt der Wetterdienst im Norden und Osten erneut vor Glätte. Der Einzelhandel ist laut HDE-Umfrage vom Weihnachtsgeschäft enttäuscht (72 % der Händler unzufrieden), die SPD will bis Mittwoch ihr Personaltableau vorlegen.",
-  "Krypto und Märkte: Bitcoin stand um 21:29 Uhr MEZ bei 47.966 $ (+0,32 % in 24 Stunden, BTC-Echo), Ether bei 1.477 $ (+0,89 %). Um 1 Uhr MEZ schließt die Wochenkerze; für ein Ende der Serie von neun Verlustwochen ist je nach Datenquelle ein Schluss über rund 46.400 bis 46.500 $ nötig. In der neuen Woche folgen US-Erzeugerpreise (Dienstag) sowie die Zinsentscheide von EZB und Bank of England (Donnerstag) und Bank of Japan (Freitag).",
-  "Berlin und Welt: In Serbien ist die Zahl der Toten nach den Explosionen in Baric laut dpa auf mindestens 14 gestiegen, fast 1.800 Menschen wurden verletzt. Vor dem G20-Gipfel am Montag und Dienstag hat der Kreml Putins Teilnahme per Video bestätigt. In Berlin ermittelt nach den tödlichen Schüssen an der Kantstraße eine Mordkommission; rund um die Rigaer Straße 94 kontrolliert die Polizei laut taz bereits, die Räumung ist für Dienstag angesetzt."
- ],
- "sections": [
-  {
-   "id": "deutschland",
-   "title": "Deutschland",
-   "items": [
+  "date": "Montag, 14. Dezember 2026",
+  "stand": "01:44",
+  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
+  "tiles": [
     {
-     "tag": "Wetter · Verkehr · A24",
-     "title": "Flixbus-Unfall auf der A24 bei Hagenow: Zwei Tote und 20 Verletzte – Glättegefahr auch zum Wochenstart",
-     "text": "Auf der A24 bei Hagenow in Mecklenburg-Vorpommern ist am Sonntag gegen 7:30 Uhr ein Flixbus in Fahrtrichtung Hamburg auf winterglatter Fahrbahn von der Autobahn abgekommen und umgekippt. Laut dpa starben zwei Menschen, 20 wurden verletzt; an Bord waren nach Angaben des Unternehmens 25 Fahrgäste und zwei Fahrer, der Bus war auf dem Weg von Vilnius nach Paris. Die Ursache ist noch nicht geklärt; die Autobahn wurde in beiden Richtungen gesperrt, eine Meldung über die Freigabe lag in den ausgewerteten Quellen bis zum Abend nicht vor. Für die Nacht zu Montag erwartet der Deutsche Wetterdienst laut ZDF im Norden, Osten und im höheren Bergland Frost und Glätte; tagsüber fällt verbreitet Regen bei 0 bis 2 Grad im Nordosten und 3 bis 11 Grad im übrigen Land. In der Nacht zu Dienstag ist vor allem im Osten Glatteis möglich.",
-     "source": "Tagesspiegel/dpa (Flixbus, 12:06 Uhr), 13.12.",
-     "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-in-richtung-hamburg-unterwegs-ein-toter-und-mehrere-verletzte-bei-unfall-mit-flixbus-auf-der-a24-16401426.html"
+      "label": "Bitcoin",
+      "value": "47.892 $",
+      "change": "+0,35 % in 24 h (Stand 14.12., ca. 01:40 MEZ · BTC-Echo (44.422 €); Wochenschluss 47.587 $)",
+      "dir": "up"
     },
     {
-     "tag": "Handel · Bahn · Konjunktur",
-     "title": "Einzelhandel enttäuscht vom Weihnachtsgeschäft: 72 % der Händler unzufrieden – neuer Bahn-Fahrplan gilt",
-     "text": "In einer am Sonntag veröffentlichten Umfrage des Handelsverbands HDE unter rund 300 Händlern zeigten sich 72 % mit der Woche vor dem dritten Advent unzufrieden, 76 % zählten weniger Kunden als im Vorjahr; 61 % blicken auch auf den Rest des Weihnachtsgeschäfts skeptisch. Seit Sonntag gilt der neue Bahn-Fahrplan mit zusätzlichen ICE-Sprintern und einer Direktverbindung Berlin–Paris; die Bahn meldete laut ZDF zudem den Abschluss mehrerer Streckensanierungen. Grünen-Chefin Franziska Brantner warf der Bundesregierung wegen niedriger Gasspeicher-Füllstände vor, die Energieversorgung leichtfertig zu gefährden. In der neuen Woche stehen die ZEW-Konjunkturerwartungen (Dienstag, 11 Uhr) und das Ifo-Geschäftsklima (Donnerstag, 10 Uhr) an. Der Dax hatte am Freitag laut dpa-AFX bei 25.315,60 Punkten (−1,13 %) geschlossen.",
-     "source": "ZDFheute (Weihnachtsgeschäft, 14:51 Uhr), 13.12.",
-     "url": "https://www.zdfheute.de/wirtschaft/handel-weihnachten-weihnachtsgeschaeft-haendler-umsatz-100.html"
+      "label": "Ether",
+      "value": "1.481 $",
+      "change": "+1,21 % in 24 h (Stand 14.12., ca. 01:40 MEZ · BTC-Echo (1.480,64 $; 1.372,97 €))",
+      "dir": "up"
     },
     {
-     "tag": "Kanzler · G20 · AfD",
-     "title": "Merz in Miami: Frieden brauche „die Ukraine und Europa mit am Tisch“ – Prien kritisiert Siegmund-Wahl in Auschwitz",
-     "text": "Kanzler Merz ist am Sonntag mit Finanzminister Klingbeil zum G20-Gipfel nach Miami gereist; auf X schrieb er laut Euronews, Frieden brauche die Ukraine und Europa mit am Tisch. Die Europäer hatten sich laut dpa vergeblich für eine Einladung von Präsident Selenskyj eingesetzt. Vier Tage nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten kritisierte Bundesministerin Karin Prien bei einem Besuch in Auschwitz laut ZDF, dass in Sachsen-Anhalt eine als gesichert rechtsextrem eingestufte Partei den Regierungschef stellt. Die Linke beschloss ein Strategiepapier zum Umgang mit der AfD; am Samstag hatten laut tagesschau Zehntausende in 40 Städten für ein Prüfverfahren vor dem Bundesverfassungsgericht demonstriert.",
-     "source": "Yahoo/Euronews (G20 und Merz, 18:55 Uhr), 13.12.",
-     "url": "https://de.nachrichten.yahoo.com/treffen-usa-ukraine-krieg-%C3%BCberschattet-175538239.html"
+      "label": "US-Leitzins (Fed)",
+      "value": "4,00–4,25 %",
+      "change": "+0,25 Punkte am 9.12. (einstimmig (12:0) · CME FedWatch: 76 % für weitere Erhöhung im Januar (Stand 13.12.) · nächste Sitzung 27.1.2027)",
+      "dir": "warn"
     },
     {
-     "tag": "SPD · Bundespolitik",
-     "title": "SPD sucht Co-Chef für Schwesig: Heil, Jung und Lauterbach im Gespräch – Personaltableau bis Mittwoch",
-     "text": "Nach der einstimmigen Nominierung von Manuela Schwesig durch Präsidium und Parteivorstand wird laut tagesschau über den zweiten Vorsitzenden diskutiert; das Vorschlagsrecht liegt bei Schwesig. Mehrere SPD-Oberbürgermeister werben für Leipzigs Oberbürgermeister Burkhard Jung, Hubertus Heil hat seine Kandidatur erklärt, die Spitze der NRW-SPD hat sich laut ARD aber gegen ihn ausgesprochen; genannt wird auch Karl Lauterbach. Bis Mittwoch soll das Personaltableau vorliegen, gewählt wird auf dem Parteitag im Januar in Bremen; Lars Klingbeil tritt nicht wieder an.",
-     "source": "tagesschau.de (SPD-Debatte, 23:44 Uhr), 12.12.",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html"
+      "label": "US-Inflation (CPI)",
+      "value": "3,7 %",
+      "change": "−0,1 % zum Vormonat (Jahresrate November, veröffentlicht 10.12., 14:30 MEZ · Kernrate 2,9 % (Oktober: 2,6 %), +0,2 % zum Vormonat · Ziel der Fed: 2,0 %)",
+      "dir": "warn"
     }
-   ]
-  },
-  {
-   "id": "berlin",
-   "title": "Berlin",
-   "items": [
+  ],
+  "brief": [
+    "Bund und Wirtschaft: Kanzler Merz ist zum G20-Gipfel in Miami eingetroffen, der heute beginnt. Beim Flixbus-Unfall auf der A24 starben zwei Menschen; laut ZDF ermittelt die Polizei gegen den 31-jährigen Fahrer wegen des Verdachts der fahrlässigen Tötung. Die Merkur Privatbank wird vom Einlagensicherungsfonds mit 175 Mio. € gestützt, CSU-Chef Söder sieht die Koalition „schwer im Wasser“, und der SPD-Arbeitnehmerflügel hat Hubertus Heil als Co-Parteichef nominiert.",
+    "Krypto und Märkte: Bitcoin hat die Woche laut Cointelegraph bei 47.587 $ geschlossen und damit die Serie von neun Verlustwochen beendet (Wocheneröffnung 46.409 $). Gegen 1:40 Uhr MEZ stand Bitcoin bei 47.892 $ (+0,35 % in 24 Stunden, BTC-Echo), Ether bei 1.481 $ (+1,21 %). Diese Woche folgen US-Erzeugerpreise (Dienstag) sowie die Zinsentscheide von EZB und Bank of England (Donnerstag) und Bank of Japan (Freitag).",
+    "Berlin und Welt: In Miami beginnt heute der G20-Gipfel ohne die Ukraine und Südafrika; Putin wird per Video zugeschaltet, der saudische Kronprinz hat abgesagt. Die EU-Außenminister wollen laut tagesschau ein 22. Sanktionspaket gegen Russland beschließen. In Berlin nennt Regierungschef Wegner die Linke ein „Sicherheitsrisiko“, rund um die Rigaer Straße 94 gilt ab 12 Uhr ein Versammlungsverbot, die Räumung ist für Dienstag angesetzt."
+  ],
+  "sections": [
     {
-     "tag": "Polizei · Charlottenburg",
-     "title": "Schüsse an der Kantstraße: 26-Jähriger tot, 31-Jähriger verletzt – Mordkommission ermittelt, Motiv unklar",
-     "text": "Am frühen Sonntagmorgen sind an der Kantstraße nahe dem Savignyplatz zwei Männer niedergeschossen worden; die Polizei wurde gegen 3:45 Uhr alarmiert. Ein 26-Jähriger starb, ein 31-Jähriger wurde laut dpa operiert und ist nach Polizeiangaben nicht in Lebensgefahr. Täter und Motiv sind unbekannt; eine Mordkommission ermittelt und befragt Zeugen aus Cafés und Bars der Umgebung, rund 60 Einsatzkräfte sicherten den Tatort. Ob die Sondereinheit „Ferrum“ den Fall übernimmt, ist laut Polizei offen; eine Gefahr für die Öffentlichkeit sieht sie nicht. Neue Angaben zu Tatverdächtigen lagen in den ausgewerteten Quellen bis zum Abend nicht vor. In Tempelhof-Schöneberg wurden E-Autos des Ordnungsamtes angezündet, der Staatsschutz ermittelt.",
-     "source": "t-online/dpa (Kantstraße, 12:25 Uhr), 13.12.",
-     "url": "https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_101574464/erneut-schuesse-in-berlin-ein-toter-und-ein-schwerverletzter.html"
+      "id": "deutschland",
+      "title": "Deutschland",
+      "items": [
+        {
+          "tag": "Verkehr · A24 · Wetter",
+          "title": "Flixbus-Unfall auf der A24: Zwei Tote, Ermittlungen gegen den Fahrer – Glättegefahr zum Wochenstart",
+          "text": "Auf der A24 bei Hagenow in Mecklenburg-Vorpommern ist am Sonntagmorgen ein Flixbus aus Berlin auf schneebedeckter Fahrbahn von der Autobahn abgekommen und umgekippt; zwei Menschen starben. Die Zahl der Verletzten wird unterschiedlich angegeben: Das ZDF nennt 27, rbb24 mindestens 20. Eine schwangere Frau war unter dem Bus eingeklemmt und wurde schwer verletzt. Gegen den 31-jährigen Busfahrer wird laut ZDF wegen des Verdachts der fahrlässigen Tötung ermittelt, die Unfallursache wird noch untersucht. Für Montag erwartet der Deutsche Wetterdienst laut ZDF im Norden, Osten und im höheren Bergland Frost und Glätte, tagsüber verbreitet Regen; in der Nacht zu Dienstag ist vor allem im Osten Glatteis möglich.",
+          "source": "ZDFheute (Newsticker: A24, 20:54 Uhr), 13.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        },
+        {
+          "tag": "Banken · Handel · Bürokratie",
+          "title": "Merkur Privatbank erhält 175 Mio. € vom Einlagensicherungsfonds – Normenkontrollrat will Datenschutzaufsicht bündeln",
+          "text": "Die Merkur Privatbank wird nach Problemen im Bauträgergeschäft vom Einlagensicherungsfonds der privaten Banken mit 175 Mio. € gestützt; das deckt nach Angaben der Bank Abschreibungen von 146 Mio. €, zudem beteiligen sich maßgebliche Aktionäre. Die Bank verweist auf schlechtere Immobilienmärkte und höhere Kreditausfälle durch steigende Zinsen. Der Nationale Normenkontrollrat empfiehlt, die Datenschutzaufsicht über Unternehmen von den Ländern auf den Bundesbeauftragten zu übertragen; erste Entlastungen seien 2027 und 2028 möglich. Der Einzelhandel ist laut HDE-Umfrage vom Weihnachtsgeschäft enttäuscht (72 % der Händler unzufrieden mit der Woche vor dem dritten Advent). Diese Woche stehen die ZEW-Konjunkturerwartungen (Dienstag, 11 Uhr) und das Ifo-Geschäftsklima (Donnerstag, 10 Uhr) an; der Dax hatte am Freitag laut dpa-AFX bei 25.315,60 Punkten (−1,13 %) geschlossen.",
+          "source": "ZDFheute (Newsticker: Merkur Bank 21:16 Uhr, Normenkontrollrat 18:35 Uhr), 13.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        },
+        {
+          "tag": "Koalition · AfD · Länder",
+          "title": "Söder: Koalition „schwer im Wasser“, Zerfall keine Option – Streit um Ost-Ministerpräsidentenkonferenz",
+          "text": "CSU-Chef Markus Söder räumte im ZDF ein, die gesamte Koalition befinde sich „schwer im Wasser“; ein Zerfall sei aber keine Option, eine Zusammenarbeit mit der AfD schloss er erneut aus. Nach der Wahl von Ulrich Siegmund (AfD) zum Ministerpräsidenten von Sachsen-Anhalt ist laut tagesschau die Zukunft der Konferenz der ostdeutschen Regierungschefs offen: Brandenburgs Ministerpräsident Woidke stellt das Format infrage, Sachsens Regierungschef Kretschmer und Thüringens Ministerpräsident Voigt wollen daran festhalten. Siegmund schlug eine „MPK-Mitteldeutschland“ vor. In Kiel demonstrierten am Sonntag laut Polizei 7.000 bis 8.000 Menschen gegen die AfD, die Veranstalter sprachen von über 13.000. Kanzler Merz ist mit Finanzminister Klingbeil zum G20-Gipfel nach Miami gereist.",
+          "source": "ZDFheute (Newsticker: Söder 21:37 Uhr, Kiel 19:16 Uhr), 13.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        },
+        {
+          "tag": "SPD · Bundespolitik",
+          "title": "SPD-Arbeitnehmerflügel nominiert Heil einstimmig als Co-Chef neben Schwesig – Personaltableau bis Mittwoch",
+          "text": "Die Arbeitsgemeinschaft für Arbeit (AfA) hat Ex-Arbeitsminister Hubertus Heil am Sonntag einstimmig als Co-Vorsitzenden neben Manuela Schwesig nominiert. Heil ist laut ZDF der Einzige, der seine Kandidatur offiziell erklärt hat; gegen ihn gibt es Widerstand, mehrere SPD-Bürgermeister unterstützen Leipzigs Oberbürgermeister Burkhard Jung. Das Vorschlagsrecht liegt bei Schwesig. Bis Mittwoch soll das Personaltableau vorliegen, gewählt wird auf dem Parteitag im Januar in Bremen.",
+          "source": "ZDFheute (Newsticker: SPD, 22:45 Uhr), 13.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        }
+      ]
     },
     {
-     "tag": "Rigaer Straße · Polizei · Sperrungen",
-     "title": "Rigaer Straße 94: Polizei kontrolliert laut taz bereits im Kiez – Räumung mit Großeinsatz am Dienstag",
-     "text": "Am Dienstag, 15. Dezember, sollen in der Rigaer Straße 94 in Friedrichshain mehrere Wohnungen geräumt werden; die Gerichtsvollzieherin hat die Polizei um Amtshilfe gebeten. Von Montag, 12 Uhr, bis Dienstag um Mitternacht sind im Umfeld keine Versammlungen im Freien erlaubt, die Rigaer Straße zwischen Liebigstraße und Proskauer Straße sowie Abschnitte von Liebigstraße und Zellestraße werden gesperrt. Laut taz stehen Absperrungen bereits seit Freitagabend, Anwohner und Besucher müssen sich ausweisen. Am Sonntag versammelten sich demnach rund 300 Menschen am Boxhagener Platz, der Zug endete an der Zellestraße; zwei Teilnehmer wurden wegen Schneeballwürfen auf Beamte festgenommen. Die Bewohner boten laut taz an, die Gerichtsvollzieherin ohne Polizei, begleitet von Anwälten, ins Haus zu lassen.",
-     "source": "taz (Rigaer94, 18:00 Uhr), 13.12.",
-     "url": "https://taz.de/Raeumung-der-Rigaer94/!6238212/"
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "tag": "Landespolitik · Verwaltung",
+          "title": "Wegner nennt die Linke ein „Sicherheitsrisiko“ – Datenleck nach Hackerangriff betrifft auch die Senatskanzlei",
+          "text": "Der Regierende Bürgermeister Kai Wegner (CDU) hat die Linke im Tagesspiegel wegen ihres Verhältnisses zur Polizei als „Sicherheitsrisiko“ für Berlin bezeichnet. Die Koalitionsverhandlungen von Linken, Grünen und SPD stocken demnach bei der inneren Sicherheit; rund 20 Punkte sind strittig, darunter das Polizeigesetz. Wirtschaftssenatorin Giffey hatte angekündigt, bei der SPD-Mitgliederbefragung im Januar mit Nein zu stimmen. Vier Monate nach dem Angriff der Gruppe „Rhysida“ auf das Berliner Landesnetz wurde zudem bekannt, dass auch Daten aus der Senatskanzlei abgeflossen sind, die bis 2018 zurückreichen; insgesamt erbeuteten die Angreifer laut Tagesspiegel mehr als vier Terabyte. Betroffene, die an die Senatskanzlei geschrieben hatten, werden benachrichtigt.",
+          "source": "Tagesspiegel (Wegner, 19:44 Uhr), 13.12.",
+          "url": "https://www.tagesspiegel.de/berlin/wegen-des-verhaltnisses-zur-polizei-kai-wegner-nennt-die-linke-ein-sicherheitsrisiko-fur-berlin-16403317.html"
+        },
+        {
+          "tag": "Rigaer Straße · Polizei · Sperrungen",
+          "title": "Rigaer Straße 94: Versammlungsverbot ab heute 12 Uhr – Räumung mit Großeinsatz am Dienstag",
+          "text": "Am Dienstag, 15. Dezember, sollen in der Rigaer Straße 94 in Friedrichshain mehrere Wohnungen geräumt werden; die Gerichtsvollzieherin hat die Polizei um Amtshilfe gebeten. Von heute, 12 Uhr, bis Dienstag um Mitternacht sind im Umfeld keine Versammlungen im Freien erlaubt; die Rigaer Straße zwischen Liebigstraße und Proskauer Straße sowie Abschnitte von Liebigstraße und Zellestraße werden gesperrt. Laut taz stehen Absperrungen bereits seit Freitagabend, Anwohner und Besucher müssen sich ausweisen. Am Sonntag zogen demnach rund 300 Menschen vom Boxhagener Platz zur Zellestraße, zwei Teilnehmer wurden festgenommen. Die Bewohner boten laut taz an, die Gerichtsvollzieherin ohne Polizei ins Haus zu lassen.",
+          "source": "taz (Rigaer94, 18:00 Uhr), 13.12.",
+          "url": "https://taz.de/Raeumung-der-Rigaer94/!6238212/"
+        },
+        {
+          "tag": "Polizei · Charlottenburg · Tegel",
+          "title": "Schüsse an der Kantstraße: Mordkommission ermittelt weiter – 15-Jähriger fährt mit gestohlenem Reisebus durch die Stadt",
+          "text": "Nach den Schüssen an der Kantstraße nahe dem Savignyplatz am frühen Sonntagmorgen, bei denen ein 26-Jähriger starb und ein 31-Jähriger verletzt wurde, sind Täter und Motiv weiter unbekannt; eine Mordkommission ermittelt und sucht Zeugen. Neue Angaben zu Tatverdächtigen lagen in den ausgewerteten Quellen bis in die Nacht nicht vor. Ein 15-Jähriger, der aus einer Jugendeinrichtung ausgerissen war, stahl laut Tagesspiegel in Tegel einen Reisebus und fuhr mehr als eine Stunde durch Berlin; die Polizei verfolgte ihn per GPS, die Fahrt endete am Ostbahnhof. Unfälle wurden laut rbb24 nicht gemeldet.",
+          "source": "Tagesspiegel (Kantstraße), 13.12.",
+          "url": "https://www.tagesspiegel.de/berlin/ein-toter-und-ein-schwerverletzter-in-charlottenburg-16401374.html"
+        },
+        {
+          "tag": "Wetter · Verkehr · Bahn",
+          "title": "Nach dem ersten Wintertag: Glättegefahr im Berufsverkehr – neuer Bahn-Fahrplan gilt",
+          "text": "Nach reichlich Schneefall am dritten Advent warnte der Deutsche Wetterdienst für Berlin und Brandenburg vor Glätte, laut rbb24 gab es Unfälle. Für Montag erwartet der Wetterdienst laut ZDF im Nordosten 0 bis 2 Grad, Frost und Glätte durch überfrierende Nässe; in der Nacht zu Dienstag kann gefrierender Regen im östlichen Brandenburg Glatteis bringen. Seit Sonntag gilt der neue Bahn-Fahrplan; rbb24 hat die Änderungen für Berlin und Brandenburg zusammengestellt. In den Nächten zu Montag und zu Dienstag stehen die Chancen auf Sternschnuppen der Geminiden laut Planetarium am Insulaner besonders gut.",
+          "source": "ZDFheute (Glätte zum Wochenstart), 13.12.",
+          "url": "https://www.zdfheute.de/panorama/glaette-wetter-norden-osten-frost-100.html"
+        }
+      ]
     },
     {
-     "tag": "Wetter · Verkehr · S-Bahn",
-     "title": "Nach dem ersten Wintertag: Glättegefahr zum Wochenstart – S46 fährt in der Nacht nicht zwischen Südkreuz und Westend",
-     "text": "Reichlich Schneefall hat Berlin am dritten Advent weiß eingedeckt; der Deutsche Wetterdienst warnte vor Glätte, laut rbb24 gab es Unfälle, der Berliner Fußball-Verband sagte alle Amateurspiele ab. Für Montag erwartet der Wetterdienst laut ZDF im Nordosten 0 bis 2 Grad und in der Nacht Frost und Glätte durch überfrierende Nässe; in der Nacht zu Dienstag kann gefrierender Regen im östlichen Brandenburg Glatteis bringen. In der Nacht zu Montag fährt die S46 von 22 bis 1:30 Uhr nicht zwischen Südkreuz und Westend, die Ringbahn dort nur alle 20 Minuten.",
-     "source": "ZDFheute (Glätte zum Wochenstart, 13:47 Uhr), 13.12.",
-     "url": "https://www.zdfheute.de/panorama/glaette-wetter-norden-osten-frost-100.html"
+      "id": "welt",
+      "title": "Welt",
+      "items": [
+        {
+          "tag": "G20 · USA · Russland · Ukraine",
+          "title": "G20-Gipfel in Miami beginnt heute: Trump trifft erste Staatschefs – saudischer Kronprinz sagt ab",
+          "text": "US-Präsident Trump empfängt die G20 am Montag und Dienstag in seinem Golfhotel in Doral bei Miami. Bei seiner Ankunft sagte er laut Reuters, er werde noch am Sonntagabend unter anderem die Staats- und Regierungschefs Frankreichs und Italiens sowie den saudischen Verteidigungsminister Prinz Khalid bin Salman treffen. Kronprinz Mohammed bin Salman hat seine Reise laut der Agentur Anadolu wegen der Kämpfe mit den Huthi im Jemen abgesagt. Angereist sind demnach unter anderem Xi Jinping, Narendra Modi, Mark Carney, Ursula von der Leyen, Friedrich Merz und der britische Premier Andy Burnham. Wladimir Putin wird per Video zugeschaltet, vor Ort vertritt ihn Außenminister Lawrow; die Ukraine ist nicht eingeladen, das G20-Mitglied Südafrika wurde ausgeschlossen. Am Dienstag ist laut Euronews ein Abendessen von Trump und Xi geplant.",
+          "source": "Yahoo/Reuters (Trump in Miami, 00:54 Uhr MEZ), 14.12.",
+          "url": "https://www.yahoo.com/news/politics/articles/g20-gathering-trump-says-meet-235412014.html"
+        },
+        {
+          "tag": "EU · Russland · Sanktionen",
+          "title": "EU-Außenminister wollen 22. Sanktionspaket beschließen – Wirtschaftssanktionen sollen 36 statt 6 Monate gelten",
+          "text": "Die EU-Außenminister wollen laut tagesschau ein 22. Sanktionspaket gegen Russland beschließen. Geplant ist, die Laufzeit der Wirtschaftssanktionen von 6 auf 36 Monate zu verlängern, sodass seltener einstimmig über die Fortsetzung entschieden werden muss. Weitere Maßnahmen zielen auf russische Banken, den Energiesektor und Ölexporte über die sogenannte Schattenflotte. Russische Mannschaften sollen zudem von Sportwettbewerben in der EU ausgeschlossen werden, was auch die Eishockey-WM 2027 in Deutschland beträfe; einzelne Sportler könnten als Neutrale antreten. Präsident Selenskyj warnte am Sonntag davor, Russland wieder bereitwillig auf der internationalen Bühne willkommen zu heißen.",
+          "source": "tagesschau.de (EU-Außenminister, 01:14 Uhr), 14.12.",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html"
+        },
+        {
+          "tag": "Serbien · Unglück",
+          "title": "Serbien: 14 Tote nach Explosionen in Sprengstoffwerk – Schutz an Militär- und Industrieanlagen verschärft",
+          "text": "Nach den Explosionen im Werk in Baric bei Belgrad ist die Zahl der Toten auf 14 gestiegen; der geschäftsführende Innenminister Dacic meldete am Sonntagabend den Fund einer weiteren Leiche. Fast 1.800 Menschen wurden nach Behördenangaben verletzt. Serbien hat nach einer Sitzung des Sicherheitsrats die Sicherheitsvorkehrungen an militärischen und industriellen Anlagen verschärft. Die Ursache ist weiter unklar; Verteidigungsminister Gasic schließt Sabotage nicht aus, nannte aber keine Anhaltspunkte. Seit Sonntag gilt eine dreitägige Staatstrauer.",
+          "source": "ZDFheute (Newsticker: 19:38 und 18:13 Uhr), 13.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        },
+        {
+          "tag": "Israel · Regierung",
+          "title": "Israel: Kabinett stimmt heute über Kommission zum 7. Oktober ab – Botschaften in Irland und Spanien sollen wieder öffnen",
+          "text": "Die neue israelische Regierung unter Premierminister Gadi Eisenkot will eine staatliche Untersuchungskommission zum Hamas-Überfall vom 7. Oktober 2023 einsetzen; das Kabinett soll am Montag abstimmen, ein Bericht wird laut tagesschau binnen eines Jahres erwartet. Außenminister Jair Lapid kündigte an, die Botschaften in Irland und Spanien wieder zu öffnen; Irlands Regierung sprach von einem positiven Schritt. Eisenkot will laut dpa in den Tagen ab dem 20. Dezember US-Präsident Trump besuchen. Nach einem Aufruf von Ex-Premier Netanjahu protestierten laut tagesschau Tausende gegen die neue Regierung.",
+          "source": "ZDFheute (Newsticker: Botschaften 23:08 Uhr, Trump-Besuch 20:22 Uhr), 13.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        },
+        {
+          "tag": "Hormus · Haiti · Kolumbien",
+          "title": "USA weisen iranische Angaben zu Seeminen in der Straße von Hormus zurück – Tausende fliehen in Haiti vor Bandengewalt",
+          "text": "Das US-Zentralkommando hat iranische Angaben zurückgewiesen, wonach fünf Tanker in der Straße von Hormus auf Seeminen gelaufen seien; alle Hauptrouten seien geräumt und minenfrei. In Haiti wurden nach Gefechten zwischen Banden und Sicherheitskräften Tausende Menschen mit Booten aus der Gemeinde Carrefour nahe Port-au-Prince gebracht. In Kolumbien wurden bei einem Angriff mit einer Sprengstoffdrohne nahe der Grenze zu Venezuela sechs Soldaten getötet und vier verletzt.",
+          "source": "ZDFheute (Newsticker: Hormus 22:23 Uhr, Haiti 18:57 Uhr, Kolumbien 17:54 Uhr), 13.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        }
+      ]
     },
     {
-     "tag": "Landespolitik · Koalition",
-     "title": "Giffey will bei SPD-Mitgliederbefragung gegen Rot-Grün-Rot stimmen – wenig Chancen für die Tangentiale Ost",
-     "text": "Wirtschaftssenatorin Franziska Giffey hat der dpa gesagt, sie werde bei der Mitgliederbefragung der Berliner SPD mit Nein stimmen. Einigen sich Linke, Grüne und SPD auf einen Koalitionsvertrag, sollen ab Anfang Januar die rund 17.500 SPD-Mitglieder darüber entscheiden. Giffey nannte als Gründe unter anderem die Haltung zu Rechtsstaat und Polizei, die Finanzierbarkeit der Vorhaben und die Pläne zur Vergesellschaftung von Wohnungen. Die drei Parteien sehen nach ihrer Verhandlungsrunde zum Verkehr wenig Chancen für die Tangentialverbindung Ost, weil Bundesmittel fehlen.",
-     "source": "Tagesspiegel/dpa (Giffey, 04:03 Uhr), 13.12.",
-     "url": "https://www.tagesspiegel.de/berlin/dpa-giffey-will-rot-grun-rot-im-januar-eine-absage-erteilen-16401325.html"
+      "id": "krypto",
+      "title": "Krypto & Finanzen",
+      "items": [
+        {
+          "tag": "Markt · Wochenschluss",
+          "title": "Bitcoin beendet Serie von neun Verlustwochen: Wochenschluss bei 47.587 $ – Stimmung weiter bei „extremer Angst“",
+          "text": "Bitcoin hat die Woche laut Cointelegraph (Daten: CoinMarketCap) bei 47.587 $ geschlossen, nach einer Wocheneröffnung bei 46.409 $; das Portal spricht von einem Plus von knapp 3 %, aus den beiden Kursen ergeben sich rund 2,5 %. Damit endet die Serie von neun Verlustwochen, in denen Bitcoin 46 % verloren hatte; die vorige grüne Woche endete am 4. Oktober. BTC-Echo zeigte gegen 1:40 Uhr MEZ 47.892 $ (44.422 €) für Bitcoin, 0,35 % mehr als vor 24 Stunden, und 1.480,64 $ (1.372,97 €) für Ether, ein Plus von 1,21 %. Der Angst-und-Gier-Index steht laut Seoul Economic Daily unverändert bei 7.",
+          "source": "Cointelegraph (Wochenschluss, 01:02 Uhr MEZ), 14.12.",
+          "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain",
+          "impact": "Der Wochenschluss lag rund 1.200 $ über der Eröffnung, die Verlustserie ist damit beendet. Bitcoin blieb am Wochenende aber unter 50.000 $ (Hoch am Sonntag rund 48.750 $), und die Stimmungsindikatoren zeigen weiter extreme Angst."
+        },
+        {
+          "tag": "ETF-Flüsse",
+          "title": "Bitcoin-ETFs: Erste Zuflusswoche nach sechs Abflusswochen – November mit 6,2 Mrd. $ der schwächste Monat",
+          "text": "Die US-Spot-Bitcoin-ETFs verbuchten in der Woche vom 7. bis 11. Dezember laut Farside 571,3 Mio. $ Nettozufluss, die erste positive Woche nach sechs Abflusswochen; am Donnerstag und Freitag flossen aber zusammen rund 238 Mio. $ ab. Im November hatten die Fonds laut Cointelegraph netto 6,2 Mrd. $ verloren, so viel wie in keinem Monat zuvor. Die Ether-ETFs gaben in der vergangenen Woche 21,7 Mio. $ ab. Neue ETF-Zahlen gibt es erst nach dem US-Handel am Montagabend.",
+          "source": "aktiencheck.de (ETF-Daten nach Farside), 13.12.",
+          "url": "https://aktiencheck.de/artikel/bitcoin-prognose-naechste-woche-kw-51-2026",
+          "impact": "Die Wochenbilanz der Bitcoin-ETFs ist erstmals seit Oktober positiv, nach der Fed-Entscheidung zogen Anleger aber an zwei Tagen in Folge Geld ab. Ob die Zuflüsse zurückkehren, zeigen frühestens die Daten vom Montag."
+        },
+        {
+          "tag": "Netzwerke · Sicherheit · Regulierung",
+          "title": "Ether: 1,44 Mio. ETH in der Staking-Auszahlungswarteschlange – Mining-Rentabilität laut Bericht auf Tiefstand",
+          "text": "In der Auszahlungswarteschlange des Ether-Stakings standen laut The Crypto Basic am Sonntagabend 1.444.346 ETH, die Wartezeit beträgt etwa 25 Tage. Ein auf Glassnode-Daten beruhender Indikator für die Rentabilität des Bitcoin-Minings ist laut Seoul Economic Daily (unter Berufung auf Investing.com) auf ein Allzeittief gefallen. Das Netzwerk Conflux veröffentlichte nach Problemen bei der Blockproduktion ein verpflichtendes Update; ältere Versionen der Bitcoin-App von Ledger (vor 2.6.0) können laut BTC-Echo private Taproot-Schlüssel offenlegen. Am Montag endet die Kommentarfrist der US-Aufsicht CFTC zu Krypto-Marktregeln.",
+          "source": "The Crypto Basic (Tagesüberblick), 13.12.",
+          "url": "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/",
+          "impact": "Die Warteschlange zeigt, dass weiterhin viel gestaktes Ether zur Auszahlung ansteht. Niedrige Mining-Erträge belasten die Miner; Auswirkungen auf den Kurs lassen sich aus den Quellen nicht ableiten."
+        },
+        {
+          "tag": "Makro · Notenbanken · Tech",
+          "title": "Woche der Notenbanken: EZB, Bank of England und Bank of Japan entscheiden – US-Erzeugerpreise am Dienstag",
+          "text": "Nach der Fed-Erhöhung auf 4,00–4,25 % vom Mittwoch – die Notenbank hob ihre Jahresend-Projektion für den Leitzins laut Seoul Economic Daily von 4,1 % auf 4,6 % an – stehen die nächsten Entscheide an: am Donnerstag die Bank of England (13 Uhr) und die EZB (14:15 Uhr, Pressekonferenz 14:45 Uhr), am Freitag die Bank of Japan. Bei der EZB wird laut aktiencheck.de mehrheitlich eine Anhebung des Einlagensatzes auf 2,75 % erwartet; heute um 17:30 Uhr stellt EZB-Präsidentin Lagarde das Design der neuen Euro-Banknoten vor. Aus den USA kommen am Dienstag um 14:30 Uhr die Erzeugerpreise für November und am Mittwoch die Einzelhandelsumsätze. Oracle legt heute um 22 Uhr Zahlen vor, Micron am Donnerstag. Am Freitag hatte der Nasdaq 100 laut dpa-AFX bei 26.312,85 Punkten (+1,28 %) geschlossen.",
+          "source": "finanzen.net/dpa-AFX (Wochenvorschau), 13.12.",
+          "url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-18-dezember-2026-16103196",
+          "impact": "Krypto bewegt sich häufig mit den Tech-Werten und reagiert auf Zinserwartungen. Erzeugerpreise und Einzelhandelsdaten beeinflussen, wie der Markt die Fed-Sitzung im Januar einschätzt; Zinserhöhungen in Europa und Japan würden die weltweite Liquidität weiter verknappen."
+        },
+        {
+          "tag": "Termin",
+          "title": "Heute 14.12.: G20-Gipfel in Miami, Rigaer Straße, Israels Kabinett, Euro-Design, Oracle",
+          "text": "In Miami beginnt der zweitägige G20-Gipfel. Rund um die Rigaer Straße 94 gelten ab 12 Uhr Sperrungen und ein Versammlungsverbot. Israels Kabinett stimmt über die Untersuchungskommission zum 7. Oktober ab. Um 17:30 Uhr stellt die EZB das Design der neuen Euro-Banknoten vor; bei der CFTC endet die Kommentarfrist zu Krypto-Marktregeln. Am Abend kommen die ersten ETF-Zahlen der Woche, um 22 Uhr Oracle-Zahlen. In der Nacht zu Dienstag sind erneut viele Sternschnuppen der Geminiden zu erwarten (rbb24).",
+          "source": "",
+          "url": ""
+        },
+        {
+          "tag": "Termin",
+          "title": "15.–18.12.: Räumung Rigaer Straße, US-Daten, SPD-Personalfrage, EZB, Bank of England, Bank of Japan",
+          "text": "Dienstag: Räumung in der Rigaer Straße 94, zweiter G20-Tag mit Abendessen von Trump und Xi, ZEW-Konjunkturerwartungen (11 Uhr), US-Erzeugerpreise (14:30 Uhr). Mittwoch: Einkaufsmanagerindizes für Deutschland (9:30 Uhr) und die Eurozone (10 Uhr), US-Einzelhandelsumsatz (14:30 Uhr); bis dahin will die SPD ihr Personaltableau vorlegen, in Neukölln steht laut Tagesspiegel die Bürgermeisterwahl an. Donnerstag: Ifo-Geschäftsklima (10 Uhr), Bank of England (13 Uhr), EZB-Zinsentscheid (14:15 Uhr), Micron-Zahlen (22 Uhr). Freitag: Zinsentscheid der Bank of Japan, großer Verfallstag an den Börsen, Bundesrat zu Spritpreisdeckel und Wohngeldreform.",
+          "source": "",
+          "url": ""
+        },
+        {
+          "tag": "Termin",
+          "title": "ab 20.12.: Eisenkot bei Trump, Feuerpausen in der Ukraine, Ende des Tankrabatts, SPD-Parteitag",
+          "text": "In den Tagen ab dem 20. Dezember wird Israels Premier Eisenkot laut dpa bei Trump erwartet. Die Feuerpausen in der Ukraine sollen nach Kreml-Angaben vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar gelten. An Silvester um Mitternacht enden Tankrabatt und 12-Uhr-Regel, der Spritpreisdeckel kann frühestens am 6. Januar greifen. Im Januar wählt die SPD in Bremen eine neue Parteispitze; die Fed tagt wieder am 27. Januar; der US-Übergangshaushalt läuft bis 19. März.",
+          "source": "",
+          "url": ""
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "welt",
-   "title": "Welt",
-   "items": [
-    {
-     "tag": "Serbien · Unglück",
-     "title": "Serbien: Mindestens 14 Tote nach Explosionen in Sprengstoffwerk – Schutz an Militär- und Industrieanlagen verschärft",
-     "text": "Nach den Explosionen im Werk Prva Iskra in Baric bei Belgrad ist die Zahl der Toten laut dpa auf mindestens 14 gestiegen, fast 1.800 Menschen wurden verletzt. Nach einer Sitzung des Sicherheitsrats hat Serbien die Sicherheitsvorkehrungen an allen militärischen und industriellen Anlagen verschärft. Die Ursache ist weiter unklar: Laut Werksleitung ereignete sich die erste Detonation in einer Trocknungsanlage für Sprengstoff, Verteidigungsminister Gasic schließt Sabotage nicht aus, nannte aber keine Belege. Der Ort Baric ist weitgehend zerstört, rund 340 Menschen haben ihr Zuhause verloren; etwa 900 Feuerwehr- und Rettungskräfte waren im Einsatz. Seit Sonntag gilt eine dreitägige Staatstrauer.",
-     "source": "Tagesspiegel/dpa (14 Tote, 19:02 Uhr), 13.12.",
-     "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-katastrophenfall-serbien-trauert-um-14-tote-nach-explosion-in-rustungsfabrik-16401318.html"
-    },
-    {
-     "tag": "G20 · Russland · Ukraine · USA",
-     "title": "Vor G20-Gipfel in Miami: Kreml bestätigt Putins Videoschalte – Xi soll am Dienstag mit Trump zu Abend essen",
-     "text": "US-Präsident Trump empfängt die G20 am Montag und Dienstag in seinem Golfhotel in Doral bei Miami. Der Kreml hat laut dpa bestätigt, dass Wladimir Putin per Video zugeschaltet wird; vor Ort vertritt ihn Außenminister Lawrow. Chinas Präsident Xi Jinping soll laut Euronews am Dienstag mit Trump zu Abend essen. Die Ukraine ist nicht eingeladen; Präsident Selenskyj warnte am Sonntag vor einer Rückkehr Russlands auf die internationale Bühne und erklärte, Russland habe in der vergangenen Woche rund 1.740 Angriffsdrohnen, fast 1.500 Fliegerbomben und über 80 Raketen eingesetzt. Laut ZDF rechnen Teilnehmer nicht mit einer gemeinsamen Abschlusserklärung, sondern nur mit einer Mitteilung des Gastgebers; auf der Tagesordnung stehen Wachstum, Energie und künstliche Intelligenz.",
-     "source": "Yahoo/Euronews (G20, 18:55 Uhr), 13.12.",
-     "url": "https://de.nachrichten.yahoo.com/treffen-usa-ukraine-krieg-%C3%BCberschattet-175538239.html"
-    },
-    {
-     "tag": "Israel · Regierung",
-     "title": "Israel: Regierung Eisenkot will Untersuchungskommission zum 7. Oktober – Kabinett soll am Montag abstimmen",
-     "text": "Die neue israelische Regierung unter Premierminister Gadi Eisenkot will laut ZDF eine staatliche Untersuchungskommission zum 7. Oktober einsetzen; das Kabinett soll am Montag darüber abstimmen. Der neue Außenminister Jair Lapid kündigte an, die Diplomatie des Landes neu auszurichten und offener für westliche Positionen zu sein. Die Auslandspresse-Vereinigung FPA forderte von der Regierung uneingeschränkten Zugang für Journalisten zum Gazastreifen. Am Samstagabend waren Kundgebungen von Anhängern und Gegnern Eisenkots in Tel Aviv teils in Gewalt umgeschlagen, die Polizei nahm laut tagesschau 16 Menschen fest.",
-     "source": "ZDFheute (Newsticker: 15:57, 13:31 und 13:03 Uhr), 13.12.",
-     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-    },
-    {
-     "tag": "Handel · USA · Kanada · Indien",
-     "title": "Kanada und Indien schließen Freihandelsabkommen – Vance erklärt „Ära des Globalismus“ für beendet",
-     "text": "Kurz vor dem G20-Gipfel haben sich Kanada und Indien auf ein Freihandelsabkommen geeinigt: Mehr als 95 % der Zölle im beiderseitigen Handel sollen sinken oder entfallen. US-Vizepräsident JD Vance sagte am Samstag laut AFP vor Konzernchefs in Doral, die Ära des Globalismus sei vorbei; er forderte „wirtschaftlichen Patriotismus“ und eine Beteiligung der Beschäftigten an Gewinnen aus künstlicher Intelligenz. In Louisiana gewannen die Republikaner laut ZDF die beiden letzten noch offenen Rennen der US-Zwischenwahlen.",
-     "source": "finanzen.at/APA (Nachrichtenüberblick, 05:30 Uhr), 13.12.",
-     "url": "https://www.finanzen.at/nachrichten/aktien/apa-n-a-c-h-r-i-c-h-t-e-n-ue-b-e-r-b-l-i-c-k-1036838989"
-    },
-    {
-     "tag": "Kolumbien · Frankreich · Kurz notiert",
-     "title": "Kolumbien: Sechs Soldaten bei Drohnenangriff getötet – Frankreichs Grüne unterstützen Mélenchon",
-     "text": "Bei einem Angriff mit einer Sprengstoffdrohne nahe der Grenze zu Venezuela sind laut ZDF sechs kolumbianische Soldaten getötet und vier verletzt worden. In Frankreich stellen sich die Grünen für die Präsidentschaftswahl 2027 hinter Jean-Luc Mélenchon, Parteichefin Marine Tondelier zieht ihre Kandidatur zurück. Die britische Atombehörde UKAEA schaltete nach einem Cybervorfall einige Microsoft-Dienste ab. Papst Leo XIV. kündigte für den 22. Februar die Ernennung von sieben neuen Kardinälen an. Der US-Schauspieler Lee Majors („Ein Colt für alle Fälle“) ist mit 87 Jahren gestorben.",
-     "source": "ZDFheute (Newsticker: 17:54, 12:00, 12:41, 14:33 und 17:11 Uhr), 13.12.",
-     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-    }
-   ]
-  },
-  {
-   "id": "krypto",
-   "title": "Krypto & Finanzen",
-   "items": [
-    {
-     "tag": "Markt · Stimmung",
-     "title": "Bitcoin am Abend bei 47.966 $, Ether bei 1.477 $ – Wochenschluss um 1 Uhr entscheidet über Verlustserie",
-     "text": "BTC-Echo zeigte um 21:29 Uhr MEZ 47.966 $ (44.471 €) für Bitcoin, 0,32 % mehr als vor 24 Stunden; die Spanne der letzten 24 Stunden reichte von 43.966 € bis 45.098 €. Ether notierte zur selben Zeit bei 1.477,08 $ (1.369,45 €), 0,89 % über dem Vortag. Am frühen Sonntag hatte Bitcoin laut The Crypto Basic kurz rund 48.750 $ erreicht. Die Wochenkerze schließt am Montag um 1 Uhr MEZ; für ein Ende der Serie von neun Verlustwochen ist je nach Datenquelle ein Schluss über 46.492 $ (CoinDesk) beziehungsweise 46.406 $ (aktiencheck.de) nötig. Der Angst-und-Gier-Index steht laut aktiencheck.de bei 7 („extreme Angst“).",
-     "source": "BTC-Echo (Bitcoin, 21:29 Uhr MEZ), 13.12.",
-     "url": "https://www.btc-echo.de/kurs/bitcoin/",
-     "impact": "Bitcoin liegt rund 140 $ über dem Stand von 16:29 Uhr (47.828 $) und knapp 1.500 $ über der Schwelle für den Wochenschluss; Ether ist kaum verändert. Die Stimmungsindikatoren bleiben im Bereich extremer Angst, das Wochenende verläuft bisher ohne größere Ausschläge."
-    },
-    {
-     "tag": "ETF-Flüsse",
-     "title": "Bitcoin-ETFs beenden sechs Abflusswochen mit rund 571 Mio. $ Nettozufluss – Donnerstag und Freitag wieder Abflüsse",
-     "text": "Die US-Spot-Bitcoin-ETFs verbuchten in der Woche vom 7. bis 11. Dezember laut Farside 571,3 Mio. $ Nettozufluss, die erste positive Woche nach sechs Abflusswochen; der größte Teil entfiel laut aktiencheck.de auf Fidelitys FBTC (+606 Mio. $), BlackRocks IBIT kam auf +42 Mio. $. Am Donnerstag und Freitag flossen zusammen rund 238 Mio. $ ab. Die Ether-ETFs verloren in der Woche 21,7 Mio. $. Strategy-Gründer Michael Saylor veröffentlichte am Sonntag erneut eine Bitcoin-Grafik, wie sie früheren Kaufmeldungen vorausging; laut der Pflichtmitteilung vom 7. Dezember hielt das Unternehmen 853.000 BTC. Neue ETF-Zahlen gibt es erst nach dem US-Handel am Montagabend.",
-     "source": "aktiencheck.de (ETF-Daten nach Farside), 13.12.",
-     "url": "https://aktiencheck.de/artikel/bitcoin-prognose-naechste-woche-kw-51-2026",
-     "impact": "Die Wochenbilanz der Bitcoin-ETFs ist erstmals seit Oktober positiv, nach der Fed-Entscheidung am Mittwoch zogen Anleger aber an zwei Tagen in Folge Geld ab. Ob die Zuflüsse zurückkehren, zeigen frühestens die Daten vom Montag."
-    },
-    {
-     "tag": "Sicherheit · Netzwerke · Regulierung",
-     "title": "Ether: 1,44 Mio. ETH warten auf Staking-Auszahlung – Conflux-Pflichtupdate, Hylo-Prüfer räumt übersehene Lücke ein",
-     "text": "In der Auszahlungswarteschlange des Ether-Stakings standen laut The Crypto Basic um 19:34 Uhr MEZ 1.444.346 ETH, rund 35.000 weniger als am Samstag; die Wartezeit beträgt etwa 25 Tage. Das Netzwerk Conflux veröffentlichte nach Problemen bei der Blockproduktion ein verpflichtendes Update, die Börse Kraken setzte Ein- und Auszahlungen von CFX aus. Beim Solana-Protokoll Hylo erklärte die Prüffirma Accretion, sie habe die beim Angriff vom 11. Dezember ausgenutzte Schwachstelle im Juli erkannt, aber nur als Hinweis eingestuft; der Gewinn des Angreifers wird auf 5,19 Mio. $ geschätzt. Ältere Versionen der Bitcoin-App von Ledger (vor 2.6.0) können laut BTC-Echo private Taproot-Schlüssel offenlegen. Am Montag endet die Kommentarfrist der US-Aufsicht CFTC zu Krypto-Marktregeln.",
-     "source": "The Crypto Basic (Tagesüberblick, 20:00 Uhr MEZ), 13.12.",
-     "url": "https://thecryptobasic.com/2026/12/13/tcb-daily-edition-what-happened-in-crypto-on-december-13-2026/",
-     "impact": "Die Warteschlange zeigt, dass weiterhin viel gestaktes Ether zur Auszahlung ansteht, zuletzt aber etwas weniger als am Vortag. Sicherheitsvorfälle und Netzwerkstörungen treffen auf einen Markt, der nach dem Kursrutsch der Vorwochen empfindlich reagiert; die betroffenen Summen sind im Verhältnis zum Gesamtmarkt klein."
-    },
-    {
-     "tag": "Makro · Notenbanken · Tech",
-     "title": "Woche der Notenbanken: EZB, Bank of England und Bank of Japan entscheiden – US-Erzeugerpreise am Dienstag",
-     "text": "Nach der Fed-Erhöhung auf 4,00–4,25 % vom Mittwoch stehen die nächsten Zinsentscheide an: am Donnerstag die Bank of England (13 Uhr) und die EZB (14:15 Uhr, Pressekonferenz 14:45 Uhr), am Freitag die Bank of Japan. Bei der EZB wird laut aktiencheck.de mehrheitlich eine Anhebung des Einlagensatzes auf 2,75 % erwartet. Aus den USA kommen am Dienstag um 14:30 Uhr die Erzeugerpreise für November und am Mittwoch um 14:30 Uhr die Einzelhandelsumsätze. Oracle legt am Montag um 22 Uhr Zahlen vor, Micron am Donnerstag um 22 Uhr. Am Freitag hatte der Nasdaq 100 laut dpa-AFX bei 26.312,85 Punkten (+1,28 %) geschlossen, der Dow Jones gab um 0,31 % nach.",
-     "source": "finanzen.net/dpa-AFX (Wochenvorschau), 13.12.",
-     "url": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-18-dezember-2026-16103196",
-     "impact": "Krypto bewegt sich häufig mit den Tech-Werten und reagiert auf Zinserwartungen. Erzeugerpreise und Einzelhandelsdaten beeinflussen, wie der Markt die Fed-Sitzung im Januar einschätzt; Zinserhöhungen in Europa und Japan würden die weltweite Liquidität weiter verknappen."
-    },
-    {
-     "tag": "Termin",
-     "title": "Nacht 14.12.: Wochenschluss bei Bitcoin, Einschränkungen bei der S-Bahn, Sternschnuppen",
-     "text": "Bis 1:30 Uhr fährt die S46 nicht zwischen Südkreuz und Westend, S41 und S42 verkehren zwischen Bundesplatz und Westend nur alle 20 Minuten. Um Mitternacht MEZ öffnen die CME-Futures wieder, um 1 Uhr MEZ schließt die Bitcoin-Wochenkerze. In den Nächten zu Montag und zu Dienstag stehen die Chancen auf Sternschnuppen der Geminiden laut Planetarium am Insulaner besonders gut (rbb24).",
-     "source": "",
-     "url": ""
-    },
-    {
-     "tag": "Termin",
-     "title": "14.–18.12.: G20-Gipfel in Miami, Rigaer Straße, US-Daten, SPD-Personalfrage, EZB, Bank of England, Bank of Japan",
-     "text": "Am Montag und Dienstag tagt die G20 in Miami, am Dienstag ist ein Abendessen von Trump und Xi geplant; Israels Kabinett stimmt am Montag über die Untersuchungskommission ab. Rund um die Rigaer Straße 94 gelten ab Montag, 12 Uhr, Sperrungen und ein Versammlungsverbot, die Räumung ist für Dienstag angesetzt. Montagabend kommen die ersten ETF-Zahlen der Woche, um 22 Uhr Oracle-Zahlen. Dienstag: ZEW-Konjunkturerwartungen (11 Uhr), US-Erzeugerpreise (14:30 Uhr). Mittwoch: Einkaufsmanagerindizes für Deutschland (9:30 Uhr) und die Eurozone (10 Uhr), US-Einzelhandelsumsatz (14:30 Uhr); bis dahin will die SPD ihr Personaltableau vorlegen. Donnerstag: Ifo-Geschäftsklima (10 Uhr), Bank of England (13 Uhr), EZB-Zinsentscheid (14:15 Uhr), Micron-Zahlen (22 Uhr). Freitag: Zinsentscheid der Bank of Japan, großer Verfallstag an den Börsen, Bundesrat zu Spritpreisdeckel und Wohngeldreform.",
-     "source": "",
-     "url": ""
-    },
-    {
-     "tag": "Termin",
-     "title": "ab 31.12.: Feuerpausen in der Ukraine, Ende des Tankrabatts, SPD-Parteitag",
-     "text": "Die Feuerpausen sollen nach Kreml-Angaben vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar gelten. An Silvester um Mitternacht enden Tankrabatt und 12-Uhr-Regel, der Spritpreisdeckel kann frühestens am 6. Januar greifen. Im Januar wählt die SPD in Bremen eine neue Parteispitze; die Fed tagt wieder am 27. Januar; der US-Übergangshaushalt läuft bis 19. März.",
-     "source": "",
-     "url": ""
-    }
-   ]
-  }
- ]
+  ]
 }

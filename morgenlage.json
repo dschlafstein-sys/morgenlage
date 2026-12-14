@@ -1,24 +1,24 @@
 {
   "date": "Montag, 14. Dezember 2026",
-  "stand": "16:43",
+  "stand": "21:49",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "47.033 $",
-      "change": "−1,75 % in 24 h (Stand 14.12., abgerufen ca. 16:40 MEZ · CoinDesk-Ticker (47.032,60 $); um 12:31 MEZ laut finanzen.net 46.878,84 $)",
+      "value": "46.584 $",
+      "change": "−2,83 % in 24 h (Stand 14.12., abgerufen ca. 21:45 MEZ · CoinDesk-Kursseite (46.584,32 $) · Tagestief 46.470,57 $)",
       "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.462 $",
-      "change": "−1,37 % in 24 h (Stand 14.12., abgerufen ca. 16:40 MEZ · CoinDesk-Ticker (1.461,52 $); um 12:31 MEZ laut finanzen.net 1.454,74 $)",
+      "value": "1.435 $",
+      "change": "−2,91 % in 24 h (Stand 14.12., abgerufen ca. 21:45 MEZ · CoinDesk-Kursseite (1.435,13 $) · Tagestief 1.434,25 $)",
       "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "4,00–4,25 %",
-      "change": "+0,25 Punkte am 9.12. (Markt preist laut CoinDesk über 80 % für weitere Erhöhung im Januar (Stand 14.12.) · nächste Sitzung 27.1.2027)",
+      "change": "+0,25 Punkte am 9.12. (Markt preist laut CME FedWatch 85 % für weitere Erhöhung im Januar (CoinDesk, Stand 14.12.) · nächste Sitzung 27.1.2027)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Bund und Wirtschaft: Das Ifo-Institut hat seine Wachstumsprognose für 2026 auf 1,2 % und für 2027 auf 1,1 % gesenkt und erwartet 2027 eine Inflation von 3,3 %. Der Dax lag am Nachmittag rund 0,5 % im Plus bei 25.451 Punkten, Puma verlor etwa 13 %, Bayer gewann fast 6 %. Verteidigungsminister Pistorius hat in Schwerin das erste neue Musterungszentrum eröffnet; die Mietrechtskommission übergab rund 30 Empfehlungen.",
-    "Krypto und Märkte: Bitcoin pendelt um 47.000 $: CoinDesk zeigte gegen 16:40 Uhr MEZ 47.033 $ (−1,75 % in 24 Stunden), Ether 1.462 $ (−1,37 %). Strategy kaufte in der Vorwoche 500 Bitcoin; die Wall Street eröffnete fester, der Nasdaq 100 stieg im frühen Handel um 1,4 %. Der Dollar-Index steht bei rund 105,7; am Abend kommen Oracle-Zahlen, am Dienstag die US-Erzeugerpreise.",
-    "Berlin und Welt: Vor der Räumung in der Rigaer Straße 94 am Dienstag gilt seit 12 Uhr der Sperrbereich; in der Nacht wurden mehrere SPD-Kreisbüros angegriffen, an einem Büro in Schöneberg fand die Polizei Einschusslöcher. In Miami hat der G20-Gipfel begonnen, die EU-Außenminister haben sich auf das 22. Sanktionspaket gegen Russland geeinigt. Bei einem Erdbeben in der chinesischen Provinz Gansu starben mindestens 61 Menschen."
+    "Bund und Wirtschaft: Der Dax schloss 0,17 % höher bei 25.358 Punkten, Puma verlor 14,5 %, Bayer gewann 4,8 %. Das Ifo-Institut senkte seine Wachstumsprognose für 2026 auf 1,2 % und erwartet 2027 eine Inflation von 3,3 %. Ermittler haben mit der „Operation Dystopia“ rund 900 Server der Erpressersoftware Akira abgeschaltet; in Deutschland waren über 500 Unternehmen betroffen.",
+    "Krypto und Märkte: Bitcoin fiel am Abend auf rund 46.580 $ (−2,8 % in 24 Stunden, CoinDesk gegen 21:45 Uhr MEZ), Ether auf 1.435 $ (−2,9 %). Die Wall Street gab ihre frühen Gewinne ab und lag kurz vor Handelsschluss rund 0,7 % im Minus; der Markt preist laut CME FedWatch zu 85 % eine weitere Fed-Erhöhung im Januar ein. Die Oracle-Zahlen kommen nach US-Börsenschluss, am Dienstag folgen die US-Erzeugerpreise.",
+    "Berlin und Welt: Für die Teilräumung der Rigaer Straße 94 am Dienstagmorgen sind laut Tagesspiegel 3.000 Polizisten im Einsatz, der Sperrbereich gilt bis Dienstag um Mitternacht; der Tiergartentunnel bleibt am Dienstag bis zum Nachmittag gesperrt. Beim G20-Gipfel in Miami wies Putin per Video die Kritik am Ukraine-Krieg zurück und beendete danach die Schalte – Kanzler Merz warf ihm vor, auf Zeit zu spielen. Bei einem Erdbeben in der chinesischen Provinz Gansu starben mindestens 61 Menschen."
   ],
   "sections": [
     {
@@ -39,30 +39,30 @@
       "title": "Deutschland",
       "items": [
         {
+          "tag": "Börse · Unternehmen",
+          "title": "Dax schließt 0,17 % im Plus bei 25.358 Punkten – Puma verliert 14,5 %, Bayer gewinnt 4,8 %",
+          "text": "Der Dax beendete den Montag laut dpa-AFX mit einem Plus von 0,17 % bei 25.358,32 Punkten, der MDax gab 0,34 % auf 30.225,60 Punkte nach. Als Bremsen nennt der Bericht den G20-Gipfel, schwächere US-Börsen und die Sorge vor einer neuen Eskalation im Iran-Krieg. Puma brach nach einer Gewinnwarnung wegen ausbleibender Lizenzzahlungen aus Nordamerika um 14,5 % ein. Bayer stieg um 4,8 %, weil ein Konkurrenzmittel von Bristol Myers Squibb in einer Studie gescheitert war; VW gewann 3,1 %, BMW 2,7 % und Mercedes-Benz 1,8 %, nachdem Barclays seine negative Einschätzung der Branche aufgegeben hatte. Im SDax legte Secunet knapp 12 % zu, Vossloh nach einem Großauftrag aus Frankreich 5 %.",
+          "source": "ariva.de/dpa-AFX (Aktien Frankfurt Schluss, 18:16 Uhr), 14.12.",
+          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-nur-wenig-erholt-vor-12240903"
+        },
+        {
           "tag": "Konjunktur · Ifo",
           "title": "Ifo senkt Wachstumsprognose leicht und erwartet 2027 eine Inflation von 3,3 %",
-          "text": "Das Ifo-Institut rechnet in seiner Winterprognose für 2026 mit 1,2 % Wirtschaftswachstum (Herbst: 1,4 %), für 2027 mit 1,1 % (1,2 %) und für 2028 mit 0,7 % (0,8 %). Die Inflation soll von 2,7 % auf 3,3 % im Jahr 2027 steigen und erst 2028 auf 2,6 % sinken; Energie dürfte sich 2027 um 10,2 % verteuern, unter anderem weil der Tankrabatt ausläuft. Positiv werten die Forscher, dass viele Firmen 2027 wieder mehr investieren wollen. Der private Konsum bleibt wegen hoher Energiepreise schwach; für das Schlussquartal 2026 wird ein Plus von 0,2 % erwartet.",
+          "text": "Das Ifo-Institut rechnet in seiner Winterprognose für 2026 mit 1,2 % Wirtschaftswachstum (Herbst: 1,4 %), für 2027 mit 1,1 % (1,2 %) und für 2028 mit 0,7 % (0,8 %). Die Inflation soll von 2,7 % auf 3,3 % im Jahr 2027 steigen und erst 2028 auf 2,6 % sinken; Energie dürfte sich 2027 um 10,2 % verteuern, unter anderem weil der Tankrabatt ausläuft. Positiv werten die Forscher, dass viele Firmen 2027 wieder mehr investieren wollen. Der private Konsum bleibt wegen hoher Energiepreise schwach.",
           "source": "onvista/Reuters (Ifo-Prognose, 11:49 Uhr), 14.12.",
           "url": "https://www.onvista.de/news/2026/12-14-ifo-firmen-legen-2027-wohl-investitionsscheu-ab-und-treiben-wachstum-an-0-20-26591797"
         },
         {
-          "tag": "Börse · Unternehmen",
-          "title": "Dax am Nachmittag 0,5 % im Plus – Puma verliert 13 %, Bayer gewinnt fast 6 %",
-          "text": "Der Dax stand laut dpa-AFX am Nachmittag rund 0,5 % höher bei 25.451 Punkten und hält sich damit über der Marke von 25.000, die er am Freitag kurz unterschritten hatte; der MDax legte 0,2 % auf 30.392 Punkte zu. Puma fiel um etwa 13 %, weil der Betriebsverlust wegen ausbleibender Zahlungen eines nordamerikanischen Lizenzpartners höher ausfallen dürfte. Bayer stieg um fast 6 %, nachdem ein Konkurrenzmittel von Bristol Myers Squibb in einer Studie gescheitert war; VW und BMW gewannen nach besseren Analystenurteilen rund 4 %. Eon und Hannover Rück gaben bis zu 1,6 % nach, im SDax sprang Secunet um 12 %. Ein Marktbeobachter der Consorsbank spricht von einer technischen Gegenbewegung.",
-          "source": "ariva.de/dpa-AFX (Aktien Frankfurt, 15:08 Uhr), 14.12.",
-          "url": "https://www.ariva.de/news/aktien-frankfurt-gewinne-vor-wichtigen-zinsentscheidungen-12240644"
+          "tag": "Cyberkriminalität · Unternehmen",
+          "title": "„Operation Dystopia“: Ermittler schalten rund 900 Server der Erpressersoftware Akira ab",
+          "text": "Internationale Ermittler sind gegen die Gruppe hinter der Schadsoftware Akira vorgegangen, einer der in Deutschland am häufigsten eingesetzten Varianten zur Cyber-Erpressung. Am 9. Dezember wurden koordiniert rund 900 Server abgeschaltet und die Akira-Website beschlagnahmt, wie Baden-Württembergs Innenminister Manuel Hagel am Montag mitteilte. Weltweit wurden über 12.000 Unternehmen Opfer, in Deutschland mehr als 500; laut manager magazin flossen insgesamt rund 360 Mio. € Lösegeld. Beteiligt waren unter anderem Behörden aus den USA und Japan.",
+          "source": "manager magazin (Operation Dystopia, 15:56 Uhr), 14.12.",
+          "url": "https://www.manager-magazin.de/unternehmen/tech/schlag-gegen-cyber-erpresser-ueber-12-000-unternehmen-weltweit-betroffen-a-cc66fbf8-7a28-4e6e-8b82-bdbf0f18b775"
         },
         {
-          "tag": "Bundeswehr · Kanzler · G20",
-          "title": "Pistorius eröffnet in Schwerin erstes neues Musterungszentrum – Merz beim G20-Gipfel in Miami",
-          "text": "Verteidigungsminister Boris Pistorius (SPD) hat in Schwerin das erste neue Musterungszentrum der Bundeswehr eröffnet; im kommenden Jahr sollen 23 weitere folgen. Gemustert werden ganze Jahrgänge 18-jähriger Männer. Auf die seit Januar verschickten Fragebögen antworteten laut dpa rund 97 % der Männer, die dazu verpflichtet waren. Die aktive Truppe zählt inzwischen mehr als 180.000 Soldatinnen und Soldaten und soll auf 260.000 wachsen. Bundeskanzler Friedrich Merz nimmt am G20-Gipfel in Miami teil; am Vorabend hatte er Chinas Staatschef Xi Jinping gebeten, im Ukraine-Krieg Einfluss auf Moskau zu nehmen.",
-          "source": "ariva.de/dpa-AFX (Musterungszentrum eröffnet, 15:09 Uhr), 14.12.",
-          "url": "https://www.ariva.de/news/erstes-musterungszentrum-der-bundeswehr-in-schwerin-eroeffnet-12240648"
-        },
-        {
-          "tag": "Mietrecht · Bundespolitik",
-          "title": "Mietrechtskommission übergibt rund 30 Empfehlungen: Mietwucher soll leichter geahndet werden",
-          "text": "Die unabhängige Mietrechtskommission hat ihre Vorschläge an Justizministerin Stefanie Hubig (SPD) übergeben. Laut Handelsblatt soll beim Mietwucher das Merkmal der Ausnutzung einer Zwangslage entfallen; maßgeblich wäre eine Miete von mehr als 30 % über der ortsüblichen Vergleichsmiete, das Bußgeld bliebe bei höchstens 50.000 €. Gewinnbringende Untervermietung soll verboten werden. Auf ein Bußgeld bei Verstößen gegen die Mietpreisbremse konnte sich die Kommission nicht einigen. Hubig kündigte einen Gesetzentwurf für Anfang 2027 an.",
+          "tag": "Bundespolitik · Mietrecht · Bundeswehr",
+          "title": "Mietrechtskommission übergibt rund 30 Empfehlungen – Pistorius eröffnet erstes Musterungszentrum",
+          "text": "Die unabhängige Mietrechtskommission hat ihre Vorschläge an Justizministerin Stefanie Hubig (SPD) übergeben: Mietwucher soll laut Handelsblatt schon bei mehr als 30 % über der ortsüblichen Vergleichsmiete geahndet werden können, gewinnbringende Untervermietung soll verboten werden; ein Gesetzentwurf ist für Anfang 2027 angekündigt. Verteidigungsminister Boris Pistorius (SPD) eröffnete in Schwerin das erste neue Musterungszentrum der Bundeswehr und betonte, der Wehrdienst bleibe freiwillig. Laut „Spiegel“ will der Bund zudem sechs Regierungsflugzeuge vom Typ Bombardier Global 8000 für rund 595 Mio. € anschaffen; der Haushaltsausschuss soll noch in dieser Woche entscheiden.",
           "source": "Handelsblatt (Mietrechtskommission, 11:00 Uhr), 14.12.",
           "url": "https://www.handelsblatt.com/politik/deutschland/wohnungskrise-kommission-liefert-vorschlaege-zum-staerkeren-schutz-vor-mietwucher/100275957.html"
         }
@@ -74,31 +74,31 @@
       "items": [
         {
           "tag": "Rigaer Straße · Polizei · Sperrungen",
-          "title": "Rigaer Straße 94: Sperrbereich seit 12 Uhr in Kraft – Räumung am Dienstag, Anwalt bezweifelt Rechtmäßigkeit",
-          "text": "Rund um das teilbesetzte Haus in Friedrichshain gilt seit Montag, 12 Uhr, bis Dienstag um Mitternacht ein Versammlungsverbot; Autos, Fahrräder, E-Scooter und Container müssen aus dem Bereich entfernt sein. Gesperrt sind die Rigaer Straße zwischen Liebigstraße und Proskauer Straße, die Liebigstraße bis zur Bänschstraße und ein Teil der Zellestraße; Anwohner brauchen einen Ausweis, die Tramlinie 21 ist betroffen. Am Dienstag will eine Gerichtsvollzieherin mit Polizeibegleitung mehrere Wohnungen räumen; laut Gericht geht es um neun Menschen. Anwalt Lukas Theune erklärt, die in den Titeln Genannten wohnten dort nicht mehr; der Anwalt der Eigentümerin sieht sich auf solche Einwände vorbereitet. In der Nacht zu Montag brannten in der Nähe vier Autos, ein Zusammenhang ist laut Polizei unklar.",
-          "source": "t-online/dpa (Großeinsatz, 11:55 Uhr), 14.12.",
-          "url": "https://berlin.t-online.de/region/berlin/id_101575920/raeumung-rigaer-94-in-berlin-polizei-ruestet-sich-fuer-grosseinsatz-morgen.html"
+          "title": "Rigaer Straße 94: 3.000 Polizisten für die Teilräumung am Dienstagmorgen – Sperrbereich in Kraft",
+          "text": "Am Dienstagmorgen will eine Gerichtsvollzieherin mehrere Räumungstitel in dem teilbesetzten Haus in Friedrichshain vollstrecken; laut Tagesspiegel sind dafür 3.000 Polizistinnen und Polizisten im Einsatz. Die Titel richten sich gegen einzelne Mieter, von denen die meisten nach dem Bericht seit Langem nicht mehr dort wohnen. Seit Montag, 12 Uhr, gilt bis Dienstag, 23:59 Uhr, ein Sperrbereich mit Versammlungsverbot: betroffen sind die Rigaer Straße zwischen Liebigstraße und Proskauer Straße, die Liebigstraße bis zur Bänschstraße und ein Teil der Zellestraße; Anwohner brauchen einen Ausweis. In der Nacht zu Montag brannten in der Nähe vier Autos, ein Zusammenhang ist laut Polizei unklar.",
+          "source": "Tagesspiegel (Teilräumung, 17:42 Uhr), 14.12.",
+          "url": "https://www.tagesspiegel.de/berlin/teilraumung-der-rigaer-94-in-berlin-friedrichshain-3000-polizisten-im-einsatz--nicht-nur-fur-die-gerichtsvollzieherin-16387980.html"
+        },
+        {
+          "tag": "Landespolitik · SPD · Koalition",
+          "title": "Berliner SPD: Gegner und Befürworter von Rot-Grün-Rot tagen getrennt",
+          "text": "In der Berliner SPD haben sich am Montagabend beide Lager zur geplanten Koalition mit Grünen und Linken getroffen – allerdings nicht miteinander. Laut rbb kamen rund 150 Gegner in Schöneberg zusammen, darunter Franziska Giffey und Wolfgang Thierse; etwa 40 Befürworter trafen sich in Friedrichshain. Die Kritiker zweifeln an der Regierungsfähigkeit der Linken, die Befürworter verweisen auf gemeinsame Ziele bei Sozialem, Wohnen und Bildung. Der Koalitionsvertrag soll bis Anfang Januar stehen, danach stimmen die SPD-Mitglieder ab; in den Verhandlungen wurden am Montag ein Sicherheitsgipfel zu Rechtsextremismus und mehr Blitzer angekündigt.",
+          "source": "rbb24 (SPD-Lager, 20:39 Uhr), 14.12.",
+          "url": "https://www.rbb24.de/politik/berlin-wahl-2026/beitraege/berlin-spd-getrennte-treffen-befuerworter-gegner-rot-gruen-rot.html"
         },
         {
           "tag": "Polizei · Staatsschutz",
           "title": "Mehrere SPD-Kreisbüros angegriffen – Einschusslöcher an Parteibüro in Schöneberg",
-          "text": "In der Nacht zu Montag sind nach Angaben der SPD Kreisbüros in Pankow, Lichtenberg und Tempelhof-Schöneberg attackiert worden; Scheiben wurden eingeschlagen, Fassaden beschmiert. An einem Parteibüro in der Crellestraße in Schöneberg stellte die Polizei den Schriftzug „R94 bleibt“ und am Morgen Einschusslöcher an Fenstern und Tür fest; der Staatsschutz ermittelt. Die SPD-Landesvorsitzenden Bettina König und Steffen Krach sprachen von mutmaßlich linksextremistischen Taten. Linke-Fraktionschefin Elif Eralp nannte die Angriffe „absolut inakzeptabel“, auch die Grünen verurteilten sie.",
+          "text": "In der Nacht zu Montag sind nach Angaben der SPD Kreisbüros in Pankow, Lichtenberg und Tempelhof-Schöneberg attackiert worden; Scheiben wurden eingeschlagen, Fassaden beschmiert. An einem Parteibüro in der Crellestraße in Schöneberg stellte die Polizei den Schriftzug „R94 bleibt“ und am Morgen Einschusslöcher an Fenstern und Tür fest; der Staatsschutz ermittelt. Die SPD-Landesvorsitzenden Bettina König und Steffen Krach sprachen von mutmaßlich linksextremistischen Taten, auch Linke und Grüne verurteilten die Angriffe.",
           "source": "Tagesspiegel/dpa (SPD-Kreisbüros, 15:15 Uhr), 14.12.",
           "url": "https://tagesspiegel.de/berlin/dpa-kriminalitat-mehrere-spd-kreisburos-in-berlin-angegriffen-16405540.html"
         },
         {
-          "tag": "Landespolitik · Koalitionsverhandlungen",
-          "title": "Linke, Grüne und SPD planen Gipfel zu Rechtsextremismus und eine „Blitzeroffensive“ – Polizeigesetz bleibt strittig",
-          "text": "Am Rande der Koalitionsverhandlungen kündigte Linken-Politikerin Elif Eralp für das kommende Jahr einen Sicherheitsgipfel zu Rechtsextremismus und jungen Menschen an. SPD-Landeschefin Bettina König stellte mehr Personal für die Polizei, ein Wohnprogramm für Polizeianwärter und deutlich mehr mobile und stationäre Blitzer in Aussicht. Der Görlitzer Park soll nach dem Willen der Grünen nachts offen bleiben. Offen ist der Umgang mit der Novelle des Polizeigesetzes, die Linke und Grüne ablehnen. Der Koalitionsvertrag soll bis Anfang Januar stehen, danach folgen Mitgliederbefragungen. Der Regierende Bürgermeister Kai Wegner (CDU) hatte die Linke am Sonntag als „Sicherheitsrisiko“ bezeichnet.",
-          "source": "Tagesspiegel (Sicherheitsgipfel, 14:06 Uhr), 14.12.",
-          "url": "https://www.tagesspiegel.de/berlin/junge-menschen-resilienter-machen-rot-grun-rot-plant-sicherheitsgipfel-zu-rechtsextremismus-in-berlin-16404872.html"
-        },
-        {
-          "tag": "Wetter · Verkehr · A24",
-          "title": "Glättegefahr in der Nacht zu Dienstag – Ermittlungen nach Flixbus-Unfall auf der A24",
-          "text": "Für den Nordosten und Osten sagte der Wetterbericht laut ZDF am Montag Schneefall und gefrierenden Regen bei Höchstwerten von minus 1 bis 3 Grad voraus; am Dienstag lassen die Niederschläge nach, es wird milder. In der Nacht zu Dienstag kann laut Deutschem Wetterdienst im östlichen Brandenburg Glatteis durch gefrierenden Regen entstehen. Nach dem Unfall eines Flixbusses aus Berlin am Sonntagmorgen auf der A24 bei Hagenow mit zwei Toten wird laut ZDF gegen den 31-jährigen Fahrer wegen des Verdachts der fahrlässigen Tötung ermittelt.",
-          "source": "ZDFheute (Newsticker: Wetter, 06:33 Uhr), 14.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "tag": "Verkehr · Sperrungen · Wetter",
+          "title": "Tiergartentunnel am Dienstag bis zum Nachmittag gesperrt – Westendbrücke: Einschränkungen ab 17. Dezember",
+          "text": "Der Tiergartentunnel bleibt am Dienstag laut Tagesspiegel erneut „aus personellen Gründen“ zunächst geschlossen und öffnet erst am Nachmittag; für die Überwachung fehlt Personal. Rund 50.000 Fahrzeuge nutzen die Nord-Süd-Verbindung täglich. Beim Ersatzneubau der Westendbrücke werden vom 17. bis 21. Dezember große Bauteile über die Ringbahn gehoben; laut rbb ist dann mit Einschränkungen auf der A100, bei der S-Bahn und im Fernverkehr zu rechnen. Der Deutsche Wetterdienst warnt für die Region vor Schneefall und Glätte, für Teile Brandenburgs ist Eisregen angekündigt.",
+          "source": "Tagesspiegel (Tiergartentunnel, 20:46 Uhr), 14.12.",
+          "url": "https://www.tagesspiegel.de/berlin/erneut-aus-personellen-grunden-geschlossen-berliner-tiergartentunnel-am-dienstag-erst-ab-nachmittag-geoffnet-16408403.html"
         }
       ]
     },
@@ -108,37 +108,37 @@
       "items": [
         {
           "tag": "G20 · USA · Russland · Ukraine",
-          "title": "G20-Gipfel in Miami hat begonnen: Burnham will bei Putins Videoschalte im Saal bleiben und Waffenstillstand fordern",
-          "text": "US-Präsident Trump empfängt die G20 heute und am Dienstag in seinem Golfhotel bei Miami; rund 35 Länder sind vertreten. Wladimir Putin wird per Video zugeschaltet, vor Ort vertritt ihn Außenminister Lawrow; die Ukraine ist nicht eingeladen, Südafrika wurde ausgeschlossen. Der britische Premier Andy Burnham will den Saal während Putins Auftritt nicht verlassen, sondern die Invasion verurteilen und einen sofortigen Waffenstillstand fordern; auch EU-Kommissionspräsidentin von der Leyen will bleiben. Trump erwartet einen respektvollen Umgang mit Putin. Kreml-Gesandter Dmitrijew warb am Sonntag in Miami vor Investoren für Engagements in Russland. Berichte über den Verlauf der Schalte lagen in den ausgewerteten Quellen bis zum Nachmittag nicht vor.",
-          "source": "Meduza (Burnham und Putin-Schalte), 14.12.",
-          "url": "https://meduza.io/en/news/2026/12/14/british-pm-burnham-says-he-won-t-leave-the-room-during-putin-s-g20-address-vows-to-call-for-ceasefire-trump-says-he-expects-respectful-treatment-of-the-russian-president"
-        },
-        {
-          "tag": "EU · Russland · Sanktionen",
-          "title": "EU-Außenminister einigen sich auf 22. Sanktionspaket: Russische Teams von Sportwettbewerben in der EU ausgeschlossen",
-          "text": "Die EU-Außenminister haben sich in Brüssel auf das 22. Sanktionspaket gegen Russland verständigt; die Außenbeauftragte Kaja Kallas meldete die Einigung. Russische Mannschaften dürfen bei Sportwettbewerben in der EU nicht mehr antreten, Einzelsportler nur als neutrale Athleten. Die Wirtschaftssanktionen sollen laut dpa künftig jeweils für 36 Monate verlängert werden, zuletzt waren es zwölf. Weitere Maßnahmen treffen russische Banken, Kryptoplattformen, den Energiesektor und die Schattenflotte; mehr als 70 Schiffe kommen neu auf die Liste.",
-          "source": "regionalheute.de/dts (Sport-Sanktionen beschlossen), 14.12.",
-          "url": "https://regionalheute.de/eu-aussenminister-beschliessen-sport-sanktionen-gegen-russland-1797248761/"
+          "title": "G20 in Miami: Putin weist Kritik per Video zurück und beendet die Schalte – Merz: „Er spielt auf Zeit“",
+          "text": "In der ersten Arbeitssitzung des G20-Gipfels forderte der britische Premier Andy Burnham Wladimir Putin auf, den Krieg sofort zu beenden, und sprach von 120.000 russischen Opfern in zwei Monaten. Der aus Waldai zugeschaltete Putin wies die Kritik zurück, nannte den Schutz der russischsprachigen Bevölkerung als Kriegsgrund, verurteilte die westlichen Sanktionen und stellte erneut die Legitimität der ukrainischen Führung infrage. Nach seinem Statement beendete er die Schalte. Bundeskanzler Friedrich Merz sagte, Putin höre nicht zu und formuliere neue Vorwände; deutsche Teams stünden jederzeit für Verhandlungen in einem neutralen Land bereit. Der ukrainische Außenminister Andrij Sybiha sprach von „Lügen“. Chinas Staatschef Xi Jinping und Brasiliens Präsident Lula kritisierten Protektionismus und Zölle; am Abend sind die Gäste zu einem Galadinner in Palm Beach geladen.",
+          "source": "BR24 (Ukraine-Ticker, Stand 20:52 Uhr), 14.12.",
+          "url": "https://www.br.de/nachrichten/deutschland-welt/russland-ukraine-krieg-im-news-ticker-vom-14-bis-20-dezember,VdkkAEe"
         },
         {
           "tag": "Golf · Iran · Öl",
-          "title": "Iran meldet Angriff auf US-Stützpunkt in Kuwait – Trump droht mit Offensive, Ölpreis steigt",
-          "text": "Iran hat nach eigenen Angaben den US-Stützpunkt Ali Al Salem in Kuwait mit Raketen und Drohnen angegriffen und dies als Antwort auf einen US-Angriff auf eine Insel in der Straße von Hormus bezeichnet. Kuwait bestätigte Angriffe auf das Land und meldete abgefangene Drohnen; das US-Kommando Centcom äußerte sich zunächst nicht. Laut Al Jazeera sagte Trump, die USA könnten „in die Offensive gehen“, und kündigte ein Veto gegen jedes Verteidigungsgesetz an, das Einsätze gegen Iran einschränkt. Die iranische Agentur Fars meldete drei brennende Öltanker in der Meerenge; unabhängig überprüfen ließ sich das nicht. Brent-Öl kostete am frühen Nachmittag rund 85,70 $ je Barrel, etwa 1,1 % mehr als am Freitag.",
-          "source": "onvista/dpa-AFX (Iran/Kuwait, 07:36 Uhr), 14.12.",
-          "url": "https://www.onvista.de/news/2026/12-14-roundup-iran-meldet-angriffe-auf-us-militaerbasis-in-kuwait-0-10-26591628"
+          "title": "Iran meldet Angriff auf US-Stützpunkt in Kuwait – Kuwait spricht von gefährlicher Eskalation",
+          "text": "Iran hat nach eigenen Angaben am frühen Montag den von den USA genutzten Stützpunkt Ali Al Salem in Kuwait angegriffen und dies als Antwort auf einen US-Angriff auf einen Telekommunikationsturm auf der Insel Hengam in der Straße von Hormus bezeichnet. Kuwaits Militär meldete die Abwehr von Drohnen, das Außenministerium verurteilte die wiederholten Angriffe als gefährliche Eskalation. US-Präsident Trump sagte laut Medienberichten, die USA könnten erneut militärisch gegen Iran vorgehen, um den Krieg zu beenden. Brent-Öl kostete am frühen Nachmittag rund 85,70 $ je Barrel, etwa 1,1 % mehr als am Freitag. Neuere Entwicklungen lagen in den ausgewerteten Quellen bis zum Abend nicht vor.",
+          "source": "The New Arab (Kuwait und Trump), 14.12.",
+          "url": "https://www.newarab.com/news/after-iran-hits-kuwait-trump-warns-will-finish-war"
+        },
+        {
+          "tag": "EU · Russland · Sanktionen",
+          "title": "EU beschließt 22. Sanktionspaket mit Sport-Bann – Russland kündigt Waffenruhe für 24. und 25. Dezember an",
+          "text": "Die EU-Außenminister haben in Brüssel dem 22. Sanktionspaket gegen Russland zugestimmt. Russische Mannschaften dürfen bei Sportwettbewerben in der EU nicht mehr antreten, Einzelsportler nur als neutrale Athleten; weitere Maßnahmen treffen Banken, Kryptoplattformen, den Energiesektor und die Schattenflotte. Die Außenbeauftragte Kaja Kallas kündigte an, an weiteren Sanktionen zu arbeiten. Das russische Verteidigungsministerium teilte mit, am 24. und 25. Dezember eine begrenzte Waffenruhe einhalten zu wollen; frühere Feuerpausen wurden nach ukrainischen Angaben vielfach gebrochen.",
+          "source": "BR24 (Ukraine-Ticker: Sanktionen, Waffenruhe), 14.12.",
+          "url": "https://www.br.de/nachrichten/deutschland-welt/russland-ukraine-krieg-im-news-ticker-vom-14-bis-20-dezember,VdkkAEe"
         },
         {
           "tag": "China · Erdbeben",
           "title": "Erdbeben in Chinas Provinz Gansu: Mindestens 61 Tote, mehr als 120 Verletzte",
-          "text": "Ein Erdbeben der Stärke 5,8 hat am frühen Montagmorgen Ortszeit den Kreis Huining in der nordwestchinesischen Provinz Gansu getroffen; auch die Nachbarregion Ningxia war betroffen. Unter Berufung auf die Staatsagentur Xinhua meldet SRF mindestens 61 Tote und mindestens 121 Verletzte. Fast 1.000 Rettungskräfte wurden entsandt, Schnee, Eis und Erdrutsche erschwerten die Arbeiten bei Temperaturen unter dem Gefrierpunkt. Die Such- und Rettungsarbeiten in Gansu gelten laut Xinhua als weitgehend abgeschlossen.",
+          "text": "Ein Erdbeben der Stärke 5,8 hat am frühen Montagmorgen Ortszeit den Kreis Huining in der nordwestchinesischen Provinz Gansu getroffen; auch die Nachbarregion Ningxia war betroffen. Unter Berufung auf die Staatsagentur Xinhua meldet SRF mindestens 61 Tote und mindestens 121 Verletzte. Fast 1.000 Rettungskräfte wurden entsandt, Schnee, Eis und Erdrutsche erschwerten die Arbeiten. Die Such- und Rettungsarbeiten gelten laut Xinhua als weitgehend abgeschlossen.",
           "source": "SRF (Erdbeben in China), 14.12.",
           "url": "https://www.srf.ch/news/international/erdbeben-der-staerke-5-8-mindestens-62-tote-bei-erdbeben-in-china-das-ist-bekannt"
         },
         {
           "tag": "Israel · Gaza",
-          "title": "Israels Kabinett setzt Untersuchungskommission zum 7. Oktober ein – UN drängen auf Winterhilfe für Gaza",
-          "text": "Die israelische Regierung unter Premierminister Gadi Eisenkot hat nach Angaben seines Büros beschlossen, eine staatliche Untersuchungskommission zum Hamas-Überfall vom 7. Oktober 2023 einzusetzen. Sie soll die politische und militärische Verantwortung klären und binnen eines Jahres einen Zwischenbericht vorlegen. Außenminister Jair Lapid kündigte an, die Botschaften in Irland und Spanien wieder zu öffnen. UN-Nothilfekoordinator Tom Fletcher fordert, die Hilfe für den Gazastreifen vor dem Winter rasch auszuweiten.",
-          "source": "Handelsblatt (Liveblog, Stand 10:55 Uhr), 14.12.",
+          "title": "Israel setzt Untersuchungskommission zum 7. Oktober ein – Auswärtiges Amt begrüßt Kurs gegen Siedlergewalt",
+          "text": "Die israelische Regierung unter Premierminister Gadi Eisenkot will eine staatliche Untersuchungskommission zum Hamas-Überfall vom 7. Oktober 2023 einsetzen, die die politische und militärische Verantwortung klären soll. Außenminister Jair Lapid kündigte an, die Botschaften in Irland und Spanien wieder zu öffnen. Das Auswärtige Amt nannte Lapids Ankündigung, aktiv gegen Siedlergewalt im Westjordanland vorzugehen, einen wichtigen und positiven Schritt, auch mit Blick auf die Notlage im Gazastreifen. Dort wurden nach einem Bericht von The New Arab am Sonntag und am frühen Montag jeweils sieben Menschen bei israelischen Angriffen getötet.",
+          "source": "Handelsblatt (Liveblog Nahost), 14.12.",
           "url": "https://handelsblatt.com/politik/international/iran-krieg-israel-setzt-untersuchungskommission-zum-7.-oktober-ein/100136895.html"
         }
       ]
@@ -148,55 +148,55 @@
       "title": "Krypto & Finanzen",
       "items": [
         {
-          "tag": "Markt · Wochenstart",
-          "title": "Bitcoin pendelt um 47.000 $ – Analysehaus hält die Phase der Zwangsverkäufe für beendet",
-          "text": "Bitcoin bewegt sich am Montag um die Marke von 47.000 $: finanzen.net nannte für 12:31 Uhr 46.878,84 $, der CoinDesk-Ticker zeigte gegen 16:40 Uhr MEZ 47.032,60 $ (−1,75 %), Ether 1.461,52 $ (−1,37 %). Der Kurs liegt laut CoinDesk unter dem sogenannten Realized Price von 50.957 $. Das Analysehaus 10x Research hält die schweren Verkäufe von Anfang Dezember für vorbei, solange das Tief von 40.864 $ vom 5. Dezember hält; die implizite 30-Tage-Volatilität fiel unter 70 %. Das Handelsvolumen am Kryptomarkt lag mit 70 Mrd. $ allerdings 41 % unter dem Durchschnitt. Der Markt preist mit über 80 % eine weitere Fed-Erhöhung im Januar ein.",
-          "source": "CoinDesk (Live-Updates, abgerufen ca. 16:40 Uhr MEZ), 14.12.",
+          "tag": "Markt · Abendhandel",
+          "title": "Bitcoin fällt auf rund 46.600 $ und notiert nahe dem Tagestief – Ether bei 1.435 $",
+          "text": "Bitcoin hat am Montagabend weiter nachgegeben: Die CoinDesk-Kursseite zeigte gegen 21:45 Uhr MEZ 46.584 $ (−2,83 % in 24 Stunden), das Tagestief lag bei 46.471 $. Ether notierte bei 1.435 $ (−2,91 %). Der Bitcoin-Kurs liegt laut CoinDesk unter dem sogenannten Realized Price von 50.957 $. Am Optionsmarkt sichern sich Bitcoin-Händler mit Verkaufsoptionen bei 45.000 und 44.000 $ ab, während bei Ether kurzfristige Wetten auf steigende Kurse überwiegen. LMAX-Stratege Joel Kruger nennt das Hoch vom 9. Dezember knapp über 51.000 $ als Marke, die für eine Erholung überwunden werden müsste.",
+          "source": "CoinDesk (Bitcoin-Kurs, abgerufen ca. 21:45 Uhr MEZ), 14.12.",
+          "url": "https://www.coindesk.com/price/bitcoin",
+          "impact": "Der Kurs hält sich über dem Dezembertief von rund 40.900 $, hat die Marke von 47.000 $ aber wieder abgegeben. Die Absicherungen am Optionsmarkt zeigen, dass Händler bis zum Jahresende eher mit Schwäche rechnen."
+        },
+        {
+          "tag": "Strategy · Bitmine · ETF-Flüsse",
+          "title": "Strategy kauft nur 500 Bitcoin, Bitmine steckt mehr Geld in eigene Aktien als in Ether – ETFs mit erster Zuflusswoche",
+          "text": "Strategy hat laut Pflichtmitteilung in der Vorwoche 500 Bitcoin für 23,8 Mio. $ gekauft und hält nun 853.500 Bitcoin zu einem Durchschnittspreis von 75.392 $; 307,2 Mio. $ flossen in den Rückkauf von STRC-Vorzugsaktien. Der Ether-Halter Bitmine kaufte für 121 Mio. $ eigene Aktien zurück und erwarb 7.578 Ether im Wert von rund 11 Mio. $. Die US-Spot-Bitcoin-ETFs verbuchten in der Vorwoche gut 570 Mio. $ Zufluss, die erste positive Woche nach sechs Abflusswochen; zum Wochenschluss nahmen die Rückgaben aber wieder zu. Die Aktionäre von Trump Media, das 15.649 Bitcoin hält, stimmten laut Financial Times der Fusion mit dem Kernfusionsunternehmen TAE Technologies zu. Die ETF-Zahlen für Montag kommen nach US-Börsenschluss.",
+          "source": "CoinDesk (Live-Updates: Strategy, Bitmine, ETF, Trump Media), 14.12.",
           "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
-          "impact": "Der Kurs hält sich über dem Dezembertief, kommt aber bei dünnem Handel nicht nachhaltig über 47.000 $. Starker Dollar und Zinserwartungen bleiben die bestimmenden Faktoren."
+          "impact": "Die großen börsennotierten Krypto-Halter kaufen nur noch in kleinem Umfang zu und stützen stattdessen ihre eigenen Papiere. Ob die ETF-Zuflüsse der Vorwoche anhalten, zeigen die Daten vom Montag und Dienstag."
         },
         {
-          "tag": "Strategy · ETF-Flüsse",
-          "title": "Strategy kauft 500 Bitcoin und steckt den Großteil frischer Mittel in Vorzugsaktien-Rückkäufe – ETFs mit erster Zuflusswoche",
-          "text": "Strategy hat laut Pflichtmitteilung vom 7. bis 13. Dezember 500 Bitcoin für 23,8 Mio. $ gekauft (Durchschnitt 47.590 $) und hält nun 853.500 Bitcoin zu einem Durchschnittspreis von 75.392 $. Von 364,9 Mio. $ aus Aktienverkäufen flossen rund 307,2 Mio. $ in den Rückkauf von STRC-Vorzugsaktien. Die US-Spot-Bitcoin-ETFs verbuchten in der Vorwoche rund 571 Mio. $ Zufluss, die erste positive Woche nach sechs Abflusswochen; am Donnerstag und Freitag flossen zusammen aber 238 Mio. $ ab. Aus Ether-ETFs wurden 21,8 Mio. $ abgezogen, die elfte Abflusswoche in Folge. Neue ETF-Zahlen gibt es nach dem US-Handel am Montagabend.",
-          "source": "The Company Chronicle (Kryptokurse und Strategy, 14:12 Uhr MEZ), 14.12.",
-          "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026",
-          "impact": "Der größte börsennotierte Bitcoin-Halter kauft nur noch in kleinem Umfang zu und verwendet frisches Kapital vor allem für seine Vorzugsaktien. Die ETF-Wochenbilanz ist positiv, zum Wochenschluss überwogen aber wieder Abflüsse."
-        },
-        {
-          "tag": "Wall Street · Dollar · Tech",
-          "title": "Wall Street eröffnet fester: Nasdaq 100 plus 1,4 % – Dollar-Index auf höchstem Stand seit März 2025",
-          "text": "Im frühen US-Handel stieg der Nasdaq 100 laut dpa-AFX um 1,4 % auf 26.689 Punkte, der S&P 500 um 0,8 % auf 7.122 und der Dow Jones um 0,2 % auf 49.095 Punkte; in der Vorwoche hatte der S&P 500 3,2 % verloren. Der Dollar-Index lag laut aktiencheck.de am frühen Nachmittag bei rund 105,7, die Rendite zehnjähriger US-Staatsanleihen bei 4,88 bis 4,90 %, der Euro bei 1,0758 $; Gold notierte um 3.700 $ je Unze. Oracle legt gegen 22 Uhr MEZ Zahlen vor, die Optionsmärkte preisen eine Kursbewegung von rund 15 % ein. Anthropic rückt laut CoinDesk am 21. Dezember für CoreWeave in den Nasdaq 100 auf, Strategy bleibt im Index.",
-          "source": "finanzen.ch/dpa-AFX (Aktien New York, 15:53 Uhr), 14.12.",
-          "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-new-york-zum-wochenauftakt-setzen-investoren-auf-tech-aktien-1036840673",
-          "impact": "Die Erholung der Tech-Aktien hat sich bislang nicht auf Bitcoin übertragen. Hohe Anleiherenditen und ein starker Dollar belasten zinslose Anlagen; die Oracle-Zahlen gelten als nächster Test für die Risikostimmung."
+          "tag": "Wall Street · Dollar · Fed",
+          "title": "Wall Street gibt frühe Gewinne ab – Fed-Vertreter Musalem stellt weitere Zinserhöhungen bis zum Frühjahr in Aussicht",
+          "text": "Die US-Börsen haben ihre Anfangsgewinne von bis zu 1,5 % abgegeben: Rund eine halbe Stunde vor Handelsschluss lag der Nasdaq laut CoinDesk 0,65 % im Minus, S&P 500 und Dow Jones je 0,75 %. Der Präsident der Fed von St. Louis, Alberto Musalem, sagte bei CNBC, die Finanzierungsbedingungen seien noch nicht restriktiv; er erwartet mehrere weitere Zinserhöhungen bis zum Frühjahr 2027. Der Markt preist laut CME FedWatch zu 85 % einen Schritt auf 4,25–4,50 % im Januar ein, der Dollar-Index stieg um mehr als 0,3 % in Richtung 106. Die Rendite zehnjähriger US-Staatsanleihen sank auf 4,85 %. Oracle legte vor den Zahlen rund 3 % zu, Anthropic gewann nach mehreren Kaufempfehlungen 5,7 %, Boeing verlor 3,6 %. Die Oracle-Zahlen werden nach Börsenschluss (22 Uhr MEZ) erwartet und lagen zum Stand dieser Ausgabe noch nicht vor.",
+          "source": "CoinDesk (Live-Updates: Aktien, Renditen, Fed, 21:29 Uhr MEZ), 14.12.",
+          "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
+          "impact": "Bitcoin ist den Aktien am Abend nach unten gefolgt. Die Aussicht auf weitere Fed-Erhöhungen und der starke Dollar belasten zinslose Anlagen; die Oracle-Zahlen gelten als nächster Test für die Risikostimmung."
         },
         {
           "tag": "Makro · Notenbanken",
           "title": "Woche der Notenbanken: Märkte erwarten Zinsschritte von EZB, Bank of England und Bank of Japan – US-Erzeugerpreise am Dienstag",
-          "text": "Nach der Fed-Erhöhung auf 4,00–4,25 % vom 9. Dezember stehen die nächsten Entscheide an: am Donnerstag die Bank of England (13 Uhr) und die EZB (14:15 Uhr), am Freitag die Bank of Japan. Laut Saxo ist eine EZB-Erhöhung auf 2,75 % fast vollständig eingepreist, bei der Bank of England liegt die Wahrscheinlichkeit für 4,25 % bei rund 70 %, bei der Bank of Japan gilt ein Schritt auf 1,50 % als eingepreist. Für die Fed-Sitzung im Januar preist der Markt laut CoinDesk mit über 80 % eine Erhöhung auf 4,25–4,50 % ein. Aus den USA kommen am Dienstag um 14:30 Uhr die Erzeugerpreise für November und am Mittwoch die Einzelhandelsumsätze.",
+          "text": "Nach der Fed-Erhöhung auf 4,00–4,25 % vom 9. Dezember stehen die nächsten Entscheide an: am Donnerstag die Bank of England (13 Uhr) und die EZB (14:15 Uhr), am Freitag die Bank of Japan. Laut Saxo ist eine EZB-Erhöhung auf 2,75 % fast vollständig eingepreist, bei der Bank of England liegt die Wahrscheinlichkeit für 4,25 % bei rund 70 %, bei der Bank of Japan gilt ein Schritt auf 1,50 % als eingepreist. Aus den USA kommen am Dienstag um 14:30 Uhr die Erzeugerpreise für November und am Mittwoch die Einzelhandelsumsätze. Die Fed-Vertreter Waller und Kashkari äußerten sich zuletzt zudem skeptisch über den Nutzen von Krypto und dezentralen Finanzanwendungen.",
           "source": "Saxo (Market Quick Take), 14.12.",
           "url": "https://www.home.saxo/content/articles/macro/market-quick-take---oracle-earnings-today-next-test-for-ai-trade---14-december-2026-14122026",
           "impact": "Die Daten beeinflussen, wie der Markt die Fed-Sitzung am 27. Januar einschätzt. Zinserhöhungen in Europa und Japan würden die weltweite Liquidität weiter verknappen, was riskante Anlagen wie Krypto tendenziell belastet."
         },
         {
           "tag": "Termin",
-          "title": "Heute 14.12.: G20-Gipfel in Miami, Rigaer Straße, Euro-Design, Oracle",
-          "text": "In Miami läuft der erste Tag des G20-Gipfels mit Videoschalte zu Putin. Rund um die Rigaer Straße 94 gelten seit 12 Uhr Sperrungen und ein Versammlungsverbot. Um 17:30 Uhr stellt die EZB das Design der neuen Euro-Banknoten vor. Am Abend kommen die ersten ETF-Zahlen der Woche und gegen 22 Uhr MEZ die Oracle-Zahlen.",
+          "title": "Heute 14.12.: Oracle-Zahlen, ETF-Daten, G20-Abendprogramm, Sperrbereich Rigaer Straße",
+          "text": "Nach US-Börsenschluss (22 Uhr MEZ) legt Oracle Quartalszahlen vor, danach folgen die ETF-Zahlen für Montag. Die G20-Gäste sind am Abend zu einem Galadinner in Palm Beach geladen. Rund um die Rigaer Straße 94 gelten Sperrungen und ein Versammlungsverbot.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "15.–18.12.: Räumung Rigaer Straße, US-Daten, SPD-Personalfrage, EZB, Bank of England, Bank of Japan",
-          "text": "Dienstag: Räumung in der Rigaer Straße 94, zweiter G20-Tag mit Abendessen von Trump und Xi, ZEW-Konjunkturerwartungen (11 Uhr), US-Erzeugerpreise (14:30 Uhr). Mittwoch: Einkaufsmanagerindizes für Deutschland (9:30 Uhr) und die Eurozone (10 Uhr), US-Einzelhandelsumsatz (14:30 Uhr); bis dahin will die SPD ihr Personaltableau vorlegen. Donnerstag: Ifo-Geschäftsklima (10 Uhr), Bank of England (13 Uhr), EZB-Zinsentscheid (14:15 Uhr), Micron-Zahlen. Freitag: Zinsentscheid der Bank of Japan, großer Verfallstag an den Börsen, Bundesrat zu Spritpreisdeckel und Wohngeldreform.",
+          "title": "15.–18.12.: Räumung Rigaer Straße, US-Daten, Anthropic-Haltefrist, EZB, Bank of England, Bank of Japan",
+          "text": "Dienstag: Teilräumung in der Rigaer Straße 94, Tiergartentunnel bis zum Nachmittag gesperrt, zweiter G20-Tag mit Abendessen von Trump und Xi, ZEW-Konjunkturerwartungen (11 Uhr), US-Erzeugerpreise (14:30 Uhr), erste Haltefrist für bis zu rund 300 Mio. Anthropic-Aktien läuft ab. Mittwoch: Einkaufsmanagerindizes für Deutschland (9:30 Uhr) und die Eurozone (10 Uhr), US-Einzelhandelsumsatz (14:30 Uhr), Bürgermeisterwahl in Neukölln. Donnerstag: Ifo-Geschäftsklima (10 Uhr), Bank of England (13 Uhr), EZB-Zinsentscheid (14:15 Uhr), Micron-Zahlen; ab Donnerstag Einschränkungen an der Westendbrücke (bis 21.12.). Freitag: Zinsentscheid der Bank of Japan, großer Verfallstag an den Börsen, Bundesrat zu Spritpreisdeckel und Wohngeldreform.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "ab 20.12.: Eisenkot bei Trump, Anthropic im Nasdaq 100, Feuerpausen in der Ukraine, Ende der US-Zollpause mit China",
-          "text": "In den Tagen ab dem 20. Dezember wird Israels Premier Eisenkot laut dpa bei Trump erwartet. Am 21. Dezember rückt Anthropic in den Nasdaq 100 auf. Die Feuerpausen in der Ukraine sollen nach Kreml-Angaben vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar gelten. An Silvester um Mitternacht enden Tankrabatt und 12-Uhr-Regel. Am 10. Januar läuft die Zollpause zwischen den USA und China aus; bis Anfang Januar soll der Berliner Koalitionsvertrag stehen. Die Fed tagt wieder am 27. Januar.",
+          "title": "ab 20.12.: Anthropic im Nasdaq 100, Waffenruhen in der Ukraine, Ende der US-Zollpause mit China",
+          "text": "Am 21. Dezember rückt Anthropic für CoreWeave in den Nasdaq 100 auf. Russland hat begrenzte Waffenruhen für den 24. und 25. Dezember, vom 31. Dezember bis 2. Januar und vom 6. bis 8. Januar angekündigt. An Silvester um Mitternacht enden Tankrabatt und 12-Uhr-Regel. Am 10. Januar läuft die Zollpause zwischen den USA und China aus; bis Anfang Januar soll der Berliner Koalitionsvertrag stehen. Die Fed tagt wieder am 27. Januar.",
           "source": "",
           "url": ""
         }

@@ -1,24 +1,24 @@
 {
  "date": "Dienstag, 15. Dezember 2026",
- "stand": "16:45",
+ "stand": "21:50",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "44.910 $",
-   "change": "−4,5 % in 24 h (Abruf 15.12., ca. 16:40 MEZ · CoinGecko (44.910,25 $) · 24-h-Spanne 43.666–47.205 $)",
+   "value": "45.446 $",
+   "change": "−2,4 % in 24 h (Abruf 15.12., ca. 21:45 MEZ · CoinGecko (45.445,96 $) · 24-h-Spanne 43.666–46.592 $)",
    "dir": "down"
   },
   {
    "label": "Ether",
-   "value": "1.380 $",
-   "change": "−5,6 % in 24 h (Abruf 15.12., ca. 16:40 MEZ · CoinGecko (1.380,29 $) · 24-h-Spanne 1.354–1.466 $)",
+   "value": "1.407 $",
+   "change": "−2,0 % in 24 h (Abruf 15.12., ca. 21:45 MEZ · CoinGecko (1.407,06 $) · 24-h-Spanne 1.354–1.436 $)",
    "dir": "down"
   },
   {
    "label": "US-Leitzins (Fed)",
    "value": "4,00–4,25 %",
-   "change": "+0,25 Punkte am 9.12. (Wahrscheinlichkeit einer weiteren Erhöhung im Januar laut TheStreet 83 % (Stand 14.12.) · nächste Sitzung 27.1.2027)",
+   "change": "+0,25 Punkte am 9.12. (Wahrscheinlichkeit einer weiteren Erhöhung im Januar laut Terminmarkt rund 80 % (TheStreet/Bloomberg, Stand 15.12.) · nächste Sitzung 27.1.2027)",
    "dir": "warn"
   },
   {
@@ -29,9 +29,9 @@
   }
  ],
  "brief": [
-  "Berlin: Die Teilräumung der Rigaer Straße 94 stockt: Bis 16:20 Uhr wurden laut Eigentümer-Anwälten zwei von neun Wohnungen geräumt, in anderen berufen sich Bewohner auf Mietverträge mit dem Kneipen-Verein „Kadterschmiede“ – dafür wären neue Gerichtsbeschlüsse nötig. Die Polizei meldet 56 Festnahmen und acht verletzte Beamte und durchsucht mit 34 Beschlüssen des Amtsgerichts Tiergarten das gesamte Haus. Der Sperrbereich gilt bis 23:59 Uhr, für den Abend ist eine Demonstration angekündigt.",
-  "Krypto und Märkte: Bitcoin stand gegen 16:40 Uhr bei 44.910 $ (−4,5 % in 24 Stunden), Ether bei 1.380 $ (−5,6 %, beide CoinGecko). Die US-Erzeugerpreise sanken im November um 0,1 % zum Vormonat, die Jahresrate fiel auf 5,7 %; die Kernrate stieg mit 0,4 % aber doppelt so stark wie erwartet. Die Wall Street eröffnete nach den Oracle-Zahlen im Plus, gab die Gewinne laut Reuters aber wieder ab; der Dax lag am frühen Nachmittag 0,6 % im Minus bei 25.203 Punkten.",
-  "Bund und Welt: Der BGH hat im Maskenstreit die Urteile des Oberlandesgerichts Köln zugunsten der Händler aufgehoben und die Fälle zurückverwiesen – ein Erfolg für den Bund, an dem rund 90 Verfahren mit 2,6 Mrd. € Streitwert hängen. Die ZEW-Konjunkturerwartungen fielen auf 24,0 Punkte, VW und IG Metall verhandeln in Zwickau. Der G20-Gipfel in Miami endet am Abend deutscher Zeit mit Trumps Pressekonferenz und einem Abendessen mit Xi Jinping; in der Straße von Hormus wurde ein katarischer Flüssiggastanker beschädigt."
+  "Berlin: Bei der Teilräumung der Rigaer Straße 94 wurden vier der neun Wohnungen an die Eigentümer übergeben, die Begehung durch die Gerichtsvollzieherin ist beendet, die Durchsuchungen liefen am Abend weiter. An der Solidaritätsdemonstration nahmen laut Polizei rund 1.500 Menschen teil; es gab Barrikaden, Pyrotechnik und weitere Festnahmen, am Frankfurter Tor fuhren Wasserwerfer vor. Seit etwa 20:50 Uhr löst sich der Protest in Kleingruppen auf, der Sperrbereich gilt bis 23:59 Uhr.",
+  "Krypto und Märkte: Bitcoin stand gegen 21:45 Uhr bei 45.446 $ (−2,4 % in 24 Stunden), Ether bei 1.407 $ (−2,0 %, beide CoinGecko). New-York-Fed-Präsident John Williams hält weitere Zinserhöhungen im kommenden Jahr für wahrscheinlich und nennt den KI-Boom einen dauerhaften Inflationstreiber; der Terminmarkt sieht eine Erhöhung im Januar bei rund 80 %. Der Dax schloss 0,85 % tiefer bei 25.142 Punkten, an der Wall Street lagen Dow und S&P 500 im Handelsverlauf im Minus.",
+  "Bund und Welt: Die zweite VW-Tarifrunde in Zwickau endete nach rund drei Stunden ohne Einigung; VW will über den Weiterbetrieb von Zwickau, Emden und Hannover reden, knüpft das aber an Bedingungen. Kanzler Merz sieht die Koalition trotz des Führungswechsels in der SPD nicht in Gefahr. Russland und die Ukraine tauschten je 500 Gefangene aus, bis Mittwoch sollen es insgesamt 3.404 sein; Iran kündigt Schritte an, um die US-Seeblockade zu brechen, und der G20-Gipfel endet mit Trumps Pressekonferenz und einem Abendessen mit Xi Jinping."
  ],
  "sections": [
   {
@@ -39,32 +39,32 @@
    "title": "Deutschland",
    "items": [
     {
-     "tag": "Justiz · Bund · Unternehmen",
-     "title": "BGH gibt dem Bund im Maskenstreit vorerst recht – Urteile zugunsten der Händler aufgehoben",
-     "text": "Der Bundesgerichtshof hat am Mittag mehrere Urteile des Oberlandesgerichts Köln aufgehoben, die Maskenhändlern recht gegeben hatten, und die Fälle dorthin zurückverwiesen. Anders als das OLG sieht der 8. Zivilsenat die Voraussetzungen eines sogenannten relativen Fixgeschäfts als erfüllt an: Der Bund habe einen spätesten Liefertermin genannt und dessen Einhaltung mehrfach angemahnt. Offen bleiben Einzelfragen, etwa ob gelieferte Masken mangelhaft waren. Im Frühjahr 2020 hatte das Gesundheitsministerium im Open-House-Verfahren 4,50 € netto je FFP2-Maske geboten und später viel Ware nicht abgenommen; laut Ministerium laufen noch rund 90 Verfahren mit etwa 2,6 Mrd. € Streitwert.",
-     "source": "Handelsblatt/dpa (BGH hebt Urteile auf, 12:50 Uhr), 15.12.",
-     "url": "https://www.handelsblatt.com/politik/deutschland/bund-gegen-haendler-erfolg-fuer-den-bund-im-maskenstreit-bgh-hebt-urteile-auf/100277974.html"
+     "tag": "Unternehmen · Tarif",
+     "title": "VW-Tarifrunde in Zwickau endet ohne Einigung – Weiterbetrieb von drei Werken an Bedingungen geknüpft",
+     "text": "Die zweite Runde der Verhandlungen über den VW-Haustarif ist am Dienstag nach rund drei Stunden ohne Ergebnis zu Ende gegangen. Laut IG-Metall-Verhandlungsführer Thorsten Gröger erklärte sich VW bereit, über einen Weiterbetrieb der Werke Zwickau, Emden und Hannover zu sprechen, knüpft Perspektiven aber an nicht näher benannte Bedingungen; eine Zusage ist das nicht. VW verlangt Nullrunden für 2027 und 2028, Einschnitte bei Zulagen und Sonderzahlungen und Änderungen an der 35-Stunden-Woche, die IG Metall fordert 5 % mehr Geld. Sachsens Wirtschaftsminister Dirk Panter verlangt rasch Klarheit über die Fahrzeugproduktion in Zwickau nach 2030. Die Friedenspflicht endet am 31. Dezember, danach sind Warnstreiks möglich; die dritte Runde ist für den 7. Januar angesetzt.",
+     "source": "goldesel.de (Tarifrunde endet ohne Einigung, 19:28 Uhr), 15.12.",
+     "url": "https://goldesel.de/aktien/news/vw-aktie-tarifrunde-endet-ohne-einigung-werkserhalt-bleibt-an-bedingungen-geknupft"
+    },
+    {
+     "tag": "Bundespolitik · Koalition",
+     "title": "Merz sieht Schwarz-Rot trotz Führungswechsel in der SPD nicht in Gefahr",
+     "text": "Bundeskanzler Friedrich Merz (CDU) geht davon aus, dass die SPD an der Koalition festhält. Das sagte er am Rande des G20-Gipfels in Miami in einem Sat.1-Interview; er habe in den vergangenen Tagen mit vielen Sozialdemokraten gesprochen und sehe für die SPD keine Alternative zu Schwarz-Rot. Die SPD wählt nach dem Rückzug von Bärbel Bas und dem angekündigten Rückzug von Lars Klingbeil eine neue Parteispitze; laut dpa-AFX gilt die Wahl von Mecklenburg-Vorpommerns Ministerpräsidentin Manuela Schwesig zur Vorsitzenden als sicher, offen ist, wer mit ihr die Doppelspitze bildet. In Sachsen-Anhalt hatte Ministerpräsident Ulrich Siegmund (AfD) am Nachmittag in seiner ersten Regierungserklärung unter anderem eine Koordinierungsstelle für Remigration und die Kündigung der Medienstaatsverträge angekündigt.",
+     "source": "finanzen.net/dpa-AFX (Merz sieht Koalition nicht in Gefahr, Abend), 15.12.",
+     "url": "https://www.finanzen.net/nachricht/aktien/roundup-merz-sieht-koalition-nicht-in-gefahr-16119416"
     },
     {
      "tag": "Konjunktur · Börse",
-     "title": "ZEW-Konjunkturerwartungen brechen auf 24,0 Punkte ein – Dax am frühen Nachmittag 0,6 % im Minus",
-     "text": "Die ZEW-Konjunkturerwartungen sind im Dezember um 11,6 auf 24,0 Punkte gefallen; erwartet worden waren laut dpa-AFX 31,4 Punkte. Die Einschätzung der aktuellen Lage sank um 4,9 auf −38,1 Punkte. ZEW-Präsident Achim Wambach führt die Eintrübung auf nachlassende Reformdynamik zurück. Der Dax lag gegen 14 Uhr bei rund 25.203 Punkten (−0,6 %) und rutschte zeitweise unter seine 200-Tage-Linie; der Euro Stoxx 50 verlor 0,7 % auf etwa 6.033 Punkte, der MDax hielt sich mit +0,1 % bei rund 30.247 Punkten. Rheinmetall war mit etwa 4 % Plus stärkster Dax-Wert, Puma fiel nach Gewinnwarnung und RBC-Abstufung auf ein weiteres Jahrestief, Siemens Energy und Infineon gaben nach.",
-     "source": "finanzen.at/dpa-AFX (Börse Frankfurt, früher Nachmittag), 15.12.",
-     "url": "https://finanzen.at/nachrichten/aktien/aktien-frankfurt-verluste-zew-konjunkturerwartungen-deutlich-eingetruebt-1036842200"
+     "title": "Dax schließt 0,85 % tiefer bei 25.142 Punkten – ZEW-Erwartungen brechen auf 24,0 Punkte ein",
+     "text": "Der Dax ging mit 25.141,77 Punkten aus dem Handel (−0,85 %), der MDax verlor 0,50 % auf 30.073,19 Punkte; der Euro Stoxx 50 gab rund 0,9 % auf etwa 6.020 Punkte nach. Belastet haben die ZEW-Konjunkturerwartungen, die im Dezember um 11,6 auf 24,0 Punkte fielen (erwartet 31,4); die Lageeinschätzung sank auf −38,1 Punkte. Der Dax rutschte zeitweise unter seine 200-Tage-Linie, sein Jahresgewinn ist laut dpa-AFX auf 2,7 % geschrumpft. Händler verweisen darauf, dass sich kurz vor Jahresende kaum jemand neu positioniert.",
+     "source": "finanzen.net/dpa-AFX (Börse Frankfurt, Schluss), 15.12.",
+     "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-dax-faellt-anleger-vorsichtig-vor-dem-jahreswechsel-16119113"
     },
     {
-     "tag": "Unternehmen · Tarif",
-     "title": "VW und IG Metall verhandeln in Zwickau – Ergebnis bis zum späten Nachmittag nicht gemeldet",
-     "text": "Im August-Horch-Museum in Zwickau läuft seit dem frühen Nachmittag die zweite Runde der Verhandlungen über den VW-Haustarif, der laut IG Metall für mehr als 120.000 Beschäftigte gilt; ein Ergebnis lag in den ausgewerteten Quellen bis zum späten Nachmittag nicht vor. VW-Verhandlungsführer Frank Ischner sagte vorab, die Rahmenbedingungen hätten sich verschlechtert, das Unternehmen müsse deutlich wettbewerbsfähiger werden. VW will Nullrunden für 2027 und 2028, den Wegfall von Zulagen und eine Lockerung der 35-Stunden-Woche; die IG Metall fordert 5 % mehr Geld und hatte am Vormittag zu einer Kundgebung mit mehreren Tausend erwarteten Teilnehmern aufgerufen. Eine Einigung erwarten beide Seiten heute nicht; die Friedenspflicht endet am 31. Dezember, die dritte Runde ist für den 7. Januar in Hannover vorgesehen.",
-     "source": "Autohaus/dpa (VW-Tarifrunde, 09:35 Uhr), 15.12.",
-     "url": "https://www.autohaus.de/nachrichten/autohandel/vw-und-ig-metall-tarifverhandlungen-in-zwickau-gehen-weiter-3956561"
-    },
-    {
-     "tag": "Länder · Bundespolitik",
-     "title": "Sachsen-Anhalt: Siegmund kündigt Remigrations-Stelle und Ende der Medienstaatsverträge an – Rentenreform des Bundes erst 2027",
-     "text": "Ministerpräsident Ulrich Siegmund (AfD) hat in seiner ersten Regierungserklärung eine Koordinierungsstelle für Remigration in der Staatskanzlei, eine Arbeitspflicht für Asylsuchende, ein Verbot von Gendersprache in der Landesverwaltung und die Kündigung der Medienstaatsverträge angekündigt; die Haushaltssperre verteidigte er. SPD, Grüne und Linke kritisierten die Vorhaben deutlich, die CDU vor allem die Haushaltspolitik, das BSW zeigte sich gesprächsbereit – ohne eigene Mehrheit ist die AfD bei Gesetzen auf andere Fraktionen angewiesen. Im Bund kommt die große Rentenreform laut Stuttgarter Zeitung erst 2027 ins Kabinett; Streitpunkt ist die Kapitalrente. Die für Mittwoch geplante Regierungserklärung von Kanzler Friedrich Merz entfällt laut einem Bericht von netz-trends.de und soll im Januar nachgeholt werden.",
-     "source": "Stuttgarter Zeitung (Siegmunds Rede, 15:44 Uhr), 15.12.",
-     "url": "https://stuttgarter-zeitung.de/politik/regierungserklaerung-von-ulrich-siegmund-die-wichtigsten-punkte-seiner-rede-79861184.html"
+     "tag": "Justiz · Bund · Unternehmen",
+     "title": "BGH gibt dem Bund im Maskenstreit vorerst recht – Urteile zugunsten der Händler aufgehoben",
+     "text": "Der Bundesgerichtshof hat am Mittag mehrere Urteile des Oberlandesgerichts Köln aufgehoben, die Maskenhändlern recht gegeben hatten, und die Fälle zurückverwiesen. Der 8. Zivilsenat sieht anders als das OLG ein sogenanntes relatives Fixgeschäft: Der Bund habe einen spätesten Liefertermin genannt und dessen Einhaltung mehrfach angemahnt. Offen bleiben Einzelfragen, etwa ob gelieferte Masken mangelhaft waren. Laut Gesundheitsministerium laufen noch rund 90 Verfahren mit etwa 2,6 Mrd. € Streitwert.",
+     "source": "Handelsblatt/dpa (BGH hebt Urteile auf, 12:50 Uhr), 15.12.",
+     "url": "https://www.handelsblatt.com/politik/deutschland/bund-gegen-haendler-erfolg-fuer-den-bund-im-maskenstreit-bgh-hebt-urteile-auf/100277974.html"
     }
    ]
   },
@@ -73,25 +73,32 @@
    "title": "Berlin",
    "items": [
     {
-     "tag": "Rigaer Straße · Polizei · Sperrungen",
-     "title": "Rigaer Straße 94: Erst zwei Wohnungen geräumt, 56 Festnahmen – Polizei durchsucht das gesamte Haus",
-     "text": "Die Teilräumung in Friedrichshain kommt nur langsam voran. Laut den Anwälten der Eigentümergesellschaft wurden bis 16:20 Uhr zwei Wohnungen im Hinterhaus geräumt; eine war leer, in der anderen hielten sich zwei Männer auf, die sie verlassen mussten. In mehreren der neun betroffenen Wohnungen trafen Gerichtsvollzieherin und Anwälte andere Personen an als die im Räumungstitel genannten; sie berufen sich auf Mietverträge mit dem Verein, der die Kneipe „Kadterschmiede“ betreibt. Für diese Wohnungen müssen laut den Anwälten erst einstweilige Verfügungen beantragt werden. Die Polizei meldet 56 Festnahmen (Stand 15:57 Uhr) und acht verletzte Beamte, überwiegend mit Knalltraumata und Atemwegsbeschwerden. Wegen der Angriffe mit Pyrotechnik, Kotbeuteln und Feuerlöschern erließ das Amtsgericht Tiergarten 34 Durchsuchungsbeschlüsse; die Polizei will alle Wohnungen betreten und Personalien feststellen. Der Regierende Bürgermeister Kai Wegner sicherte den Einsatzkräften Rückendeckung zu. Für acht Wohnungen gibt es laut Eigentümerseite neue Mietverträge ab Mittwoch. In der Nacht wurden zudem die Fenster des Bürgerbüros der SPD-Abgeordneten Sevim Aydin eingeschlagen; ob ein Zusammenhang besteht, ist offen. Der Sperrbereich gilt bis 23:59 Uhr, für den Abend ist eine Demonstration angekündigt.",
-     "source": "Tagesspiegel (Liveblog, Stand 16:20 Uhr), 15.12.",
+     "tag": "Rigaer Straße · Räumung · Polizei",
+     "title": "Rigaer Straße 94: Vier Wohnungen an die Eigentümer übergeben – Durchsuchungen laufen weiter",
+     "text": "Die Begehung des Hauses durch die Gerichtsvollzieherin ist laut Polizei seit dem frühen Abend beendet. Sie war in allen neun betroffenen Wohnungen; in vier davon traf sie Personen an, die kein berechtigtes Mietverhältnis nachweisen konnten, diese Wohnungen wurden an die Eigentümer übergeben, die sie nun sichern lassen. In anderen Wohnungen berufen sich Bewohner auf Mietverträge mit dem Verein der Kneipe „Kadterschmiede“; dafür wollen die Eigentümer-Anwälte einstweilige Verfügungen beantragen. Die Durchsuchung des gesamten Hauses auf Grundlage von 34 Beschlüssen des Amtsgerichts Tiergarten dauerte am Abend an, die Polizei stellt die Identität aller Angetroffenen fest. Bis zum Nachmittag meldete sie 56 Festnahmen und acht verletzte Beamte. Der Regierende Bürgermeister Kai Wegner sicherte den Einsatzkräften Rückendeckung zu, der Linken-Bundestagsabgeordnete Ferat Koçak kritisierte den Einsatz.",
+     "source": "Tagesspiegel (Liveblog, Stand 21:22 Uhr), 15.12.",
      "url": "https://www.tagesspiegel.de/berlin/einsatz-in-der-rigaer-94-in-berlin-gerichtsvollzieherin-ist-im-haus-der-linksradikalen--streamer-durfen-nicht-in-den-pressebereich-16408778.html"
     },
     {
-     "tag": "Verkehr · Tram · S-Bahn · Wetter",
-     "title": "Rigaer Straße weiträumig gesperrt, Tram 21 betroffen – am Abend Einschränkungen bei S1, S2, S25 und Ringbahn",
-     "text": "Die Rigaer Straße ist bis zur Liebigstraße abgesperrt, im Sperrbereich gilt Parkverbot; betroffen ist auch die Straßenbahnlinie 21. Die Justus-von-Liebig-Grundschule blieb heute geschlossen. Der Tiergartentunnel sollte laut Tagesspiegel „aus personellen Gründen“ erst ab dem Nachmittag wieder öffnen. Von 22 Uhr bis 1:30 Uhr fahren S1, S2 und S25 zwischen Gesundbrunnen, Bornholmer Straße und Schönholz nur alle 20 Minuten und halten nicht an der Wollankstraße; die S41/S42 ist zwischen Westend und Beusselstraße unterbrochen, es fahren Ersatzbusse. An der Westendbrücke werden vom 17. bis 21. Dezember Bauteile eingehoben, dann ist laut rbb mit Einschränkungen auf der A100, bei der S-Bahn und im Fernverkehr zu rechnen.",
+     "tag": "Demonstration · Friedrichshain",
+     "title": "Rund 1.500 Menschen bei Solidaritätsdemo – Barrikaden, Pyrotechnik und Wasserwerfer am Frankfurter Tor",
+     "text": "Die Demonstration „Jede Räumung hat ihren Preis“ startete gegen 19:30 Uhr am Wismarplatz; laut Polizei nahmen rund 1.500 Menschen teil. Schon vor dem Start rannte die Spitze des Zuges auf Polizisten zu, an der Warschauer Straße kam es zu Rangeleien und mehreren Festnahmen. An der Petersburger Straße errichteten Teilnehmer gegen 20:10 Uhr Barrikaden und zündeten Nebeltöpfe, der Zug stoppte, die Polizei umstellte den vorderen Block am Frankfurter Tor und fuhr Wasserwerfer vor; von einem Kessel wollte sie nicht sprechen. Seit etwa 20:50 Uhr verlassen die Teilnehmer den Ort in Kleingruppen. Gegen 21:20 Uhr waren laut Tagesspiegel noch Gruppen rund um den Boxhagener Platz unterwegs, vereinzelt wurde Pyrotechnik gezündet.",
+     "source": "Tagesspiegel (Liveblog, Stand 21:22 Uhr), 15.12.",
+     "url": "https://www.tagesspiegel.de/berlin/einsatz-in-der-rigaer-94-in-berlin-gerichtsvollzieherin-ist-im-haus-der-linksradikalen--streamer-durfen-nicht-in-den-pressebereich-16408778.html"
+    },
+    {
+     "tag": "Verkehr · S-Bahn · Sperrungen",
+     "title": "Sperrbereich bis 23:59 Uhr, Stau am Frankfurter Tor – ab 22 Uhr Einschränkungen bei S1, S2, S25 und Ringbahn",
+     "text": "Die Rigaer Straße bleibt bis zur Liebigstraße abgesperrt, der Sperrbereich gilt bis 23:59 Uhr. Wegen der Demonstration steckten am Abend Dutzende Autofahrer rund eine Stunde vor dem Frankfurter Tor fest. Von 22 Uhr bis 1:30 Uhr fahren S1, S2 und S25 zwischen Gesundbrunnen, Bornholmer Straße und Schönholz nur alle 20 Minuten und halten nicht an der Wollankstraße; die S41/S42 ist zwischen Westend und Beusselstraße unterbrochen, es fahren Ersatzbusse. An der Westendbrücke werden vom 17. bis 21. Dezember Bauteile eingehoben, dann ist laut rbb mit Einschränkungen auf der A100, bei der S-Bahn und im Fernverkehr zu rechnen.",
      "source": "t-online (S-Bahn am Abend), 15.12.",
      "url": "https://berlin.t-online.de/region/berlin/id_101576982/s-bahn-chaos-heute-abend-in-berlin-s1-s2-s25-und-ringbahn-betroffen.html"
     },
     {
-     "tag": "Landespolitik · SPD · Koalition",
-     "title": "Berliner SPD: Gegner und Befürworter von Rot-Grün-Rot tagten getrennt",
-     "text": "In der Berliner SPD haben sich am Montagabend beide Lager zur geplanten Koalition mit Grünen und Linken getroffen – allerdings nicht miteinander. Laut rbb kamen rund 150 Gegner in Schöneberg zusammen, darunter Franziska Giffey und Wolfgang Thierse; etwa 40 Befürworter trafen sich in Friedrichshain. Giffey hat laut Tagesspiegel angekündigt, beim Mitgliedervotum im Januar mit Nein zu stimmen. Der Koalitionsvertrag soll bis Anfang Januar stehen.",
-     "source": "rbb24 (SPD-Lager, 20:39 Uhr), 14.12.",
-     "url": "https://www.rbb24.de/politik/berlin-wahl-2026/beitraege/berlin-spd-getrennte-treffen-befuerworter-gegner-rot-gruen-rot.html"
+     "tag": "Landespolitik · Koalition",
+     "title": "Rot-Grün-Rot verabredet Sicherheitsgipfel gegen Rechtsextremismus – Koalitionsvertrag soll am 4. Januar vorliegen",
+     "text": "Linke, Grüne und SPD haben in ihren Koalitionsverhandlungen einen Sicherheitsgipfel gegen Rechtsextremismus vereinbart. Linke-Fraktionschefin Elif Eralp nannte das Thema einen Schwerpunkt einer möglichen Koalition; zugleich sollen Islamismus und Linksextremismus bekämpft werden. Bei organisierter Kriminalität und der Änderung des Polizeigesetzes sind Fragen offen; die Sondereinheiten gegen Schusswaffenkriminalität sollen laut Grünen-Landeschefin Nina Stahr bleiben. Der Koalitionsvertrag soll am 4. Januar vorgestellt werden. In der SPD ist das Bündnis umstritten: Am Montagabend trafen sich laut rbb rund 150 Gegner, darunter Franziska Giffey, und etwa 40 Befürworter getrennt.",
+     "source": "Deutschlandfunk (Sicherheitsgipfel geplant), 15.12.",
+     "url": "https://www.deutschlandfunk.de/koalitionsverhandlungen-in-berlin-sicherheitsgipfel-gegen-rechtsextremismus-geplant-100.html"
     }
    ]
   },
@@ -101,24 +108,24 @@
    "items": [
     {
      "tag": "G20 · USA · China · Handel",
-     "title": "G20 in Miami: Abschluss mit Trump-Pressekonferenz und Abendessen mit Xi – Handelsabkommen mit Indien unterzeichnet",
-     "text": "Am letzten Gipfeltag standen Sitzungen zu Energie und Innovation an. Donald Trump will die Ergebnisse am Nachmittag Ortszeit vorstellen, angekündigt ist die Pressekonferenz für 16 Uhr (22 Uhr MEZ); danach ist ein Abendessen mit Xi Jinping geplant, das vierte Treffen der beiden in diesem Jahr. Dabei dürfte es um die Verlängerung der Handelspause gehen, die am 10. Januar ausläuft; Trump hat eine Verlängerung signalisiert, das Weiße Haus dämpfte die Erwartung größerer Neuigkeiten. Laut Fox News unterzeichnete Trump mit Indiens Premier Modi ein vorläufiges Handelsabkommen, eines mit Vietnam soll heute folgen. Beim Galadinner sagte Trump, einige der anwesenden Staats- und Regierungschefs möge er nicht. Südafrika nimmt nicht teil, weil Trump das Land ausgeschlossen hatte.",
-     "source": "Yahoo News (Liveblog: Trump trifft Xi), 15.12.",
-     "url": "https://www.yahoo.com/news/politics/articles/trump-meet-xi-jinping-g20-135352557.html"
+     "title": "G20 in Miami: Abschlusserklärung warnt vor Störungen im Energiehandel – Trump trifft Xi zum Abendessen",
+     "text": "Das Weiße Haus hat zum Ende des zweitägigen Gipfels die „Doral-Erklärung“ veröffentlicht: Die Weltwirtschaft sei trotz mehrerer Schocks widerstandsfähig, Störungen im Energie- und Agrarhandel gefährdeten aber das Wachstum; freie und sichere Schifffahrt, auch durch die Straße von Hormus, das Bab al-Mandab und im Schwarzen Meer, sei unverzichtbar. Laut Reuters gab es über einzelne Handelsabkommen hinaus wenig Greifbares: Trump verkündete am Montag Abkommen mit Indien und Vietnam, Brasilien, Kanada und Mexiko vereinbarten einen eigenen Kooperationsrahmen ohne die USA. Für den Abend deutscher Zeit waren Trumps Pressekonferenz (22 Uhr MEZ) und ein Abendessen mit Xi Jinping angesetzt; ob die am 10. Januar auslaufende Handelspause verlängert wird, war bis zum Redaktionsstand offen.",
+     "source": "Star-Advertiser/Reuters (G20: Staaten gehen eigene Wege), 15.12.",
+     "url": "https://www.staradvertiser.com/2026/12/15/breaking-news/world-leaders-chart-independent-course-at-trumps-g20-summit/"
     },
     {
-     "tag": "Golf · Iran · Flüssiggas",
-     "title": "Straße von Hormus: Katarischer Flüssiggastanker „Al-Kharsaah“ beschädigt – Iran spricht von Seeminen",
-     "text": "Der am Montagabend getroffene Flüssiggastanker gehört der katarischen Reederei Nakilat: Sie bestätigte einen Vorfall mit ihrem Schiff „Al-Kharsaah“ bei der Durchfahrt; es sei beschädigt, das Ausmaß werde geprüft, verletzt wurde niemand. Laut der britischen Seefahrtsbehörde UKMTO traf ein unbekanntes Geschoss das auslaufende Schiff elf Seemeilen westlich von Khasab (Oman) und löste ein Feuer im Maschinenraum aus. Irans Revolutionsgarden erklärten dagegen laut Staatsmedien, zwei Tanker seien nach dem Auflaufen auf Seeminen in Brand geraten. UKMTO meldete zudem einen weiteren Tanker, der ohne größere Schäden getroffen wurde und weiterfuhr. Im Jemen starben nach Angaben der Huthi-Behörden bei einem saudischen Luftangriff in der Provinz Taiz vier Menschen, darunter drei Kinder.",
-     "source": "Arab News (Tanker getroffen, aktualisiert 12:21 Uhr), 15.12.",
-     "url": "https://www.arabnews.com/middle-east/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says-3016500"
+     "tag": "Golf · Iran · USA",
+     "title": "Iran kündigt Schritte zum Durchbrechen der US-Seeblockade an – Tanker in der Straße von Hormus beschädigt",
+     "text": "Irans oberster Sicherheitsbeamter Mohsen Rezaei erklärte am Abend auf X, es würden konkrete Schritte unternommen, um die US-Seeblockade zu brechen; die Befehle an die Streitkräfte seien erteilt, die Operation beginne planmäßig und laufe in Etappen. Am Montag hatte er gesagt, die Streitkräfte sollten US-Schiffe angreifen, wenn sie eine bestimmte Distanz unterschreiten. In der Straße von Hormus war am Montagabend der katarische Flüssiggastanker „Al-Kharsaah“ laut der britischen Seefahrtsbehörde UKMTO von einem Geschoss getroffen worden; die Reederei Nakilat meldet Schäden, aber keine Verletzten. Irans Streitkräfte sprechen dagegen von acht Tankern, die binnen eines Tages auf Seeminen gelaufen seien, und widersprechen der US-Darstellung, die Passage sei sicher.",
+     "source": "Arab News/Reuters (Rezaei zur Blockade, 21:20 Uhr MEZ), 15.12.",
+     "url": "https://www.arabnews.com/middle-east/iran-taking-concrete-steps-to-break-us-blockade-top-security-official-rezaei-says-3016611"
     },
     {
-     "tag": "Ukraine · Russland · EU",
-     "title": "Ukraine: Neun Verletzte in Saporischschja – Generalstab meldet 152 Gefechte binnen eines Tages",
-     "text": "Bei einem russischen Angriff auf Saporischschja wurden in der Nacht nach ukrainischen Angaben neun Menschen verletzt, darunter ein Kind. Der ukrainische Generalstab meldete für den Vortag 152 Gefechte, 65 Gleitbomben und 38 abgewehrte Angriffe allein im Raum Pokrowsk; die Angaben sind nicht unabhängig überprüfbar. Russland hat befristete Feuerpausen über Weihnachten und den Jahreswechsel angekündigt, die nur gelten sollen, wenn auch die Ukraine das Feuer einstellt. Die EU-Außenminister hatten am Montag das 22. Sanktionspaket beschlossen.",
-     "source": "ZDFheute (Ukraine-Liveblog, 02:17 Uhr), 15.12.",
-     "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"
+     "tag": "Ukraine · Russland",
+     "title": "Größter Gefangenenaustausch seit Kriegsbeginn gestartet: Je 500 Gefangene frei, 3.404 sollen es bis Mittwoch werden",
+     "text": "Russland und die Ukraine haben an der belarussisch-ukrainischen Grenze jeweils 500 Kriegsgefangene übergeben. Bis Mittwoch sollen nach US-Angaben insgesamt 3.404 Menschen ausgetauscht werden, je 1.702 pro Seite. Präsident Wolodymyr Selenskyj bestätigte die Zahl; unter den Freigelassenen seien Schwerkranke, Schwerverletzte und Soldaten, die seit 2022 in Gefangenschaft waren. Vermittelt haben laut Moskau die USA und die Vereinigten Arabischen Emirate. In der Nacht waren bei einem russischen Angriff auf Saporischschja nach ukrainischen Angaben neun Menschen verletzt worden.",
+     "source": "tagesschau (Gefangenenaustausch, 17:06 Uhr), 15.12.",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
     },
     {
      "tag": "Venezuela",
@@ -130,7 +137,7 @@
     {
      "tag": "China · Konjunktur",
      "title": "China: Konjunkturdaten für November schwächer als erwartet – Immobilieninvestitionen brechen ein",
-     "text": "Heute früh veröffentlichte Daten zeigen eine schwächere Konjunktur: Die Industrieproduktion wuchs im November um 4,6 % zum Vorjahr (erwartet 5,0 %), der Einzelhandelsumsatz um 0,5 %. Die Immobilieninvestitionen sanken in den ersten elf Monaten laut BTC-Echo um 22,1 %. In Asien verlor der Kospi rund 4 % und fiel unter 5.000 Punkte.",
+     "text": "Am Dienstagmorgen veröffentlichte Daten zeigen eine schwächere Konjunktur: Die Industrieproduktion wuchs im November um 4,6 % zum Vorjahr (erwartet 5,0 %), der Einzelhandelsumsatz um 0,5 %. Die Immobilieninvestitionen sanken in den ersten elf Monaten laut BTC-Echo um 22,1 %. In Asien verlor der Kospi rund 4 % und fiel unter 5.000 Punkte.",
      "source": "investingLive (China-Daten, Asien, 05:42 Uhr MEZ), 15.12.",
      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/"
     }
@@ -142,54 +149,54 @@
    "items": [
     {
      "tag": "Markt · ETF-Abflüsse",
-     "title": "Bitcoin bei 44.900 $ – erstmals seit über zwei Jahren unter 45.000 $, 289 Mio. $ ETF-Abfluss am Montag",
-     "text": "Bitcoin fiel in den vergangenen 24 Stunden bis auf 43.666 $ und stand gegen 16:40 Uhr MEZ bei 44.910 $ (−4,5 %, CoinGecko); Ether notierte bei 1.380 $ (−5,6 %). Laut Yahoo Finance rutschte Bitcoin damit erstmals seit mehr als zwei Jahren unter 45.000 $. Aus den US-Spot-Bitcoin-ETFs flossen am Montag netto rund 289 Mio. $ ab, davon 153,9 Mio. $ aus BlackRocks IBIT und 115,4 Mio. $ aus Fidelitys FBTC – der dritte Abflusstag in Folge. Laut aktiencheck.de wurden binnen 24 Stunden Positionen über rund 646 Mio. $ zwangsaufgelöst, davon etwa 575 Mio. $ Kaufpositionen; der Fear-&-Greed-Index steht bei 5 von 100. Als Belastung nennt BTC-Echo den Dollar-Index bei 106,1 Punkten, dem höchsten Stand seit März 2025.",
-     "source": "CoinGecko (Bitcoin-Kurs, Abruf ca. 16:40 Uhr MEZ), 15.12.",
+     "title": "Bitcoin erholt sich vom Tagestief auf rund 45.400 $ – 289 Mio. $ ETF-Abfluss am Montag",
+     "text": "Bitcoin fiel am Dienstag bis auf 43.666 $ und stand gegen 21:45 Uhr MEZ bei 45.446 $ (−2,4 % in 24 Stunden, CoinGecko); Ether notierte bei 1.407 $ (−2,0 %). Am Morgen war Bitcoin laut Yahoo Finance erstmals seit mehr als zwei Jahren unter 45.000 $ gerutscht. Aus den US-Spot-Bitcoin-ETFs flossen am Montag netto rund 289 Mio. $ ab, davon 153,9 Mio. $ aus BlackRocks IBIT und 115,4 Mio. $ aus Fidelitys FBTC – der dritte Abflusstag in Folge. Laut aktiencheck.de wurden binnen 24 Stunden Positionen über rund 646 Mio. $ zwangsaufgelöst (Stand Vormittag). An der Wall Street verloren Coinbase im Handelsverlauf 5,1 % und Robinhood 3,8 %.",
+     "source": "CoinGecko (Bitcoin-Kurs, Abruf ca. 21:45 Uhr MEZ), 15.12.",
      "url": "https://www.coingecko.com/en/coins/bitcoin",
-     "impact": "Bitcoin hält sich über dem Dezembertief von rund 40.800 $, hat die Erholung auf rund 51.000 $ vom 9. Dezember aber vollständig abgegeben. Die ETF-Abflüsse der letzten drei Handelstage haben die Zuflüsse der Vorwoche weitgehend aufgezehrt; Ether verliert erneut stärker als Bitcoin."
+     "impact": "Bitcoin hält sich über dem Dezembertief von rund 40.800 $, hat die Erholung auf rund 51.000 $ vom 9. Dezember aber abgegeben. Die ETF-Zahlen für Dienstag kommen erst in der Nacht; nach drei Abflusstagen in Folge zeigen sie, ob institutionelle Verkäufe anhalten."
+    },
+    {
+     "tag": "Fed · Zinsen",
+     "title": "Fed-Vize Williams: Weitere Zinserhöhungen 2027 wahrscheinlich – KI-Boom „dauerhafter“ Inflationstreiber",
+     "text": "New-York-Fed-Präsident John Williams sagte am Dienstag in New York, eine weitere Straffung der Geldpolitik sei im kommenden Jahr voraussichtlich angemessen; die Inflationstrends bewegten sich noch nicht in die gewünschte Richtung, während die Wirtschaft eher an Stärke gewinne. Den Preisdruck aus dem KI-Boom nennt er nun einen dauerhaften Inflationstreiber. Er erwartet rund 2,5 % Inflation im nächsten Jahr und das 2-%-Ziel erst 2029, ein Jahr später als bisher. Laut TheStreet ist er der sechste Fed-Vertreter mit straffem Ton seit der Erhöhung vom 9. Dezember; der Terminmarkt sieht eine weitere Erhöhung im Januar bei rund 80 % (am Morgen 85 %) und eine zweite bis März bei über 50 %.",
+     "source": "TheStreet (Williams, 21:24 Uhr MEZ), 15.12.",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-15",
+     "impact": "Die Aussagen bestätigen die Erwartung steigender US-Zinsen bis ins Frühjahr. Höhere Zinsen und ein fester Dollar belasten riskante Anlagen wie Krypto tendenziell; die nächste Fed-Sitzung ist am 27. Januar."
     },
     {
      "tag": "Makro · US-Inflation",
      "title": "US-Erzeugerpreise: Jahresrate fällt auf 5,7 %, Kernrate steigt mit 0,4 % doppelt so stark wie erwartet",
-     "text": "Die US-Erzeugerpreise sanken im November um 0,1 % zum Vormonat (erwartet −0,2 %); der Oktoberwert wurde von +0,3 auf +0,1 % nach unten korrigiert. Die Jahresrate ging auf 5,7 % zurück. Ohne Nahrungsmittel und Energie stiegen die Preise jedoch um 0,4 % (erwartet 0,2 %); Energie verbilligte sich um 6,8 %, Dienstleistungen wurden 0,5 % teurer. Der Empire-State-Index stieg im Dezember von 7,8 auf 15,9 Punkte, die Teilkomponente der gezahlten Preise auf 58,0. Die Rendite zehnjähriger US-Staatsanleihen legte leicht auf 4,87 % zu, der Dollar-Index blieb bei rund 106. Capital-Economics-Analyst Stephen Brown sieht die Chance einer weiteren Fed-Erhöhung im Januar nun nahe 100 %.",
-     "source": "aktiencheck.de (US-Erzeugerpreise, Ergebnis), 15.12.",
-     "url": "https://aktiencheck.de/artikel/us-erzeugerpreise-november-2026-ergebnis",
-     "impact": "Die sinkende Gesamtrate entlastet kaum, weil der Preisdruck im Kern und bei Dienstleistungen zunimmt. Das stützt die Erwartung einer weiteren Zinserhöhung am 27. Januar; höhere Zinsen und ein starker Dollar belasten riskante Anlagen wie Krypto tendenziell."
+     "text": "Die US-Erzeugerpreise sanken im November um 0,1 % zum Vormonat (erwartet −0,2 %), die Jahresrate ging auf 5,7 % zurück. Ohne Nahrungsmittel und Energie stiegen die Preise jedoch um 0,4 % (erwartet 0,2 %), laut TheStreet getrieben von Preisen für KI-Hardware; Energie verbilligte sich um 6,8 %, Dienstleistungen wurden 0,5 % teurer. Die Rendite zehnjähriger US-Staatsanleihen lag am Mittag New Yorker Zeit kaum verändert bei rund 4,85 %, der Dollar-Index gab 0,1 % nach.",
+     "source": "CNBC (PPI November), 15.12.",
+     "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+     "impact": "Die sinkende Gesamtrate entlastet kaum, weil der Preisdruck im Kern zunimmt. Zusammen mit den Williams-Aussagen stützt das die Erwartung einer Zinserhöhung im Januar."
     },
     {
      "tag": "Aktien · USA · Europa",
-     "title": "Wall Street eröffnet im Plus und gibt Gewinne wieder ab – Dax 0,6 % im Minus",
-     "text": "Die US-Börsen starteten nach den Oracle-Zahlen fester: Zum Handelsbeginn lag der Dow 0,17 % im Plus bei 48.584 Punkten, der S&P 500 0,49 % bei 7.019 und der Nasdaq Composite 0,93 % bei 23.525 Punkten. Danach verlor der Markt laut Reuters an Schwung; als Gründe werden die gemischten Erzeugerpreise und Sorgen um KI-Werte genannt. Am Montag hatte der S&P 500 mit 6.985 Punkten auf dem tiefsten Stand seit dem 20. November geschlossen. In Europa lag der Dax gegen 14 Uhr 0,6 % im Minus bei rund 25.203 Punkten, der Euro Stoxx 50 verlor 0,7 %.",
-     "source": "Investing.com/Reuters (Wall Street eröffnet fester, 15:35 Uhr MEZ), 15.12.",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-oracle-results-rekindle-ai-trade-5087755",
-     "impact": "Eine stabile Erholung der Risikoneigung ist weder bei Technologiewerten noch bei Bitcoin zu sehen. Krypto verliert weiterhin deutlich stärker als die Aktienmärkte."
-    },
-    {
-     "tag": "Oracle · KI-Aktien",
-     "title": "Oracle übertrifft die Erwartungen – Aktie zum Handelsstart deutlich im Plus, Auftragsbestand und Cashflow sinken",
-     "text": "Oracle meldete für das zweite Geschäftsquartal einen Umsatz von 22,1 Mrd. $ (+38 %); das Geschäft mit Cloud-Infrastruktur wuchs um 146 % auf 10,0 Mrd. $. Der Auftragsbestand sank von 664 auf 638 Mrd. $, der freie Cashflow lag laut TheStreet bei −24,4 Mrd. $; Oracle sieht sich bis zum Geschäftsjahr 2030 finanziert. Die Aktie notierte zum US-Handelsstart laut Kursdaten von Investing.com gut 9 % im Plus. In Frankfurt legte SAP leicht zu, Siemens Energy und Infineon gaben nach.",
-     "source": "TheStreet (Oracle-Zahlen), 14.12.",
-     "url": "https://pro.thestreet.com/market-commentary/an-early-rally-fades-and-the-sp-500-extends-its-worst-december-start-since-2018",
-     "impact": "Die Zahlen galten als Test für die Stimmung bei KI-Aktien und damit für die Risikoneigung insgesamt. Der Auftrieb hielt am breiten Markt nicht an; am Donnerstag folgt Micron."
+     "title": "Wall Street dreht ins Minus: Dow gibt Jahresgewinn ab – Oracle nach Zahlen rund 10 % fester",
+     "text": "Nach festem Start drehten die US-Börsen: Gegen 18:30 Uhr MEZ lag der S&P 500 0,6 % im Minus bei rund 6.940 Punkten, der Dow verlor 1,3 % und rutschte damit für 2026 ins Minus; der Nasdaq Composite war unverändert. Nur 22 % der S&P-500-Werte notierten im Plus. Oracle führte den Index nach den Quartalszahlen mit rund 10 % Plus an. JPMorgan senkte sein S&P-500-Ziel für Ende 2027 von 8.200 auf 7.700 Punkte, Jefferies von 9.000 auf 8.200. Der US-Handel endet um 22 Uhr MEZ; Schlusskurse lagen bei Redaktionsstand nicht vor. In Frankfurt schloss der Dax 0,85 % tiefer bei 25.141,77 Punkten.",
+     "source": "TheStreet (US-Börsen im Handelsverlauf, 19:03 Uhr MEZ), 15.12.",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-15",
+     "impact": "Die Schwäche ist breit, Technologiewerte halten sich besser als der Gesamtmarkt. Krypto bewegte sich am Dienstag mit den Aktien nach unten und erholte sich am Abend nur teilweise."
     },
     {
      "tag": "Termin",
-     "title": "Heute 15.12.: Fed-Rede, G20-Abschluss, Rigaer Straße",
-     "text": "Rede von New-York-Fed-Präsident John Williams (19:15 Uhr), Pressekonferenz von Trump zum G20-Abschluss (angekündigt für 22 Uhr MEZ), danach Abendessen mit Xi Jinping. Rigaer Straße 94: Durchsuchungen laufen, Sperrbereich bis 23:59 Uhr, Demonstration am Abend angekündigt; S-Bahn-Einschränkungen bei S1, S2, S25 und Ringbahn ab 22 Uhr. Ergebnis der VW-Tarifrunde in Zwickau steht aus.",
+     "title": "Heute 15.12.: G20-Abschluss, US-Börsenschluss, Rigaer Straße",
+     "text": "Pressekonferenz von Trump zum G20-Abschluss (angekündigt für 22 Uhr MEZ), danach Abendessen mit Xi Jinping. US-Börsenschluss um 22 Uhr MEZ, ETF-Flussdaten für Dienstag in der Nacht. Rigaer Straße 94: Durchsuchungen laufen, Sperrbereich bis 23:59 Uhr; S-Bahn-Einschränkungen bei S1, S2, S25 und Ringbahn ab 22 Uhr.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
      "title": "16.–18.12.: US-Einzelhandel, EZB, Bank of England, Bank of Japan",
-     "text": "Mittwoch: Einkaufsmanagerindex für die Eurozone (10 Uhr), US-Einzelhandelsumsatz (14:30 Uhr), Europäischer Rat, Landtag von Sachsen-Anhalt berät über die Kündigung der Medienstaatsverträge; neue Mietverträge in der Rigaer Straße 94 beginnen. Donnerstag: Ifo-Geschäftsklima (10 Uhr), Bank of England (13 Uhr, Erhöhung auf 4,25 % erwartet), EZB-Zinsentscheid (14:15 Uhr, Einlagensatz 2,75 % erwartet), Micron-Zahlen; ab Donnerstag Einschränkungen an der Westendbrücke (bis 21.12.). Freitag: Zinsentscheid der Bank of Japan, großer Verfallstag an den Börsen, Bundesrat.",
+     "text": "Mittwoch: zweiter Teil des Gefangenenaustauschs zwischen Russland und der Ukraine, Einkaufsmanagerindex für die Eurozone (10 Uhr), US-Einzelhandelsumsatz (14:30 Uhr), Europäischer Rat; neue Mietverträge in der Rigaer Straße 94 beginnen. Donnerstag: Ifo-Geschäftsklima (10 Uhr), Bank of England (13 Uhr), EZB-Zinsentscheid (14:15 Uhr, Erhöhung erwartet), Bundestag stimmt über die Kreditfähigkeit der Autobahn GmbH ab, Micron-Zahlen; ab Donnerstag Einschränkungen an der Westendbrücke (bis 21.12.). Freitag: Zinsentscheid der Bank of Japan (Erhöhung erwartet), großer Verfallstag an den Börsen, Bundesrat.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
-     "title": "ab 20.12.: Waffenruhen in der Ukraine, Ende der US-Zollpause mit China, VW-Tarif",
-     "text": "Russland hat befristete Feuerpausen über Weihnachten und den Jahreswechsel angekündigt. Am 31. Dezember endet die Friedenspflicht bei VW, die dritte Tarifrunde ist für den 7. Januar geplant. Am 10. Januar läuft die Zollpause zwischen den USA und China aus; bis Anfang Januar soll der Berliner Koalitionsvertrag stehen. Die Fed tagt wieder am 27. Januar.",
+     "title": "ab 20.12.: Waffenruhen in der Ukraine, VW-Tarif, Berliner Koalitionsvertrag, US-Zollpause mit China",
+     "text": "Russland hat befristete Feuerpausen über Weihnachten und den Jahreswechsel angekündigt. Am 31. Dezember endet die Friedenspflicht bei VW, die dritte Tarifrunde ist für den 7. Januar geplant. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, am 10. Januar läuft die Zollpause zwischen den USA und China aus. Die Fed tagt wieder am 27. Januar.",
      "source": "",
      "url": ""
     }

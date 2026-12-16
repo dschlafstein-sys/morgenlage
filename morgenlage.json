@@ -1,24 +1,24 @@
 {
   "date": "Mittwoch, 16. Dezember 2026",
-  "stand": "11:43",
+  "stand": "16:44",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "43.812 $",
-      "change": "−1,9 % in 24 h (Abruf 16.12., ca. 11:40 MEZ · CoinGecko (43.811,68 $) · 24-h-Spanne 43.560–45.936 $)",
+      "value": "42.782 $",
+      "change": "−4,9 % in 24 h (Abruf 16.12., 16:40 MEZ · CoinGecko (42.782,24 $) · erstmals seit Anfang Dezember unter 43.000 $ (CoinDesk))",
       "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.382 $",
-      "change": "+0,1 % zum Vortag (Stand 16.12., 9:41 MEZ · finanzen.ch (1.382,08 $) · eine 24-h-Veränderung von 11:40 Uhr lag nicht vor)",
-      "dir": "up"
+      "value": "1.314 $",
+      "change": "−4,8 % in 24 h (Abruf 16.12., 16:40 MEZ · CoinGecko (1.314,20 $))",
+      "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "4,00–4,25 %",
-      "change": "+0,25 Punkte am 9.12. (Wahrscheinlichkeit einer weiteren Erhöhung im Januar laut Terminmarkt rund 83 % (Dow Jones, 16.12.) · nächste Sitzung 26./27.1.2027)",
+      "change": "+0,25 Punkte am 9.12. (Wahrscheinlichkeit einer weiteren Erhöhung im Januar laut Terminmarkt rund 83 % (Dow Jones, 16.12. morgens) · nächste Sitzung 26./27.1.2027)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin ist wieder unter 44.000 $ gefallen und stand gegen 11:40 Uhr bei 43.812 $ (−1,9 % in 24 Stunden, CoinGecko); Ether lag um 9:41 Uhr bei 1.382 $ (finanzen.ch). Aus den US-Spot-Bitcoin-ETFs flossen am Dienstag 250,8 Mio. $ ab, in vier Handelstagen zusammen 777,8 Mio. $ (Farside). Der Einkaufsmanagerindex für Deutschland fiel im Dezember überraschend deutlich auf 53,1 Punkte, der Dax lag um 10:35 Uhr 0,5 % im Minus; um 14:30 Uhr MEZ kommt der US-Einzelhandelsumsatz.",
-    "Welt: Trump sagte zum Abschluss des G20-Gipfels, Putin wolle eine Einigung, Selenskyj nicht; Selenskyj erklärte gegenüber Reuters, er sei zum Rückzug bereit, wenn der Krieg endet. Nach dem Abendessen von Trump und Xi berichten chinesische Staatsmedien von einer vereinbarten Zusammenarbeit bei Chips, zur am 10. Januar auslaufenden Zollpause gibt es weiter keine Aussage. Heute folgt der zweite Teil des Gefangenenaustauschs zwischen Russland und der Ukraine.",
-    "Berlin und Bund: In der Nacht nach der Teilräumung der Rigaer Straße 94 brannten in Friedrichshain drei Autos, in Pankow und Neukölln wurden ein Grünen-Büro, eine Versicherung und ein Bürogebäude beschädigt; der Staatsschutz ermittelt. Ab Donnerstag ist an der Westendbrücke mit Einschränkungen auf A100 und Ringbahn zu rechnen. Über die Einkommensteuerreform kann der Bundestag laut Unionsfraktion frühestens Ende Januar entscheiden; das SPD-Präsidium berät heute um 18 Uhr über den Parteivorsitz."
+    "Krypto und Märkte: Bitcoin ist erstmals seit Anfang Dezember unter 43.000 $ gefallen und stand um 16:40 Uhr bei 42.782 $ (−4,9 % in 24 Stunden), Ether bei 1.314 $ (−4,8 %, beide CoinGecko). Die Wall Street eröffnete dagegen fester (Nasdaq +1,05 %), der Dollar-Index markierte ein neues Zyklushoch. Der US-Einzelhandelsumsatz blieb im November wie erwartet unverändert, der Kernumsatz stieg um 0,7 %; der Dax lag um 15:41 Uhr 1,0 % im Minus bei 24.892 Punkten.",
+    "Welt: Ein iranischer Militärvertreter drohte mit Präventivschlägen gegen US-Schiffe in der Straße von Hormus; nach Angaben der britischen Seefahrtsbehörde wurden dort zwei Tanker getroffen, ein weiterer nahe Basra durch eine Drohne beschädigt. Russland und die Ukraine setzten ihren Gefangenenaustausch fort, am Mittwoch kamen 1.004 weitere Gefangene frei. Trump hatte zum G20-Abschluss gesagt, Putin wolle eine Einigung, Selenskyj nicht.",
+    "Berlin und Bund: Die Gasspeicher sind laut Bundesnetzagentur nur zu 45 % gefüllt; Wirtschaftsministerin Reiche nennt die Versorgung „unter Kontrolle“, die SPD fordert zusätzliche Maßnahmen. Das Bundeskabinett hat hohe Hürden für die Vergesellschaftung von Wohnungen beschlossen, wie sie in Berlin diskutiert wird. Verdi fordert für die BVG-Beschäftigten 7 % mehr Geld, verhandelt wird ab dem 11. Februar; nach der Teilräumung der Rigaer 94 ermittelt der Staatsschutz, ab Donnerstag gibt es Einschränkungen an der Westendbrücke."
   ],
   "sections": [
     {
@@ -39,32 +39,32 @@
       "title": "Deutschland",
       "items": [
         {
-          "tag": "Konjunktur · Börse",
-          "title": "Einkaufsmanagerindex für Deutschland fällt deutlich auf 53,1 Punkte – Dax am Vormittag im Minus",
-          "text": "Der vorläufige Einkaufsmanagerindex von S&P Global für die deutsche Privatwirtschaft sank im Dezember von 55,9 auf 53,1 Punkte; erwartet waren 55,4. Dienstleister (52,3) und Industrie (52,1) gaben beide nach, bleiben aber über der Wachstumsschwelle von 50. Für die Eurozone fiel der Index um 0,6 auf 51,3 Punkte statt wie erwartet auf 52,0 zu steigen. Der Dax fiel nach den Zahlen bis auf 24.967 Punkte und stand um 10:35 Uhr bei 25.016 Punkten (−0,5 %). Am Donnerstag folgen das Ifo-Geschäftsklima und der Zinsentscheid der EZB.",
-          "source": "aktiencheck.de (PMI Deutschland, Dax-Stand 10:35 Uhr), 16.12.",
-          "url": "https://aktiencheck.de/artikel/einkaufsmanagerindex-dezember-2026-ergebnis"
+          "tag": "Energie · Gasversorgung",
+          "title": "Gasspeicher nur zu 45 % gefüllt – Reiche: Versorgung „unter Kontrolle“, SPD fordert zusätzliche Maßnahmen",
+          "text": "Die deutschen Gasspeicher waren am Mittwochmittag laut Bundesnetzagentur zu 45 % gefüllt und damit deutlich leerer als in früheren Dezembern. Wirtschaftsministerin Katherina Reiche (CDU) erklärte auf X, die Versorgung sei unter Kontrolle, die Regierung bereite sich auf mögliche Engpässe vor. Der Speicherverband INES sieht in einem normalen Winter nicht zwingend einen Mangel, bei einer langen, strengen Kälteperiode könnten aber bis zu 6,6 Terawattstunden in einem Monat fehlen. SPD-Fraktionsvize Armand Zorn fordert zusätzliche Maßnahmen; die Bundesnetzagentur stuft das Risiko einer angespannten Versorgung als gering ein.",
+          "source": "Stuttgarter Nachrichten (Gasspeicher, 14:45 Uhr), 16.12.",
+          "url": "https://www.stuttgarter-nachrichten.de/wirtschaft/gasspeicher-fuellstaende-bei-45-regierung-wendet-sich-wegen-gaslage-an-buerger-79865505.html"
         },
         {
-          "tag": "Bundespolitik · Steuern · SPD",
-          "title": "Einkommensteuerreform: Bundestagsbeschluss laut Union frühestens Ende Januar – SPD-Präsidium berät über Parteivorsitz",
-          "text": "Der finanzpolitische Sprecher der Unionsfraktion, Fritz Güntzler, sagte der „Rheinischen Post“, über die Einkommensteuer- und die Arbeitsmarktreform könne der Bundestag frühestens Ende Januar entscheiden; die erste Lesung des Arbeitsmarktpakets ist für den 14. Januar vorgesehen. Die Steuerreform sei ausverhandelt, die Union hat sie aber an das Arbeitsmarktpaket geknüpft; Güntzler sieht die SPD am Zug. Das SPD-Präsidium berät heute um 18 Uhr über die Kandidatensuche für den Parteivorsitz; Manuela Schwesig soll laut news.de einen Vorschlag für den Co-Vorsitz vorlegen.",
-          "source": "Radio Osnabrück/dts (Steuerreform, 10:09 Uhr), 16.12.",
-          "url": "https://radioosnabrueck.de/bundestagsbeschluss-zu-einkommensteuerreform-fruehestens-ende-januar/"
+          "tag": "Bundesregierung · Wohnen",
+          "title": "Kabinett setzt hohe Hürden für die Vergesellschaftung von Wohnungen",
+          "text": "Das Bundeskabinett hat einen Gesetzentwurf beschlossen, der die Vergesellschaftung privater Mietwohnungen deutlich erschwert. Sie soll nur zulässig sein, wenn ein Land andere Mittel wie mehr Wohnungsbau ausgeschöpft hat, und nur marktbeherrschende Wohnungsunternehmen bei gravierendem Wohnungsmangel betreffen. Die Entschädigung soll sich am Verkehrswert orientieren und in einer Summe gezahlt werden. Ein ausdrückliches Verbot enthält der Entwurf nicht; betroffen ist vor allem die Debatte in Berlin.",
+          "source": "Investing.com/dpa-AFX (Kabinettsbeschluss, 15:45 Uhr), 16.12.",
+          "url": "https://de.investing.com/news/economy-news/roundup-kabinett-setzt-sehr-hohe-hurden-fur-vergesellschaftung-3814946"
         },
         {
-          "tag": "Unternehmen · Tarif",
-          "title": "VW-Tarifrunde ohne Einigung – IG Metall droht mit Warnstreiks ab Januar",
-          "text": "Die zweite Runde der Verhandlungen über den VW-Haustarif ist am Dienstag in Zwickau nach rund drei Stunden ohne Ergebnis zu Ende gegangen. VW verlangt Nullrunden für 2027 und 2028 sowie Einschnitte bei Zulagen und Sonderzahlungen, die IG Metall fordert 5 % mehr Geld. Über einen Weiterbetrieb der Werke Zwickau, Emden und Hannover will VW laut Gewerkschaft nur unter Bedingungen sprechen. Die Friedenspflicht endet am 31. Dezember, die dritte Runde ist für den 7. Januar angesetzt.",
-          "source": "goldesel.de (Tarifrunde endet ohne Einigung, 19:28 Uhr), 15.12.",
-          "url": "https://goldesel.de/aktien/news/vw-aktie-tarifrunde-endet-ohne-einigung-werkserhalt-bleibt-an-bedingungen-geknupft"
+          "tag": "Sachsen-Anhalt · Rundfunk",
+          "title": "Landtag in Magdeburg billigt Kündigung der Rundfunkstaatsverträge",
+          "text": "Der Landtag von Sachsen-Anhalt hat mit den Stimmen von AfD und BSW die Vorlage der Landesregierung von Ministerpräsident Ulrich Siegmund (AfD) gebilligt, die Rundfunkstaatsverträge zu kündigen. Die Kündigung soll bis zum 31. Dezember 2029 vorangetrieben werden. Welche Folgen das etwa für den Mitteldeutschen Rundfunk hat, ist unter Fachleuten umstritten.",
+          "source": "ZDFheute (Newsticker: Rundfunkstaatsverträge), 16.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "Unternehmen · Energie",
-          "title": "Gerresheimer bestätigt Übernahmeinteresse von Finanzinvestoren – Energieverbrauch auf tiefstem Stand seit 1990",
-          "text": "Der Verpackungshersteller Gerresheimer hat bestätigt, dass Private-Equity-Investoren unverbindliche Angebote von rund 45 € je Aktie in Aussicht gestellt haben, was etwa 1,55 Mrd. € entspräche; die Gespräche seien in einem sehr frühen Stadium, ein Angebot offen. Die Aktie hatte am Dienstag bei 37,52 € geschlossen. Deutschland verbraucht 2026 laut einer Hochrechnung so wenig Primärenergie wie seit 1990 nicht mehr: 10.403 Petajoule, 3 % weniger als im Vorjahr.",
-          "source": "finanzen.ch/Dow Jones (Morning Briefing: Gerresheimer), 16.12.",
-          "url": "https://www.finanzen.ch/nachrichten/aktien/morning-briefing-deutschland-europa-1036843311"
+          "tag": "Konjunktur · Börse · Unternehmen",
+          "title": "Dax fällt am Nachmittag unter 24.900 Punkte – Einkaufsmanagerindex deutlich schwächer, VW billigt Audi-Werk in den USA",
+          "text": "Der Dax stand um 15:41 Uhr bei 24.892 Punkten (−1,0 %), das Tagestief lag bei 24.873 Punkten. Schwächste Werte waren Rheinmetall (−4,1 %), BMW (−3,8 %) und VW (−3,5 %), an der Spitze lag Infineon (+3,7 %). Am Vormittag war der Einkaufsmanagerindex für die deutsche Privatwirtschaft von 55,9 auf 53,1 Punkte gefallen (erwartet: 55,4). Der VW-Aufsichtsrat hat dem Bau des ersten eigenen Audi-Werks in den USA zugestimmt. Am Donnerstag folgen das Ifo-Geschäftsklima und der Zinsentscheid der EZB.",
+          "source": "finanzen.net (Dax-Stand 15:41 Uhr), 16.12.",
+          "url": "https://www.finanzen.net/nachricht/aktien/mittwochshandel-in-frankfurt-dax-zeigt-sich-am-nachmittag-leichter-16120900"
         }
       ]
     },
@@ -74,22 +74,22 @@
       "items": [
         {
           "tag": "Rigaer Straße · Polizei · Staatsschutz",
-          "title": "Nacht nach der Räumung: Drei Autos brennen in Friedrichshain, Angriffe auf Büros in Pankow und Neukölln",
-          "text": "In der Nacht nach dem Polizeieinsatz an der Rigaer Straße 94 brannten in Friedrichshain nacheinander drei Autos, zwei davon von einem Fahrzeugvermieter. In Pankow wurden die Kreisgeschäftsstelle der Grünen und die Fassade einer Versicherung beschmiert, unter anderem mit „R94“. In Neukölln wurde ein Bürogebäude am Tempelhofer Weg mit Steinen und Farbbeuteln beworfen, auf einer Baustelle gegenüber qualmte ein Bagger; eine Zeugin sah etwa zehn Vermummte. Der Staatsschutz prüft einen Zusammenhang mit der Räumung. Weitere Eskalationen meldete die Polizei für die Nacht nicht.",
-          "source": "Berliner Abendblatt/dpa (Straftaten in der Nacht, 10:14 Uhr), 16.12.",
-          "url": "https://berliner-abendblatt.de/berlin-news/mehrere-straftaten-nach-raeumungseinsatz-in-rigaer-strasse-id358367"
+          "title": "Nach der Teilräumung der Rigaer 94: Staatsschutz ermittelt nach brennenden Autos und Angriffen auf Büros",
+          "text": "In der Nacht nach dem Polizeieinsatz brannten in Friedrichshain drei Autos; in Pankow wurden die Kreisgeschäftsstelle der Grünen und die Fassade einer Versicherung beschmiert, in Neukölln ein Bürogebäude mit Steinen und Farbe beschädigt. Der Staatsschutz ermittelt wegen Landfriedensbruchs und prüft einen Zusammenhang mit der Räumung. Die Gerichtsvollzieherin hatte am Dienstag vier Wohnungen geräumt und dem Eigentümer übergeben; die Polizei meldete 56 Festnahmen bei der Räumung und acht verletzte Beamte, an der Demonstration am Abend nahmen rund 1.500 Menschen teil. Neue Vorfälle wurden bis zum Nachmittag nicht gemeldet.",
+          "source": "Tagesspiegel (Liveblog, letzter Eintrag 08:18 Uhr), 16.12.",
+          "url": "https://www.tagesspiegel.de/berlin/rigaer-strasse-94-vier-wohnungen-in-berlin-friedrichshain-geraumt--mehrere-autos-brennen-in-der-nacht-16408778.html"
         },
         {
-          "tag": "Rigaer Straße · Bilanz · Reaktionen",
-          "title": "Bilanz der Teilräumung: Vier von neun Wohnungen übergeben, 56 Festnahmen – Linken-Chefin spricht von Symbolpolitik",
-          "text": "Die Gerichtsvollzieherin hat am Dienstag vier der neun betroffenen Wohnungen geräumt und dem Eigentümer übergeben. Die Polizei meldete 56 Festnahmen im Rahmen der Räumung, acht verletzte Beamte und 34 Durchsuchungsbeschlüsse; an der Demonstration am Abend nahmen rund 1.500 Menschen teil, dabei gab es mehr als acht Festnahmen. Die Bundesvorsitzende der Linken, Ines Schwerdtner, nannte den Einsatz bei RTL/ntv Symbolpolitik des CDU-geführten Senats; Angriffe auf Polizisten bezeichnete sie als unnötige Eskalation.",
-          "source": "Tagesspiegel (Liveblog, Stand 11:02 Uhr), 16.12.",
-          "url": "https://www.tagesspiegel.de/berlin/rigaer-strasse-94-vier-wohnungen-in-berlin-friedrichshain-geraumt--mehrere-autos-brennen-in-der-nacht-16408778.html"
+          "tag": "BVG · Tarif",
+          "title": "Verdi fordert 7 % mehr Geld für die BVG-Beschäftigten – Verhandlungen ab 11. Februar",
+          "text": "Die Gewerkschaft Verdi hat am Mittwoch ihre Forderungen für die Beschäftigten der BVG und der Tochter Berlin Transport übergeben: 7 % mehr Lohn, mindestens 250 € im Monat, ein Wahlmodell bei der Wochenarbeitszeit, ein Sonntagszuschlag von 30 % und ein Weihnachtsgeld in Höhe eines Monatsgehalts bei zwölf Monaten Laufzeit. Die Verhandlungen beginnen am 11. Februar 2027. Die BVG sieht sich nach der letzten Tarifrunde an ihrer finanziellen Belastungsgrenze.",
+          "source": "Tagesspiegel (Verdi-Forderungen, 16:30 Uhr), 16.12.",
+          "url": "https://www.tagesspiegel.de/berlin/gibt-es-bald-wieder-streiks-bei-der-bvg-verdi-fordert-deutlich-mehr-gehalt-fur-berlins-bus-und-bahnfahrer-16414694.html"
         },
         {
           "tag": "Verkehr · A100 · S-Bahn",
           "title": "Ab Donnerstag Einschränkungen an der Westendbrücke auf A100, Ringbahn und im Fernverkehr",
-          "text": "An der Westendbrücke werden vom 17. bis 21. Dezember Bauteile eingehoben; in dieser Zeit ist laut rbb mit Einschränkungen auf der A100, bei der S-Bahn (Ringbahn) und im Fernverkehr zu rechnen. Neue Sperrungen rund um die Rigaer Straße waren am Mittwochvormittag nicht gemeldet; der Sperrbereich war bis Dienstag, 23:59 Uhr, befristet.",
+          "text": "An der Westendbrücke werden vom 17. bis 21. Dezember Bauteile eingehoben; in dieser Zeit ist laut rbb mit Einschränkungen auf der A100, bei der S-Bahn (Ringbahn) und im Fernverkehr zu rechnen. Der Sperrbereich rund um die Rigaer Straße war bis Dienstag, 23:59 Uhr, befristet; neue Sperrungen wurden dort nicht gemeldet.",
           "source": "rbb24 (Westendbrücke), 14.12.",
           "url": "https://www.rbb24.de/panorama/beitrag/2026/12/westendbruecke-berlin-a100-ringbahn-verkehr-baustelle-berlin.html"
         },
@@ -107,9 +107,23 @@
       "title": "Welt",
       "items": [
         {
+          "tag": "Golf · Iran · USA",
+          "title": "Iran droht mit Präventivschlägen gegen US-Schiffe – Tanker in der Straße von Hormus getroffen",
+          "text": "Ahmad Reza Pourdastan, Leiter des Zentrums für strategische Studien der iranischen Armee, sagte laut der Agentur Fars, zunächst solle kein Schiff mehr ohne Genehmigung die Straße von Hormus passieren; er drohte mit Präventivoperationen gegen US-Schiffe. Nach Angaben der britischen Seefahrtsbehörde wurden in der Meerenge zwei Tanker getroffen, darunter ein Gastanker mit Verbindung nach Katar; ein Drohnenangriff beschädigte einen weiteren Tanker nahe dem irakischen Hafen Basra. Am Dienstag hatte der Sekretär des Sicherheitsrats, Mohsen Rezaei, erklärt, die Streitkräfte hätten den Befehl, die US-Blockade zu brechen. Brent stieg am Morgen um 1,0 % auf 84,01 $.",
+          "source": "Seoul Economic Daily (Pourdastan, 12:12 Uhr MEZ), 16.12.",
+          "url": "https://en.sedaily.com/world/2026/12/16/iran-moves-to-shut-hormuz-again-warns-of-strikes-on-us-ships"
+        },
+        {
+          "tag": "Ukraine · Russland",
+          "title": "Gefangenenaustausch fortgesetzt: Am Mittwoch kommen 1.004 weitere Gefangene frei",
+          "text": "Russland und die Ukraine haben ihren größten Gefangenenaustausch seit Kriegsbeginn fortgesetzt. Nach je 500 Kriegsgefangenen am Dienstag kamen am Mittwoch insgesamt 1.004 weitere frei; sie wurden zu einem Grenzübergang im Südosten von Belarus gebracht, die US-Sondergesandten Steve Witkoff und Jared Kushner waren anwesend. Insgesamt sollen nach Angaben Trumps 3.404 Menschen ausgetauscht werden. Russland hat zudem drei jeweils 48-stündige Feuerpausen über Weihnachten und den Jahreswechsel angekündigt.",
+          "source": "ZDFheute (Newsticker: Gefangenenaustausch fortgesetzt), 16.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        },
+        {
           "tag": "G20 · Ukraine · USA",
-          "title": "Trump: Putin will eine Einigung, Selenskyj nicht – Selenskyj nennt Bedingungen für einen Rückzug",
-          "text": "Auf der Abschlusspressekonferenz des G20-Gipfels in Miami sagte Trump, Putin sei zu einer Einigung bereit, Selenskyj nach seinem Eindruck nicht; er räumte ein, sich irren zu können, und wiederholte seine Forderung nach Wahlen in der Ukraine. Selenskyj sagte Reuters, er sei zum Rückzug bereit, wenn der Krieg endet, und verlangt Sicherheitsgarantien. Die Abschlusserklärung erwähnt weder den Ukraine-Krieg noch den Klimawandel; Kanzler Merz nannte sie den kleinsten gemeinsamen Nenner.",
+          "title": "Trump: Putin will eine Einigung, Selenskyj nicht – Merz weist Lawrows Nazi-Vorwürfe zurück",
+          "text": "Auf der Abschlusspressekonferenz des G20-Gipfels in Miami sagte Trump, Putin sei zu einer Einigung bereit, Selenskyj nach seinem Eindruck nicht; er räumte ein, sich irren zu können. Selenskyj sagte Reuters, er sei zum Rückzug bereit, wenn der Krieg endet, und verlangt Sicherheitsgarantien. Kanzler Merz nannte neue Vorwürfe des russischen Außenministers Lawrow, Russland bekämpfe in der Ukraine Nazis, im ZDF absurd und sagte, die russische Seite wirke sehr verunsichert.",
           "source": "Al Arabiya/AFP (Trump-Pressekonferenz, 09:41 Uhr MEZ), 16.12.",
           "url": "https://english.alarabiya.net/News/world/2026/12/16/trump-says-putin-wants-a-peace-deal-but-zelenskyy-does-not"
         },
@@ -121,24 +135,10 @@
           "url": "https://english.alarabiya.net/News/world/2026/12/16/trump-says-putin-wants-a-peace-deal-but-zelenskyy-does-not"
         },
         {
-          "tag": "Ukraine · Russland",
-          "title": "Größter Gefangenenaustausch seit Kriegsbeginn: Zweiter Teil folgt heute",
-          "text": "Russland und die Ukraine haben am Dienstag jeweils 500 Kriegsgefangene übergeben; Selenskyj sprach von einer ersten Etappe. Bis Mittwoch sollen nach Angaben Trumps insgesamt 3.404 Menschen ausgetauscht werden, je zur Hälfte von beiden Seiten. Vereinbart wurde der Austausch im November bei von den USA vermittelten Gesprächen in Abu Dhabi. Russland hat zudem drei jeweils 48-stündige Feuerpausen über Weihnachten und den Jahreswechsel angekündigt, die Kiew unterstützt.",
-          "source": "ABC News Australia (Gefangenenaustausch), 16.12.",
-          "url": "https://www.abc.net.au/news/2026-12-16/russia-ukraine-prisoner-of-war-swap/107504314"
-        },
-        {
-          "tag": "Golf · Iran · USA",
-          "title": "Iran: Befehl zum Brechen der US-Seeblockade erteilt – Ex-Präsident Khatami fordert Ende des Krieges",
-          "text": "Mohsen Rezaei, Sekretär des Obersten Nationalen Sicherheitsrats, erklärte am Dienstag, die Streitkräfte hätten den Befehl, die US-Blockade der iranischen Häfen zu brechen; Maßnahmen, Ziele und Zeitplan nannte er nicht. Der frühere Präsident Mohammad Khatami forderte politische Reformen und ein Ende des Krieges, die Bevölkerung sei kriegsmüde; Hardliner-Medien griffen ihn dafür scharf an. Brent hatte am Dienstag auf dem tiefsten Stand seit Anfang August geschlossen und legte am Mittwochmorgen um 0,6 % zu.",
-          "source": "The National (Khatami, Rezaei, 10:11 Uhr MEZ), 16.12.",
-          "url": "https://www.thenationalnews.com/news/gulf/2026/12/16/khatami-call-to-end-war-exposes-deepening-rifts-in-tehran-leadership/"
-        },
-        {
-          "tag": "Kuba · USA",
-          "title": "Kuba kündigt Begnadigung von mehr als 700 Häftlingen an",
-          "text": "Die kubanische Regierung will zu Weihnachten mehr als 700 Häftlinge begnadigen. Laut Menschenrechtsorganisationen sind darunter auch politische Gefangene. Die USA setzen Havanna seit Längerem unter Druck.",
-          "source": "ZDFheute (Newsticker, 06:32 Uhr), 16.12.",
+          "tag": "Israel",
+          "title": "Eisenkot verurteilt Angriffe auf arabische Bürger bei Protest in Jerusalem",
+          "text": "Bei einem Protest von Gegnern der neuen israelischen Regierung in Jerusalem haben laut Medienberichten rechtsextreme Demonstranten arabische Bürger angegriffen, darunter einen Busfahrer, der ärztlich behandelt werden musste. Ministerpräsident Gadi Eisenkot sprach von schwerwiegenden, rassistischen Vorfällen, die eine rote Linie überschritten.",
+          "source": "ZDFheute (Newsticker: Eisenkot), 16.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -148,41 +148,41 @@
       "title": "Krypto & Finanzen",
       "items": [
         {
-          "tag": "Markt · ETF-Abflüsse",
-          "title": "Bitcoin fällt unter 44.000 $ – ETF-Abflüsse summieren sich in vier Tagen auf 777,8 Mio. $",
-          "text": "Bitcoin notierte gegen 11:40 Uhr MEZ bei 43.812 $ (−1,9 % in 24 Stunden, CoinGecko); die 24-Stunden-Spanne reicht von 43.560 bis 45.936 $. Ether stand um 9:41 Uhr laut finanzen.ch bei 1.382 $ und damit 0,1 % über dem Vortag. Aus den US-Spot-Bitcoin-ETFs flossen am Dienstag laut Farside netto 250,8 Mio. $ ab, davon 140,7 Mio. $ aus BlackRocks IBIT und 111,4 Mio. $ aus Fidelitys FBTC. In vier Handelstagen seit dem 10. Dezember sind es zusammen 777,8 Mio. $. Die Ether-ETFs verzeichneten am Dienstag einen Zufluss von rund 14 Mio. $.",
-          "source": "CoinGecko (Bitcoin-Kurs, Abruf ca. 11:40 Uhr MEZ), 16.12.",
-          "url": "https://www.coingecko.com/coins/bitcoin",
-          "impact": "Die Erholung vom frühen Morgen ist wieder abgegeben, Bitcoin notiert nahe dem Tief vom Dienstag (rund 43.600 $). Die Abflüsse haben die Zuflüsse vom 7. bis 9. Dezember (809,3 Mio. $) fast vollständig aufgezehrt."
+          "tag": "Markt · Kurse · ETF-Abflüsse",
+          "title": "Bitcoin fällt unter 43.000 $ – tiefster Stand seit Anfang Dezember",
+          "text": "Bitcoin notierte um 16:40 Uhr MEZ bei 42.782 $ (−4,9 % in 24 Stunden), Ether bei 1.314 $ (−4,8 %, beide CoinGecko). Laut CoinDesk fiel Bitcoin gegen 16:30 Uhr MEZ erstmals seit Anfang Dezember unter 43.000 $; damals war der Kurs bis auf rund 40.000 $ gesunken. Die Aktie von Strategy verlor 7 %, der unrealisierte Bitcoin-Verlust des Unternehmens von 27,4 Mrd. $ übersteigt laut CoinDesk dessen Börsenwert. Aus den US-Spot-Bitcoin-ETFs waren am Dienstag laut Farside netto 250,8 Mio. $ abgeflossen, in vier Handelstagen zusammen 777,8 Mio. $.",
+          "source": "CoinGecko (Bitcoin-Kurs, Abruf 16:40 Uhr MEZ), 16.12.",
+          "url": "https://www.coingecko.com/en/coins/bitcoin",
+          "impact": "Bitcoin hat das Dienstagstief von rund 43.600 $ unterschritten; die nächste viel beachtete Marke ist das Tief von Anfang Dezember bei rund 40.000 $. Die ETF-Abflüsse halten seit vier Handelstagen an."
         },
         {
-          "tag": "Aktien · USA · Asien · Dollar",
-          "title": "Nach dem Minus an der Wall Street: Asien uneinheitlich, US-Futures im Plus, Dollar fest",
-          "text": "Der Dow Jones hatte am Dienstag 1,6 % auf 47.713,51 Punkte verloren, der S&P 500 1,3 % auf 6.893,46. In Asien holten die Börsen am Mittwoch einen Teil der frühen Verluste auf: Nikkei −0,4 %, Hang Seng −0,8 %, Kospi +0,6 %, Taiex +2,1 %. Vorbörslich lagen der S&P-500-Future 0,6 % und der Nasdaq-100-Future 1,0 % im Plus. Der handelsgewichtete Dollar-Index notiert laut XTB nahe dem höchsten Stand seit März 2025, der Dollar testet 162 Yen.",
-          "source": "XTB (Marktbericht, 08:54 Uhr), 16.12.",
-          "url": "https://xtb.com/de/Marktanalysen/Trading-News/boerse-aktuell-s-p-500-auf-dem-tiefsten-stand-seit-april-asien-macht-vormittagsverluste-wieder-wett-16-12-2026",
-          "impact": "Die positiven US-Futures deuten auf eine Stabilisierung am Aktienmarkt hin, Bitcoin hat davon am Vormittag nicht profitiert. Ein fester Dollar belastet Krypto tendenziell."
+          "tag": "Aktien · USA · Dollar",
+          "title": "Wall Street eröffnet fester, KI-Werte erholen sich – Krypto zieht nicht mit, Dollar auf Zyklushoch",
+          "text": "Zum Handelsstart stieg der Dow Jones um 0,11 % auf 47.767,64 Punkte, der S&P 500 um 0,52 % auf 6.929,51 und der Nasdaq Composite um 1,05 % auf 23.349,53 Punkte; Reuters nennt die Erholung der KI-Werte nach den Verlusten vom Dienstag als Treiber. Der S&P 500 liegt laut CoinDesk im Dezember dennoch fast 5 % im Minus. Der Dollar-Index erreichte ein weiteres Zyklushoch. In Frankfurt lag der Dax um 15:41 Uhr 1,0 % im Minus.",
+          "source": "Yahoo Finance/Reuters (Handelsstart, 15:42 Uhr MEZ), 16.12.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-opens-higher-open-144228859.html",
+          "impact": "Laut CoinDesk fällt Krypto derzeit mit den Aktien, macht deren Erholungen aber nicht mit – so auch heute. Ein fester Dollar und straffere Finanzierungsbedingungen belasten Krypto tendenziell."
+        },
+        {
+          "tag": "US-Daten · Fed · Zinsen",
+          "title": "US-Einzelhandelsumsatz unverändert, Kernumsatz stärker als erwartet – Fed-Vize Bowman legt sich nicht fest",
+          "text": "Der US-Einzelhandelsumsatz blieb im November wie erwartet unverändert, weil die Tankstellenumsätze wegen niedrigerer Benzinpreise um 5,3 % sanken. Bekleidung (+1,8 %) und Elektronik (+1,1 %) legten zu, der Kernumsatz stieg laut Reuters um 0,7 % und damit stärker als erwartet. Fed-Vizechefin Michelle Bowman sagte, sie habe die Zinserhöhung vom 9. Dezember unterstützt, die Geldpolitik folge aber keinem festen Kurs; die Inflation sei hartnäckiger als von ihr erwartet. Den Terminmarkt hatte Dow Jones am Morgen bei rund 83 % für eine weitere Erhöhung im Januar gesehen.",
+          "source": "WHBL/Reuters (Einzelhandelsumsatz, 14:48 Uhr MEZ), 16.12.",
+          "url": "https://whbl.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/",
+          "impact": "Der robuste Kernumsatz spricht nicht gegen weitere Zinserhöhungen; Bowmans Aussagen lassen den Januar offen. Höhere Zinsen belasten riskante Anlagen wie Krypto tendenziell."
         },
         {
           "tag": "Europa · Konjunktur · Notenbanken",
           "title": "Schwächere Einkaufsmanager in der Eurozone, britische Inflation bei 3,6 % – EZB und Bank of England entscheiden am Donnerstag",
-          "text": "Der Einkaufsmanagerindex für die Eurozone fiel im Dezember auf 51,3 Punkte (erwartet 52,0), der deutsche auf 53,1 (erwartet 55,4). Die britische Inflationsrate blieb im November bei 3,6 % und damit unter der Prognose von 3,7 %; die Kernrate lag unverändert bei 2,8 %. Am Donnerstag entscheiden die Bank of England (Leitzins derzeit 4 %) und die EZB; bei der EZB gilt eine Erhöhung um 25 Basispunkte laut Dow Jones als sicher.",
+          "text": "Der Einkaufsmanagerindex für die Eurozone fiel im Dezember auf 51,3 Punkte (erwartet 52,0) und signalisiert laut S&P Global das schwächste Wachstum seit Juni; der deutsche Index sank auf 53,1 (erwartet 55,4). Die britische Inflationsrate blieb im November bei 3,6 % und damit unter der Prognose von 3,7 %. Am Donnerstag entscheiden die Bank of England (Leitzins derzeit 4 %) und die EZB; bei der EZB gilt eine Erhöhung um 25 Basispunkte laut Dow Jones als sicher.",
           "source": "finanznachrichten.de/dpa-AFX (PMI Eurozone, 10:30 Uhr), 16.12.",
           "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70400535-eurozone-stimmung-der-einkaufsmanager-verschlechtert-sich-unerwartet-016.htm",
           "impact": "Schwächere Konjunkturdaten bei gleichzeitig steigenden Leitzinsen in Europa und den USA sind für riskante Anlagen ein ungünstiges Umfeld. Entscheidend für die Richtung sind die Notenbankentscheide am Donnerstag und Freitag."
         },
         {
-          "tag": "Fed · Zinsen · US-Daten",
-          "title": "Markt sieht Fed-Erhöhung im Januar bei rund 83 % – heute US-Einzelhandelsumsatz und Rede von Fed-Vize Bowman",
-          "text": "New-York-Fed-Präsident John Williams hatte am Dienstag gesagt, die Inflation sei viel zu hoch und eine weitere Straffung im kommenden Jahr voraussichtlich angemessen. Der Terminmarkt preist eine Erhöhung bei der Sitzung am 26./27. Januar mit rund 83 % ein. Heute um 14:30 Uhr MEZ kommt der US-Einzelhandelsumsatz für November (Prognose: 0,0 % zum Vormonat), um 15:00 Uhr spricht die Fed-Vizechefin für Bankenaufsicht, Michelle Bowman, um 15:15 Uhr folgt die Industrieproduktion.",
-          "source": "TheStreet (Williams, 21:24 Uhr MEZ), 15.12.",
-          "url": "https://pro.thestreet.com/stock-market-today/2026-12-15",
-          "impact": "Ein stärker als erwarteter Einzelhandelsumsatz würde die Zinserwartungen weiter festigen, ein schwacher Wert könnte sie dämpfen. Höhere Zinsen belasten riskante Anlagen wie Krypto tendenziell."
-        },
-        {
           "tag": "Termin",
-          "title": "Heute 16.12.: Gefangenenaustausch, US-Einzelhandel, SPD-Präsidium",
-          "text": "Zweiter Teil des Gefangenenaustauschs zwischen Russland und der Ukraine. US-Einzelhandelsumsatz (14:30 Uhr MEZ), Rede von Fed-Vize Bowman (15:00 Uhr), US-Industrieproduktion (15:15 Uhr), US-Einkaufsmanagerindizes (15:45 Uhr). Vorstellung des digitalen Führerscheins in Berlin (13 Uhr). SPD-Präsidium berät über den Parteivorsitz (18 Uhr).",
+          "title": "Heute 16.12.: SPD-Präsidium, US-Börsenschluss",
+          "text": "Präsidium und Vorstand der SPD beraten um 18 Uhr über den Parteivorsitz; Manuela Schwesig will sich laut ZDF erst nach der Gremiensitzung äußern. Die US-Börsen schließen um 22 Uhr MEZ. Bereits veröffentlicht: US-Einzelhandelsumsatz für November (unverändert zum Vormonat).",
           "source": "",
           "url": ""
         },
@@ -195,8 +195,8 @@
         },
         {
           "tag": "Termin",
-          "title": "ab 20.12.: Waffenruhen in der Ukraine, VW-Tarif, Berliner Koalitionsvertrag, US-Zollpause mit China",
-          "text": "Russland hat drei befristete Feuerpausen über Weihnachten und den Jahreswechsel angekündigt. Am 31. Dezember endet die Friedenspflicht bei VW, die dritte Tarifrunde ist für den 7. Januar geplant. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, am 10. Januar läuft die Zollpause zwischen den USA und China aus. Am 14. Januar ist die erste Lesung des Arbeitsmarktpakets im Bundestag vorgesehen, die Fed tagt wieder am 26./27. Januar.",
+          "title": "ab 20.12.: Waffenruhen in der Ukraine, VW-Tarif, Berliner Koalitionsvertrag, US-Zollpause mit China, BVG-Tarif",
+          "text": "Russland hat drei befristete Feuerpausen über Weihnachten und den Jahreswechsel angekündigt. Am 31. Dezember endet die Friedenspflicht bei VW, die dritte Tarifrunde ist für den 7. Januar geplant. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, am 10. Januar läuft die Zollpause zwischen den USA und China aus. Am 14. Januar ist die erste Lesung des Arbeitsmarktpakets im Bundestag vorgesehen, die Fed tagt wieder am 26./27. Januar. Die BVG-Tarifverhandlungen beginnen am 11. Februar.",
           "source": "",
           "url": ""
         }

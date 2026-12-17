@@ -1,18 +1,18 @@
 {
   "date": "Donnerstag, 17. Dezember 2026",
-  "stand": "01:44",
+  "stand": "06:44",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "44.369 $",
-      "change": "−0,5 % in 24 h (Abruf 17.12., 01:41 MEZ · CoinGecko (44.369,02 $) · 24-h-Spanne 42.516–45.154 $)",
-      "dir": "down"
+      "value": "45.027 $",
+      "change": "+0,1 % in 24 h (Abruf 17.12., 06:40 MEZ · CoinGecko (45.027,04 $) · 24-h-Spanne 42.516–45.226 $)",
+      "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.369 $",
-      "change": "−1,5 % in 24 h (Abruf 17.12., 01:41 MEZ · CoinGecko (1.369,41 $) · 24-h-Spanne 1.304,74–1.411,32 $)",
+      "value": "1.400 $",
+      "change": "−0,6 % in 24 h (Abruf 17.12., 06:40 MEZ · CoinGecko (1.400,37 $) · 24-h-Spanne 1.304,74–1.409,82 $)",
       "dir": "down"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin hat sich über 44.000 $ zurückgearbeitet und stand um 01:41 Uhr bei 44.369 $ (−0,5 % in 24 Stunden), Ether bei 1.369 $ (−1,5 %, beide CoinGecko); das 24-Stunden-Tief lag bei 42.516 $. Die Wall Street schloss fest: S&P 500 +1,2 % auf 6.974 Punkte, Nasdaq Composite +1,5 %, der Halbleiterindex +6 %; die Rendite zehnjähriger US-Anleihen stieg auf 4,90 %. Heute entscheiden die Bank of England (13 Uhr) und die EZB (14:15 Uhr), bei der eine Anhebung des Einlagensatzes von 2,50 auf 2,75 % erwartet wird.",
-    "Welt: Nach den Tankermeldungen aus dem Golf schloss Brent rund 3,5 % höher bei etwa 86 $. Vom vor Dschibuti gesunkenen Tanker wurden 19 Seeleute gerettet, vier werden vermisst; die Angaben der Revolutionsgarden zu vier brennenden Tankern in der Straße von Hormus sind weiter nicht unabhängig bestätigt. Auf dem Golan starben nach UN-Angaben vier nepalesische Blauhelme durch israelischen Beschuss, den Israel als versehentlich bezeichnet. Die EU lud Selenskyj nach Trumps Kritik kurzfristig zum Gipfel nach Brüssel ein.",
-    "Berlin und Bund: Die SPD-Spitze hat Hubertus Heil als Co-Vorsitzenden neben Manuela Schwesig nominiert, gewählt wird Mitte Januar in Bremen. Die A100 ist an der Westendbrücke heute von 21 Uhr bis Freitag, 5 Uhr, voll gesperrt; die Auffahrt Spandauer Damm Richtung Funkturm ist bereits zu. Nach der Räumung in der Rigaer 94 meldet die Polizei 132 Ingewahrsamnahmen und 17 verletzte Beamte; Verdi fordert für die BVG-Beschäftigten 7 % mehr Lohn."
+    "Krypto und Märkte: Bitcoin stand um 06:40 Uhr bei 45.027 $ (+0,1 % in 24 Stunden), Ether bei 1.400 $ (−0,6 %, beide CoinGecko). Aus den US-Spot-Bitcoin-ETFs flossen am Mittwoch netto 281,6 Mio. $ ab – der fünfte Abflusstag in Folge, zusammen rund 1,06 Mrd. $. In Asien legte der Nikkei 2,7 % zu, der Dollar-Index stieg auf ein 21-Monats-Hoch, Brent auf etwa 88 $. Heute entscheiden die Bank of England (13 Uhr) und die EZB (14:15 Uhr); bei beiden wird eine Anhebung um 0,25 Punkte erwartet.",
+    "Welt: Nach den Tankermeldungen aus dem Golf steigt der Ölpreis weiter; vom vor Dschibuti gesunkenen Tanker werden vier Seeleute vermisst. Auf dem Golan starben vier nepalesische Blauhelme durch israelischen Beschuss, den Israel als versehentlich bezeichnet. Selenskyj spricht ab 9 Uhr in Brüssel mit der EU-Spitze; Russland und die Ukraine haben in zwei Tagen rund 2.000 Gefangene ausgetauscht. Google zahlt in den USA eine Rekordstrafe von 1 Mrd. $.",
+    "Berlin und Bund: Der Bundestag stimmt ab 9 Uhr über das Mietrechtspaket ab, um 9:30 Uhr fällt am Landgericht Berlin das Urteil gegen Ex-Verkehrsminister Andreas Scheuer. Nahe der Rigaer Straße brannten in der Nacht Müllcontainer, ein Bagger und ein Baucontainer, die Polizei geht von Brandstiftung aus. Die A100 ist an der Westendbrücke heute ab dem späten Abend bis Freitag, 5 Uhr, voll gesperrt; von Freitagabend bis Montagfrüh fährt keine S-Bahn zwischen Halensee und Westend."
   ],
   "sections": [
     {
@@ -39,32 +39,32 @@
       "title": "Deutschland",
       "items": [
         {
+          "tag": "Bundestag · Mietrecht",
+          "title": "Bundestag stimmt heute über schärferen Mieterschutz ab",
+          "text": "Ab 9 Uhr will der Bundestag ein Reformpaket zum Mietrecht beschließen. Vorgesehen sind strengere Regeln für möblierte Wohnungen und Kurzzeit-Mietverträge, die bisher nicht unter die Mietpreisbremse fallen, sowie Änderungen bei Indexmieten. Mieter mit Zahlungsrückstand sollen eine ordentliche Kündigung abwenden können, wenn sie die fehlende Miete binnen zwei Monaten nachzahlen.",
+          "source": "news.de/dpa (Themen des Tages), 17.12.",
+          "url": "https://www.news.de/panorama/860278543/17-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-17-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+        },
+        {
+          "tag": "Justiz · Pkw-Maut",
+          "title": "Urteil gegen Ex-Verkehrsminister Scheuer um 9:30 Uhr erwartet",
+          "text": "Das Landgericht Berlin will heute um 9:30 Uhr sein Urteil gegen den früheren Verkehrsminister Andreas Scheuer und den mitangeklagten Gerhard Schulz verkünden. In dem Verfahren geht es um die gescheiterte Pkw-Maut und um den Vorwurf, beide hätten vor dem Untersuchungsausschuss des Bundestags falsch ausgesagt. Das Gericht hat knapp drei Monate verhandelt.",
+          "source": "news.de/dpa (Themen des Tages), 17.12.",
+          "url": "https://www.news.de/panorama/860278543/17-dezember-2026-news-themen-des-tages-was-passiert-heute-in-deutschland-und-der-welt-das-ist-heute-am-17-12-2026-wichtig-in-den-nachrichten-aus-politik-wirtschaft-sport-und-co/1/"
+        },
+        {
           "tag": "SPD · Parteivorsitz",
           "title": "SPD-Spitze nominiert Hubertus Heil als Co-Vorsitzenden neben Manuela Schwesig",
-          "text": "Präsidium und Vorstand der SPD haben am Mittwochabend den früheren Arbeitsminister Hubertus Heil als Co-Vorsitzenden an der Seite von Manuela Schwesig vorgeschlagen, laut Parteikreisen einstimmig. Gewählt wird die neue Spitze auf dem Bundesparteitag am 16. und 17. Januar in Bremen; Lars Klingbeil tritt nicht wieder an, Bärbel Bas war im Oktober zurückgetreten. Der Nominierung ging eine tagelange Debatte voraus, weil es in der Partei, unter anderem im Landesverband Nordrhein-Westfalen, Vorbehalte gegen Heil gibt.",
-          "source": "ORF (Heil nominiert), 16.12.",
-          "url": "https://orf.at/stories/3451256"
-        },
-        {
-          "tag": "Energie · Gasversorgung",
-          "title": "Gasspeicher nur zu 45 % gefüllt – Reiche: Versorgung „unter Kontrolle“, SPD fordert zusätzliche Maßnahmen",
-          "text": "Die deutschen Gasspeicher waren am Mittwochmittag laut Bundesnetzagentur zu 45 % gefüllt und damit deutlich leerer als in früheren Dezembern. Wirtschaftsministerin Katherina Reiche (CDU) erklärte, die Versorgung sei unter Kontrolle, die Regierung bereite sich auf mögliche Engpässe vor. Der Speicherverband INES sieht in einem normalen Winter nicht zwingend einen Mangel, bei einer langen, strengen Kälteperiode könnten aber bis zu 6,6 Terawattstunden in einem Monat fehlen. SPD-Fraktionsvize Armand Zorn fordert zusätzliche Maßnahmen; die Bundesnetzagentur stuft das Risiko einer angespannten Versorgung als gering ein.",
-          "source": "Stuttgarter Nachrichten (Gasspeicher), 16.12.",
-          "url": "https://www.stuttgarter-nachrichten.de/wirtschaft/gasspeicher-fuellstaende-bei-45-regierung-wendet-sich-wegen-gaslage-an-buerger-79865505.html"
-        },
-        {
-          "tag": "Sachsen-Anhalt · Rundfunk",
-          "title": "Landtag in Magdeburg billigt Kündigung der Medienstaatsverträge",
-          "text": "Der Landtag von Sachsen-Anhalt hat mit den Stimmen von AfD und BSW die Vorlage der Landesregierung von Ministerpräsident Ulrich Siegmund (AfD) gebilligt, die Medienstaatsverträge zu kündigen; sie sollen bis Ende 2029 auslaufen. Welche Folgen das etwa für den Mitteldeutschen Rundfunk hat, ist umstritten.",
-          "source": "ZDFheute (Newsticker: Medienstaatsverträge), 16.12.",
+          "text": "Präsidium und Vorstand der SPD haben am Mittwochabend den früheren Arbeitsminister Hubertus Heil als Co-Vorsitzenden an der Seite von Manuela Schwesig vorgeschlagen. Gewählt wird die neue Spitze auf dem Bundesparteitag am 16. und 17. Januar in Bremen. Schwesig sagte der dpa, die SPD solle wieder die führende Kraft der demokratischen Mitte werden.",
+          "source": "ZDFheute (Newsticker: Heil nominiert, 21:47 Uhr), 16.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "Konjunktur · Börse · Unternehmen",
-          "title": "Dax schließt 1,27 % tiefer – heute Ifo-Index und EZB, Haushaltsausschuss gibt fast 21 Mrd. € für Rüstung frei",
-          "text": "Der Dax beendete den Mittwochshandel 1,27 % tiefer bei 24.823 Punkten und fiel unter seine 200-Tage-Linie; der Einkaufsmanagerindex für die deutsche Privatwirtschaft war von 55,9 auf 53,1 Punkte gefallen. Der Haushaltsausschuss des Bundestags bewilligte in seiner letzten Sitzung des Jahres 15 größere Rüstungsprojekte über zusammen fast 21 Mrd. €; 2026 sind damit laut Verteidigungsministerium rund 60,5 Mrd. € bewilligt. Die Vereinigung Cockpit ruft die Piloten der DHL-Tochter European Air Transport von Donnerstag, 20 Uhr, bis Freitag, 8 Uhr, zum Warnstreik auf. Heute folgen das Ifo-Geschäftsklima (10 Uhr) und der Zinsentscheid der EZB (14:15 Uhr).",
-          "source": "Ariva/dpa-AFX (Frankfurt Schluss), 16.12.",
-          "url": "https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-dax-rutscht-weiter-ab-12243885"
+          "tag": "Konjunktur · Energie · Unternehmen",
+          "title": "Ifo-Index um 10 Uhr, EZB am Nachmittag – Gasspeicher bei 45 %, fast 21 Mrd. € für Rüstung bewilligt",
+          "text": "Der Dax hatte am Mittwoch 1,27 % tiefer bei 24.823 Punkten geschlossen; heute folgen der Auftragsbestand der Industrie (8 Uhr), das Ifo-Geschäftsklima (10 Uhr) und der EZB-Zinsentscheid (14:15 Uhr), außerdem legen Metro und Zeiss Jahreszahlen vor. Die Gasspeicher waren am Mittwochmittag laut Bundesnetzagentur zu 45 % gefüllt; Wirtschaftsministerin Reiche nennt die Versorgung „unter Kontrolle“. Das Kabinett nahm zudem den Bericht zur Versorgungssicherheit beim Strom an, in dem die Bundesnetzagentur zusätzliche Kraftwerke für nötig hält. Der Haushaltsausschuss bewilligte 15 Rüstungsprojekte über fast 21 Mrd. €; ab 20 Uhr sind die Piloten der DHL-Tochter EAT zum Warnstreik aufgerufen.",
+          "source": "Ariva/dpa-AFX (Tagesvorschau, Termine), 16.12.",
+          "url": "https://www.ariva.de/news/tagesvorschau-termine-am-17-dezember-2026-12243829"
         }
       ]
     },
@@ -74,29 +74,29 @@
       "items": [
         {
           "tag": "Rigaer Straße · Polizei",
-          "title": "Rigaer 94: Eigentümer hat nun sieben Wohnungen – Polizei meldet 132 Ingewahrsamnahmen und 17 verletzte Beamte",
-          "text": "Nach dem Großeinsatz vom Dienstag hat die Gerichtsvollzieherin vier Wohnungen an den Eigentümer übergeben, drei weitere nahm er zusätzlich in Besitz; laut Tagesspiegel lag für diese drei kein Räumungstitel vor. Die Polizei durchsuchte 34 Wohneinheiten und weitere Räume und stellte unter anderem 102 Feuerlöscher, Pyrotechnik sowie Behälter mit Benzin und ätzenden Flüssigkeiten sicher. Nach der Bilanz wurden 132 Menschen vorübergehend in Gewahrsam genommen und 129 Strafanzeigen gestellt, 17 Polizisten wurden verletzt. Der Staatsschutz ermittelt nach Brandstiftungen und Sachbeschädigungen im Stadtgebiet.",
-          "source": "Berliner Abendblatt/dpa (Bilanz), 16.12.",
-          "url": "https://berliner-abendblatt.de/berlin-news/nach-raeumungseinsatz-sieben-wohnungen-in-eigentuemerhand-id358408"
+          "title": "Wieder Brände nahe der Rigaer Straße – Polizei geht von Brandstiftung aus",
+          "text": "In der Nacht zu Donnerstag brannten in der Umgebung der Rigaer Straße mehrere Müllcontainer, ein Bagger und ein Baustellencontainer; laut Polizei waren es Kleinbrände, sie geht von Brandstiftung aus. Ob ein Zusammenhang mit der Räumung in der Rigaer 94 vom Dienstag besteht, ist offen. Bei dem Einsatz waren 17 Polizisten verletzt und 132 Menschen vorübergehend in Gewahrsam genommen worden; der Eigentümer hat inzwischen sieben Wohnungen in Besitz.",
+          "source": "Berliner Abendblatt/dpa (Brände, 05:47 Uhr), 17.12.",
+          "url": "https://berliner-abendblatt.de/berlin-news/mehrere-kleine-braende-in-der-naehe-der-rigaer-strasse-id358455"
         },
         {
           "tag": "Verkehr · A100 · S-Bahn",
-          "title": "A100 an der Westendbrücke heute Nacht voll gesperrt – Auffahrt Spandauer Damm bereits dicht",
-          "text": "Für den Einhub neuer Brückenteile wird die A100 heute von 21 Uhr bis Freitag, 5 Uhr, voll gesperrt: Richtung Hamburg zwischen dem Dreieck Funkturm und der Anschlussstelle Spandauer Damm, Richtung Treptow zwischen Spandauer Damm und Kaiserdamm-Süd. Die Auffahrt Spandauer Damm in Richtung Funkturm ist laut Ankündigung bereits seit Mittwoch, 22 Uhr, gesperrt. Laut rbb ist während der Arbeiten vom 17. bis 21. Dezember auch bei der Ringbahn und im Fernverkehr mit Einschränkungen zu rechnen.",
-          "source": "Berliner Abendblatt/dpa (Sperrzeiten A100), 14.12.",
-          "url": "https://berliner-abendblatt.de/berlin-news/arbeiten-an-neuer-westendbruecke-a100-nachts-gesperrt-id358089"
+          "title": "A100 an der Westendbrücke heute Nacht voll gesperrt – am Wochenende keine S-Bahn zwischen Halensee und Westend",
+          "text": "Für den Einhub von zwei Brückenteilen wird die A100 an der Westendbrücke heute Abend bis Freitag, 5 Uhr, voll gesperrt; dpa nennt als Beginn 21 Uhr, andere Berichte 22 Uhr. Während der Sperrung ruht dort auch der Fernverkehr der Bahn. Von Freitag, etwa 21:45 Uhr, bis Montag, etwa 1:30 Uhr, fahren zwischen Halensee und Westend keine S-Bahnen; die Linien S41, S42 und S46 werden durch Busse ersetzt. Die Autobahn bleibt am Wochenende offen.",
+          "source": "Secret Berlin (Sperrung, S-Bahn-Ersatz), 16.12.",
+          "url": "https://secretberlin.co/ahundert-berlin-donnerstagabend-gesperrt-westendbrucke/"
         },
         {
           "tag": "Landespolitik · Bezirke",
           "title": "Linker Ahmed Abed scheitert bei Bürgermeisterwahl in Neukölln – Bund setzt Hürden für Vergesellschaftung",
-          "text": "In der Neuköllner Bezirksverordnetenversammlung erhielt der Linken-Kandidat Ahmed Abed am Mittwochabend 21 Ja-Stimmen bei 29 Nein-Stimmen und zwei Enthaltungen; nötig waren 28. Weitere Wahlgänge wurden zunächst nicht angesetzt. Das Bundeskabinett hat Eckpunkte beschlossen, nach denen eine Vergesellschaftung von Wohnungen nur zulässig sein soll, wenn ein Land zuvor alle anderen Mittel ausgeschöpft hat – das betrifft vor allem die Berliner Debatte. Der rot-grün-rote Koalitionsvertrag soll am 4. Januar vorliegen.",
-          "source": "Berliner Zeitung (Neukölln), 16.12.",
-          "url": "https://www.berliner-zeitung.de/article/linken-kandidat-ahmed-abed-scheitert-bei-buergermeisterwahl-in-berlin-neukoelln-10709684"
+          "text": "In der Neuköllner Bezirksverordnetenversammlung erhielt der Linken-Kandidat Ahmed Abed am Mittwochabend 21 Ja-Stimmen bei 29 Nein-Stimmen und zwei Enthaltungen; nötig waren 28. Das Bundeskabinett hat Eckpunkte beschlossen, nach denen eine Vergesellschaftung von Wohnungen nur zulässig sein soll, wenn ein Land zuvor alle anderen Mittel ausgeschöpft hat – das betrifft vor allem die Berliner Debatte. Der rot-grün-rote Koalitionsvertrag soll am 4. Januar vorliegen.",
+          "source": "Tagesspiegel/dpa (Neukölln), 16.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-linker-ahmed-abed-scheitert-bei-burgermeisterwahl-in-neukolln-16419498.html"
         },
         {
           "tag": "BVG · Tarif",
           "title": "Verdi fordert 7 % mehr Geld für die BVG-Beschäftigten – Verhandlungen ab 11. Februar",
-          "text": "Die Gewerkschaft Verdi hat am Mittwoch ihre Forderungen für die Beschäftigten der BVG und der Tochter Berlin Transport übergeben: 7 % mehr Lohn, mindestens 250 € im Monat, ein Wahlmodell bei der Wochenarbeitszeit, ein Sonntagszuschlag von 30 % und ein Weihnachtsgeld in Höhe eines Monatsgehalts bei zwölf Monaten Laufzeit. Die Verhandlungen beginnen am 11. Februar 2027. Die BVG sieht sich nach der letzten Tarifrunde an ihrer finanziellen Belastungsgrenze.",
+          "text": "Die Gewerkschaft Verdi hat am Mittwoch ihre Forderungen für die Beschäftigten der BVG und der Tochter Berlin Transport übergeben: 7 % mehr Lohn, mindestens 250 € im Monat, ein Wahlmodell bei der Wochenarbeitszeit und ein Weihnachtsgeld in Höhe eines Monatsgehalts bei zwölf Monaten Laufzeit. Die Verhandlungen beginnen am 11. Februar 2027; die BVG sieht sich an ihrer finanziellen Belastungsgrenze.",
           "source": "Tagesspiegel (Verdi-Forderungen), 16.12.",
           "url": "https://www.tagesspiegel.de/berlin/gibt-es-bald-wieder-streiks-bei-der-bvg-verdi-fordert-deutlich-mehr-gehalt-fur-berlins-bus-und-bahnfahrer-16414694.html"
         }
@@ -108,38 +108,38 @@
       "items": [
         {
           "tag": "Golf · Iran · Schifffahrt",
-          "title": "Tankerangriffe treiben Ölpreis: Brent schließt bei rund 86 $ – vier Vermisste nach Untergang vor Dschibuti",
-          "text": "Die iranischen Revolutionsgarden meldeten am Mittwoch vier brennende Öltanker in der Straße von Hormus – zwei nach Explosionen beim Umladen von Rohöl im Osten, zwei nach Minentreffern im Westen – und riefen eine „neue Phase des Managements“ der Meerenge aus; unabhängig bestätigt ist das nicht. Vor Dschibuti sank laut der britischen Seefahrtsbehörde UKMTO ein Tanker nach einem Geschosstreffer: 19 Besatzungsmitglieder wurden gerettet, vier werden vermisst; das Schiff fuhr unter der Flagge Dominicas und stand in Verbindung mit Saudi-Arabien. Nahe dem irakischen Hafen Basra wurden zudem zwei ausländische Tanker von Drohnen angegriffen. Brent schloss rund 3,5 % höher bei etwa 86 $, WTI rund 3 % höher bei etwa 78 $; gestützt hat auch ein unerwarteter Rückgang der US-Rohölvorräte um etwa 2 Mio. Barrel.",
-          "source": "Handelsblatt (Liveblog: Dschibuti, Hormus, Basra), 16.12.",
-          "url": "https://handelsblatt.com/politik/international/iran-krieg-tanker-vor-dschibuti-gesunken/100136895.html"
+          "title": "Nach Tankerangriffen steigt der Ölpreis weiter: Brent in Asien bei rund 88 $",
+          "text": "Die iranischen Revolutionsgarden hatten am Mittwoch vier brennende Öltanker in der Straße von Hormus gemeldet; unabhängig bestätigt ist das nicht. Vor Dschibuti sank laut der britischen Seefahrtsbehörde UKMTO ein Tanker nach einem Geschosstreffer – 19 Besatzungsmitglieder wurden gerettet, vier werden vermisst –, vor der irakischen Küste wurden zwei Tanker von Drohnen angegriffen. Nach einem Plus von rund 3 % am Mittwoch legte Brent im asiatischen Handel um etwa 2 % auf rund 88 $ zu. Im US-Senat gibt es laut Mehrheitsführer Thune keine überparteiliche Mehrheit, um den Iran-Krieg per Verteidigungsgesetz zu begrenzen.",
+          "source": "investingLive (Asien-Handel, Ölpreis, 05:31 Uhr MEZ), 17.12.",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
         },
         {
           "tag": "Syrien · Israel · UN",
-          "title": "Vier nepalesische Blauhelme auf dem Golan durch israelischen Beschuss getötet",
-          "text": "Ein israelisches Artilleriegeschoss hat eine Einrichtung der UN-Beobachtertruppe UNDOF im Süden Syriens getroffen. Nach Angaben der Vereinten Nationen stieg die Zahl der getöteten nepalesischen Blauhelmsoldaten auf vier, zwölf weitere wurden verletzt. Das israelische Militär bestätigte den Vorfall, sprach von einem versehentlichen Treffer und kündigte eine Untersuchung an.",
+          "title": "Vier nepalesische Blauhelme auf dem Golan getötet – Israel billigt neue Siedlungspläne",
+          "text": "Ein israelisches Artilleriegeschoss traf am Mittwoch eine Stellung der UN-Beobachtertruppe UNDOF auf dem Golan: Vier nepalesische Blauhelmsoldaten starben, zwölf wurden verletzt. Israel spricht von einem versehentlichen Treffer und kündigte eine Untersuchung an; Nepal verurteilte den Angriff scharf, Syrien wirft Israel einen gezielten Beschuss vor. Zugleich billigte Israels Oberster Planungsrat nach Angaben der Organisation Peace Now Pläne für mehr als 3.000 Wohneinheiten im Westjordanland.",
           "source": "UN Peacekeeping (vier Tote), 16.12.",
           "url": "https://peacekeeping.un.org/en/news/four-nepalese-peacekeepers-killed-after-israeli-military-strikes-un-position-in-the-golan"
         },
         {
           "tag": "Ukraine · EU · USA",
-          "title": "EU lädt Selenskyj nach Trumps Kritik zum Gipfel – Gefangenenaustausch geht weiter",
-          "text": "Nachdem Trump beim G20-Gipfel gesagt hatte, Putin wolle eine Einigung, Selenskyj nach seinem Eindruck nicht, lud die EU den ukrainischen Präsidenten kurzfristig zu ihrem Gipfel nach Brüssel ein. Ratspräsident António Costa sagte, einziger Grund für den ausbleibenden Frieden sei, dass Russland den Krieg fortsetze; die Staats- und Regierungschefs bekräftigten ihre Unterstützung für Kiew. Russland und die Ukraine tauschten am Mittwoch den zweiten Tag in Folge rund 1.000 Gefangene an der belarussisch-ukrainischen Grenze aus, im Beisein der US-Gesandten Witkoff und Kushner. Selenskyj sagte, die angekündigten Feuerpausen über die Feiertage sollten zu einem dauerhaften Frieden führen.",
-          "source": "WHTC/Reuters (EU-Gipfel, 17:48 Uhr), 16.12.",
-          "url": "https://whtc.com/2026/12/16/eu-leaders-show-support-for-zelenskiy-after-trumps-g20-criticism/"
-        },
-        {
-          "tag": "EU · Indien · Handel",
-          "title": "EU und Indien unterzeichnen Freihandelsabkommen",
-          "text": "Die EU und Indien haben ihr Freihandelsabkommen unterzeichnet; die Verhandlungsphase ist damit abgeschlossen. Das Abkommen soll einen Markt mit rund zwei Milliarden Menschen schaffen, Zölle zum großen Teil abbauen und wirtschaftliche Abhängigkeiten verringern.",
-          "source": "ZDFheute (Newsticker: EU–Indien), 16.12.",
+          "title": "Selenskyj heute in Brüssel – größter Gefangenenaustausch seit Kriegsbeginn",
+          "text": "Der ukrainische Präsident spricht ab 9 Uhr mit EU-Ratspräsident Costa und Kommissionspräsidentin von der Leyen über weitere Unterstützung; die EU hatte ihn nach Trumps Kritik beim G20-Gipfel kurzfristig eingeladen. Die Staats- und Regierungschefs wollen die Beitrittsverhandlungen in den zwei noch offenen Themenbereichen bis Jahresende beginnen. Russland und die Ukraine tauschten am Mittwoch erneut jeweils rund 500 Gefangene aus, in zwei Tagen zusammen 2.004 – laut Berichten der größte Austausch seit Beginn der Invasion.",
+          "source": "ZDFheute (Newsticker: EU-Beitritt, 05:35 Uhr), 17.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "USA · China · Epstein-Akten",
-          "title": "Nach Treffen von Trump und Xi: Zollpause weiter offen – Epstein-Gesetz tritt ohne Trumps Unterschrift in Kraft",
-          "text": "Nach dem vierten Treffen von Trump und Xi Jinping in diesem Jahr berichten chinesische Staatsmedien von einer vereinbarten Zusammenarbeit im Chipsektor; ob die am 10. Januar auslaufende Zollpause verlängert wird, blieb offen. Laut Reuters sagte Trump zudem, er habe mit Xi über Vorwürfe gegen Nvidia-Chef Jensen Huang gesprochen. In den USA tritt ein von beiden Kongresskammern beschlossenes Gesetz zur Freigabe weiterer Epstein-Akten laut Reuters um Mitternacht (Ortszeit) ohne Trumps Unterschrift in Kraft.",
-          "source": "Devdiscourse/Reuters (Nachrichtenüberblick), 17.12.",
-          "url": "https://www.devdiscourse.com/article/international/4022456-reuters-world-news-summary"
+          "tag": "USA · Tech · Justiz",
+          "title": "Google zahlt Rekordstrafe von 1 Mrd. $ – Epstein-Gesetz ohne Trumps Unterschrift in Kraft",
+          "text": "Google zahlt der US-Handelsbehörde FTC eine Rekordstrafe von 1 Mrd. $: Der Konzern soll KI-Funktionen in einer Schul-Suchmaschine bei Kindern unter 13 Jahren ohne Zustimmung der Eltern eingesetzt haben. Ein von beiden Kongresskammern beschlossenes Gesetz zur Freigabe weiterer Epstein-Akten tritt laut Reuters ohne Trumps Unterschrift in Kraft. Der Supreme Court will zudem Trumps Berufung im Fall E. Jean Carroll anhören.",
+          "source": "ZDFheute (Newsticker: Google, 23:58 Uhr; Carroll, 20:20 Uhr), 16.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        },
+        {
+          "tag": "Asien",
+          "title": "Nordkorea feuert Raketen ins Gelbe Meer – Urteil im Amtsenthebungsverfahren gegen Sara Duterte erwartet",
+          "text": "Nordkorea hat am Mittwoch mehrere Geschosse, darunter ballistische Raketen, ins Gelbe Meer abgefeuert – einen Tag nach der Ankündigung, seine Nuklearstrategie neu auszurichten. Auf den Philippinen will der Senat heute sein Urteil im Amtsenthebungsverfahren gegen Vizepräsidentin Sara Duterte verkünden; bei einer Verurteilung verlöre sie ihr Amt und dürfte nicht mehr kandidieren. Indien und die USA schlossen am Rande des G20-Gipfels ein vorläufiges Handelsabkommen.",
+          "source": "Globe TV (Nordkorea, Indien–USA), 17.12.",
+          "url": "https://globetv.app/news/world-news-24-hours-december-17-2026"
         }
       ]
     },
@@ -149,47 +149,47 @@
       "items": [
         {
           "tag": "Markt · Kurse · ETF-Abflüsse",
-          "title": "Bitcoin erholt sich über 44.000 $ – 24-Stunden-Tief bei 42.516 $",
-          "text": "Bitcoin notierte um 01:41 Uhr MEZ bei 44.369 $ (−0,5 % in 24 Stunden), Ether bei 1.369 $ (−1,5 %, beide CoinGecko). Am Mittwoch war Bitcoin erstmals seit Anfang Dezember unter 43.000 $ gefallen; die 24-Stunden-Spanne reicht laut CoinGecko von 42.516 bis 45.154 $, bei Ether von 1.304,74 bis 1.411,32 $. Binnen 24 Stunden wurden am Kryptomarkt Positionen über mehr als 485 Mio. $ liquidiert, überwiegend Long-Positionen. Aus den US-Spot-Bitcoin-ETFs flossen am Dienstag netto 250,8 Mio. $ ab, in vier Handelstagen zusammen 777,8 Mio. $; Zahlen für Mittwoch lagen zum Stand dieser Übersicht noch nicht vor.",
-          "source": "CoinGecko (Bitcoin-Kurs, Abruf 01:41 Uhr MEZ), 17.12.",
+          "title": "Bitcoin wieder bei 45.000 $ – ETF-Abflüsse halten den fünften Tag an",
+          "text": "Bitcoin notierte um 06:40 Uhr MEZ bei 45.027 $ (+0,1 % in 24 Stunden), Ether bei 1.400 $ (−0,6 %, beide CoinGecko); das 24-Stunden-Tief von Bitcoin lag bei 42.516 $. Aus den US-Spot-Bitcoin-ETFs flossen am Mittwoch nach Farside-Daten netto 281,6 Mio. $ ab, davon 137,9 Mio. $ aus Fidelitys FBTC und 120,8 Mio. $ aus BlackRocks IBIT; kein Fonds verzeichnete Zuflüsse. In fünf Handelstagen summieren sich die Abflüsse auf 1,0594 Mrd. $ und übersteigen damit die Zuflüsse von 809,3 Mio. $ vom 7. bis 9. Dezember. Der Fear-and-Greed-Index stand zuletzt bei 8 („extreme Angst“).",
+          "source": "CoinGecko (Bitcoin-Kurs, Abruf 06:40 Uhr MEZ), 17.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Kurs hat sich mit der Erholung der US-Aktien vom Tief gelöst und liegt wieder nahe dem Niveau von vor 24 Stunden. Als viel beachtete Marke gilt weiter das Tief von Anfang Dezember bei 40.864 $; ob die ETF-Abflüsse am Mittwoch anhielten, zeigen erst die nächsten Flussdaten."
+          "impact": "Der Kurs hat sich trotz anhaltender ETF-Abflüsse über 45.000 $ zurückgearbeitet; die Erholung wird bislang also nicht von den ETF-Käufern getragen. Als viel beachtete Marke gilt weiter das Tief von Anfang Dezember bei 40.864 $."
         },
         {
-          "tag": "Aktien · USA · Renditen",
-          "title": "Wall Street schließt fest: S&P 500 +1,2 %, Halbleiterindex +6 % – Renditen steigen weiter",
-          "text": "Der S&P 500 schloss am Mittwoch 1,2 % höher bei 6.974,08 Punkten, der Nasdaq Composite gewann 1,5 % auf 23.448,50 und der Dow Jones 0,4 % auf 47.916,42 Punkte. Der Halbleiterindex der Börse Philadelphia stieg um rund 6 %, der Volatilitätsindex VIX fiel auf 23,77. Zugleich legten die Renditen zu: zehnjährige US-Staatsanleihen rentierten bei 4,90 % (+6 Basispunkte), zweijährige bei 4,71 %. Auf Wochensicht liegt der S&P 500 noch 1,3 % im Minus.",
-          "source": "Yahoo Finance/AP (Schlussstände), 16.12.",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html",
-          "impact": "Die Erholung der Technologiewerte hat die Stimmung für riskante Anlagen kurzfristig stabilisiert, Krypto zog nur verhalten nach. Weiter steigende Anleiherenditen bleiben für zinslose Anlagen wie Bitcoin ein Gegenwind."
+          "tag": "Asien · Dollar · Renditen",
+          "title": "Asiens Börsen folgen der Wall Street nach oben – Dollar-Index auf 21-Monats-Hoch",
+          "text": "Nach dem Plus an der Wall Street (S&P 500 +1,2 %, Nasdaq Composite +1,5 %, Halbleiterindex rund +6 %) stieg der Nikkei am Donnerstag um 2,7 % auf etwa 59.600 Punkte, der Kospi um 1,7 %; Shanghai und Hongkong gaben leicht nach. Der Dollar-Index legte laut Reuters um 0,7 % auf ein 21-Monats-Hoch zu, der Yen notiert bei rund 162 je Dollar und der Euro bei 1,0670 $. Die Rendite zehnjähriger US-Staatsanleihen lag bei 4,909 %, Gold bei etwa 3.680 $ je Unze.",
+          "source": "investingLive (Asien-Handel, 05:31 Uhr MEZ), 17.12.",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+          "impact": "Steigende Aktienkurse stützen die Risikostimmung, ein fester Dollar und hohe Anleiherenditen wirken für zinslose Anlagen wie Bitcoin dagegen als Gegenwind. Beide Einflüsse halten sich derzeit etwa die Waage."
         },
         {
           "tag": "US-Daten · Fed · Zinsen",
-          "title": "US-Konsum robust, Industrie schwächer – Fed-Vize Bowman legt sich für Januar nicht fest",
-          "text": "Der US-Einzelhandelsumsatz blieb im November wie erwartet unverändert, der Kernumsatz stieg laut Reuters um 0,7 % und damit stärker als erwartet; die Industrieproduktion sank dagegen unerwartet. Die Kernrate der Erzeugerpreise war im November um 0,4 % gestiegen (erwartet 0,2 %), was die Erwartung weiterer Zinserhöhungen stützt. Fed-Vizechefin Michelle Bowman sagte, sie habe die Erhöhung vom 9. Dezember unterstützt, die Geldpolitik folge aber keinem festen Kurs. Heute folgen die wöchentlichen Erstanträge auf Arbeitslosenhilfe.",
+          "title": "US-Konsum robust, Industrie schwächer – heute Arbeitsmarkt- und Stimmungsdaten",
+          "text": "Der US-Einzelhandelsumsatz blieb im November wie erwartet unverändert, der Kernumsatz stieg laut Reuters um 0,7 %; die Industrieproduktion sank dagegen unerwartet. Fed-Vizechefin Michelle Bowman sagte, sie habe die Erhöhung vom 9. Dezember unterstützt, die Geldpolitik folge aber keinem festen Kurs. Heute um 14:30 Uhr folgen die wöchentlichen Erstanträge auf Arbeitslosenhilfe, der Philadelphia-Fed-Index, die Importpreise sowie Baubeginne und -genehmigungen.",
           "source": "WHBL/Reuters (Einzelhandelsumsatz), 16.12.",
           "url": "https://whbl.com/2026/12/16/us-retail-sales-unchanged-in-november-as-expected/",
           "impact": "Hartnäckige Preisdaten bei robustem Konsum sprechen nicht gegen weitere Zinserhöhungen; der Terminmarkt sah die Wahrscheinlichkeit für Januar am Mittwochmorgen bei rund 83 %. Höhere Zinsen belasten riskante Anlagen wie Krypto tendenziell."
         },
         {
-          "tag": "Europa · Notenbanken · Öl",
-          "title": "EZB entscheidet heute: Anhebung des Einlagensatzes auf 2,75 % erwartet – Hernández de Cos folgt auf Lagarde",
-          "text": "Die EZB gibt ihren Zinsentscheid heute gegen 14:15 Uhr bekannt, die Pressekonferenz beginnt um 14:45 Uhr; Volkswirte erwarten nahezu einstimmig eine Anhebung des Einlagensatzes von 2,50 auf 2,75 %. Die Bank of England (Leitzins derzeit 4 %) entscheidet um 13 Uhr. Die EU-Staats- und Regierungschefs haben den Spanier Pablo Hernández de Cos offiziell zum EZB-Präsidenten ernannt; Christine Lagarde tritt zum 7. Februar ab. Der Dax hatte am Mittwoch 1,27 % tiefer bei 24.823 Punkten geschlossen, Brent stieg um rund 3,5 % auf etwa 86 $.",
-          "source": "aktiencheck.de (EZB-Erwartung, Uhrzeiten), 16.12.",
-          "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-einlagensatz-25-prozent-anhebung-auf-275-erwartet-wie-viel",
-          "impact": "Steigende Leitzinsen in Europa und den USA und ein höherer Ölpreis, der die Inflation anheizen kann, sind für riskante Anlagen ein ungünstiges Umfeld. Für die Richtung sind die Notenbankentscheide heute und am Freitag maßgeblich."
+          "tag": "Notenbanken · Europa · Japan",
+          "title": "Drei Zinsentscheide in 24 Stunden: Bank of England, EZB und Bank of Japan",
+          "text": "Die Bank of England entscheidet um 13 Uhr; eine Anhebung des Leitzinses von 4,00 auf 4,25 % gilt als wahrscheinlich, das Votum könnte nach zuletzt schwächeren Inflationsdaten knapp ausfallen. Die EZB folgt um 14:15 Uhr (Pressekonferenz 14:45 Uhr), erwartet wird eine Anhebung des Einlagensatzes von 2,50 auf 2,75 %. Die Bank of Japan entscheidet am Freitag gegen 4 Uhr MEZ, erwartet wird eine Erhöhung auf 1,5 %. Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum Nachfolger von EZB-Präsidentin Lagarde ernannt, die am 7. Februar abtritt.",
+          "source": "investingLive (Erwartungen BoE, EZB, BoJ), 17.12.",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+          "impact": "Steigende Leitzinsen in Europa, Japan und den USA verteuern Liquidität weltweit und sind für riskante Anlagen ein ungünstiges Umfeld. Entscheidend ist, ob die Notenbanken weitere Schritte signalisieren oder eine Pause andeuten."
         },
         {
           "tag": "Termin",
-          "title": "Do 17.12.: EZB, Bank of England, Ifo, A100-Sperrung",
-          "text": "Ifo-Geschäftsklima (10 Uhr), Bank of England (13 Uhr), EZB-Zinsentscheid (14:15 Uhr, Pressekonferenz 14:45 Uhr; Anhebung um 25 Basispunkte erwartet), US-Erstanträge auf Arbeitslosenhilfe; Micron legt nach US-Börsenschluss Quartalszahlen vor. Ab 20 Uhr Warnstreik der Piloten bei der DHL-Tochter EAT. In Berlin ist die A100 an der Westendbrücke von 21 Uhr bis Freitag, 5 Uhr, voll gesperrt.",
+          "title": "Do 17.12.: Bundestag, Scheuer-Urteil, Ifo, Bank of England, EZB, A100-Sperrung",
+          "text": "Bundestag stimmt über das Mietrecht ab (9 Uhr), Urteil im Scheuer-Prozess (9:30 Uhr), Ifo-Geschäftsklima und Zinsentscheid in Norwegen (10 Uhr), Bank of England (13 Uhr), EZB-Zinsentscheid (14:15 Uhr, Pressekonferenz 14:45 Uhr), US-Erstanträge auf Arbeitslosenhilfe und Philadelphia-Fed-Index (14:30 Uhr). Nach US-Börsenschluss legen Micron (22 Uhr) und Nike Quartalszahlen vor. Ab 20 Uhr Warnstreik der Piloten bei der DHL-Tochter EAT; am Abend wird die A100 an der Westendbrücke bis Freitag, 5 Uhr, voll gesperrt.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "Fr 18.12.: Bank of Japan, Verfallstag",
-          "text": "Zinsentscheid der Bank of Japan und großer Verfallstag an den Börsen. Die Arbeiten an der Westendbrücke mit Einschränkungen bei Ringbahn und Fernverkehr laufen bis 21. Dezember.",
+          "title": "Fr 18.12.: Bank of Japan, Verfallstag, S-Bahn-Unterbrechung",
+          "text": "Zinsentscheid der Bank of Japan (gegen 4 Uhr MEZ) und großer Verfallstag an den Börsen. Ab etwa 21:45 Uhr bis Montag, etwa 1:30 Uhr, fahren keine S-Bahnen zwischen Halensee und Westend (Ersatzbusse für S41, S42, S46).",
           "source": "",
           "url": ""
         },

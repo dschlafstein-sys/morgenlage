@@ -1,18 +1,18 @@
 {
-  "date": "Donnerstag, 17. Dezember 2026",
-  "stand": "21:44",
+  "date": "Freitag, 18. Dezember 2026",
+  "stand": "01:48",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "46.077 $",
-      "change": "+5,1 % in 24 h (Abruf 17.12., 21:37 MEZ · CoinGecko (46.076,71 $) · 24-h-Spanne 43.724–46.436 $)",
+      "value": "45.180 $",
+      "change": "+1,9 % in 24 h (Abruf 18.12., 01:40 MEZ · CoinGecko (45.179,89 $) · 24-h-Spanne 44.303–46.436 $)",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.491 $",
-      "change": "+10,2 % in 24 h (Abruf 17.12., 21:37 MEZ · CoinGecko (1.490,93 $) · 24-h-Spanne 1.347–1.501 $)",
+      "value": "1.447 $",
+      "change": "+5,8 % in 24 h (Abruf 18.12., 01:40 MEZ · CoinGecko (1.447,44 $) · 24-h-Spanne 1.368–1.501 $)",
       "dir": "up"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin stand um 21:37 Uhr bei 46.077 $ (+5,1 % in 24 Stunden), Ether bei 1.491 $ (+10,2 %, beide CoinGecko). Rund 503 Mio. $ an Derivatepositionen wurden binnen 24 Stunden liquidiert, etwa drei Viertel davon Wetten auf fallende Kurse; aus den US-Spot-Bitcoin-ETFs flossen am Mittwoch dennoch 281,6 Mio. $ ab. Die Wall Street lag eine Stunde vor Handelsschluss deutlich im Plus (S&P 500 +3,2 %, Nasdaq +4,2 %), der Dax schloss 1,4 % höher bei 25.176 Punkten; Micron und Nike berichten ab 22 Uhr.",
-    "Notenbanken und US-Daten: Die EZB hat den Einlagensatz wie erwartet auf 2,75 % angehoben und rechnet für 2027 jetzt mit 3,1 % Inflation; einen Zinspfad nannte Lagarde nicht. Die Bank of England ließ ihren Leitzins überraschend bei 4,00 %. In den USA fielen die Erstanträge auf Arbeitslosenhilfe auf 181.000, die Importpreise stiegen um 0,8 %; die Bank of Japan entscheidet am Freitag gegen 4 Uhr MEZ.",
-    "Politik und Berlin: Der US-Kongress hat Trumps Veto gegen das Epstein-Akten-Gesetz überstimmt (Repräsentantenhaus 415:5, Senat 98:1); das Justizministerium will Teile vor Gericht anfechten. Scheuer wurde zu sechs Monaten auf Bewährung verurteilt, der Bundestag beschloss das Mietrechtspaket. In Berlin-Mitte wurde der Linke Christoph Keller mit 28 von 55 Stimmen zum Bezirksbürgermeister gewählt, die A100 ist an der Westendbrücke bis Freitag, 5 Uhr, gesperrt, die Bernauer Straße in Tegel bleibt bis Weihnachten dicht."
+    "Krypto und Märkte: Bitcoin stand um 01:40 Uhr bei 45.180 $ (+1,9 % in 24 Stunden), Ether bei 1.447 $ (+5,8 %, beide CoinGecko) – beide unter den Tageshochs von 46.436 $ und 1.501 $. Die Wall Street schloss kräftig im Plus (S&P 500 +3,19 % auf 7.196,60, Nasdaq Composite +4,14 %, Dow +2,21 %), Nvidia gewann 11,75 %. Micron übertraf mit 63,61 Mrd. $ Umsatz die Erwartungen, die Aktie gab nachbörslich trotzdem rund 5 % nach; Nike verlor nachbörslich 2,2 %.",
+    "Notenbanken und Termine: Die Bank of Japan entscheidet in der Nacht (gegen 4 Uhr MEZ), erwartet wird eine Erhöhung von 1,25 auf 1,50 %; Japans Kerninflation stieg im November auf 2,6 %. Die EZB hat den Einlagensatz am Donnerstag auf 2,75 % angehoben, die Bank of England blieb bei 4,00 %. Heute folgen der große Verfallstag (Dax-Abrechnung 13 Uhr), die ETF-Flussdaten für Donnerstag und um 16 Uhr die Verbraucherstimmung der Uni Michigan.",
+    "Politik und Berlin: Der US-Kongress hat Trumps Veto gegen das Epstein-Akten-Gesetz überstimmt (415:5 und 98:1), das Gesetz gilt damit. Der Bundestag beschloss das Mietrechtspaket, Kredite für die Autobahn GmbH und einen Schutz vor Einschüchterungsklagen; Scheuer wurde zu sechs Monaten auf Bewährung verurteilt. In Berlin ist die A100 an der Westendbrücke noch bis 5 Uhr gesperrt, von 7:15 bis 8 Uhr rollen Fahrradkorsos, ab 21:45 Uhr fährt bis Montagfrüh keine Ringbahn zwischen Halensee und Westend."
   ],
   "sections": [
     {
@@ -53,18 +53,18 @@
           "url": "https://www.onvista.de/news/2026/12-17-verschaerfte-regeln-fuer-indexmietvertraege-und-kurzzeitmiete-0-10-26593691"
         },
         {
-          "tag": "Konjunktur · Zinsen · Börse",
-          "title": "EZB hebt Einlagensatz auf 2,75 % – Dax schließt 1,4 % höher bei 25.176 Punkten",
-          "text": "Die EZB hat alle drei Leitzinsen um 0,25 Punkte erhöht; der Einlagensatz liegt ab 23. Dezember bei 2,75 %, der Hauptrefinanzierungssatz bei 2,90 %. Es ist die dritte Erhöhung in diesem Jahr, Kredite dürften damit tendenziell teurer bleiben. Der Dax ging mit 25.175,51 Punkten (+1,42 %) nahe dem Tageshoch aus dem Handel und liegt wieder über der 200-Tage-Linie, der MDax stieg um 0,52 % auf 29.932,34 Punkte. Das Ifo-Geschäftsklima legte im Dezember um 0,1 auf 90,7 Punkte zu, der achte Anstieg in Folge.",
-          "source": "ZDFheute (Newsticker: Dax-Schluss, Ifo), 17.12.",
+          "tag": "Bundestag · Unternehmen · Verkehr",
+          "title": "Autobahn GmbH darf Kredite aufnehmen, längere Fristen im Gleichbehandlungsgesetz, Schutz vor Einschüchterungsklagen",
+          "text": "Der Bundestag hat am Donnerstag weitere Gesetze verabschiedet: Die bundeseigene Autobahn GmbH darf ab 2027 Kredite aufnehmen und bekommt ab 2028 einen Anteil der Lkw-Maut. Wer sich etwa bei der Jobsuche oder Wohnungssuche diskriminiert sieht, hat künftig vier statt zwei Monate Zeit für rechtliche Schritte; auch das Vorsortieren von Bewerbungen per KI wird erfasst. Am Abend folgte ein Gesetz gegen Einschüchterungsklagen, das Gerichten eine beschleunigte Abweisung und eine Sondergebühr für Kläger ermöglicht. Streamingdienste und Sender mit Mediathek müssen künftig mindestens 8 % ihres deutschen Jahresumsatzes in hiesige Filmproduktionen investieren.",
+          "source": "ZDFheute (Newsticker: Autobahn GmbH, Gleichbehandlung, Streaming), 17.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "Unternehmen · Bahn · Sicherheit",
-          "title": "Bahn räumt Probleme nach Fahrplan-Umstellung ein – Audi investiert 800 Mio. $ in den USA, Raketenkauf in Israel",
-          "text": "Nach der Umstellung auf einen europäischen IT-Standard zum Fahrplanwechsel spricht die Bahn-Tochter DB InfraGo von erheblichen Schwierigkeiten bei Trassenbestellung und Fahrplanbereitstellung; betroffen ist vor allem der Güterverkehr, der Personenverkehr nur vereinzelt. Audi steckt rund 800 Mio. $ in die Erweiterung des Scout-Werks in South Carolina, wo ein neuer Geländewagen für Nordamerika und bis zu 800 Arbeitsplätze entstehen sollen. Deutschland und Israel haben Verträge über Raketen für das Heer im Wert von rund 5 Mrd. $ unterzeichnet. Die Ostsee-Anrainer wollen laut Innenminister Dobrindt Schiffe der russischen Schattenflotte stärker kontrollieren und häufiger zurückweisen.",
-          "source": "ZDFheute (Newsticker: Bahn, Audi, Raketen-Deal, Schattenflotte), 17.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "tag": "Konjunktur · Zinsen · Börse",
+          "title": "EZB hebt Einlagensatz auf 2,75 % – Dax schließt bei 25.176 Punkten, heute großer Verfallstag",
+          "text": "Die EZB hat alle drei Leitzinsen um 0,25 Punkte erhöht; der Einlagensatz liegt ab 23. Dezember bei 2,75 %, es ist die dritte Erhöhung in diesem Jahr. Der Dax schloss am Donnerstag bei 25.175,51 Punkten (+1,42 %), Infineon war mit +6,1 % Tagessieger; das Ifo-Geschäftsklima stieg im Dezember um 0,1 auf 90,7 Punkte. Am Freitag werden um 13 Uhr die Dax-Kontrakte zum großen Verfall abgerechnet; nach dem nachbörslichen Kursrückgang bei Micron stehen Chipwerte im Blick. Die Bahn-Tochter DB InfraGo räumt nach der Umstellung auf einen EU-Fahrplanstandard erhebliche Probleme vor allem im Güterverkehr ein.",
+          "source": "aktiencheck.de (Dax-Nacht-Check, Termine Freitag), 17.12.",
+          "url": "https://aktiencheck.de/artikel/dax-nacht-check-freitag-18-12-2026-micron-infineon-adidas"
         }
       ]
     },
@@ -73,30 +73,30 @@
       "title": "Berlin",
       "items": [
         {
-          "tag": "Bezirke · Mitte",
-          "title": "Linker Christoph Keller mit 28 von 55 Stimmen zum Bezirksbürgermeister von Mitte gewählt",
-          "text": "Die Bezirksverordnetenversammlung Mitte hat am Abend den Linken-Kandidaten Christoph Keller gewählt; Linke, SPD und BSW kommen zusammen auf 29 Sitze, eine SPD-Verordnete fehlte. Die Grünen kritisierten die Wahl als faktische Zählgemeinschaft mit dem BSW, die SPD erklärte, es habe keine Absprachen mit dem BSW gegeben, die Linke lehnt ein festes Bündnis ab. Als Stadträte wurden außerdem Nadja Charaby und Anna Eiling (Linke), Stefanie Remlinger und Christopher Schriner (Grüne) sowie Benjamin Fritz (CDU) gewählt; die Ressorts werden später verteilt.",
+          "tag": "Bezirke · Landespolitik",
+          "title": "Linker Christoph Keller mit 28 von 55 Stimmen zum Bezirksbürgermeister von Mitte gewählt – Rot-Grün-Rot plant IT-Sicherheitsgesetz",
+          "text": "Die Bezirksverordnetenversammlung Mitte hat am Donnerstagabend den Linken-Kandidaten Christoph Keller gewählt; Linke, SPD und BSW kommen zusammen auf 29 Sitze, eine SPD-Verordnete fehlte. Die Grünen kritisierten die Wahl als faktische Zählgemeinschaft mit dem BSW, die SPD erklärte, es habe keine Absprachen gegeben. Auf Landesebene wollen SPD, Grüne und Linke laut Tagesspiegel als Konsequenz aus dem Hackerangriff auf die Verwaltung vom August ein IT-Sicherheitsgesetz verabschieden, falls ihre Koalition zustande kommt.",
           "source": "Tagesspiegel (Wahl in Mitte), 17.12.",
           "url": "https://www.tagesspiegel.de/berlin/bezirke/mitte/linker-burgermeister-mit-bsw-stimmen-gewahltchristoph-keller-regiert-in-berlin-mitte--ohne-festes-bundnis-16420611.html"
         },
         {
           "tag": "Rigaer Straße · Polizei",
-          "title": "Rigaer Straße 94: Polizei räumt erneut vier Personen, Strom im Hinterhaus abgestellt – Explosion in Lichtenrade",
-          "text": "Zwei Tage nach der Teilräumung vollstreckte die Polizei ab 9 Uhr zwei Durchsuchungsbeschlüsse wegen Hausfriedensbruchs und verwies vier Menschen aus zwei eigentlich geräumten Wohnungen. Am Nachmittag wurden laut taz alle Wohnungen im Hinterhaus stromlos geschaltet; der Anwalt der Bewohner spricht von rechtswidrigen „kalten Räumungen“ und kündigt Gerichtsanträge an, die Eigentümerseite will einstweilige Verfügungen beantragen. In Lichtenrade beschädigte am frühen Morgen eine laut Polizei vorsätzlich herbeigeführte Explosion Türen und Fenster eines Mietshauses in der Nahariyastraße; verletzt wurde niemand.",
-          "source": "taz (Rigaer 94, Stand 15:40 Uhr), 17.12.",
-          "url": "https://taz.de/Weitere-Raeumungen-im-Hausprojekt/!6239239/"
+          "title": "Rigaer Straße 94: Polizei verweist vier Personen aus geräumten Wohnungen, Streit um Zutritt – Explosion in Lichtenrade",
+          "text": "Zwei Tage nach der Teilräumung traf die Polizei am Donnerstag vier Menschen in zwei eigentlich geräumten Wohnungen an und verwies sie nach Feststellung der Personalien aus dem Haus; am Nachmittag wurde laut taz der Strom im Hinterhaus abgestellt. Die Linken-Abgeordnete Ruby Cichon zeigte einen Sicherheitsmann des Eigentümers wegen Bedrohung an und zog die Anzeige zurück, nachdem der Anwalt des Eigentümers davon den Zutritt für Presse und Politik abhängig gemacht hatte; rund 100 Unterstützer versammelten sich an der Ecke Liebigstraße. In Lichtenrade beschädigte am frühen Donnerstagmorgen eine laut Polizei vorsätzlich herbeigeführte Explosion Türen und Fenster eines Mietshauses; verletzt wurde niemand.",
+          "source": "Tagesspiegel/dpa (Rigaer 94, Stand 16:25 Uhr), 17.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-bewohner-dringen-in-geraumte-wohnungen-in-berlin-friedrichshain-ein-16421808.html"
         },
         {
           "tag": "Verkehr · Sperrung · BVG",
-          "title": "Bernauer Straße in Tegel nach Unterspülung bis Weihnachten voll gesperrt",
-          "text": "Die Verbindung zwischen Reinickendorf und Spandau ist seit Mittwochabend zwischen Maienwerderweg und Neheimer Straße voll gesperrt, weil die Fahrbahn nach einem Wasserschaden abgesackt ist; die Straße muss laut Wasserbetrieben neu aufgebaut werden und soll bis Weihnachten wieder frei sein. Betroffen sind knapp 20.000 Fahrzeuge am Tag, die Buslinie X33 fährt nicht zwischen Insel Gartenfeld und Kamener Weg. Weil auch der Saatwinkler Damm am S-Bahnhof Gartenfeld nach einem Rohrbruch gesperrt ist, bleibt der Umweg über Siemensstadt und die Stadtautobahn.",
+          "title": "Bernauer Straße in Tegel bis Weihnachten voll gesperrt – Ampelausfall in Steglitz dauert an",
+          "text": "Die Verbindung zwischen Reinickendorf und Spandau ist seit Mittwochabend zwischen Maienwerderweg und Neheimer Straße voll gesperrt, weil die Fahrbahn nach einem Wasserschaden abgesackt ist; sie soll bis Weihnachten wieder frei sein. Die Buslinie X33 fährt nicht zwischen Insel Gartenfeld und Kamener Weg, und weil auch der Saatwinkler Damm am S-Bahnhof Gartenfeld gesperrt ist, bleibt der Umweg über Siemensstadt und die Stadtautobahn. In Steglitz ist eine zentrale Kreuzung laut Tagesspiegel seit einer Woche ohne Ampeln; die Notreparatur könnte bis Heiligabend dauern.",
           "source": "Tagesspiegel (Bernauer Straße), 17.12.",
           "url": "https://www.tagesspiegel.de/berlin/bezirke/spandau/grosser-wasserschaden-im-berliner-nordwesten-alles-steht-still-zwischen-spandau-und-reinickendorf--bis-weihnachten-16423093.html"
         },
         {
           "tag": "Verkehr · A100 · S-Bahn · Demos",
-          "title": "A100 an der Westendbrücke bis Freitag, 5 Uhr, gesperrt – am Freitag Fahrradkorsos, ab dem Abend keine Ringbahn zwischen Halensee und Westend",
-          "text": "Für den Einhub von zwei Brückenteilen ist die A100 an der Westendbrücke in der Nacht bis Freitag, 5 Uhr, voll gesperrt. Am Freitag rollen von 7:15 bis 8 Uhr zwei Fahrradkorsos von Reuterplatz und Oberbaumbrücke zur Alexandrinenstraße, die S1 fährt von 9 bis 14 Uhr zwischen Waidmannslust und Frohnau nur alle 20 Minuten, Demonstrationen sind am Werderschen Markt (13 bis 15 Uhr) und an der Torstraße (18 bis 20 Uhr) angemeldet. Von Freitag, 21:45 Uhr, bis Montag, 1:30 Uhr, fahren zwischen Halensee und Westend keine S-Bahnen (Ersatzbusse für S41, S42, S46); die Bölschestraße in Friedrichshagen ist von Freitag, 6 Uhr, bis Sonntagnacht für Autos gesperrt.",
+          "title": "Freitag in Berlin: A100 bis 5 Uhr gesperrt, Fahrradkorsos am Morgen, ab 21:45 Uhr keine Ringbahn zwischen Halensee und Westend",
+          "text": "Für den Einhub von zwei Brückenteilen ist die A100 an der Westendbrücke noch bis Freitag, 5 Uhr, voll gesperrt. Von 7:15 bis 8 Uhr rollen zwei Fahrradkorsos von Reuterplatz und Oberbaumbrücke zur Alexandrinenstraße, die S1 fährt von 9 bis 14 Uhr zwischen Waidmannslust und Frohnau nur alle 20 Minuten, Demonstrationen sind am Werderschen Markt (13 bis 15 Uhr) und an der Torstraße (18 bis 20 Uhr) angemeldet. Von Freitag, 21:45 Uhr, bis Montag, 1:30 Uhr, fahren zwischen Halensee und Westend keine S-Bahnen (Ersatzbusse für S41, S42, S46); die Bölschestraße in Friedrichshagen ist von Freitag, 6 Uhr, bis Sonntagnacht für Autos gesperrt.",
           "source": "Berliner Kurier (Sperrungen, Demos, S-Bahn), 17.12.",
           "url": "https://www.berliner-kurier.de/article/berlinverkehrringbahn-sperrung-52-stunden-berlin-osten-strassensperrungen-10713147"
         }
@@ -109,37 +109,37 @@
         {
           "tag": "USA · Kongress",
           "title": "Kongress überstimmt Trumps Epstein-Veto: 415 zu 5 im Repräsentantenhaus, 98 zu 1 im Senat",
-          "text": "Beide Kammern haben am Donnerstag das Veto des Präsidenten gegen das zweite Epstein-Akten-Gesetz mit Zweidrittelmehrheit zurückgewiesen; es ist die erste Überstimmung eines Trump-Vetos in seiner zweiten Amtszeit, das Gesetz wird damit trotz Veto wirksam. Es erlaubt Generalstaatsanwälten der Bundesstaaten, Betroffenen und Kongressmitgliedern, auf Herausgabe zurückgehaltener Akten zu klagen, und schränkt die Gründe für Schwärzungen ein. Justizminister Todd Blanche kündigte an, Teile des Gesetzes vor Gericht anzufechten; Trump nannte es verfassungswidrig.",
+          "text": "Beide Kammern haben am Donnerstag das Veto des Präsidenten gegen das zweite Epstein-Akten-Gesetz mit Zweidrittelmehrheit zurückgewiesen; es ist die erste Überstimmung eines Trump-Vetos in seiner zweiten Amtszeit, das Gesetz ist damit ohne seine Unterschrift in Kraft. Es erlaubt Generalstaatsanwälten der Bundesstaaten, Betroffenen und Kongressmitgliedern, auf Herausgabe zurückgehaltener Akten zu klagen, und schränkt die Gründe für Schwärzungen ein. Justizminister Todd Blanche kündigte an, Teile des Gesetzes vor Gericht anzufechten; Trump nannte es verfassungswidrig.",
           "source": "PBS News (Veto überstimmt), 17.12.",
           "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"
         },
         {
           "tag": "Golf · Iran · Schifffahrt",
-          "title": "Mindestens acht Tanker binnen 24 Stunden angegriffen – Revolutionsgarden rufen „neue Phase“ in der Straße von Hormus aus",
-          "text": "Laut Reuters wurden innerhalb von 24 Stunden mindestens acht Tanker angegriffen, sechs davon mit Rohöl beladen – die meisten Vorfälle an einem Tag seit Kriegsbeginn im Februar; betroffen waren Schiffe vor Basra, bei Fudschaira und am Donnerstagmorgen in der Straße von Hormus. Die Marine der iranischen Revolutionsgarden verkündete eine „neue Phase der Verwaltung“ der Meerenge. Im Golf von Aden brach auf dem Tanker „Lilac“ Feuer aus, 19 Menschen wurden gerettet, sieben werden vermisst. Brent kostete am Nachmittag rund 88 $, US-Öl (WTI) am Abend gut 80 $.",
+          "title": "Mindestens acht Tanker binnen 24 Stunden getroffen – Iran spricht von Minen und einer „neuen Phase“ in der Straße von Hormus",
+          "text": "Laut Reuters wurden innerhalb von 24 Stunden mindestens acht Tanker getroffen, sechs davon mit Rohöl beladen – die meisten Vorfälle an einem Tag seit Kriegsbeginn im Februar. Die britische Seefahrtsbehörde UKMTO meldete einen Treffer durch ein unbekanntes Projektil in der Straße von Hormus; Iran erklärte, ein Schiff sei auf eine Mine gelaufen und in Brand geraten, zwei weitere Tanker hätten bei einer Ölumladung Minen getroffen. Wer hinter den Angriffen steht, ist nicht bestätigt; Trump sagte, die USA seien dabei, gegen Iran zu „gewinnen“. Brent verteuerte sich am Donnerstag je nach Quelle um 1,5 bis 4 % auf rund 87,50 bis 89,70 $, US-Öl (WTI) auf gut 80 $.",
           "source": "Modern Diplomacy/Reuters (Angriffe auf Tanker), 17.12.",
           "url": "https://moderndiplomacy.eu/2026/12/17/iran-strikes-eight-oil-tankers-in-a-single-day-raising-fears-for-global-shipping/"
         },
         {
           "tag": "Syrien · Israel · UN",
-          "title": "Israelische Granate tötet vier nepalesische UN-Blauhelme auf dem Golan – Rufe nach Untersuchung",
-          "text": "Ein israelisches Artilleriegeschoss hat einen Posten der UN-Beobachtertruppe UNDOF im Süden Syriens getroffen und vier Soldaten aus Nepal getötet; weitere wurden verletzt. Die israelische Armee spricht von einem Versehen und hat Artillerie- und Mörserfeuer in dem Gebiet ausgesetzt, Ministerpräsident Eisenkot ordnete eine Untersuchung an. Nepal und Syrien verlangen Aufklärung; der UN-Sicherheitsrat sollte am Donnerstag über die Verlängerung des UNDOF-Mandats um sechs Monate beraten.",
-          "source": "Cyprus Mail/Reuters (Beschuss von UN-Posten), 17.12.",
-          "url": "https://cyprus-mail.com/2026/12/17/deadly-israeli-strike-on-un-peacekeepers-in-syria-prompts-mounting-calls-for-probe"
+          "title": "Vier nepalesische UN-Blauhelme auf dem Golan getötet – Israel spricht von menschlichem Fehler",
+          "text": "Ein israelisches Artilleriegeschoss hat einen Posten der UN-Beobachtertruppe UNDOF im Süden Syriens getroffen und vier Soldaten aus Nepal getötet. Laut israelischen Medien ergab eine interne Untersuchung des Militärs, dass das Geschoss wegen eines menschlichen Fehlers mit zu hoher Geschwindigkeit abgefeuert wurde und den UN-Posten 1.440 Meter vom eigentlichen Ziel entfernt traf. Die Armee hat Artillerie- und Mörserfeuer in dem Gebiet ausgesetzt; Nepal und Syrien verlangen Aufklärung.",
+          "source": "ZDFheute (Newsticker: interne Untersuchung), 17.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
           "tag": "Ukraine · EU · Nato",
           "title": "22. Sanktionspaket der EU in Kraft – Nato-Hilfe für die Ukraine erreicht knapp 70 Mrd. €",
-          "text": "Die neuen EU-Sanktionen gegen Russland gelten seit Donnerstag; die Wirtschaftssanktionen wurden um drei Jahre bis Ende 2029 verlängert. Der ukrainische Präsident Selenskyj sprach in Brüssel mit Ratspräsident Costa, Kommissionspräsidentin von der Leyen und Nato-Generalsekretär Rutte; die Nato-Staaten haben ihr Jahresziel bei der Militärhilfe laut Rutte mit knapp 70 Mrd. € fast erreicht. Über neue große Finanzhilfen will die EU erst in der zweiten Januarhälfte beraten.",
-          "source": "ZDFheute (Newsticker: Sanktionen, Nato-Hilfe), 17.12.",
+          "text": "Die neuen EU-Sanktionen gegen Russland gelten seit Donnerstag; die Wirtschaftssanktionen wurden um drei Jahre bis Ende 2029 verlängert. Präsident Selenskyj sprach in Brüssel mit Ratspräsident Costa, Kommissionspräsidentin von der Leyen und Nato-Generalsekretär Rutte; die Nato-Staaten haben ihr Jahresziel bei der Militärhilfe laut Rutte mit knapp 70 Mrd. € fast erreicht. Selenskyj telefonierte zudem erstmals mit Israels neuem Ministerpräsidenten Eisenkot und lud ihn in die Ukraine ein.",
+          "source": "ZDFheute (Newsticker: Sanktionen, Nato-Hilfe, Telefonat), 17.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "Philippinen · EU · USA",
-          "title": "Senat enthebt Sara Duterte des Amtes – EU-Strafe von 1,91 Mrd. € gegen TikTok, US-Kongress für Importverbot chinesischer Autos",
-          "text": "Der philippinische Senat hat Vizepräsidentin Sara Duterte im Amtsenthebungsverfahren schuldig gesprochen; sie verliert ihr Amt und darf 2028 nicht für die Präsidentschaft kandidieren. Die EU-Kommission bestraft TikTok wegen des Suchtrisikos der App mit 1,91 Mrd. €, das Unternehmen will dagegen vorgehen. In den USA hat nach dem Senat auch das Repräsentantenhaus ein Import-, Verkaufs- und Bauverbot für chinesische Autos bis mindestens 2042 gebilligt; ob Trump unterschreibt, ist offen.",
-          "source": "KSAT/AP (Schuldspruch Duterte), 17.12.",
-          "url": "https://www.ksat.com/news/2026/12/17/philippine-senators-have-found-vice-president-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/"
+          "tag": "USA · Philippinen · EU",
+          "title": "Lutnick erwartet Anklage im Nvidia-Chipschmuggel-Fall, Trump entlässt UN-Vizebotschafterin – Duterte des Amtes enthoben, 1,91 Mrd. € Strafe gegen TikTok",
+          "text": "US-Handelsminister Howard Lutnick sagte in einer mehr als dreistündigen Senatsanhörung, im Fall mutmaßlich nach China umgeleiteter Nvidia-Chips stehe „sehr bald“ eine Anklage gegen eine frühere Managerin des Nvidia-Kunden Megaspeed bevor; Justizminister Blanche erklärte, ihm sei keine unmittelbar bevorstehende Anklage bekannt. Trump entließ die stellvertretende UN-Botschafterin Tammy Bruce. Der philippinische Senat sprach Vizepräsidentin Sara Duterte im Amtsenthebungsverfahren schuldig, die EU-Kommission bestraft TikTok wegen des Suchtrisikos der App mit 1,91 Mrd. €, und der US-Kongress billigte ein Importverbot für chinesische Autos bis mindestens 2042.",
+          "source": "Yahoo Finance (Lutnick-Anhörung), 17.12.",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
         }
       ]
     },
@@ -149,54 +149,54 @@
       "items": [
         {
           "tag": "Markt · Kurse · ETF-Abflüsse",
-          "title": "Bitcoin über 46.000 $, Ether bei knapp 1.500 $ – Short-Positionen liquidiert, ETF-Abflüsse den fünften Tag",
-          "text": "Bitcoin notierte um 21:37 Uhr MEZ bei 46.077 $ (+5,1 % in 24 Stunden, Spanne 43.724 bis 46.436 $), Ether bei 1.491 $ (+10,2 %, beide CoinGecko). Laut CoinGlass wurden binnen 24 Stunden Derivatepositionen über 502,9 Mio. $ liquidiert, rund 74 % davon Wetten auf fallende Kurse; der Fear-and-Greed-Index steht mit 8 von 100 weiter auf „extreme Angst“. Aus den US-Spot-Bitcoin-ETFs flossen am Mittwoch nach SoSoValue-Daten netto 281,6 Mio. $ ab, der fünfte Abflusstag in Folge und rund 1,06 Mrd. $ seit dem 10. Dezember; die Ether-ETFs verloren 12,0 Mio. $.",
-          "source": "CoinGecko (Bitcoin-Kurs, Abruf 21:37 Uhr MEZ), 17.12.",
+          "title": "Bitcoin fällt auf 45.180 $ zurück, Ether bei 1.447 $ – ETF-Daten für Donnerstag stehen noch aus",
+          "text": "Bitcoin notierte um 01:40 Uhr MEZ bei 45.180 $ (+1,9 % in 24 Stunden, Spanne 44.303 bis 46.436 $), Ether bei 1.447 $ (+5,8 %, Spanne 1.368 bis 1.501 $, beide CoinGecko); am Donnerstagabend hatten beide noch bei 46.077 $ und 1.491 $ gelegen. Aus den US-Spot-Bitcoin-ETFs flossen am Mittwoch nach SoSoValue-Daten netto 281,6 Mio. $ ab, der fünfte Abflusstag in Folge und rund 1,06 Mrd. $ seit dem 10. Dezember; Zahlen für Donnerstag lagen zum Stand dieser Übersicht noch nicht vor. Mitarbeiter der US-Börsenaufsicht SEC hatten am 16. Dezember erklärt, bestimmte dezentrale Kreditgeschäfte mit Krypto-Werten, die keine Wertpapiere sind, seien keine Wertpapiertransaktionen; die Erklärung ist nicht bindend.",
+          "source": "CoinGecko (Bitcoin-Kurs, Abruf 01:40 Uhr MEZ), 18.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Anstieg wird bislang vor allem von der Eindeckung von Short-Positionen und der Erholung der Technologiewerte getragen, nicht von ETF-Käufern. Ob die Abflussserie am Donnerstag endet, zeigen die Daten erst am Freitag."
+          "impact": "Die Erholung vom Donnerstag hat in der Nacht einen Teil ihrer Gewinne abgegeben; getragen wurde sie von der Eindeckung von Short-Positionen und der Tech-Rally, nicht von ETF-Käufern. Ob die Abflussserie endet, zeigen erst die Donnerstagsdaten."
         },
         {
-          "tag": "Aktien · Anleihen · Öl",
-          "title": "Wall Street vor Handelsschluss kräftig im Plus: Nasdaq über 4 %, Nvidia führt – Micron-Zahlen ab 22 Uhr",
-          "text": "Rund eine Stunde vor Handelsschluss lag der S&P 500 bei 7.193,72 Punkten (+3,15 %), der Nasdaq Composite bei 24.423,83 (+4,16 %) und der Dow Jones bei 48.945,21 (+2,15 %); Schlusskurse lagen zum Stand dieser Übersicht noch nicht vor. Nvidia gewann zeitweise 9 bis 12 % nach Berichten über einen möglichen Chipkauf von Anthropic im Umfang von rund 17 Mrd. $. Die Rendite zehnjähriger US-Staatsanleihen stieg auf 4,975 %, der Volatilitätsindex VIX fiel auf 20,25, Gold kostete 3.730,50 $. Robinhood hat eine nationale Treuhandbank-Lizenz beantragt, die Aktie legte rund 10 % zu. Micron berichtet um 22 Uhr MEZ (erwarteter Umsatz: 61,99 Mrd. $), Nike um 22:15 Uhr.",
-          "source": "Yahoo Finance (US-Handel, Stand ca. 21:05 Uhr MEZ), 17.12.",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-          "impact": "Die Erholung der Technologiewerte stützt die Risikostimmung und damit auch Krypto; fallen die Micron-Zahlen schwächer aus als erwartet, kann sich das nachbörslich umkehren. Renditen nahe 5 % und der teure Ölpreis bleiben Gegenwind."
+          "tag": "Aktien · Quartalszahlen",
+          "title": "Wall Street schließt kräftig im Plus: S&P 500 +3,2 %, Nasdaq +4,1 % – Micron übertrifft Erwartungen und fällt nachbörslich",
+          "text": "Der S&P 500 schloss am Donnerstag bei 7.196,60 Punkten (+3,19 %), der Nasdaq Composite bei 24.420,18 (+4,14 %) und der Dow Jones bei 48.973,79 (+2,21 %); Nvidia gewann 11,75 % auf 137,77 $, der Volatilitätsindex VIX fiel auf 20,38. Die Rendite zehnjähriger US-Staatsanleihen lag zuletzt bei rund 4,97 %, der Dollar-Index sank um 0,53 % auf 106,06. Micron meldete nach Börsenschluss 63,61 Mrd. $ Umsatz und 39,93 $ bereinigten Gewinn je Aktie (erwartet: rund 62,1 Mrd. $ und 38,40 $) und stellt für das laufende Quartal 68,0 Mrd. $ in Aussicht; die Aktie gab nachbörslich dennoch rund 5 % auf etwa 819 $ nach. Nike setzte 11,02 Mrd. $ um (−11 %, China −29 %) und verlor nachbörslich 2,2 %.",
+          "source": "The Company Chronicle (US-Schlusskurse), 17.12.",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026",
+          "impact": "Die Tech-Rally hat die Risikostimmung gestützt, wovon auch Krypto profitierte. Der nachbörsliche Rückgang bei Micron trotz starker Zahlen zeigt, dass die Erwartungen hoch sind; Renditen nahe 5 % bleiben Gegenwind für riskante Anlagen."
         },
         {
-          "tag": "Notenbanken · Europa",
-          "title": "EZB erhöht auf 2,75 % und hebt Inflationsprognose an – Bank of England hält überraschend still",
-          "text": "Die EZB hat den Einlagensatz wie erwartet von 2,50 auf 2,75 % angehoben und rechnet für 2027 nun mit 3,1 % Inflation (September: rund 2,5 %); das Ziel von 2,0 % sieht sie erst 2029 erreicht. Lagarde nannte keinen Zinspfad und sprach von hoher Unsicherheit; der Geldmarkt preist bis Juni 2027 laut Reuters noch rund 23 Basispunkte ein. Die Bank of England beließ ihren Leitzins mit 5 zu 4 Stimmen bei 4,00 %, obwohl die Märkte eine Erhöhung zu rund 74 % eingepreist hatten. Die Bank of Japan entscheidet am Freitag gegen 4 Uhr MEZ.",
-          "source": "aktiencheck.de (EZB-Beschluss, Projektionen), 17.12.",
-          "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-dezember-2026-ergebnis",
-          "impact": "Die EZB strafft weiter, signalisiert aber keinen festen Kurs; die Pause in London zeigt, dass der Zinsdruck nicht überall gleich hoch ist. Für riskante Anlagen bleibt das Umfeld mit steigenden Leitzinsen in Europa und den USA dennoch restriktiv."
+          "tag": "Notenbanken · Japan · Europa",
+          "title": "Bank of Japan entscheidet in der Nacht: Erhöhung auf 1,50 % erwartet – EZB bei 2,75 %, Bank of England hält still",
+          "text": "Die Bank of Japan beendet am Freitag ihre zweitägige Sitzung; laut einer Reuters-Umfrage erwarten Ökonomen eine Anhebung des Leitzinses von 1,25 auf 1,50 %, den höchsten Stand seit 31 Jahren. Japans Kern-Verbraucherpreise stiegen im November um 2,6 % zum Vorjahr nach 2,2 % im Oktober, wie erwartet. Die EZB hatte den Einlagensatz am Donnerstag auf 2,75 % angehoben und rechnet für 2027 nun mit 3,1 % Inflation; die Bank of England beließ ihren Leitzins mit 5 zu 4 Stimmen überraschend bei 4,00 %.",
+          "source": "Yahoo Finance/Reuters (Japan-Inflation, BoJ-Erwartung), 18.12.",
+          "url": "https://finance.yahoo.com/economy/policy/articles/japans-core-consumer-inflation-jumps-001213560.html",
+          "impact": "Eine Zinserhöhung in Japan verteuert Yen-Kredite, mit denen weltweit riskante Anlagen finanziert werden; fällt der Ausblick straffer aus als erwartet, kann das auch Krypto belasten. Zusammen mit EZB und Fed bleibt das Zinsumfeld restriktiv."
         },
         {
           "tag": "US-Daten · Fed",
           "title": "US-Erstanträge fallen auf 181.000 – Philadelphia-Fed-Index sinkt, Importpreise steigen",
-          "text": "Die Erstanträge auf Arbeitslosenhilfe sanken in der Woche bis 12. Dezember um 14.000 auf 181.000 und damit auf das Jahrestief; erwartet worden waren rund 194.000. Der Philadelphia-Fed-Index fiel im Dezember von 6,3 auf 2,3 Punkte (erwartet: 12,0), die Importpreise stiegen im November um 0,8 % statt des erwarteten Rückgangs um 0,4 %, die Baubeginne sanken um 7,1 % auf eine Jahresrate von 1,191 Mio. Am Markt sind laut dem Ökonomen Robin Brooks bis Ende des ersten Quartals 40 Basispunkte an Fed-Erhöhungen eingepreist.",
+          "text": "Die Erstanträge auf Arbeitslosenhilfe sanken in der Woche bis 12. Dezember um 14.000 auf 181.000 und damit auf das Jahrestief; erwartet worden waren rund 194.000. Der Philadelphia-Fed-Index fiel im Dezember von 6,3 auf 2,3 Punkte (erwartet: 12,0), die Importpreise stiegen im November um 0,8 % statt des erwarteten Rückgangs um 0,4 %, die Baubeginne sanken um 7,1 % auf eine Jahresrate von 1,191 Mio. Am Markt sind laut dem Ökonomen Robin Brooks bis Ende des ersten Quartals 40 Basispunkte an Fed-Erhöhungen eingepreist; am Freitag um 16 Uhr MEZ folgt die Verbraucherstimmung der Uni Michigan.",
           "source": "MLQ.ai (Erstanträge, Philadelphia-Fed), 17.12.",
           "url": "https://mlq.ai/news/us-jobless-claims-fall-to-181000-again-as-philly-fed-index-slips-to-23/",
           "impact": "Ein robuster Arbeitsmarkt und steigende Importpreise stützen die Erwartung weiterer Zinserhöhungen der Fed, was riskante Anlagen tendenziell belastet. Die schwächere Industrie- und Baukonjunktur spricht dagegen eher für Zurückhaltung."
         },
         {
           "tag": "Termin",
-          "title": "Do 17.12.: Micron und Nike, A100-Sperrung, Pilotenstreik",
-          "text": "Nach US-Börsenschluss legen Micron (22 Uhr MEZ, Telefonkonferenz 22:30 Uhr) und Nike (22:15 Uhr) Quartalszahlen vor. Die A100 ist an der Westendbrücke bis Freitag, 5 Uhr, voll gesperrt; seit 20 Uhr läuft ein Warnstreik der Piloten bei der DHL-Tochter EAT.",
-          "source": "",
-          "url": ""
-        },
-        {
-          "tag": "Termin",
           "title": "Fr 18.12.: Bank of Japan, Verfallstag, ETF-Daten, Berliner Verkehr",
-          "text": "Zinsentscheid der Bank of Japan (gegen 4 Uhr MEZ, erwartet wird eine Erhöhung auf 1,5 %), großer Verfallstag an den Börsen und die ETF-Flussdaten für Donnerstag. In Berlin Fahrradkorsos von 7:15 bis 8 Uhr, Demonstrationen am Werderschen Markt (13 bis 15 Uhr) und an der Torstraße (18 bis 20 Uhr); ab 21:45 Uhr bis Montag, 1:30 Uhr, keine S-Bahnen zwischen Halensee und Westend (Ersatzbusse für S41, S42, S46).",
+          "text": "Zinsentscheid der Bank of Japan (gegen 4 Uhr MEZ, erwartet wird eine Erhöhung auf 1,50 %), um 8 Uhr britische Einzelhandelsumsätze, um 13 Uhr Abrechnung der Dax-Kontrakte zum großen Verfall, um 16 Uhr Verbraucherstimmung der Uni Michigan; dazu die ETF-Flussdaten für Donnerstag. In Berlin A100-Sperrung bis 5 Uhr, Fahrradkorsos von 7:15 bis 8 Uhr, Demonstrationen am Werderschen Markt (13 bis 15 Uhr) und an der Torstraße (18 bis 20 Uhr); ab 21:45 Uhr bis Montag, 1:30 Uhr, keine S-Bahnen zwischen Halensee und Westend (Ersatzbusse für S41, S42, S46).",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "ab 20.12.: Eisenkot bei Trump, neue EZB-Sätze, Bernauer Straße, VW-Tarif, Berliner Koalitionsvertrag, GENIUS Act, Notenbanken",
-          "text": "Am Dienstag, 22. Dezember, trifft Israels Ministerpräsident Eisenkot Trump in Mar-a-Lago; am 23. Dezember treten die neuen EZB-Zinssätze in Kraft, bis Weihnachten soll die Bernauer Straße in Tegel wieder frei sein. Am 31. Dezember endet die Friedenspflicht bei VW, die dritte Tarifrunde ist für den 7. Januar geplant. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, am 10. Januar läuft die Zollpause zwischen den USA und China aus. Am 16. und 17. Januar wählt die SPD in Bremen ihre neue Spitze, am 18. Januar tritt in den USA der GENIUS Act für Stablecoins in Kraft. Die Fed tagt am 26./27. Januar, EZB und Bank of England entscheiden am 4. Februar; die BVG-Tarifverhandlungen beginnen am 11. Februar.",
+          "title": "20.–24.12.: Eisenkot bei Trump, neue EZB-Sätze, Bernauer Straße",
+          "text": "Am Dienstag, 22. Dezember, trifft Israels Ministerpräsident Eisenkot Trump in Mar-a-Lago; am 23. Dezember treten die neuen EZB-Zinssätze in Kraft, bis Weihnachten soll die Bernauer Straße in Tegel wieder frei sein.",
+          "source": "",
+          "url": ""
+        },
+        {
+          "tag": "Termin",
+          "title": "ab 31.12.: VW-Tarif, Berliner Koalitionsvertrag, GENIUS Act, Notenbanken",
+          "text": "Am 31. Dezember endet die Friedenspflicht bei VW, die dritte Tarifrunde ist für den 7. Januar geplant. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, am 10. Januar läuft die Zollpause zwischen den USA und China aus. Am 16. und 17. Januar wählt die SPD in Bremen ihre neue Spitze, am 18. Januar tritt in den USA der GENIUS Act für Stablecoins in Kraft. Die Fed tagt am 26./27. Januar, EZB und Bank of England entscheiden am 4. Februar; die BVG-Tarifverhandlungen beginnen am 11. Februar.",
           "source": "",
           "url": ""
         }

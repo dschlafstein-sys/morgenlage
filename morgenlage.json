@@ -1,206 +1,206 @@
 {
- "date": "Freitag, 18. Dezember 2026",
- "stand": "21:48",
- "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
- "tiles": [
-  {
-   "label": "Bitcoin",
-   "value": "45.601 $",
-   "change": "−1,0 % in 24 h (Abruf 18.12., ca. 21:40 MEZ · blockchain.com (45.601,00 $) · 16:40 Uhr: 44.996 $ · 11:40 Uhr: 44.235 $)",
-   "dir": "down"
-  },
-  {
-   "label": "Ether",
-   "value": "1.498 $",
-   "change": "+0,5 % in 24 h (Abruf 18.12., ca. 21:40 MEZ · blockchain.com (1.497,98 $) · 16:40 Uhr: 1.473 $ · 11:40 Uhr: 1.425 $)",
-   "dir": "up"
-  },
-  {
-   "label": "US-Leitzins (Fed)",
-   "value": "4,00–4,25 %",
-   "change": "+0,25 Punkte am 9.12. (Markt preist bis Ende des 1. Quartals 40 Basispunkte weitere Erhöhungen ein (Robin Brooks, 17.12.) · nächste Sitzung 26./27.1.2027)",
-   "dir": "warn"
-  },
-  {
-   "label": "US-Inflation (CPI)",
-   "value": "3,7 %",
-   "change": "−0,1 % zum Vormonat (Jahresrate November, veröffentlicht 10.12., 14:30 MEZ · Kernrate 2,9 % (Oktober: 2,6 %) · Inflationserwartung der Verbraucher auf ein Jahr: 3,5 % (Uni Michigan, 18.12.) · Ziel der Fed: 2,0 %)",
-   "dir": "warn"
-  }
- ],
- "brief": [
-  "Krypto und Märkte: Bitcoin stand gegen 21:40 Uhr bei 45.601 $ (−1,0 % in 24 Stunden), Ether bei 1.498 $ (+0,5 %). Die US-Bitcoin-ETFs verzeichneten am Donnerstag den sechsten Abflusstag in Folge (rund 89 Mio. $, zusammen etwa 1,15 Mrd. $), in die Ether-ETFs flossen rund 49 Mio. $. Der Dax schloss bei 25.464,88 Punkten (+1,15 %), die Wall Street lag am Rekord-Verfallstag rund 1,5 % im Plus; Brent schloss bei 90,02 $.",
-  "Politik heute: Der Bundesrat hat den Haushalt 2027 mit knapp 556 Mrd. € Ausgaben endgültig gebilligt, dazu Spritpreisbremse, Stromsteuersenkung und Zuckersteuer ab 2028; zwölf Länder stimmten für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens. Die designierten SPD-Vorsitzenden Schwesig und Heil bekannten sich zur Koalition. Die Bundesbank erwartet 2027 ein Wachstum von 1,1 % bei 3,2 % Inflation, der Bund übernimmt die Hälfte am Panzerbauer KNDS.",
-  "Welt und Berlin: Im Golf wurden binnen eines Tages mindestens acht Tanker getroffen, Außenminister forderten in Berlin eine diplomatische Lösung. Selenskyj sieht in den vereinbarten Feuerpausen zu Weihnachten und Neujahr eine „sehr gute Chance“ auf eine dauerhafte Waffenruhe; das Strafmaß gegen Luigi Mangione stand am Abend noch aus. In Berlin ist die Ringbahn zwischen Halensee und Westend bis Montagfrüh gesperrt, die BVG plant 2027 Investitionen von 313 Mio. € und Verdi fordert 7 % mehr Lohn."
- ],
- "sections": [
-  {
-   "id": "deutschland",
-   "title": "Deutschland",
-   "items": [
+  "date": "Samstag, 19. Dezember 2026",
+  "stand": "01:49",
+  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
+  "tiles": [
     {
-     "tag": "Bundesrat · Haushalt · Energie",
-     "title": "Bundesrat billigt Haushalt 2027, Spritpreisbremse, Stromsteuersenkung und Zuckersteuer",
-     "text": "Der Bundeshaushalt 2027 ist endgültig beschlossen: Die Ausgaben steigen um 31,4 Mrd. € auf knapp 556 Mrd. €, im Kernhaushalt ist eine Nettokreditaufnahme von rund 123 Mrd. € geplant. Die Stromsteuer sinkt vom 1. Januar bis Ende 2027 für alle Haushalte und Unternehmen auf das europäische Mindestmaß (Steuerausfall rund 5 Mrd. €); die Zuckersteuer auf gesüßte Getränke gilt ab 2028, Spirituosen werden ab 2027 um 20 % höher besteuert. Der Spritpreisdeckel soll am 6. Januar erstmals greifen, der Tankrabatt läuft Ende Dezember aus. Gebilligt wurden auch das Energiepaket mit EEG-Reform, die Pflegereform (Beitrag für Kinderlose steigt auf 4,5 %), die Reform der Nachrichtendienste und das Ende der Bonpflicht.",
-     "source": "Tagesspiegel/dpa (Bundesratsbeschlüsse), 18.12.",
-     "url": "https://www.tagesspiegel.de/politik/dpa-spritpreisdeckel-bis-zuckersteuer-diese-beschlusse-hat-der-bundesrat-bisher-gefasst-16425453.html"
+      "label": "Bitcoin",
+      "value": "46.157 $",
+      "change": "+2,1 % in 24 h (Abruf 19.12., ca. 01:45 MEZ · blockchain.com (46.157,00 $) · 18.12., 21:40 Uhr: 45.601 $ · 16:40 Uhr: 44.996 $)",
+      "dir": "up"
     },
     {
-     "tag": "Bundesrat · AfD",
-     "title": "Zwölf Länder stimmen für Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens",
-     "text": "Die Bund-Länder-Arbeitsgruppe soll ergebnisoffen prüfen und bis 1. November 2027 ein Ergebnis vorlegen. Bayern und Sachsen-Anhalt stimmten dagegen, Hessen und Sachsen enthielten sich; ob die Bundesregierung mitmacht, muss sie noch entscheiden. Innenminister Dobrindt will zunächst ein Urteil des Kölner Verwaltungsgerichts abwarten und schlägt ein Gremium aus sechs Richtern vor. Sachsen-Anhalts Ministerpräsident Ulrich Siegmund (AfD) lehnte das Vorhaben in seiner ersten Rede in der Länderkammer ab. Vizekanzler Klingbeil (SPD) strebt eine gemeinsame Position der Bundesregierung an und wertet Dobrindts Vorschlag als Abkehr von der bisherigen Haltung, nichts zu unternehmen.",
-     "source": "Ariva/dpa-AFX (Abstimmung, Dobrindt), 18.12.",
-     "url": "https://www.ariva.de/news/roundup-2-bundesrat-stimmt-fuer-arbeitsgruppe-zu-12246505"
+      "label": "Ether",
+      "value": "1.545 $",
+      "change": "+6,8 % in 24 h (Abruf 19.12., ca. 01:45 MEZ · blockchain.com (1.544,97 $) · 18.12., 21:40 Uhr: 1.498 $ · 16:40 Uhr: 1.473 $)",
+      "dir": "up"
     },
     {
-     "tag": "SPD · Bundestag · Innere Sicherheit",
-     "title": "Schwesig und Heil bekennen sich zur Koalition – Bundestag beschließt IP-Speicherung",
-     "text": "Die designierten SPD-Vorsitzenden Manuela Schwesig und Hubertus Heil stellten sich am Nachmittag im Willy-Brandt-Haus vor und bekannten sich zur Koalition mit der Union; die Frage nach einer Kanzlerkandidatur wies Schwesig als verfrüht zurück. Gewählt wird die neue Spitze auf dem Parteitag am 16. und 17. Januar in Bremen. Der Bundestag hat mit den Stimmen von Union und SPD beschlossen, dass Internetanbieter IP-Adressen künftig drei Monate lang speichern müssen; AfD, Grüne und Linke stimmten dagegen.",
-     "source": "City-News/dts (Schwesig und Heil), 18.12.",
-     "url": "https://www.city-news.de/schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-union/261232/"
+      "label": "US-Leitzins (Fed)",
+      "value": "4,00–4,25 %",
+      "change": "+0,25 Punkte am 9.12. (Markt preist für Januar rund 80 % Wahrscheinlichkeit einer weiteren Erhöhung um 0,25 Punkte ein, bis März 38,7 Basispunkte (CME FedWatch laut Newsquawk, 18.12.) · nächste Sitzung 26./27.1.2027)",
+      "dir": "warn"
     },
     {
-     "tag": "Börse · Konjunktur · Rüstung",
-     "title": "Dax schließt am Verfallstag bei 25.465 Punkten – Bundesbank hebt Prognose an, Bund übernimmt Hälfte an KNDS",
-     "text": "Der Dax ging mit 25.464,88 Punkten aus dem Handel, 1,15 % über dem Vortag (25.175,51); vorn lagen Infineon (+4,25 %) und Adidas (+3,11 %), MTU verlor 8,84 %. Die Bundesbank erwartet für 2027 ein Wachstum von 1,1 % (Juni-Prognose: 0,8 %), rechnet aber mit einem Anstieg der Inflation von 2,7 % in diesem auf 3,2 % im kommenden Jahr. Der Bund hat über die KfW die Hälfte des Panzerbauers KNDS übernommen, die andere Hälfte hält Frankreich. Das Briefporto steigt im Januar auf 1,15 € (bisher 0,95 €).",
-     "source": "ad-hoc-news (Dax-Schluss), 18.12.",
-     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-freitag-1-15-prozent-hoeher-nach-verfallstag/70687283"
+      "label": "US-Inflation (CPI)",
+      "value": "3,7 %",
+      "change": "−0,1 % zum Vormonat (Jahresrate November, veröffentlicht 10.12., 14:30 MEZ · Kernrate 2,9 % (Oktober: 2,6 %) · Inflationserwartung der Verbraucher auf ein Jahr: 3,5 % (Uni Michigan, 18.12.) · Ziel der Fed: 2,0 %)",
+      "dir": "warn"
     }
-   ]
-  },
-  {
-   "id": "berlin",
-   "title": "Berlin",
-   "items": [
+  ],
+  "brief": [
+    "Krypto und Märkte: Bitcoin stand gegen 01:45 Uhr bei 46.157 $ (+2,1 % in 24 Stunden), Ether bei 1.545 $ (+6,8 %). Die Wall Street schloss am Rekord-Verfallstag fest: S&P 500 7.301,33 Punkte (+1,46 %), Nasdaq +1,92 %, Dow +1,23 %; die zehnjährige US-Rendite lag bei 4,975 %. New-York-Fed-Chef Williams hält eine straffere Geldpolitik für nötig, der Markt preist für Januar mit rund 80 % eine weitere Zinserhöhung ein. ETF-Flusszahlen für Freitag lagen in der Nacht noch nicht vor.",
+    "Politik gestern: Der Bundesrat hat den Haushalt 2027 mit knapp 556 Mrd. € Ausgaben endgültig gebilligt, dazu Spritpreisbremse, Stromsteuersenkung und Zuckersteuer ab 2028; zwölf Länder stimmten für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens. Die designierten SPD-Vorsitzenden Schwesig und Heil bekannten sich zur Koalition. Das Kabinett beschloss eine Nullrunde bei der Grundsicherung bis Mitte 2028, die Bundesbank erwartet 2027 ein Wachstum von 1,1 % bei 3,2 % Inflation.",
+    "Welt und Berlin: Luigi Mangione ist in New York zu mehr als 35 Jahren Haft verurteilt worden. Im Golf wurden binnen eines Tages mindestens acht Tanker getroffen, die Huthi meldeten Angriffe auf saudische Energieanlagen. Selenskyj hat mit Trump über eine Verlängerung der Feiertags-Feuerpausen über den 8. Januar hinaus gesprochen; Frankreichs Regierung brachte den Haushalt 2027 nach 14 Misstrauensvoten durch. In Berlin ist die Ringbahn zwischen Halensee und Westend bis Montagfrüh gesperrt."
+  ],
+  "sections": [
     {
-     "tag": "S-Bahn · Verkehr",
-     "title": "Ringbahn zwischen Halensee und Westend bis Montagfrüh gesperrt – nach Brand am Hackeschen Markt noch Einschränkungen",
-     "text": "Seit Freitag, 21:45 Uhr, fahren nach der angekündigten Sperrung bis Montag, 1:30 Uhr, zwischen Halensee und Westend keine S-Bahnen (Ersatzbusse für S41, S42, S46). Der Brand eines Schaltschranks unter den S-Bahn-Bögen am Hackeschen Markt (Alarm gegen 13:25 Uhr, niemand verletzt) hatte die Stadtbahn stundenlang lahmgelegt; am frühen Abend (Stand 18:50 Uhr) fuhr die S5 nur bis Warschauer Straße und die S75 nur zwischen Wartenberg und Lichtenberg, die S-Bahn rechnete auch für den Abend mit Verspätungen und Ausfällen. Die Polizei ermittelt zur Brandursache. Die Bernauer Straße in Tegel bleibt nach einem Wasserschaden bis Weihnachten gesperrt.",
-     "source": "Tagesspiegel (Brand am Hackeschen Markt, Stand 18:50 Uhr), 18.12.",
-     "url": "https://www.tagesspiegel.de/berlin/brand-auf-der-strecke-am-hackeschen-markt-berliner-s-bahn-zwischen-ostbahnhof-und-friedrichstrasse-eingeschrankt-16427546.html"
+      "id": "deutschland",
+      "title": "Deutschland",
+      "items": [
+        {
+          "tag": "Bundesrat · Haushalt · Energie",
+          "title": "Bundesrat billigt Haushalt 2027, Spritpreisbremse, Stromsteuersenkung und Zuckersteuer",
+          "text": "Der Bundeshaushalt 2027 ist endgültig beschlossen: Die Ausgaben steigen um 31,4 Mrd. € auf knapp 556 Mrd. €, im Kernhaushalt ist eine Nettokreditaufnahme von rund 123 Mrd. € geplant. Die Stromsteuer sinkt vom 1. Januar bis Ende 2027 für alle Haushalte und Unternehmen auf das europäische Mindestmaß (Steuerausfall rund 5 Mrd. €); die Zuckersteuer auf gesüßte Getränke gilt ab 2028, Spirituosen werden ab 2027 um 20 % höher besteuert. Der Spritpreisdeckel soll am 6. Januar erstmals greifen, der Tankrabatt läuft Ende Dezember aus. Gebilligt wurden auch das Energiepaket mit EEG-Reform, die Pflegereform (Beitrag für Kinderlose steigt auf 4,5 %), die Widerspruchsregelung bei der Organspende (voraussichtlich ab 2030), die Reform der Nachrichtendienste und das Ende der Bonpflicht.",
+          "source": "Tagesspiegel/dpa (Bundesratsbeschlüsse), 18.12.",
+          "url": "https://www.tagesspiegel.de/politik/dpa-spritpreisdeckel-bis-zuckersteuer-diese-beschlusse-hat-der-bundesrat-bisher-gefasst-16425453.html"
+        },
+        {
+          "tag": "Bundesrat · AfD",
+          "title": "Zwölf Länder stimmen für Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens",
+          "text": "Die Bund-Länder-Arbeitsgruppe soll ergebnisoffen prüfen und bis 1. November 2027 ein Ergebnis vorlegen. Bayern und Sachsen-Anhalt stimmten dagegen, Hessen und Sachsen enthielten sich; ob die Bundesregierung mitmacht, muss sie noch entscheiden. Innenminister Dobrindt will zunächst ein Urteil des Kölner Verwaltungsgerichts abwarten und schlägt ein Gremium aus sechs Richtern vor. Sachsen-Anhalts Ministerpräsident Ulrich Siegmund (AfD) lehnte das Vorhaben in seiner ersten Rede in der Länderkammer ab. Vizekanzler Klingbeil (SPD) strebt eine gemeinsame Position der Bundesregierung an und wertet Dobrindts Vorschlag als Abkehr von der bisherigen Haltung, nichts zu unternehmen.",
+          "source": "Ariva/dpa-AFX (Abstimmung, Dobrindt), 18.12.",
+          "url": "https://www.ariva.de/news/roundup-2-bundesrat-stimmt-fuer-arbeitsgruppe-zu-12246505"
+        },
+        {
+          "tag": "SPD · Kabinett · Innere Sicherheit",
+          "title": "Schwesig und Heil bekennen sich zur Koalition – Kabinett beschließt Nullrunde bei der Grundsicherung bis Mitte 2028",
+          "text": "Die designierten SPD-Vorsitzenden Manuela Schwesig und Hubertus Heil stellten sich im Willy-Brandt-Haus vor und bekannten sich zur Koalition mit der Union; die Frage nach einer Kanzlerkandidatur wies Schwesig als verfrüht zurück. Gewählt wird die neue Spitze auf dem Parteitag am 16. und 17. Januar in Bremen. Das Kabinett hat einen Gesetzentwurf beschlossen, nach dem die Regelsätze bei Grundsicherung und Sozialhilfe bis Mitte 2028 unverändert bleiben; die Neuberechnung zum Januar 2027 hätte laut Sozialministerium überwiegend niedrigere Beträge ergeben. Der Bundestag beschloss mit den Stimmen von Union und SPD, dass Internetanbieter IP-Adressen künftig drei Monate lang speichern müssen.",
+          "source": "City-News/dts (Schwesig und Heil), 18.12.",
+          "url": "https://www.city-news.de/schwesig-und-heil-bekennen-sich-zur-koalition-mit-der-union/261232/"
+        },
+        {
+          "tag": "Börse · Konjunktur · Unternehmen",
+          "title": "Dax schließt am Verfallstag bei 25.465 Punkten – Bundesbank hebt Prognose an, Bund übernimmt Hälfte an KNDS",
+          "text": "Der Dax ging mit 25.464,88 Punkten aus dem Handel, 1,15 % über dem Vortag; vorn lagen Infineon (+4,25 %) und Adidas (+3,11 %), MTU verlor 8,84 %. Die Bundesbank erwartet für 2027 ein Wachstum von 1,1 % (Juni-Prognose: 0,8 %), rechnet aber mit einem Anstieg der Inflation von 2,7 % in diesem auf 3,2 % im kommenden Jahr. Im Oktober wurden 22.500 Wohnungen genehmigt, 13,5 % mehr als ein Jahr zuvor. Der Bund hat über die KfW die Hälfte des Panzerbauers KNDS übernommen; die Techniker Krankenkasse und die HEK wollen zum 1. Juli 2027 fusionieren (zusammen rund 13,2 Mio. Versicherte). Das Briefporto steigt im Januar auf 1,15 € (bisher 0,95 €).",
+          "source": "ad-hoc-news (Dax-Schluss), 18.12.",
+          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-freitag-1-15-prozent-hoeher-nach-verfallstag/70687283"
+        }
+      ]
     },
     {
-     "tag": "Senat · Koalition",
-     "title": "Wegner hält Rot-Grün-Rot nicht für ausgemacht und kündigt für den Fall des Scheiterns Sondierungen an",
-     "text": "Der Regierende Bürgermeister Kai Wegner (CDU) sagte der dpa, die CDU werde SPD und Grüne zu Gesprächen einladen, falls die Koalitionsverhandlungen scheitern oder die SPD-Basis ein von der Linken geführtes Bündnis ablehnt. Linke, Grüne und SPD verhandeln seit 2. November und wollen den Vertrag bis Anfang Januar fertig haben, danach befragen alle drei Parteien ihre Mitglieder. Laut Tagesspiegel streiten die Verhandler unter anderem über eine Zivilklausel und die Innenpolitik.",
-     "source": "t-online/dpa (Wegner), 18.12.",
-     "url": "https://berlin.t-online.de/region/berlin/id_101583568/plan-b-wie-berlin-cdu-steht-bereit-falls-spd-basis-nein-zu-eralp-sagt.html"
+      "id": "berlin",
+      "title": "Berlin",
+      "items": [
+        {
+          "tag": "S-Bahn · Verkehr",
+          "title": "Ringbahn zwischen Halensee und Westend bis Montagfrüh gesperrt – Stadtbahn nach Brand am Hackeschen Markt stundenlang gestört",
+          "text": "Seit Freitag, 21:45 Uhr, fahren nach der angekündigten Sperrung bis Montag, 1:30 Uhr, zwischen Halensee und Westend keine S-Bahnen (Ersatzbusse für S41, S42, S46). Der Brand eines Schaltschranks unter den S-Bahn-Bögen am Hackeschen Markt (Alarm gegen 13:25 Uhr, 30 Einsatzkräfte, niemand verletzt) hatte den Verkehr der Linien S3, S5, S7 und S9 zwischen Ostbahnhof und Friedrichstraße stundenlang eingeschränkt; laut S-Bahn kam es auch am Abend noch zu Verspätungen und Ausfällen (Stand 21:50 Uhr). Die Polizei ermittelt zur Brandursache. Die Bernauer Straße in Tegel bleibt nach einem Wasserschaden bis Weihnachten gesperrt.",
+          "source": "Tagesspiegel (Brand am Hackeschen Markt, Stand 21:50 Uhr), 18.12.",
+          "url": "https://www.tagesspiegel.de/berlin/brand-auf-der-strecke-am-hackeschen-markt-berliner-s-bahn-zwischen-ostbahnhof-und-friedrichstrasse-eingeschrankt-16427546.html"
+        },
+        {
+          "tag": "Senat · Koalition",
+          "title": "Wegner hält Rot-Grün-Rot nicht für ausgemacht und kündigt für den Fall des Scheiterns Sondierungen an",
+          "text": "Der Regierende Bürgermeister Kai Wegner (CDU) sagte der dpa, die CDU werde SPD und Grüne zu Gesprächen einladen, falls die Koalitionsverhandlungen scheitern oder die SPD-Basis ein von der Linken geführtes Bündnis ablehnt. Linke, Grüne und SPD verhandeln seit 2. November und wollen den Vertrag bis Anfang Januar fertig haben, danach befragen alle drei Parteien ihre Mitglieder. Laut Tagesspiegel streiten die Verhandler unter anderem über eine Zivilklausel und die Innenpolitik.",
+          "source": "t-online/dpa (Wegner), 18.12.",
+          "url": "https://berlin.t-online.de/region/berlin/id_101583568/plan-b-wie-berlin-cdu-steht-bereit-falls-spd-basis-nein-zu-eralp-sagt.html"
+        },
+        {
+          "tag": "Polizei · Rigaer Straße",
+          "title": "Rigaer Straße 94: Anwältin wirft Wachschutz Übergriffe vor – Eigentümeranwalt weist das zurück",
+          "text": "Nach der Teilräumung des Hauses in Friedrichshain sagte die Anwältin von Bewohnern, Wachleute ließen weder sie noch Mieter in das Haus und schüchterten Bewohner ein; die Polizei greife kaum ein. Der Anwalt der Eigentümerfirma nannte die Vorwürfe größtenteils falsch und verwies auf beschädigte Autos von Sicherheitsleuten. Zuvor hatten sich Nachbarn in einem offenen Brief an Bezirksamt und Polizei über Einschüchterungsversuche und den mehrtägigen Polizeieinsatz beklagt.",
+          "source": "Tagesspiegel/dpa (Vorwürfe und Erwiderung), 18.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-anwaltin-wirft-wachschutz-ubergriffe-in-der-rigaer-strasse-in-berlin-vor-16427147.html"
+        },
+        {
+          "tag": "BVG · Tarif · U6",
+          "title": "BVG will 2027 rund 313 Mio. € in Tunnel und Gleise stecken – U6 nach Alt-Tegel verzögert sich, Verdi fordert 7 % mehr Lohn",
+          "text": "Die BVG plant für 2027 Infrastrukturausgaben von 313 Mio. €, etwa ein Drittel mehr als 2025 (236 Mio. €), und will bis zu 100 zusätzliche Fachkräfte einstellen. Bei der seit November 2022 gesperrten U6 nach Alt-Tegel räumt sie mögliche Versäumnisse ein; der zuletzt genannte Termin zum Schuljahresbeginn 2027/28 kann sich verschieben. Verdi fordert für die Beschäftigten 7 % mehr Lohn, mindestens 250 € im Monat; die Friedenspflicht endet an Silvester, verhandelt wird erstmals am 11. Februar.",
+          "source": "berlin.de/dpa (BVG-Pläne 2027, U6), 18.12.",
+          "url": "https://www.berlin.de/aktuelles/10827575-958090-bvg-will-2027-schwerpunkt-auf-infrastruk.html"
+        }
+      ]
     },
     {
-     "tag": "Polizei · Rigaer Straße",
-     "title": "Rigaer Straße 94: Anwältin wirft Wachschutz Übergriffe vor – Eigentümeranwalt weist das zurück",
-     "text": "Nach der Teilräumung des Hauses in Friedrichshain sagte die Anwältin von Bewohnern, Wachleute ließen weder sie noch Mieter in das Haus und schüchterten Bewohner ein; die Polizei greife kaum ein. Der Anwalt der Eigentümerfirma nannte die Vorwürfe größtenteils falsch und verwies auf beschädigte Autos von Sicherheitsleuten. Zuvor hatten sich Nachbarn in einem offenen Brief an Bezirksamt und Polizei über Einschüchterungsversuche und den mehrtägigen Polizeieinsatz beklagt.",
-     "source": "Tagesspiegel/dpa (Vorwürfe und Erwiderung), 18.12.",
-     "url": "https://www.tagesspiegel.de/berlin/dpa-anwaltin-wirft-wachschutz-ubergriffe-in-der-rigaer-strasse-in-berlin-vor-16427147.html"
+      "id": "welt",
+      "title": "Welt",
+      "items": [
+        {
+          "tag": "USA · Justiz",
+          "title": "Mehr als 35 Jahre Haft für Luigi Mangione – Prozess im Staat New York soll am 9. Februar beginnen",
+          "text": "Bundesrichterin Margaret Garnett hat Mangione wegen der tödlichen Schüsse auf UnitedHealthcare-Chef Brian Thompson zu mehr als 35 Jahren Gefängnis verurteilt und blieb damit über dem Rahmen der Strafzumessungsrichtlinien; politisch oder ideologisch motivierte Attentate seien nicht hinnehmbar, sagte sie. Die Staatsanwaltschaft und Thompsons Familie hatten lebenslange Haft gefordert, die Verteidigung höchstens 25 Jahre. Mangione hatte sich im August der Nachstellung schuldig bekannt. Vor einem Gericht des Bundesstaats New York soll am 9. Februar ein Prozess wegen Mordes und Waffendelikten beginnen; dort plädiert er auf nicht schuldig.",
+          "source": "Texas Public Radio/NPR (Urteil), 18.12.",
+          "url": "https://www.tpr.org/criminal-justice/2026-12-18/federal-judge-sentences-luigi-mangione-to-35-years-in-prison"
+        },
+        {
+          "tag": "Golf · Iran · Öl",
+          "title": "Acht Tanker an einem Tag getroffen – Huthi melden Angriffe auf saudische Energieanlagen, Außenminister fordern Diplomatie",
+          "text": "Im Golf wurden binnen 24 Stunden mindestens acht Tanker getroffen, so viele wie an keinem Tag seit Kriegsbeginn am 28. Februar. Irans Revolutionsgarden sprechen von Minentreffern auf nicht genehmigten Routen, das US-Zentralkommando weist das zurück. Die Huthi erklärten am Freitag, Öl- und Gasanlagen sowie Kraftwerke in Saudi-Arabien angegriffen zu haben, darunter in Riad und Dschisan; eine saudische Bestätigung gab es zunächst nicht. Irans Außenminister Araghtschi sagte, mit den USA würden Botschaften ausgetauscht, ernsthafte Verhandlungen gebe es aber nicht. Brent schloss laut CNBC bei 90,02 $, auf Wochensicht legten die Ölpreise mehr als 5 % zu. In Berlin riefen Außenminister aus Europa und der Region zu einer diplomatischen Lösung auf.",
+          "source": "CNBC (Ölpreise, Tankerangriffe), 18.12.",
+          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+        },
+        {
+          "tag": "Ukraine · Russland · EU",
+          "title": "Selenskyj spricht mit Trump über Verlängerung der Feiertags-Feuerpausen – „sehr gute Chance“ auf dauerhafte Waffenruhe",
+          "text": "Der ukrainische Präsident sagte nach einem Gespräch mit Trump, er habe vorgeschlagen, die Feuerpausen über den 8. Januar hinaus zu verlängern, damit die Kämpfe nicht wieder aufflammen; vereinbart ist das nicht. Die Ukraine will alle drei Feuerpausen zu Weihnachten, Neujahr und dem orthodoxen Weihnachtsfest vollständig einhalten; die erste beginnt am 24. Dezember. In der Nacht zum Freitag war die Krim-Brücke angegriffen und laut dem von Moskau eingesetzten Verwalter Aksjonow vorübergehend gesperrt worden. Die EU eröffnete die Verhandlungen über die beiden letzten Themenblöcke des ukrainischen Beitritts.",
+          "source": "Yahoo News/Ukrajinska Prawda (Gespräch mit Trump), 18.12.",
+          "url": "https://www.yahoo.com/news/politics/articles/zelenskyy-discusses-trump-truce-christmas-144800679.html"
+        },
+        {
+          "tag": "Frankreich · EU · Philippinen",
+          "title": "Frankreichs Regierung bringt Haushalt 2027 nach 14 Misstrauensvoten durch – EU verhängt 1,91 Mrd. € Strafe gegen TikTok",
+          "text": "Das Kabinett von Premierminister Sébastien Lecornu überstand am späten Abend vier weitere Misstrauensvoten und räumte damit die letzte Hürde für den Etat aus dem Weg; möglich war das laut ZDF nur durch Zugeständnisse an den Rassemblement National. Frankreichs Staatsschulden stiegen im dritten Quartal auf 119,6 % der Wirtschaftsleistung (3,63 Billionen €). Die EU-Kommission hat TikTok wegen suchtfördernder Gestaltung zu 1,91 Mrd. € verurteilt, der bisher höchsten Strafe nach dem Digital Services Act. Auf den Philippinen hat der Senat Vizepräsidentin Sara Duterte des Amtes enthoben.",
+          "source": "ZDFheute (Newsticker: Frankreich, Duterte), 18.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        },
+        {
+          "tag": "Türkei · UN · Italien",
+          "title": "Türkei will russische S-400 aufgeben, um US-Kampfjets zu kaufen – UN strecken Unifil-Abzug, 14 Tote vor Lampedusa",
+          "text": "Verteidigungsminister Yaşar Güler bestätigte im Parlament, dass die Türkei ihre russischen Raketenabwehrsysteme abgeben will; der Kauf hatte 2019 zum Ausschluss aus dem F-35-Programm geführt, laut Erdoğan laufen Gespräche über einen Verkauf an Indonesien oder Russland. Der UN-Sicherheitsrat beschloss mit 13 Stimmen bei Enthaltung Russlands und Chinas, die Blauhelme 2027 schrittweise aus dem Libanon abzuziehen. Vor Lampedusa prallte ein Schlauchboot mit Migranten gegen Felsen, mindestens 14 Menschen starben, 32 überlebten. In Serbien stieg die Zahl der Toten nach der Explosion in einer Sprengstofffabrik bei Belgrad am 12. Dezember auf 16.",
+          "source": "ZDFheute (Newsticker: Türkei, Unifil, Lampedusa, Serbien), 18.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        }
+      ]
     },
     {
-     "tag": "BVG · Tarif · U6",
-     "title": "BVG will 2027 rund 313 Mio. € in Tunnel und Gleise stecken – U6 nach Alt-Tegel verzögert sich, Verdi fordert 7 % mehr Lohn",
-     "text": "Die BVG plant für 2027 Infrastrukturausgaben von 313 Mio. €, etwa ein Drittel mehr als 2025 (236 Mio. €), und will bis zu 100 zusätzliche Fachkräfte einstellen. Bei der seit November 2022 gesperrten U6 nach Alt-Tegel räumt sie mögliche Versäumnisse ein; der zuletzt genannte Termin zum Schuljahresbeginn 2027/28 kann sich verschieben. Verdi fordert für die Beschäftigten 7 % mehr Lohn, mindestens 250 € im Monat; die Friedenspflicht endet an Silvester, verhandelt wird erstmals am 11. Februar.",
-     "source": "berlin.de/dpa (BVG-Pläne 2027, U6), 18.12.",
-     "url": "https://www.berlin.de/aktuelles/10827575-958090-bvg-will-2027-schwerpunkt-auf-infrastruk.html"
+      "id": "krypto",
+      "title": "Krypto & Finanzen",
+      "items": [
+        {
+          "tag": "Markt · Kurse · ETF-Flüsse",
+          "title": "Bitcoin steigt in der Nacht über 46.000 $, Ether legt fast 7 % zu – ETF-Zahlen für Freitag stehen noch aus",
+          "text": "Bitcoin notierte gegen 01:45 Uhr MEZ bei 46.157 $ (+2,1 % in 24 Stunden, blockchain.com) nach 45.601 $ am Freitagabend; Ether stand bei 1.545 $ (+6,8 %). Für Freitag hatte Farside in der Nacht noch keine vollständigen Flusszahlen der US-Spot-Bitcoin-ETFs veröffentlicht; bis Donnerstag waren an sechs Handelstagen in Folge zusammen rund 1,15 Mrd. $ abgeflossen (Donnerstag: 89,4 Mio. $), in die Ether-ETFs flossen am Donnerstag rund 49 Mio. $. Ether hat Tethers USDT bei der Marktkapitalisierung wieder überholt (176,3 gegenüber 171,6 Mrd. $, Stand Freitagnachmittag). Der Fear-&-Greed-Index stand am Freitag bei 10 von 100; am 25. Dezember verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
+          "impact": "Bitcoin hat mit der festen Wall Street das Tagesminus aufgeholt und liegt wieder nahe dem Donnerstagshoch von 46.444 $; Ether zeigt sich deutlich stärker. Ob die Abflussserie der Bitcoin-ETFs am Freitag geendet hat, ist noch offen, die Stimmung bleibt im Bereich extremer Angst. Am Wochenende ist der Handel dünner, Ausschläge können größer ausfallen.",
+          "source": "blockchain.com (Bitcoin-Kurs, Abruf ca. 01:45 Uhr MEZ), 19.12.",
+          "url": "https://www.blockchain.com/prices/btc"
+        },
+        {
+          "tag": "Aktien · Anleihen · Verfallstag",
+          "title": "Wall Street schließt am Rekord-Verfallstag fest: S&P 500 +1,46 %, Nasdaq +1,92 % – Wochenplus von 3,3 und 5,5 %",
+          "text": "Der S&P 500 schloss bei 7.301,33 Punkten (+1,46 %), der Nasdaq Composite bei 24.888,18 (+1,92 %) und der Dow Jones bei 49.574,63 (+1,23 %); auf Wochensicht gewannen sie 3,33 %, 5,51 % und 1,19 %. Micron verlor trotz starker Zahlen 6,2 %, Nike 6,7 %, der Halbleiterindex kam nur 0,1 % voran. Die Rendite zehnjähriger US-Staatsanleihen lag zum Schluss bei 4,975 %, die zweijähriger bei 4,813 %; der Volatilitätsindex VIX fiel auf 17,39, den tiefsten Schluss seit 4. November. Am Freitag verfielen Optionen im Volumen von rund 7,6 Billionen $. Die US-Regierung setzte nach dem Nvidia-Schmuggelskandal 47 weitere Firmen auf ihre Exportkontrollliste.",
+          "impact": "Die Risikobereitschaft ist zum Wochenschluss gestiegen, was Bitcoin und vor allem Ether am Abend gestützt hat. Renditen knapp unter 5 % und ein fester Dollar bleiben Gegenwind für riskante Anlagen.",
+          "source": "WTAQ/Reuters (US-Schlusskurse), 18.12.",
+          "url": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
+        },
+        {
+          "tag": "Fed · US-Daten",
+          "title": "New-York-Fed-Chef Williams: Geldpolitik muss restriktiver werden – Verbraucherstimmung steigt auf 56,4 Punkte",
+          "text": "John Williams sagte dem Sender CNBC, die Nachfrage trage zunehmend zur Inflation bei, der Ausblick spreche für höhere Zinsen; für 2027 erwartet er rund 2,5 % Wachstum. Am Terminmarkt ist für die Sitzung am 26./27. Januar eine Erhöhung um 0,25 Punkte zu rund 80 % eingepreist. Der Index der Universität Michigan stieg im Dezember nach endgültigen Zahlen auf 56,4 Punkte (November: 51,5); die Inflationserwartungen blieben bei 3,5 % auf ein Jahr. Als nächste wichtige Zahl folgt am Mittwoch der PCE-Preisindex.",
+          "impact": "Ein stimmberechtigtes Fed-Mitglied bestätigt die Erwartung weiterer Erhöhungen, was riskante Anlagen tendenziell belastet. Dass die Märkte am Freitag trotzdem stiegen, zeigt, dass ein Schritt im Januar weitgehend eingepreist ist; die PCE-Daten am Mittwoch sind der nächste Test.",
+          "source": "Newsquawk (Williams, FedWatch, Daten), 18.12.",
+          "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-continue-to-rebound-while-dollar-jumps-on-quad-witching"
+        },
+        {
+          "tag": "Notenbanken · Japan · Regulierung",
+          "title": "Bank of Japan erhöht Leitzins auf 1,5 % – SEC-Stab: bestimmte DeFi-Kreditpools fallen nicht unter das Wertpapierrecht",
+          "text": "Die Bank of Japan hat ihren Leitzins am Freitag mit 7 zu 2 Stimmen von rund 1,25 auf rund 1,5 % angehoben, den höchsten Stand seit 31 Jahren; der Schritt gilt ab 21. Dezember, ein weiterer im März ist am Markt zu 60 % eingepreist. Die Abteilung für Unternehmensfinanzierung der US-Börsenaufsicht SEC erklärte am 16. Dezember, erlaubnisfreie Kreditpools für Kryptowerte, die selbst keine Wertpapiere sind, seien kein Wertpapierangebot; die Stellungnahme ist keine verbindliche Regel und klammert unter anderem das Investmentgesellschaftsrecht aus. Japans drei größte Banken wollen laut KuCoin-Marktbericht bis Ende März 2027 einen gemeinsamen Yen-Stablecoin herausgeben.",
+          "impact": "Die japanische Erhöhung war erwartet, ein abrupter Abbau yenfinanzierter Positionen blieb aus. Die SEC-Stellungnahme verringert die Rechtsunsicherheit für Kreditprotokolle auf Ethereum und gilt als ein Grund für die relative Stärke von Ether in dieser Woche; rechtlich bindend ist sie nicht.",
+          "source": "MLQ.ai (BoJ-Entscheidung), 18.12.",
+          "url": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/"
+        },
+        {
+          "tag": "Termin",
+          "title": "Sa 19.12.: Jahrestag Breitscheidplatz, Ringbahn-Sperrung, ETF-Zahlen",
+          "text": "Der Anschlag auf dem Berliner Breitscheidplatz jährt sich zum zehnten Mal. Zwischen Halensee und Westend fahren bis Montag, 1:30 Uhr, keine S-Bahnen (Ersatzbusse für S41, S42, S46). Die US-Börsen sind am Wochenende geschlossen, Krypto wird durchgehend gehandelt; die ETF-Flusszahlen für Freitag stehen noch aus.",
+          "source": "",
+          "url": ""
+        },
+        {
+          "tag": "Termin",
+          "title": "20.–25.12.: Handball-EM-Finale, neuer BoJ-Zins, Eisenkot bei Trump, PCE-Daten, Feuerpause, Optionsverfall",
+          "text": "Am Sonntag, 20. Dezember, spielen die deutschen Handballerinnen im EM-Finale. Am Montag, 21. Dezember, tritt der japanische Leitzins von 1,5 % in Kraft. Am Dienstag, 22. Dezember, trifft Israels Ministerpräsident Eisenkot Trump in Mar-a-Lago. Am Mittwoch, 23. Dezember, kommt der US-PCE-Preisindex und es gelten die neuen EZB-Zinssätze (Einlagensatz 2,75 %); bis Weihnachten soll die Bernauer Straße in Tegel wieder frei sein. Am 24. Dezember beginnt die erste Feuerpause in der Ukraine, am 25. Dezember verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
+          "source": "",
+          "url": ""
+        },
+        {
+          "tag": "Termin",
+          "title": "ab 31.12.: Stromsteuer, Porto, Spritpreisdeckel, SPD-Parteitag, GENIUS Act, Notenbanken",
+          "text": "Am 31. Dezember endet die Friedenspflicht bei VW und bei der BVG und der Tankrabatt läuft aus. Ab 1. Januar sinkt die Stromsteuer, der Standardbrief kostet 1,15 €; am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, am 6. Januar soll der Spritpreisdeckel erstmals greifen. Am 10. Januar läuft die Zollpause zwischen den USA und China aus, am 16. und 17. Januar wählt die SPD in Bremen ihre neue Spitze, am 18. Januar tritt in den USA der GENIUS Act für Stablecoins in Kraft. Die Fed tagt am 26./27. Januar, EZB und Bank of England entscheiden am 4. Februar; am 9. Februar soll der Mordprozess gegen Luigi Mangione im Staat New York beginnen.",
+          "source": "",
+          "url": ""
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "welt",
-   "title": "Welt",
-   "items": [
-    {
-     "tag": "Golf · Iran · Öl",
-     "title": "Acht Tanker an einem Tag getroffen – Brent schließt über 90 $, Außenminister fordern in Berlin Diplomatie",
-     "text": "Im Golf wurden binnen 24 Stunden mindestens acht Tanker getroffen, so viele wie an keinem Tag seit Kriegsbeginn am 28. Februar; betroffen waren auch Schiffe nahe Basra und vor den Emiraten im Golf von Oman. Irans Revolutionsgarden sprechen von Minentreffern auf nicht genehmigten Routen, das US-Zentralkommando weist das zurück. Brent schloss am Freitag 36 Cent höher bei 90,02 $, WTI gab 26 Cent auf 81,25 $ nach; auf Wochensicht legten die Ölpreise mehr als 5 % zu. In Berlin riefen Außenminister aus Europa und der Region, darunter Wadephul, zu einer diplomatischen Lösung auf.",
-     "source": "CNBC (Ölpreise, Tankerangriffe), 18.12.",
-     "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-    },
-    {
-     "tag": "Ukraine · Russland · EU",
-     "title": "Selenskyj sieht „sehr gute Chance“ auf dauerhafte Waffenruhe – Krim-Brücke nach Angriff zeitweise gesperrt",
-     "text": "Der ukrainische Präsident sagte am Freitagabend, die für Weihnachten und Neujahr vereinbarten Feuerpausen böten Gelegenheiten für eine dauerhafte Waffenruhe, wenn Russland das wolle. In der Nacht zum Freitag war die Krim-Brücke angegriffen und laut dem von Moskau eingesetzten Verwalter Aksjonow vorübergehend gesperrt worden. In Brüssel eröffnete die EU die Verhandlungen über die beiden letzten Themenblöcke des ukrainischen Beitritts, darunter die Landwirtschaft.",
-     "source": "Salzburger Nachrichten/APA/AFP (Selenskyj), 18.12.",
-     "url": "https://www.sn.at/politik/weltpolitik/selenskyj-sieht-sehr-gute-chance-fuer-dauerhafte-waffenruhe-art-690182"
-    },
-    {
-     "tag": "USA · Justiz · Kongress",
-     "title": "Mangione vor der Strafmaßverkündung: „Ich bin kein Held“ – Urteil stand am Abend noch aus",
-     "text": "Bei der Anhörung vor Richterin Margaret Garnett in New York sprachen Angehörige des getöteten UnitedHealthcare-Chefs Brian Thompson; die Staatsanwaltschaft fordert lebenslange Haft, die Verteidigung 25 Jahre. Mangione sagte, die Erzählung von ihm als Held und Thompson als Schurke sei völlig verkehrt, seine Entschuldigung sei ernst gemeint. Bis etwa 21:45 Uhr MEZ war in den ausgewerteten Livetickern kein Strafmaß gemeldet. Der Kongress hatte am Donnerstag Trumps Veto gegen das zweite Epstein-Akten-Gesetz überstimmt.",
-     "source": "ABC7 New York (Mangione, Liveticker), 18.12.",
-     "url": "https://abc7ny.com/live-updates/luigi-mangione-sentencing-updates-feds-seek-life/20173745/"
-    },
-    {
-     "tag": "EU · Frankreich · Philippinen",
-     "title": "EU verhängt 1,91 Mrd. € Strafe gegen TikTok – Frankreichs Schuldenquote auf Rekord, Duterte abgesetzt",
-     "text": "Die EU-Kommission hat TikTok wegen suchtfördernder Gestaltung zu 1,91 Mrd. € verurteilt, der bisher höchsten Strafe nach dem Digital Services Act; das Unternehmen will dagegen vorgehen. Frankreichs Staatsschulden stiegen im dritten Quartal auf 119,6 % der Wirtschaftsleistung (3,63 Billionen €). Auf den Philippinen hat der Senat Vizepräsidentin Sara Duterte des Amtes enthoben; sie will die Entscheidung akzeptieren und rief ihre Anhänger auf, nicht zu protestieren.",
-     "source": "10 Things Global News (TikTok, Duterte), 18.12.",
-     "url": "https://www.10things.news/p/10-things-global-news-18th-december-8d2"
-    },
-    {
-     "tag": "UN · Libanon · Italien",
-     "title": "UN-Sicherheitsrat streckt Unifil-Abzug aus dem Libanon – mindestens 14 Tote bei Bootsunglück vor Lampedusa",
-     "text": "Der Sicherheitsrat nahm mit 13 Stimmen bei Enthaltung Russlands und Chinas eine französische Resolution an: Die Blauhelme ziehen 2027 schrittweise ab, das Mandat wird nicht verlängert, bis März soll über das weitere Vorgehen entschieden werden. Vor Lampedusa prallte ein Schlauchboot mit Migranten gegen Felsen; die Behörden fanden mindestens 14 Tote, darunter mehrere Kinder, 32 Menschen überlebten. Vor Hokkaido bebte die Erde mit einer vorläufigen Stärke von 7,2, eine Tsunami-Gefahr bestand laut Wetterbehörde nicht.",
-     "source": "ZDFheute (Newsticker: Unifil, Lampedusa, Erdbeben), 18.12.",
-     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-    }
-   ]
-  },
-  {
-   "id": "krypto",
-   "title": "Krypto & Finanzen",
-   "items": [
-    {
-     "tag": "Markt · Kurse · ETF-Flüsse",
-     "title": "Bitcoin steigt am Abend auf 45.600 $, Ether nähert sich 1.500 $ – Bitcoin-ETFs mit sechstem Abflusstag in Folge",
-     "text": "Bitcoin notierte gegen 21:40 Uhr MEZ bei 45.601 $ (−1,0 % in 24 Stunden, blockchain.com) nach 44.996 $ am Nachmittag und 44.235 $ am Vormittag; Ether stand bei 1.498 $ (+0,5 %). Aus den US-Spot-Bitcoin-ETFs flossen am Donnerstag netto rund 89 Mio. $ ab, der sechste Abflusstag in Folge mit zusammen etwa 1,15 Mrd. $; die Ether-ETFs verzeichneten einen Zufluss von rund 49 Mio. $, fast vollständig bei BlackRocks ETHA. Der Fear-&-Greed-Index stand am Freitag bei 8 von 100; am 25. Dezember verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
-     "impact": "Der Kurs hat sich im Tagesverlauf mit den US-Aktien erholt, liegt auf 24-Stunden-Sicht aber noch im Minus und unter dem Donnerstagshoch von 46.444 $. Die Bitcoin-ETFs verlieren weiter Mittel, während Ether Zuflüsse sieht und sich relativ stärker zeigt; die Stimmung bleibt im Bereich extremer Angst.",
-     "source": "blockchain.com (Bitcoin-Kurs, Abruf ca. 21:40 Uhr MEZ), 18.12.",
-     "url": "https://www.blockchain.com/prices/btc"
-    },
-    {
-     "tag": "Aktien · Anleihen · Verfallstag",
-     "title": "Wall Street am Rekord-Verfallstag rund 1,5 % im Plus – Dax schließt bei 25.465 Punkten",
-     "text": "Gegen 18:10 Uhr MEZ lag der S&P 500 mit 7.307,71 Punkten 1,5 % im Plus, Nasdaq Composite (+1,5 %) und Dow Jones (+1,6 %) zogen mit; Schlussstände lagen bis 21:50 Uhr noch nicht vor (Handelsende 22 Uhr MEZ). Micron verlor trotz starker Zahlen rund 8 %, Nike gut 4 %. Am Freitag verfielen Optionen im Volumen von rund 7,6 Billionen $, so viel wie nie an einem Tag. Die Rendite zehnjähriger US-Staatsanleihen lag bei 4,98 %, der Dollar-Index bei 106,27 (+0,2 %), der Volatilitätsindex VIX fiel um 12 % auf 18,03. Der Dax schloss bei 25.464,88 Punkten (+1,15 %).",
-     "impact": "Die Aktienmärkte haben die schwache Eröffnung gedreht, die Risikobereitschaft ist zum Wochenschluss gestiegen, was auch Bitcoin am Abend gestützt hat. Renditen nahe 5 % und ein fester Dollar bleiben Gegenwind für riskante Anlagen.",
-     "source": "TheStreet (US-Handel am Mittag), 18.12.",
-     "url": "https://pro.thestreet.com/stock-market-today/2026-12-18#update-wp:40707"
-    },
-    {
-     "tag": "US-Daten · Fed",
-     "title": "US-Verbraucherstimmung steigt auf 56,4 Punkte – Inflationserwartungen unverändert bei 3,5 %",
-     "text": "Der Index der Universität Michigan stieg im Dezember nach endgültigen Zahlen auf 56,4 Punkte (November: 51,5; erwartet: 55,7). Die Lageeinschätzung lag bei 52,9, die Erwartungen bei 58,7 Punkten. Die Inflationserwartungen blieben gegenüber der Erstschätzung unverändert bei 3,5 % auf ein Jahr und 3,2 % auf fünf Jahre. Am Donnerstag waren die Erstanträge auf Arbeitslosenhilfe auf 181.000 gesunken, die Importpreise im November um 0,8 % gestiegen.",
-     "impact": "Bessere Stimmung und ein robuster Arbeitsmarkt stützen die Erwartung weiterer Fed-Erhöhungen, was riskante Anlagen tendenziell belastet. Dass die Inflationserwartungen nicht weiter steigen, nimmt etwas Druck heraus.",
-     "source": "Finwire (Uni Michigan, endgültig), 18.12.",
-     "url": "https://finwire.io/news/stock-markets-news/us-umich-final-december-consumer-sentiment-564-vs-557-expected"
-    },
-    {
-     "tag": "Notenbanken · Japan · Regulierung",
-     "title": "Bank of Japan erhöht Leitzins auf 1,5 % und kündigt weitere Schritte an – Großbanken planen Yen-Stablecoin",
-     "text": "Die Bank of Japan hat ihren Leitzins am Freitag mit 7 zu 2 Stimmen von rund 1,25 auf rund 1,5 % angehoben, den höchsten Stand seit 31 Jahren; der Schritt gilt ab 21. Dezember. Die Notenbank will den Zins weiter anheben und über Zeitpunkt und Tempo abwägen. Japans drei größte Banken wollen laut KuCoin-Marktbericht bis Ende März 2027 einen gemeinsamen Yen-Stablecoin herausgeben, vorbehaltlich der Zustimmung der Finanzaufsicht.",
-     "impact": "Die Erhöhung war erwartet, ein abrupter Abbau yenfinanzierter Positionen blieb aus; die Aussicht auf weitere Schritte hält das Thema für riskante Anlagen offen. Die Stablecoin-Pläne zeigen, dass die Regulierung der Branche in Asien konkreter wird.",
-     "source": "MLQ.ai (BoJ-Entscheidung), 18.12.",
-     "url": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/"
-    },
-    {
-     "tag": "Termin",
-     "title": "Fr 18.12.: US-Börsenschluss, Mangione, Berliner Verkehr",
-     "text": "Um 22 Uhr MEZ schließt die Wall Street am Verfallstag mit Optionen im Volumen von rund 7,6 Billionen $; in New York wird das Strafmaß gegen Luigi Mangione erwartet. In Berlin fahren seit 21:45 Uhr bis Montag, 1:30 Uhr, keine S-Bahnen zwischen Halensee und Westend (Ersatzbusse für S41, S42, S46).",
-     "source": "",
-     "url": ""
-    },
-    {
-     "tag": "Termin",
-     "title": "20.–25.12.: Handball-EM-Finale, neuer BoJ-Zins, Eisenkot bei Trump, neue EZB-Sätze, Optionsverfall",
-     "text": "Am Sonntag, 20. Dezember, spielen die deutschen Handballerinnen im EM-Finale. Am Montag, 21. Dezember, tritt der japanische Leitzins von 1,5 % in Kraft. Am Dienstag, 22. Dezember, trifft Israels Ministerpräsident Eisenkot Trump in Mar-a-Lago; am 23. Dezember gelten die neuen EZB-Zinssätze (Einlagensatz 2,75 %), bis Weihnachten soll die Bernauer Straße in Tegel wieder frei sein. Am 25. Dezember verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
-     "source": "",
-     "url": ""
-    },
-    {
-     "tag": "Termin",
-     "title": "ab 31.12.: Stromsteuer, Porto, Spritpreisdeckel, SPD-Parteitag, GENIUS Act, Notenbanken",
-     "text": "Am 31. Dezember endet die Friedenspflicht bei VW und bei der BVG und der Tankrabatt läuft aus. Ab 1. Januar sinkt die Stromsteuer, der Standardbrief kostet 1,15 €; am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, am 6. Januar soll der Spritpreisdeckel erstmals greifen. Am 10. Januar läuft die Zollpause zwischen den USA und China aus, am 16. und 17. Januar wählt die SPD in Bremen ihre neue Spitze, am 18. Januar tritt in den USA der GENIUS Act für Stablecoins in Kraft. Die Fed tagt am 26./27. Januar, EZB und Bank of England entscheiden am 4. Februar.",
-     "source": "",
-     "url": ""
-    }
-   ]
-  }
- ]
+  ]
 }

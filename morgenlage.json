@@ -1,18 +1,18 @@
 {
   "date": "Samstag, 19. Dezember 2026",
-  "stand": "06:44",
+  "stand": "11:44",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "46.956 $",
-      "change": "+4,8 % in 24 h (Abruf 19.12., ca. 06:40 MEZ · blockchain.com (46.956,00 $, +4,84 %) · 01:45 Uhr: 46.157 $ · 18.12., 21:40 Uhr: 45.601 $)",
+      "value": "46.983 $",
+      "change": "+5,9 % in 24 h (Abruf 19.12., ca. 11:40 MEZ · blockchain.com (46.983,00 $, +5,88 %) · 06:40 Uhr: 46.956 $ · 01:45 Uhr: 46.157 $)",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.557 $",
-      "change": "+8,8 % in 24 h (Abruf 19.12., ca. 06:40 MEZ · blockchain.com (1.557,08 $, +8,76 %) · 01:45 Uhr: 1.545 $ · 18.12., 21:40 Uhr: 1.498 $)",
+      "value": "1.564 $",
+      "change": "+9,4 % in 24 h (Abruf 19.12., ca. 11:40 MEZ · blockchain.com (1.564,14 $, +9,43 %) · 06:40 Uhr: 1.557 $ · 01:45 Uhr: 1.545 $)",
       "dir": "up"
     },
     {
@@ -29,15 +29,22 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin stand gegen 06:40 Uhr bei 46.956 $ (+4,8 % in 24 Stunden) und lag in der Nacht zeitweise über 47.000 $, Ether bei 1.557 $ (+8,8 %). Die US-Spot-Bitcoin-ETFs verbuchten am Freitag einen Nettozufluss von 12,6 Mio. $ und beendeten damit sechs Tage mit Abflüssen. Die Wall Street schloss fest (S&P 500 +1,46 %, Nasdaq +1,92 %); Trump sagte, er würde Fed-Gouverneurin Lisa Cook gern entlassen, und die Haushaltsbehörde CBO rechnet bis Mitte 2027 mit einem Leitzins von 4,5 %.",
-    "Deutschland: IG-Metall-Chefin Benner erklärt die Gewerkschaft zu befristeten Zugeständnissen von bis zu 8 % der Lohnsumme bereit, wenn Unternehmen im Gegenzug Investitionen, Arbeitsplätze oder Standorte verbindlich zusagen. Der Bundesrat hat am Freitag den Haushalt 2027 mit knapp 556 Mrd. € Ausgaben, die Stromsteuersenkung und die Spritpreisbremse gebilligt; zwölf Länder stimmten für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens. Das Kabinett beschloss eine Nullrunde bei der Grundsicherung bis Mitte 2028.",
-    "Berlin und Welt: Berlin gedenkt heute Abend der 13 Opfer des Anschlags auf dem Breitscheidplatz vor zehn Jahren (Andacht ab 18:30 Uhr mit Steinmeier und Wegner, Glockenschläge um 20:02 Uhr); die Ringbahn ist zwischen Halensee und Westend bis Montagfrüh gesperrt, am Nachmittag ziehen Demonstrationen durch Neukölln, Kreuzberg und Friedrichshain. Luigi Mangione wurde in New York zu mehr als 35 Jahren Haft verurteilt, im Golf wurden binnen eines Tages mindestens acht Tanker getroffen, und Selenskyj wirbt bei Trump für eine Verlängerung der Feiertags-Feuerpausen über den 8. Januar hinaus."
+    "Krypto und Märkte: Bitcoin stand gegen 11:40 Uhr bei 46.983 $ (+5,9 % in 24 Stunden), Ether bei 1.564 $ (+9,4 %); am Morgen hatte Bitcoin mit 47.438 $ ein Hoch erreicht. Am Freitag flossen 12,6 Mio. $ in die US-Bitcoin-ETFs und 43 Mio. $ in die Ether-ETFs, binnen 24 Stunden wurden Positionen über 504 Mio. $ zwangsweise aufgelöst. Block zahlt im Cash-App-Vergleich mit dem US-Justizministerium 964 Mio. $, Binance stoppt Transfers von KuCoin; die Wall Street hatte am Freitag fest geschlossen (S&P 500 +1,46 %, Nasdaq +1,92 %).",
+    "Deutschland: Gesundheitsminister Linnemann kündigt für 2027 eine Krankenkassenreform an, bei der alle Kassen ein neues Leistungsprofil erfüllen müssen; Hausärzte kritisieren die ab Juli 2028 geplante Teilkrankschreibung zu 25, 50 oder 75 % als Bürokratietreiber. Die IG Metall bietet befristete Zugeständnisse von bis zu 8 % der Lohnsumme gegen verbindliche Investitionszusagen an. Der Bundesrat hat am Freitag den Haushalt 2027, die Stromsteuersenkung und die Spritpreisbremse gebilligt und mit zwölf Ländern für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt.",
+    "Berlin und Welt: Nach einem tödlichen ICE-Unfall an einem Bahnübergang bei Potsdam ist die Umleitungsstrecke Berlin–Hannover vorerst gesperrt; die Ringbahn bleibt zwischen Halensee und Westend bis Montagfrüh unterbrochen, am Abend gedenkt Berlin der 13 Opfer vom Breitscheidplatz (Andacht 18:30 Uhr, Glocken 20:02 Uhr). Rumänien wirft Russland Drohnenangriffe auf drei Handelsschiffe im Schwarzen Meer vor, Trump droht Südkorea mit dem Abzug der US-Truppen, und Japan warnt nach einem Beben der Stärke 7,2 vor einem möglichen Großbeben. Die USA verhängen neue Sanktionen gegen Irans Ölhandel, Saudi-Arabien bestätigt einen Huthi-Treffer auf eine Stromanlage."
   ],
   "sections": [
     {
       "id": "deutschland",
       "title": "Deutschland",
       "items": [
+        {
+          "tag": "Gesundheit · Krankenkassen · Arbeit",
+          "title": "Linnemann kündigt Kassenreform für 2027 an – Hausärzte kritisieren geplante Teilkrankschreibung",
+          "text": "Bundesgesundheitsminister Carsten Linnemann (CDU) will 2027 eine Reform der gesetzlichen Krankenkassen durchsetzen. Alle Kassen sollen ein neues Leistungsprofil erfüllen, was nach seiner Einschätzung wahrscheinlich nicht alle schaffen; verordnete Fusionen strebt er nicht an, im Mittelpunkt stehen Digitalisierung und datengestützte Vorsorge. Die Wahlfreiheit der Versicherten soll bleiben, eine Expertenkommission hatte zuvor 76 Empfehlungen gegen neue Milliardendefizite vorgelegt. Für Arbeitgeber relevant: Ab Juli 2028 sollen Beschäftigte, die länger als vier Wochen krank sind, mit Zustimmung von Arzt und Arbeitgeber zu 25, 50 oder 75 % ihrer Arbeitszeit arbeiten können. Der Hausärzteverband nennt die Regeln realitätsfern und erwartet mehr Bürokratie in den Praxen.",
+          "source": "ZDFheute (Linnemann, Kassenreform), 19.12.",
+          "url": "https://zdfheute.de/politik/deutschland/linnemann-krankenkassen-reform-durchsetzen-100.html"
+        },
         {
           "tag": "Tarif · Industrie · Standort",
           "title": "IG Metall bietet Zugeständnisse von bis zu 8 % der Lohnsumme gegen verbindliche Investitionszusagen an",
@@ -58,13 +65,6 @@
           "text": "Die Bund-Länder-Arbeitsgruppe soll ergebnisoffen prüfen und bis 1. November 2027 ein Ergebnis vorlegen. Bayern und Sachsen-Anhalt stimmten dagegen, Hessen und Sachsen enthielten sich; ob die Bundesregierung mitmacht, muss sie noch entscheiden. Innenminister Dobrindt will zunächst ein Urteil des Kölner Verwaltungsgerichts abwarten und schlägt ein Gremium aus sechs Richtern vor. Sachsen-Anhalts Ministerpräsident Ulrich Siegmund (AfD) lehnte das Vorhaben in seiner ersten Rede in der Länderkammer ab. Vizekanzler Klingbeil (SPD) strebt eine gemeinsame Position der Bundesregierung an.",
           "source": "Ariva/dpa-AFX (Abstimmung, Dobrindt), 18.12.",
           "url": "https://www.ariva.de/news/roundup-2-bundesrat-stimmt-fuer-arbeitsgruppe-zu-12246505"
-        },
-        {
-          "tag": "Kabinett · Konjunktur · Unternehmen",
-          "title": "Nullrunde bei der Grundsicherung bis Mitte 2028 – Bundesbank hebt Prognose an, Bund übernimmt Hälfte an KNDS",
-          "text": "Das Kabinett hat einen Gesetzentwurf beschlossen, nach dem die Regelsätze bei Grundsicherung und Sozialhilfe bis Mitte 2028 unverändert bleiben; die Neuberechnung zum Januar 2027 hätte laut Sozialministerium überwiegend niedrigere Beträge ergeben. Die Bundesbank erwartet für 2027 ein Wachstum von 1,1 % (Juni-Prognose: 0,8 %), rechnet aber mit einem Anstieg der Inflation von 2,7 % in diesem auf 3,2 % im kommenden Jahr. Der Dax schloss am Freitag bei 25.464,88 Punkten (+1,15 %). Der Bund hat über die KfW die Hälfte des Panzerbauers KNDS übernommen; die Techniker Krankenkasse und die HEK wollen zum 1. Juli 2027 fusionieren (zusammen rund 13,2 Mio. Versicherte). Die designierten SPD-Vorsitzenden Schwesig und Heil bekannten sich zur Koalition mit der Union.",
-          "source": "ZDFheute (Newsticker: Grundsicherung, Bundesbank, KNDS, TK/HEK), 18.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
     },
@@ -75,9 +75,16 @@
         {
           "tag": "Gedenken · Breitscheidplatz",
           "title": "Zehn Jahre nach dem Anschlag: Berlin gedenkt heute Abend der 13 Opfer vom Breitscheidplatz",
-          "text": "Um 18:30 Uhr beginnt in der Kaiser-Wilhelm-Gedächtniskirche eine Andacht, die nicht öffentlich zugänglich ist; Bischof Christian Stäblein predigt. Danach sprechen Bundespräsident Steinmeier und der Regierende Bürgermeister Wegner, frühestens ab 19:30 Uhr werden am Mahnmal Kerzen entzündet und die Namen der 13 Opfer verlesen. Um 20:02 Uhr, dem Zeitpunkt des Anschlags am 19. Dezember 2016, schlagen die Glocken 13 Mal. Der rbb überträgt von 18:30 bis 19:26 Uhr im Fernsehen und zeigt Andacht und Gedenken vollständig im Livestream.",
+          "text": "Um 18:30 Uhr beginnt in der Kaiser-Wilhelm-Gedächtniskirche eine nicht öffentliche Andacht, danach sprechen Bundespräsident Steinmeier und der Regierende Bürgermeister Wegner. Frühestens ab 19:30 Uhr werden am Mahnmal Kerzen entzündet und die Namen der 13 Opfer verlesen, um 20:02 Uhr, dem Zeitpunkt des Anschlags am 19. Dezember 2016, schlagen die Glocken 13 Mal. Bundeskanzler Merz erinnerte am Morgen auf X an alle, die nicht nach Hause kamen, und an jene, die mit den Folgen leben müssen. Der frühere Innensenator Andreas Geisel sagte dem Tagesspiegel, die Prävention sei damals mangelhaft gewesen; absolute Sicherheit könne es in einer offenen Gesellschaft aber nicht geben. Der rbb überträgt ab 18:30 Uhr.",
           "source": "t-online/dpa (Andacht, Übertragung), 19.12.",
           "url": "https://berlin.t-online.de/region/berlin/id_101584260/zehn-jahre-nach-dem-attentat-andacht-fuer-opfer-vom-breitscheidplatz.html"
+        },
+        {
+          "tag": "Bahn · Fernverkehr · Potsdam",
+          "title": "ICE rammt Auto an Bahnübergang bei Potsdam: zwei Tote, Umleitungsstrecke Berlin–Hannover gesperrt",
+          "text": "Gegen Mitternacht erfasste der ICE 655 von Bonn nach Berlin Ostbahnhof an einem Bahnübergang zwischen Potsdam und Werder ein Auto; beide Insassen des Wagens starben. Das Triebfahrzeug entgleiste, von den rund 120 Menschen im Zug wurde laut Bundespolizei niemand verletzt. Ob die Schranke geschlossen war, ist noch nicht geklärt. Betroffen ist die Umleitungsstrecke für die wegen Generalsanierung gesperrte Verbindung Berlin–Hannover; die Züge werden über Golm und Saarmund umgeleitet, zwischen Berlin und Potsdam fielen am Morgen einige Verbindungen aus. Wie lange die Sperrung dauert, war am Vormittag nicht absehbar.",
+          "source": "Tagesspiegel/dpa (Unfall, Sperrung), 19.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-ice-rammt-auto-an-bahnubergang--ost-west-achse-vorerst-gesperrt-16429985.html"
         },
         {
           "tag": "S-Bahn · Demos · Verkehr",
@@ -87,18 +94,11 @@
           "url": "https://www.berliner-kurier.de/article/berlin-verkehr-4-advent-demos-strassensperrungen-ostberlin-10717446"
         },
         {
-          "tag": "Senat · Koalition",
-          "title": "Wegner hält Rot-Grün-Rot nicht für ausgemacht und kündigt für den Fall des Scheiterns Sondierungen an",
-          "text": "Der Regierende Bürgermeister Kai Wegner (CDU) sagte der dpa, die CDU werde SPD und Grüne zu Gesprächen einladen, falls die Koalitionsverhandlungen scheitern oder die SPD-Basis ein von der Linken geführtes Bündnis ablehnt. Linke, Grüne und SPD verhandeln seit 2. November und wollen den Vertrag bis Anfang Januar fertig haben, danach befragen alle drei Parteien ihre Mitglieder. Laut Tagesspiegel streiten die Verhandler unter anderem über eine Zivilklausel und die Innenpolitik.",
-          "source": "t-online/dpa (Wegner), 18.12.",
-          "url": "https://berlin.t-online.de/region/berlin/id_101583568/plan-b-wie-berlin-cdu-steht-bereit-falls-spd-basis-nein-zu-eralp-sagt.html"
-        },
-        {
-          "tag": "Polizei · Rigaer Straße · S-Bahn",
-          "title": "Rigaer Straße 94: Anwältin wirft Wachschutz Übergriffe vor – Brand am Hackeschen Markt störte die Stadtbahn",
-          "text": "Nach der Teilräumung des Hauses in Friedrichshain sagte die Anwältin von Bewohnern, Wachleute ließen weder sie noch Mieter in das Haus und schüchterten Bewohner ein; die Polizei greife kaum ein. Der Anwalt der Eigentümerfirma nannte die Vorwürfe größtenteils falsch und verwies auf beschädigte Autos von Sicherheitsleuten. Am Freitag hatte der Brand eines Schaltschranks unter den S-Bahn-Bögen am Hackeschen Markt den Verkehr der Linien S3, S5, S7 und S9 zwischen Ostbahnhof und Friedrichstraße bis in den Abend eingeschränkt; verletzt wurde niemand, die Polizei ermittelt zur Ursache.",
-          "source": "Tagesspiegel/dpa (Vorwürfe und Erwiderung), 18.12.",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-anwaltin-wirft-wachschutz-ubergriffe-in-der-rigaer-strasse-in-berlin-vor-16427147.html"
+          "tag": "Polizei · Senat · Koalition",
+          "title": "Polizei stockt Ermittlungsgruppe gegen Schusswaffenkriminalität auf 130 Beamte auf",
+          "text": "Polizeipräsidentin Barbara Slowik Meisel sagte der dpa, die Sonderermittlungsgruppe „Ferrum“ habe inzwischen 130 feste Kriminalbeamte und werde dauerhaft in die Abteilung für organisierte Kriminalität des Landeskriminalamts überführt. In diesem Jahr registrierte die Polizei bisher mehr als 90 scharfe Schüsse, vier Menschen wurden getötet; hinzu kommen mehrere Hundert Schüsse mit Schreckschusswaffen. Die angezeigten Erpressungen gingen um 7 % zurück. In der Landespolitik verhandeln Linke, Grüne und SPD weiter über einen Koalitionsvertrag, der bis Anfang Januar stehen soll; der Regierende Bürgermeister Wegner (CDU) hat für den Fall eines Scheiterns Sondierungen mit SPD und Grünen angekündigt.",
+          "source": "Nordkurier/dpa (Ermittlungsgruppe Ferrum), 19.12.",
+          "url": "https://www.nordkurier.de/regional/brandenburg/schusswaffenkriminalitaet-berlins-polizei-stockt-fahnder-auf-5098524"
         }
       ]
     },
@@ -107,39 +107,39 @@
       "title": "Welt",
       "items": [
         {
+          "tag": "Golf · Iran · Öl",
+          "title": "Saudi-Arabien bestätigt Treffer auf Stromanlage in Dschisan – USA verhängen neue Sanktionen gegen Irans Ölhandel",
+          "text": "Ein Geschoss der Huthi traf am Freitag eine Stromverteilstation in der saudischen Region Dschisan; laut den Behörden wurde der Brand gelöscht, die Versorgung wiederhergestellt und niemand verletzt. Weitere von den Huthi gemeldete Angriffe auf Energieanlagen sind nicht bestätigt. Im Golf waren binnen eines Tages mindestens acht Tanker getroffen worden, der Schiffsverkehr durch die Straße von Hormus liegt rund 80 % unter dem Vorkriegsniveau. Die USA kündigten neue Sanktionen gegen Irans Öl- und Petrochemiehandel an und genehmigten laut einer Senatorin Waffenverkäufe an Israel für fast 7 Mrd. $ ohne Zustimmung des Kongresses. Außenminister aus acht Ländern forderten in Berlin freie Schifffahrt; ein weiteres Treffen ist Anfang 2027 in Ägypten geplant. Brent schloss am Freitag laut CNBC bei 90,02 $.",
+          "source": "Gulf News (Lageüberblick: Dschisan, Hormus, Sanktionen), 19.12.",
+          "url": "https://gulfnews.com/uae/middle-east-war-7-things-uae-residents-need-to-know-today-december-19-1.500789327"
+        },
+        {
+          "tag": "Schwarzes Meer · Ukraine · Russland",
+          "title": "Rumänien wirft Russland Drohnenangriffe auf drei Handelsschiffe vor – Selenskyj wirbt für längere Feuerpause",
+          "text": "Vor der rumänischen Küste nahe Sulina wurden drei Handelsschiffe von Drohnen getroffen, zuerst ein leerer Öltanker unter der Flagge Panamas. 13 der 14 Besatzungsmitglieder des Tankers wurden gerettet, der Kapitän wird vermisst. Das Außenministerium in Bukarest sprach von einer weiteren unverantwortlichen Eskalation und steht nach eigenen Angaben in ständigem Kontakt mit den Nato-Partnern; Russland bestreitet die Verantwortung. Der ukrainische Präsident Selenskyj wirbt nach einem Gespräch mit Trump dafür, die drei vereinbarten Feuerpausen von je 48 Stunden (ab 24. Dezember, 31. Dezember und 6. Januar) zu einer durchgehenden Waffenruhe zu verbinden und über den 8. Januar hinaus zu verlängern. Eine Zusage aus Moskau gibt es bisher nicht.",
+          "source": "Ariva/dpa-AFX (Angriffe vor Rumänien), 19.12.",
+          "url": "https://www.ariva.de/news/rumaenien-wirft-russland-drohnenangriffe-auf-handelsschiffe-12247099"
+        },
+        {
+          "tag": "USA · Südkorea · Kuba",
+          "title": "Trump droht Südkorea mit Abzug der US-Truppen und stellt „Einschneidendes“ in Kuba in Aussicht",
+          "text": "Bei einem Treffen mit Südkoreas Präsident Lee Jae Myung in Florida verknüpfte Trump Handelsfragen mit der Militärpräsenz: Die USA hätten ein enormes Handelsdefizit und bezahlten zugleich den Schutz des Landes, das sei wirtschaftlich nicht sinnvoll. Wenn keine Zusammenarbeit zustande komme, müssten die USA gehen; die Truppenstärke bezifferte er auf 45.000. Zu Kuba sagte Trump, binnen zwei Jahren, möglicherweise auch schneller, werde dort etwas sehr Einschneidendes und Positives geschehen. Laut AFP haben einige Mitglieder der kubanischen Regierung die USA um Hilfe bei der Ausreise gebeten.",
+          "source": "Handelsblatt/dpa (Trump und Südkorea), 19.12.",
+          "url": "https://www.handelsblatt.com/politik/international/us-militaer-wir-sind-nicht-dumm-trump-droht-suedkorea-mit-truppenabzug/100279100.html"
+        },
+        {
+          "tag": "Japan · Erdbeben",
+          "title": "Nach Beben der Stärke 7,2 vor Hokkaido: Japan gibt seltenen Hinweis auf mögliches Großbeben heraus",
+          "text": "Das Beben ereignete sich am Freitagabend in 40 Kilometern Tiefe vor der Ostküste Hokkaidos; eine Tsunami-Gefahr bestand laut Wetterbehörde nicht, Schäden oder Verletzte wurden zunächst nicht gemeldet. Die Behörde gab für Hokkaido und sechs weitere Präfekturen mit 182 Gemeinden einen sogenannten Megabeben-Hinweis heraus, der etwa eine Woche gilt. Die Wahrscheinlichkeit eines Bebens der Stärke 8 binnen einer Woche stieg demnach von 0,1 auf 1 %; der Hinweis ist ausdrücklich keine Vorhersage und keine Evakuierungsempfehlung. An den Atomanlagen in Hokkaido und Aomori wurden keine Auffälligkeiten festgestellt.",
+          "source": "Korea Times/AP (Beben, Hinweis der Wetterbehörde), 19.12.",
+          "url": "https://www.koreatimes.co.kr/world/20261219/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido"
+        },
+        {
           "tag": "USA · Justiz",
           "title": "Mehr als 35 Jahre Haft für Luigi Mangione – Prozess im Staat New York soll am 9. Februar beginnen",
           "text": "Bundesrichterin Margaret Garnett hat Mangione wegen der tödlichen Schüsse auf UnitedHealthcare-Chef Brian Thompson zu mehr als 35 Jahren Gefängnis verurteilt und blieb damit über dem Rahmen der Strafzumessungsrichtlinien; politisch oder ideologisch motivierte Attentate seien nicht hinnehmbar, sagte sie. Die Staatsanwaltschaft und Thompsons Familie hatten lebenslange Haft gefordert, die Verteidigung höchstens 25 Jahre. Mangione hatte sich im August der Nachstellung schuldig bekannt. Vor einem Gericht des Bundesstaats New York soll am 9. Februar ein Prozess wegen Mordes und Waffendelikten beginnen; dort plädiert er auf nicht schuldig.",
           "source": "Texas Public Radio/NPR (Urteil), 18.12.",
           "url": "https://www.tpr.org/criminal-justice/2026-12-18/federal-judge-sentences-luigi-mangione-to-35-years-in-prison"
-        },
-        {
-          "tag": "Golf · Iran · Öl",
-          "title": "Acht Tanker an einem Tag getroffen – Huthi melden Angriffe auf saudische Energieanlagen, Außenminister fordern Diplomatie",
-          "text": "Im Golf wurden binnen 24 Stunden mindestens acht Tanker getroffen, so viele wie an keinem Tag seit Kriegsbeginn am 28. Februar. Irans Revolutionsgarden sprechen von Minentreffern auf nicht genehmigten Routen, das US-Zentralkommando weist das zurück. Die Huthi erklärten am Freitag, Öl- und Gasanlagen sowie Kraftwerke in Saudi-Arabien angegriffen zu haben, darunter in Riad und Dschisan; eine saudische Bestätigung gab es zunächst nicht. Brent schloss laut CNBC bei 90,02 $, auf Wochensicht legten die Ölpreise mehr als 5 % zu. In Berlin erklärte Außenminister Wadephul nach einem Treffen mit sieben Amtskollegen aus Europa und der Region die Bereitschaft, sich an diplomatischen Initiativen zu beteiligen; Irans Außenminister Araghtschi nannte das Treffen provokativ.",
-          "source": "CNBC (Ölpreise, Tankerangriffe), 18.12.",
-          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-        },
-        {
-          "tag": "Ukraine · Russland · EU",
-          "title": "Selenskyj spricht mit Trump über Verlängerung der Feiertags-Feuerpausen – „sehr gute Chance“ auf dauerhafte Waffenruhe",
-          "text": "Der ukrainische Präsident sagte nach einem Gespräch mit Trump, er habe vorgeschlagen, die Feuerpausen über den 8. Januar hinaus zu verlängern, damit die Kämpfe nicht wieder aufflammen; vereinbart ist das nicht. Die Ukraine will alle drei Feuerpausen zu Weihnachten, Neujahr und dem orthodoxen Weihnachtsfest vollständig einhalten; die erste beginnt am 24. Dezember. In der Nacht zum Freitag war die Krim-Brücke angegriffen und laut dem von Moskau eingesetzten Verwalter Aksjonow vorübergehend gesperrt worden. Die EU eröffnete die Verhandlungen über die beiden letzten Themenblöcke des ukrainischen Beitritts.",
-          "source": "Yahoo News/Ukrajinska Prawda (Gespräch mit Trump), 18.12.",
-          "url": "https://www.yahoo.com/news/politics/articles/zelenskyy-discusses-trump-truce-christmas-144800679.html"
-        },
-        {
-          "tag": "Frankreich · EU · Philippinen",
-          "title": "Frankreichs Regierung bringt Haushalt 2027 nach 14 Misstrauensvoten durch – EU verhängt 1,91 Mrd. € Strafe gegen TikTok",
-          "text": "Das Kabinett von Premierminister Sébastien Lecornu überstand am späten Freitagabend vier weitere Misstrauensvoten und räumte damit die letzte Hürde für den Etat aus dem Weg; möglich war das laut ZDF nur durch Zugeständnisse an den Rassemblement National. Die EU-Kommission hat TikTok wegen suchtfördernder Gestaltung zu 1,91 Mrd. € verurteilt, der bisher höchsten Strafe nach dem Digital Services Act. Auf den Philippinen hat der Senat Vizepräsidentin Sara Duterte des Amtes enthoben. In Montenegro wurde laut Medienberichten ein Minister wegen Unregelmäßigkeiten bei einer Wohnungsbau-Ausschreibung festgenommen.",
-          "source": "ZDFheute (Newsticker: Frankreich, Duterte, Montenegro), 18.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
-          "tag": "Türkei · Japan · UN",
-          "title": "Türkei will russische S-400 aufgeben, um US-Kampfjets zu kaufen – Japan richtet Sicherheitspolitik neu aus",
-          "text": "Verteidigungsminister Yaşar Güler bestätigte im Parlament, dass die Türkei ihre russischen Raketenabwehrsysteme abgeben will; der Kauf hatte 2019 zum Ausschluss aus dem F-35-Programm geführt, laut Erdoğan laufen Gespräche über einen Verkauf an Indonesien oder Russland. Japans Kabinett beschloss eine Neufassung von drei Sicherheitsdokumenten und will den Verteidigungshaushalt deutlich erhöhen; begründet wird das mit militärischen Aktivitäten Chinas, Nordkoreas und Russlands. Der UN-Sicherheitsrat beschloss mit 13 Stimmen bei Enthaltung Russlands und Chinas, die Blauhelme 2027 schrittweise aus dem Libanon abzuziehen. Vor Lampedusa prallte ein Schlauchboot mit Migranten gegen Felsen, mindestens 14 Menschen starben, 32 überlebten.",
-          "source": "ZDFheute (Newsticker: Türkei, Japan, Unifil, Lampedusa), 18.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
     },
@@ -149,10 +149,10 @@
       "items": [
         {
           "tag": "Markt · Kurse · ETF-Flüsse",
-          "title": "Bitcoin zeitweise über 47.000 $, Ether fast 9 % im Plus – Bitcoin-ETFs beenden sechstägige Abflussserie",
-          "text": "Bitcoin notierte gegen 06:40 Uhr MEZ bei 46.956 $ (+4,84 % in 24 Stunden, blockchain.com), Ether bei 1.557 $ (+8,76 %). In der Nacht war Bitcoin bis auf 47.279 $ gestiegen (24-Stunden-Hoch laut Binance-Daten) und lag damit rund 11 % über dem Tief vom 16. Dezember bei 42.507 $; das Handelsvolumen blieb laut cryptonews.net unter dem 30-Tage-Schnitt. Die US-Spot-Bitcoin-ETFs verzeichneten am Freitag laut PANews einen Nettozufluss von 12,55 Mio. $, den ersten nach sechs Tagen mit Abflüssen von zusammen rund 1,15 Mrd. $; BlackRocks IBIT nahm 18,57 Mio. $ ein, aus WisdomTrees BTCW flossen 13,23 Mio. $ ab. Der Fear-&-Greed-Index stieg laut TokenPost von 10 auf 12 von 100; am 25. Dezember verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
-          "impact": "Bitcoin hat die Verluste der Woche weitgehend aufgeholt, Ether zeigt sich erneut stärker. Der ETF-Zufluss vom Freitag ist klein, beendet aber die Abflussserie; die Stimmung bleibt im Bereich extremer Angst. Bei unterdurchschnittlichem Volumen und dünnem Wochenendhandel können Ausschläge in beide Richtungen größer ausfallen.",
-          "source": "blockchain.com (Bitcoin- und Ether-Kurs, Abruf ca. 06:40 Uhr MEZ), 19.12.",
+          "title": "Bitcoin hält sich bei 47.000 $, Ether mehr als 9 % im Plus – Zuflüsse in Bitcoin- und Ether-ETFs am Freitag",
+          "text": "Bitcoin notierte gegen 11:40 Uhr MEZ bei 46.983 $ (+5,88 % in 24 Stunden, blockchain.com), Ether bei 1.564 $ (+9,43 %). Kurz nach 9 Uhr hatte Bitcoin auf Coinbase laut Cryptoticker ein Hoch von 47.438 $ erreicht; das Freitagstief lag bei 43.774 $. In den 24 Stunden bis Samstagfrüh wurden laut Coinglass Positionen über 504 Mio. $ zwangsweise aufgelöst, davon 349 Mio. $ Wetten auf fallende Kurse. Die US-Spot-Bitcoin-ETFs verzeichneten am Freitag einen Nettozufluss von 12,55 Mio. $ (IBIT +18,57 Mio. $, BTCW −13,23 Mio. $), den ersten nach sechs Abflusstagen mit zusammen rund 1,15 Mrd. $. In die Ether-ETFs flossen am Freitag 43,0 Mio. $, auf Wochensicht 47,7 Mio. $. Der Fear-&-Greed-Index steht bei 12 von 100; am 25. Dezember verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
+          "impact": "Bitcoin hat die Verluste der Woche weitgehend aufgeholt, Ether bleibt deutlich stärker. Ein Teil des Anstiegs geht auf aufgelöste Short-Positionen zurück, die ETF-Zuflüsse sind bisher klein und die Stimmung liegt weiter im Bereich extremer Angst. Die Zone zwischen 47.400 und 48.500 $ gilt laut Cryptoticker als Widerstand; neue ETF-Daten kommen erst nach dem Handel am Montag.",
+          "source": "blockchain.com (Bitcoin- und Ether-Kurs, Abruf ca. 11:40 Uhr MEZ), 19.12.",
           "url": "https://www.blockchain.com/explorer/prices"
         },
         {
@@ -172,24 +172,24 @@
           "url": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
         },
         {
-          "tag": "Notenbanken · Japan · Regulierung",
-          "title": "Bank of Japan erhöht Leitzins auf 1,5 % – SEC-Stab: bestimmte DeFi-Kreditpools fallen nicht unter das Wertpapierrecht",
-          "text": "Die Bank of Japan hat ihren Leitzins am Freitag mit 7 zu 2 Stimmen von rund 1,25 auf rund 1,5 % angehoben, den höchsten Stand seit 31 Jahren; der Schritt gilt ab 21. Dezember, ein weiterer im März ist am Markt zu 60 % eingepreist. Die Abteilung für Unternehmensfinanzierung der US-Börsenaufsicht SEC erklärte am 16. Dezember, erlaubnisfreie Kreditpools für Kryptowerte, die selbst keine Wertpapiere sind, seien kein Wertpapierangebot; die Stellungnahme ist keine verbindliche Regel und klammert unter anderem das Investmentgesellschaftsrecht aus. Japans drei größte Banken wollen laut KuCoin-Marktbericht bis Ende März 2027 einen gemeinsamen Yen-Stablecoin herausgeben.",
-          "impact": "Die japanische Erhöhung war erwartet, ein abrupter Abbau yenfinanzierter Positionen blieb aus. Die SEC-Stellungnahme verringert die Rechtsunsicherheit für Kreditprotokolle auf Ethereum und gilt als ein Grund für die relative Stärke von Ether in dieser Woche; rechtlich bindend ist sie nicht.",
-          "source": "MLQ.ai (BoJ-Entscheidung), 18.12.",
-          "url": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/"
+          "tag": "Regulierung · Börsen · Notenbanken",
+          "title": "Block zahlt im Cash-App-Vergleich 964 Mio. $ – Binance stoppt Transfers von KuCoin nach EU-Sanktionspaket",
+          "text": "Der Zahlungsdienstleister Block hat sich laut Coingabbar mit dem US-Justizministerium auf einen Vergleich über insgesamt 964 Mio. $ geeinigt und erhält einen dreijährigen Aufschub der Strafverfolgung; es geht um Bitcoin-Geschäfte über Cash App mit gesperrten Konten. Binance nimmt nach dem am 17. Dezember beschlossenen 22. EU-Sanktionspaket keine Transfers von KuCoin Global mehr an, laufende Überweisungen können bis 7. Januar abgewickelt werden; KuCoin will dagegen klagen. Die US-Steuerbehörde IRS erleichtert mit einer Mitteilung die Quellensteuer-Abwicklung bei Staking-Erträgen ausländischer Empfänger, eine generelle Befreiung ist das nicht. Ein gemeldeter Angriff auf die Bridge von Gala Games war zunächst unbestätigt. In Japan gilt ab Montag der auf 1,5 % erhöhte Leitzins.",
+          "impact": "Der Block-Vergleich und der Transferstopp zeigen, dass Geldwäsche- und Sanktionsregeln gegenüber Krypto-Anbietern strenger durchgesetzt werden; für Kunden von KuCoin kann das Überweisungen zwischen Börsen erschweren. Die IRS-Mitteilung verringert den Verwaltungsaufwand beim Staking, ändert die Steuerpflicht aber nicht. Die japanische Zinserhöhung war erwartet und hat bisher keine Verwerfungen ausgelöst.",
+          "source": "Coingabbar (Block, Binance/KuCoin, IRS, Gala), 19.12.",
+          "url": "https://www.coingabbar.com/en/crypto-news-today-bitcoin-ethereum-rebound-etf-flows-and-risks"
         },
         {
           "tag": "Termin",
-          "title": "Sa 19.12.: Gedenken am Breitscheidplatz, Demos, Ringbahn-Sperrung",
-          "text": "Um 18:30 Uhr beginnt die Andacht in der Gedächtniskirche, um 20:02 Uhr schlagen die Glocken 13 Mal. Demonstrationen ab 14 Uhr in Neukölln und Kreuzberg und ab 15 Uhr in Friedrichshain, um 19 Uhr Konzert in der Uber-Arena. Zwischen Halensee und Westend fahren bis Montag, 1:30 Uhr, keine S-Bahnen (Ersatzbusse für S41, S42, S46). Die US-Börsen sind am Wochenende geschlossen, Krypto wird durchgehend gehandelt.",
+          "title": "Sa 19.12.: Gedenken am Breitscheidplatz, Demos, Sperrungen bei Bahn und S-Bahn",
+          "text": "Um 18:30 Uhr beginnt die Andacht in der Gedächtniskirche, um 20:02 Uhr schlagen die Glocken 13 Mal. Demonstrationen von 14 bis etwa 17 Uhr in Neukölln und Kreuzberg und von 15 bis 19 Uhr in Friedrichshain, um 19 Uhr Konzert in der Uber-Arena. Zwischen Halensee und Westend fahren bis Montag, 1:30 Uhr, keine S-Bahnen (Ersatzbusse für S41, S42, S46); die Umleitungsstrecke Berlin–Hannover ist nach dem ICE-Unfall bei Potsdam vorerst gesperrt. Die US-Börsen sind am Wochenende geschlossen, Krypto wird durchgehend gehandelt.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "20.–25.12.: Handball-EM-Finale, neuer BoJ-Zins, Eisenkot bei Trump, PCE-Daten, Feuerpause, Optionsverfall",
-          "text": "Am Sonntag, 20. Dezember, spielen die deutschen Handballerinnen im EM-Finale; in Berlin spielen die Eisbären (14 Uhr) und Union (17:30 Uhr). Am Montag, 21. Dezember, tritt der japanische Leitzins von 1,5 % in Kraft. Am Dienstag, 22. Dezember, trifft Israels Ministerpräsident Eisenkot Trump in Mar-a-Lago. Am Mittwoch, 23. Dezember, kommt der US-PCE-Preisindex und es gelten die neuen EZB-Zinssätze (Einlagensatz 2,75 %); bis Weihnachten soll die Bernauer Straße in Tegel wieder frei sein. Am 24. Dezember beginnt die erste Feuerpause in der Ukraine, am 25. Dezember verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
+          "title": "20.–25.12.: Handball-EM-Finale, neuer BoJ-Zins, ETF-Daten, Eisenkot bei Trump, PCE-Daten, Feuerpause, Optionsverfall",
+          "text": "Am Sonntag, 20. Dezember, spielen die deutschen Handballerinnen im EM-Finale; in Berlin spielen die Eisbären (14 Uhr) und Union (17:30 Uhr). Am Montag, 21. Dezember, tritt der japanische Leitzins von 1,5 % in Kraft, nach US-Börsenschluss kommen die nächsten ETF-Flussdaten. Am Dienstag, 22. Dezember, trifft Israels Ministerpräsident Eisenkot Trump in Mar-a-Lago. Am Mittwoch, 23. Dezember, kommt der US-PCE-Preisindex und es gelten die neuen EZB-Zinssätze (Einlagensatz 2,75 %); bis Weihnachten soll die Bernauer Straße in Tegel wieder frei sein. Am 24. Dezember beginnt die erste Feuerpause in der Ukraine, am 25. Dezember verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
           "source": "",
           "url": ""
         },

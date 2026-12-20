@@ -1,18 +1,18 @@
 {
   "date": "Sonntag, 20. Dezember 2026",
-  "stand": "06:42",
+  "stand": "11:53",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "46.346 $",
-      "change": "−1,3 % in 24 h (Abruf 20.12., ca. 06:40 MEZ · blockchain.com (46.346 $, −1,3 %) · 01:50 Uhr: 46.859 $ · 19.12., 21:40 Uhr: 47.014 $)",
+      "value": "46.596 $",
+      "change": "−0,9 % in 24 h (Stand 20.12., 07:47 MEZ · CoinGecko laut FinanceFeeds · 24-h-Spanne 46.246–47.397 $ · 06:40 Uhr: 46.346 $ (blockchain.com) · kein jüngerer belegter Wert)",
       "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.541 $",
-      "change": "−1,0 % in 24 h (Abruf 20.12., ca. 06:40 MEZ · blockchain.com (1.541 $, −1,0 %) · 01:50 Uhr: 1.559 $ · 19.12., 21:40 Uhr: 1.548 $)",
+      "value": "1.549,50 $",
+      "change": "−2,3 % in 24 h (Stand 20.12., 09:18 MEZ · CoinGlass · 06:40 Uhr: 1.541 $ (blockchain.com) · 01:50 Uhr: 1.559 $)",
       "dir": "down"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin stand gegen 06:40 Uhr bei 46.346 $ (−1,3 % in 24 Stunden), Ether bei 1.541 $ (−1,0 %); die Erholung vom Samstag bröckelt damit weiter, das Stimmungsbarometer von blockchain.com zeigt mit 13 Punkten „extreme Angst“. Die US-Börsenaufsicht SEC hat zwei Handelsregeln von 2005 aufgehoben, die dem Handel tokenisierter Aktien im Weg standen, und Tether beziffert sein Reservepolster nach den Kursverlusten bei Bitcoin und Gold auf weiter über 6 Mrd. $. Der Markt preist für Januar unverändert eine Zinserhöhung der Fed ein.",
-    "Deutschland: Im Streit um die Prüfung eines AfD-Verbotsverfahrens ruft Baden-Württembergs Ministerpräsident Özdemir Bund und Länder zum Kompromiss auf; die Unionsfraktion stützt Innenminister Dobrindt, die SPD besteht auf der Umsetzung des Bundesratsbeschlusses. Das SPD-Präsidium hat das Personalpaket für die künftige Doppelspitze Schwesig/Heil mit sechs statt fünf Stellvertretern beschlossen. Rund 20 Krankenkassen senken zum 1. Januar ihren Zusatzbeitrag, Gesundheitsminister Linnemann kündigt für 2027 eine Kassenreform an.",
-    "Berlin und Welt: US-Geheimdienste machen laut „New York Times“ den russischen Militärgeheimdienst GRU für die Explosionen in einer serbischen Sprengstofffabrik mit 16 Toten verantwortlich; offiziell ist die Ursache ungeklärt. In Tel Aviv kam es beim Protest von Netanjahu-Anhängern gegen die Regierung Eisenkot erneut zu Zusammenstößen mit der Polizei. In Berlin bleibt der festgenommene 23-jährige Gefährder laut rbb bis einschließlich 25. Dezember in Präventivhaft; am Sonntag sind die Strecke Potsdam–Werder und die Ringbahn zwischen Halensee und Westend gesperrt."
+    "Krypto und Märkte: Bitcoin stand um 07:47 Uhr MEZ bei 46.596 $ (−0,9 % in 24 Stunden), Ether um 09:18 Uhr bei 1.549,50 $ (−2,3 %); für eine positive Wochenbilanz müsste Bitcoin bis Mitternacht UTC über 47.601 $ steigen. Das Stimmungsbarometer zeigt mit 13 Punkten weiter „extreme Angst“, der Markt preist für Januar unverändert eine Zinserhöhung der Fed ein. Am Montag kommen neue ETF-Daten, am Mittwoch der US-PCE-Preisindex.",
+    "Deutschland: Rüstungsdirektor Stawitzki wirft der Industrie erhebliche Lieferverzögerungen bei Waffensystemen vor und nennt das Flugabwehrsystem Skyranger von Rheinmetall bisher ungenügend; der Konzern weist das zurück. Im Streit um die Prüfung eines AfD-Verbotsverfahrens ruft Baden-Württembergs Ministerpräsident Özdemir Bund und Länder zum Kompromiss auf. Rund 20 Krankenkassen senken zum 1. Januar ihren Zusatzbeitrag.",
+    "Berlin und Welt: Russland meldet einen ukrainischen Großangriff mit mehr als 200 Drohnen und Raketen auf die Krim-Brücke, der Zugverkehr ist eingestellt; Selenskyj berichtet von vier Toten und 65 Verletzten in Saporischschja. In Berlin wurden bei einer Demonstration für die Rigaer Straße 94 mit rund 750 Teilnehmern vier Polizisten leicht verletzt. Nach dem ICE-Unfall bei Potsdam ist die Strecke nur eingleisig befahrbar, die Ringbahn bleibt zwischen Halensee und Westend bis Montagfrüh unterbrochen."
   ],
   "sections": [
     {
@@ -60,11 +60,11 @@
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "Tarif · Industrie · Standort",
-          "title": "IG Metall bietet Zugeständnisse von bis zu 8 % der Lohnsumme gegen verbindliche Investitionszusagen an",
-          "text": "Die IG-Metall-Vorsitzende Christiane Benner sagte der dpa, der neue Flächentarifvertrag der Metall- und Elektroindustrie erlaube tarifgebundenen Betrieben erstmals befristete Beiträge der Beschäftigten von bis zu 8 % der Lohnsumme. Voraussetzung sind Verhandlungen mit Betriebsrat und Gewerkschaft sowie verlässliche Zusagen zu Produkten, Arbeitsplätzen oder dem Erhalt ganzer Werke; die 35-Stunden-Woche bleibe bestehen. Als Beispiel nannte sie Mercedes-Benz mit rund 7 Mrd. € zugesagten Investitionen und drei gesicherten Werken. DGB-Chefin Yasmin Fahimi sieht in der Regelung ein Beispiel dafür, wie sich in der Krise Brücken bauen lassen; von der Politik fordert Benner einen niedrigen, planbaren Industriestrompreis.",
-          "source": "t-online/dpa (Benner-Interview), 19.12.",
-          "url": "https://www.t-online.de/finanzen/aktuelles/id_101585178/ig-metall-zu-beitraegen-gegen-de-industrialisierung-bereit.html"
+          "tag": "Bundeswehr · Rüstung · Industrie",
+          "title": "Rüstungsdirektor Stawitzki wirft der Industrie Lieferverzug vor – Rheinmetall weist Kritik am Skyranger zurück",
+          "text": "Der Rüstungsdirektor im Verteidigungsministerium, Vizeadmiral Carsten Stawitzki, hat der dpa gesagt, bei mehreren Waffensystemen gebe es erhebliche Verzögerungen; die Hauptursache sieht er im Liefer- und Lieferkettenmanagement der Hersteller. Seit 2022 hat das Ministerium nach seinen Angaben Aufträge über mehr als 270 Mrd. € vergeben, der Haushaltsausschuss billigte knapp 400 Großprojekte. Er fordert, auch branchenfremde Zulieferer einzubinden, etwa Hersteller von Kettensägen oder Küchengeräten. Das Flugabwehrsystem Skyranger 30 von Rheinmetall nannte er bisher ungenügend; Rheinmetall widerspricht und begründet fünf Monate Verzug bei der Serienauslieferung mit einer vom Kunden gewünschten Anpassung des Fahrmoduls. Probleme nannte Stawitzki auch bei der Bewaffnung des Hubschraubers H145M von Airbus und beim zweiten Los der Korvetten K130; als positive Beispiele führte er die F-35, Arrow 3 und Iris-T an.",
+          "source": "Hersfelder Zeitung/dpa (Stawitzki, Rheinmetall), 20.12.",
+          "url": "https://www.hersfelder-zeitung.de/wirtschaft/bundeswehr-ruestungsdirektor-stawitzki-rechnet-mit-industrie-ab-zr-94647364.html"
         }
       ]
     },
@@ -88,17 +88,17 @@
         },
         {
           "tag": "Bahn · S-Bahn · Verkehr",
-          "title": "ICE-Unfall bei Potsdam: Strecke nach Werder weiter gesperrt – Ringbahn bis Montagfrüh unterbrochen, Sperrungen am 4. Advent",
-          "text": "In der Nacht zu Samstag erfasste ein ICE aus Bonn an einem Bahnübergang in Potsdam-Golm ein Auto; ein Mann und eine Frau starben, die 115 Fahrgäste blieben unverletzt. Der Triebwagen entgleiste, das Gleis ist beschädigt; eine Prognose zur Freigabe gibt die Bahn erst nach der Begutachtung durch Sachverständige, die Polizei rechnet eher mit Tagen. Fernzüge werden über Golm und Saarmund umgeleitet und halten nicht in Berlin-Wannsee und Potsdam Hbf, auch der RE1 ist betroffen. Am Samstagnachmittag stoppte zudem ein ICE von Bonn nach Berlin mit 380 Fahrgästen bei Bielefeld wegen eines Kabelbrands im Bordbistro; sechs Menschen wurden leicht verletzt, es kam zu Verspätungen und Ausfällen. In Berlin fahren wegen des Neubaus der Westendbrücke bis Montag, 1:30 Uhr, keine S-Bahnen zwischen Halensee und Westend (Ersatzbusse für S41, S42, S46). Für Autos bleiben am Sonntag die Sophienstraße in Mitte bis 22 Uhr und die Preußenallee in Westend bis 23 Uhr gesperrt.",
-          "source": "rbb24 (ICE-Unfall, Sperrung), 19.12.",
-          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/potsdam-golm-zug-pkw-unfall-entgleist-tote.html"
+          "title": "Nach ICE-Unfall bei Potsdam: Strecke wieder eingleisig befahrbar, weiter Verzögerungen – Ringbahn bis Montagfrüh unterbrochen",
+          "text": "In der Nacht zu Samstag erfasste ein ICE aus Bonn an einem Bahnübergang in Potsdam-Golm ein Auto; ein Mann und eine Frau starben, die 115 Fahrgäste blieben unverletzt. Die Unfallstelle ist laut ZDF inzwischen geräumt, auf der Verbindung zwischen Hannover und Berlin ist am Sonntagmorgen aber nur ein Gleis wieder frei; einen Termin für das zweite Gleis nennt die Bahn nicht, Sachverständige prüfen die Reparatur. Am Reisewochenende vor Weihnachten ist deshalb weiter mit Verspätungen zu rechnen. Am Samstagnachmittag hatte zudem ein ICE von Bonn nach Berlin mit 380 Fahrgästen bei Bielefeld wegen eines Kabelbrands im Bordbistro gestoppt; sechs Menschen wurden leicht verletzt. In Berlin fahren wegen des Neubaus der Westendbrücke bis Montag, 1:30 Uhr, keine S-Bahnen zwischen Halensee und Westend (Ersatzbusse für S41, S42, S46). Für Autos bleiben am Sonntag die Sophienstraße in Mitte bis 22 Uhr und die Preußenallee in Westend bis 23 Uhr gesperrt; in Steglitz ist laut Tagesspiegel eine zentrale Kreuzung seit einer Woche ohne Ampel, die Reparatur kann bis Heiligabend dauern.",
+          "source": "ZDFheute (Newsticker: Strecke eingleisig), 20.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "Charité · Polizei · Rigaer Straße",
-          "title": "Charité und Verdi einigen sich auf Entlastungstarif – Schüsse in Charlottenburg, Anzeigen gegen Sicherheitsdienst in der „Rigaer94“",
-          "text": "Die Charité und Verdi haben eine vorläufige Einigung über den Tarifvertrag Entlastung erzielt, der die Besetzung von Stationen regelt und rund 6.000 Beschäftigte betrifft; die Neufassung gilt vom 1. Januar 2027 bis 30. Juni 2029, Gremien müssen noch zustimmen. Am Saatwinkler Damm wurde in der Nacht zu Samstag ein Mensch auf einem Firmengelände durch mehrere Schüsse schwer verletzt, Lebensgefahr bestand nicht; die Polizei fahndet nach den Tätern. Nach der Räumung von vier Wohnungen in der Rigaer Straße 94 lässt ein vom Eigentümer eingesetzter Sicherheitsdienst keine Besucher ins Haus; die Polizei hat laut rbb mindestens drei Strafanzeigen wegen des Verdachts der Nötigung gegen Mitarbeiter aufgenommen und widerspricht der Darstellung, sie habe das angeordnet.",
-          "source": "rbb24 (Charité und Verdi), 19.12.",
-          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-charite-verdi-tarifvertrag-entlastung-einigung-personal.html"
+          "tag": "Rigaer Straße · Polizei · Charité",
+          "title": "Rigaer Straße 94: Rund 750 Menschen bei Solidaritätsdemo, vier Polizisten leicht verletzt – Charité und Verdi einigen sich auf Entlastungstarif",
+          "text": "Am Samstagabend demonstrierten laut dpa etwa 750 Menschen in Friedrichshain für die Bewohner der Rigaer Straße 94; dabei wurde Pyrotechnik geworfen, vier Polizisten wurden bei Angriffen leicht verletzt. Während der Demonstration ließ der Eigentümer nach einem Bericht des Tagesspiegels eine neue Haustür einbauen. Am Dienstag waren dort vier Wohnungen geräumt worden; ein vom Eigentümer eingesetzter Sicherheitsdienst lässt keine Besucher ins Haus, die Polizei hat laut rbb mindestens drei Strafanzeigen wegen des Verdachts der Nötigung gegen Mitarbeiter aufgenommen. Die Charité und Verdi haben eine vorläufige Einigung über den Tarifvertrag Entlastung erzielt, der rund 6.000 Beschäftigte betrifft und vom 1. Januar 2027 bis 30. Juni 2029 gilt; Gremien müssen noch zustimmen. Nach den Schüssen auf einem Firmengelände am Saatwinkler Damm in der Nacht zu Samstag, bei denen ein Mensch schwer verletzt wurde, sucht die Polizei weiter nach zwei Verdächtigen.",
+          "source": "Volksstimme/dpa (Demo Rigaer Straße), 20.12.",
+          "url": "https://www.volksstimme.de/panorama/demo-in-solidaritat-mit-rigaer-strasse-94-vier-verletzte-4377210"
         }
       ]
     },
@@ -106,6 +106,13 @@
       "id": "welt",
       "title": "Welt",
       "items": [
+        {
+          "tag": "Ukraine · Russland · Schwarzes Meer",
+          "title": "Russland meldet Großangriff auf Krim-Brücke und stoppt Zugverkehr – Selenskyj: vier Tote und 65 Verletzte in Saporischschja",
+          "text": "Der von Moskau eingesetzte Krim-Gouverneur Sergej Aksjonow sagte am Sonntag, die Ukraine habe mehr als 200 Drohnen und Raketen abgefeuert; der Zugverkehr über die 19 Kilometer lange Brücke wurde eingestellt. Die ukrainischen Streitkräfte veröffentlichten ein Video, das einen Treffer mit einem Marschflugkörper vom Typ Flamingo zeigen soll; unabhängig überprüft ist das nicht, das Ausmaß der Schäden ist unklar. Die Brücke war bereits am Freitag angegriffen worden. Präsident Selenskyj meldete für Saporischschja vier Tote und 65 Verletzte binnen 24 Stunden; Russland habe in der Nacht Ziele in sieben Regionen angegriffen, darunter die Bahn in Nikopol und ein Umspannwerk in Saporischschja. Unter US-Vermittlung haben beide Seiten drei kurze Feuerpausen über Weihnachten und Neujahr vereinbart. Im Schwarzen Meer waren am Freitag nahe der rumänischen Donaumündung drei Handelsschiffe von Drohnen getroffen worden; Rumäniens Präsident Dan macht Russland verantwortlich, Moskau bestreitet das. Der frühere ukrainische Armeechef Saluschnyj ist laut Tagesspiegel überraschend als Botschafter in London zurückgetreten.",
+          "source": "Tagesspiegel (Liveblog: Krim-Brücke, Selenskyj), 20.12.",
+          "url": "https://www.tagesspiegel.de/internationales/liveblog/zugverkehr-eingestellt-russland-meldet-erneuten-ukrainischen-angriff-auf-krim-brucke-16206302.html"
+        },
         {
           "tag": "Serbien · Russland · USA",
           "title": "Bericht: US-Geheimdienste machen Russland für Explosionen in serbischer Sprengstofffabrik verantwortlich",
@@ -119,13 +126,6 @@
           "text": "Nach Angaben des Innenministeriums gingen landesweit rund 73.000 Menschen auf die Straße, davon 5.500 in Paris; die Studentenvereinigung sprach von mehr als 100.000 Teilnehmern. 70.000 Sicherheitskräfte waren im Einsatz, die Polizei setzte Tränengas ein. Innenminister Laurent Nuñez meldete bis Samstagabend 662 Festnahmen; vor allem in Paris sei es zu Sachbeschädigungen und versuchten Plünderungen gekommen, rund um die Place de la République wurden Barrikaden errichtet. In vielen Städten hatten die Behörden Kundgebungen in den Innenstädten vorab untersagt. Die Protestwelle hatte Mitte September mit Schülerprotesten begonnen; am 17. Oktober war es bei Demonstrationen mit mehreren Hunderttausend Teilnehmern zu schweren Ausschreitungen gekommen.",
           "source": "tagesschau.de (Proteste in Frankreich), 19.12.",
           "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
-        },
-        {
-          "tag": "Schwarzes Meer · Ukraine · Russland",
-          "title": "Rumäniens Präsident: „Kein Zweifel“ an russischen Drohnen bei Angriffen auf drei Handelsschiffe – Ukraine greift Raffinerie an",
-          "text": "Nahe Sulina an der Donaumündung wurden am Freitag ein Tanker unter der Flagge Panamas, ein zyprisches Containerschiff und ein Frachter aus Togo getroffen; zwei Schiffe lagen in rumänischen Hoheitsgewässern, der Kapitän des Tankers wird vermisst. Präsident Nicușor Dan verwies am Samstag auf die Flugbahn der Drohnen und sprach von einem hybriden Krieg Moskaus; unabhängig bestätigt ist das nicht, Russland bestreitet die Verantwortung. Das russische Außenministerium wirft seinerseits Kiew vor, die Lage im Schwarzen Meer zu eskalieren und den Getreidekorridor für Militärgüter zu nutzen; Belege dafür legte Moskau öffentlich nicht vor. Rumänien und Bulgarien planen ein gemeinsames maritimes Sicherheitszentrum. Die Ukraine griff nach eigenen Angaben erneut die Ölraffinerie Ilski südwestlich von Krasnodar sowie einen russischen Drohnenstützpunkt in der Region an; die dortigen Behörden meldeten ein Feuer auf einem Industriegelände. Bei russischen Angriffen auf Tscherkassy und Saporischschja starben laut ukrainischen Behörden zwei Menschen.",
-          "source": "tagesschau.de (Angriffe vor Rumänien), 19.12.",
-          "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
         },
         {
           "tag": "Nahost · Israel · Golf",
@@ -149,11 +149,11 @@
       "items": [
         {
           "tag": "Markt · Kurse · ETF-Flüsse",
-          "title": "Bitcoin rutscht am Morgen auf rund 46.350 $ – Erholung vom Samstag bröckelt, Stimmungsbarometer bei „extremer Angst“",
-          "text": "Bitcoin notierte gegen 06:40 Uhr MEZ bei 46.346 $ (−1,3 % in 24 Stunden, blockchain.com), Ether bei 1.541 $ (−1,0 %); um 01:50 Uhr hatte Bitcoin noch bei 46.859 $ gelegen, am Samstagnachmittag bei 47.374 $. Der gesamte Kryptomarkt ist laut blockchain.com rund 1,75 Billionen $ wert, der Bitcoin-Anteil liegt bei 53,2 %, der Fear-and-Greed-Index steht bei 13 Punkten („extreme Angst“). Beim Anstieg am Samstag wurden laut CoinDesk Wetten auf fallende Kurse über mehr als 313 Mio. $ zwangsweise aufgelöst, davon 171,6 Mio. $ bei Bitcoin und 141,8 Mio. $ bei Ether. Die US-Spot-Bitcoin-ETFs verzeichneten am Freitag einen Nettozufluss von 12,6 Mio. $, den ersten nach sechs Abflusstagen; auf Wochensicht flossen 902,4 Mio. $ ab. In die Ether-ETFs flossen am Freitag 43 Mio. $ und in der Woche 47,7 Mio. $. Am 25. Dezember verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
-          "source": "blockchain.com (Kurse, Marktwert, Stimmungsindex, Abruf ca. 06:40 Uhr MEZ), 20.12.",
-          "url": "https://www.blockchain.com/explorer",
-          "impact": "Der Anstieg vom Samstag ging nach Einschätzung von CoinDesk vor allem auf Eindeckungen von Short-Positionen zurück, nicht auf breite neue Nachfrage; seither gibt der Kurs nach und liegt gut 1.000 $ unter dem Stand vom Samstagnachmittag. Am Wochenende ist der Handel dünner; neue ETF-Daten kommen erst nach dem US-Handel am Montag."
+          "title": "Bitcoin pendelt um 46.600 $ – für eine positive Wochenbilanz fehlen bis Mitternacht UTC gut 2 %",
+          "text": "Bitcoin notierte um 07:47 Uhr MEZ bei 46.596 $ (−0,9 % in 24 Stunden, CoinGecko laut FinanceFeeds) und bewegte sich binnen 24 Stunden zwischen 46.246 und 47.397 $; Ether stand um 09:18 Uhr MEZ bei 1.549,50 $ (−2,3 %, CoinGlass). Auf Sicht von sieben Tagen liegt Bitcoin 3,8 % im Minus, auf 30 Tage 24,7 %. Die Woche hatte bei 47.601 $ begonnen (Binance); um sie im Plus zu beenden, müsste der Kurs bis zum Wochenschluss um Mitternacht UTC (Montag, 01:00 Uhr MEZ) rund 2,2 % zulegen. Der Fear-and-Greed-Index steht bei 13 Punkten („extreme Angst“), nach 12 am Samstag und einem Tief von 5 am Dienstag. Die US-Spot-Bitcoin-ETFs verzeichneten am Freitag einen Nettozufluss von 12,6 Mio. $, den ersten nach sechs Abflusstagen (IBIT +18,6 Mio. $, FBTC +3,0 Mio. $, BTCW −13,2 Mio. $); vom 10. bis 17. Dezember waren rund 1,15 Mrd. $ abgeflossen. Beim Anstieg am Samstag wurden laut CoinDesk Wetten auf fallende Kurse über mehr als 313 Mio. $ zwangsweise aufgelöst. Am 25. Dezember verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
+          "source": "FinanceFeeds (Kurs 07:47 Uhr MEZ, Wochenbilanz, ETF-Flüsse), 20.12.",
+          "url": "https://financefeeds.com/bitcoin-price-46600-sunday-needs-47601-for-green-week-etf-outflows-end-bull-51000-bear-42500/",
+          "impact": "Der Kurs hält sich nach der Erholung vom Samstag in einer engen Spanne unter 47.400 $; die Stimmung bleibt laut Index extrem ängstlich. Am Wochenende ist der Handel dünner. Neue Impulse kommen am Montag mit der Öffnung der US-Börsen, den nächsten ETF-Flussdaten und der wöchentlichen Pflichtmitteilung von Strategy (zuletzt gemeldeter Bestand: 853.500 BTC), am Mittwoch folgt der PCE-Preisindex."
         },
         {
           "tag": "Regulierung · SEC · Tokenisierung",
@@ -182,14 +182,14 @@
         {
           "tag": "Termin",
           "title": "So 20.12.: Handball-EM-Finale, Sport in Berlin, Sperrungen bei Bahn, S-Bahn und Straßen",
-          "text": "Am Sonntag spielen die deutschen Handballerinnen im EM-Finale; in Berlin spielen die Eisbären (14 Uhr, Arena an der Mühlenstraße) und Union (17:30 Uhr, Alte Försterei), rund um beide Spielorte ist mit mehr Verkehr zu rechnen. Zwischen Halensee und Westend fahren bis Montag, 1:30 Uhr, keine S-Bahnen (Ersatzbusse für S41, S42, S46); die Strecke Potsdam–Werder bleibt nach dem ICE-Unfall gesperrt, Fernzüge halten nicht in Wannsee und Potsdam Hbf. Die Sophienstraße in Mitte ist bis 22 Uhr, die Preußenallee in Westend bis 23 Uhr gesperrt. Die US-Börsen sind am Wochenende geschlossen, Krypto wird durchgehend gehandelt.",
+          "text": "Am Sonntag spielen die deutschen Handballerinnen um 18 Uhr in Katowice im EM-Finale gegen Frankreich; in Berlin spielen die Eisbären (14 Uhr, Arena an der Mühlenstraße) und Union (17:30 Uhr, Alte Försterei), rund um beide Spielorte ist mit mehr Verkehr zu rechnen. Zwischen Halensee und Westend fahren bis Montag, 1:30 Uhr, keine S-Bahnen (Ersatzbusse für S41, S42, S46); die Bahnstrecke bei Potsdam ist nach dem ICE-Unfall nur eingleisig befahrbar, es kommt weiter zu Verspätungen. Die Sophienstraße in Mitte ist bis 22 Uhr, die Preußenallee in Westend bis 23 Uhr gesperrt. Die US-Börsen sind am Wochenende geschlossen, Krypto wird durchgehend gehandelt.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "21.–25.12.: Neuer BoJ-Zins, ETF-Daten, UN-Sicherheitsrat, Eisenkot bei Trump, PCE-Daten, Feuerpause, Optionsverfall",
-          "text": "Am Montag, 21. Dezember, tritt der japanische Leitzins von 1,5 % in Kraft, der UN-Sicherheitsrat berät über die Guterres-Nachfolge, und nach US-Börsenschluss kommen die nächsten ETF-Flussdaten. Am Dienstag, 22. Dezember, trifft Israels Ministerpräsident Eisenkot Trump in Mar-a-Lago. Am Mittwoch, 23. Dezember, kommen der US-PCE-Preisindex und Daten zum US-Bruttoinlandsprodukt, und es gelten die neuen EZB-Zinssätze (Einlagensatz 2,75 %); am Donnerstag folgen die wöchentlichen US-Erstanträge auf Arbeitslosenhilfe. Am 24. Dezember beginnt die erste Feuerpause in der Ukraine; am 25. Dezember endet die Präventivhaft des Berliner Gefährders und es verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
+          "text": "Am Montag, 21. Dezember, tritt der japanische Leitzins von 1,5 % in Kraft, der UN-Sicherheitsrat berät über die Guterres-Nachfolge, Strategy legt seine wöchentliche Pflichtmitteilung vor, und nach US-Börsenschluss kommen die nächsten ETF-Flussdaten. Am Dienstag, 22. Dezember, trifft Israels Ministerpräsident Eisenkot Trump in Mar-a-Lago. Am Mittwoch, 23. Dezember, kommen der US-PCE-Preisindex und Daten zum US-Bruttoinlandsprodukt, und es gelten die neuen EZB-Zinssätze (Einlagensatz 2,75 %); am Donnerstag folgen die wöchentlichen US-Erstanträge auf Arbeitslosenhilfe. Am 24. Dezember beginnt die erste Feuerpause in der Ukraine; am 25. Dezember endet die Präventivhaft des Berliner Gefährders und es verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
           "source": "",
           "url": ""
         },

@@ -1,19 +1,19 @@
 {
   "date": "Sonntag, 20. Dezember 2026",
-  "stand": "16:48",
+  "stand": "21:43",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "46.366 $",
-      "change": "−2,1 % in 24 h (Stand 20.12., ca. 16:40 MEZ · CoinGecko · 24-h-Spanne 46.059–47.397 $ · 07:47 Uhr: 46.596 $)",
+      "value": "46.764 $",
+      "change": "−0,5 % in 24 h (Stand 20.12., ca. 21:40 MEZ · CoinGecko · 24-h-Spanne 46.059–47.280 $ · 16:40 Uhr: 46.366 $)",
       "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.531,66 $",
-      "change": "−2,1 % in 24 h (Stand 20.12., ca. 16:40 MEZ · CoinGecko · 24-h-Spanne 1.522–1.572 $ · 09:18 Uhr: 1.549,50 $ (CoinGlass))",
-      "dir": "down"
+      "value": "1.550,29 $",
+      "change": "+0,2 % in 24 h (Stand 20.12., ca. 21:40 MEZ · CoinGecko · 24-h-Spanne 1.522–1.572 $ · 16:40 Uhr: 1.531,66 $)",
+      "dir": "up"
     },
     {
       "label": "US-Leitzins (Fed)",
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin ist bis etwa 16:40 Uhr MEZ auf 46.366 $ gefallen (−2,1 % in 24 Stunden), Ether auf 1.531,66 $ (−2,1 %). Als Auslöser gelten neu aufgeflammte Sorgen um die Quantensicherheit nach einem Mathematik-Papier von OpenAI; in der Woche bis 18. Dezember flossen 902,4 Mio. $ aus den US-Spot-Bitcoin-ETFs ab. Am Mittwoch kommt der US-PCE-Preisindex.",
-    "Deutschland: Im Streit um die Prüfung eines AfD-Verbotsverfahrens werben nach Özdemir auch NRW-Ministerpräsident Wüst und weitere Länderchefs für einen Kompromiss mit Innenminister Dobrindt. 71 % der Einzelhändler sind laut HDE mit dem Weihnachtsgeschäft unzufrieden. Verkehrsminister Bilger will Ticketschranken an ausgewählten Bahnhöfen testen.",
-    "Berlin und Welt: Nach dem neuen Angriff auf die Krim-Brücke ruht dort der Zugverkehr; in Tel Aviv gab es bei Protesten gegen die Regierung Eisenkot 45 Festnahmen und 43 verletzte Polizisten. In Berlin und Brandenburg beschlagnahmte die Polizei 39 Kugelbomben, in Tiergarten brannten in der Nacht mehrere Fahrzeuge. Die Machbarkeitsstudie zur A100-Verlängerung verschiebt sich auf das dritte Quartal 2027, die Ringbahn bleibt zwischen Halensee und Westend bis Montagfrüh unterbrochen."
+    "Krypto und Märkte: Bitcoin steht gegen 21:40 Uhr MEZ bei 46.764 $ (−0,5 % in 24 Stunden), Ether bei 1.550,29 $ (+0,2 %); beide haben sich vom Nachmittagstief etwas erholt. Aus den US-Spot-Bitcoin-ETFs flossen in der Woche gut 900 Mio. $ ab, die Ether-ETFs verbuchten mit 47,8 Mio. $ Zufluss ihre erste positive Woche nach elf Abflusswochen. Am Mittwoch kommt der US-PCE-Preisindex.",
+    "Deutschland: Im Streit um die Prüfung eines AfD-Verbotsverfahrens werben Özdemir, Wüst und weitere Länderchefs für einen Kompromiss mit Innenminister Dobrindt. 71 % der Einzelhändler sind laut HDE mit dem Weihnachtsgeschäft unzufrieden. Magdeburg gedachte zwei Jahre nach dem Anschlag auf den Weihnachtsmarkt der Opfer; die deutschen Handballerinnen verloren das EM-Finale gegen Frankreich 18:28.",
+    "Berlin und Welt: Nach dem ICE-Unfall in Potsdam-Golm wird die Strecke ab Montagmorgen für mehrere Tage erneut komplett gesperrt, Fernzüge halten dann nicht in Potsdam Hbf, Wannsee und Zoologischer Garten; die Ringbahn bleibt zwischen Halensee und Westend bis Montag, 1:30 Uhr, unterbrochen. Nach dem neuen Angriff auf die Krim-Brücke ruht dort der Zugverkehr, in Serbien äußern sich die Ermittler nicht zum Verdacht gegen Russland. Der US-Senat hat drei Gesetzentwürfe für strengere Kontrollen von KI-Chip-Exporten verabschiedet."
   ],
   "sections": [
     {
@@ -48,23 +48,23 @@
         {
           "tag": "Einzelhandel · Konjunktur",
           "title": "Weihnachtsgeschäft enttäuscht: 71 % der Händler laut HDE unzufrieden",
-          "text": "Nach einer Umfrage des Handelsverbands HDE unter 300 Unternehmen sind 71 % der Händler wenige Tage vor Heiligabend mit ihren Umsätzen unzufrieden, nur 13 % zufrieden. Für die verbleibenden Verkaufstage und die Zeit bis Neujahr erwarten 53 % einen negativen und 16 % einen positiven Verlauf; laut HDE-Hauptgeschäftsführer Genth kam das Geschäft von Beginn an nicht in Schwung. Der vierte Advent ist in vielen Bundesländern verkaufsoffen.",
+          "text": "Nach einer Umfrage des Handelsverbands HDE unter 300 Unternehmen sind 71 % der Händler wenige Tage vor Heiligabend mit ihren Umsätzen unzufrieden, nur 13 % zufrieden. Für die verbleibenden Verkaufstage und die Zeit bis Neujahr erwarten 53 % einen negativen und 16 % einen positiven Verlauf; laut HDE-Hauptgeschäftsführer Genth kam das Geschäft von Beginn an nicht in Schwung. Der vierte Advent war in vielen Bundesländern verkaufsoffen.",
           "source": "tagesschau.de (HDE-Bilanz), 20.12.",
           "url": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html"
         },
         {
-          "tag": "Bahn · Verkehr · Sicherheit",
-          "title": "Verkehrsminister Bilger will Ticketschranken an ausgewählten Bahnhöfen testen – Bahn kauft Leipziger Empfangsgebäude zurück",
-          "text": "Bundesverkehrsminister Steffen Bilger (CDU) sagte t-online, er halte Tests von Zugangsbeschränkungen zu Bahnsteigen für richtig, um die Sicherheit zu verbessern; man sei in intensiven Gesprächen mit der Bahn und werde bald etwas vorstellen. Wann und wo getestet wird, ließ er offen – wegen der unterschiedlichen Bahnhofsarchitektur komme das nicht überall infrage. Der Aufsichtsrat der Bahn hat zudem dem Rückkauf des Empfangsgebäudes des Leipziger Hauptbahnhofs zugestimmt, das zum 1. Januar 2030 an die DB InfraGO übergeht.",
-          "source": "tagesschau.de (Bilger, Ticketschranken), 20.12.",
-          "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
+          "tag": "Gedenken · Sicherheit · Sport",
+          "title": "Magdeburg gedenkt der Anschlagsopfer – Brandanschlag auf Israelladen bei Stuttgart – Handballerinnen verpassen EM-Gold",
+          "text": "Zwei Jahre nach dem Anschlag auf den Magdeburger Weihnachtsmarkt mit sechs Toten und mehr als 300 Verletzten wurde in der Johanniskirche der Opfer gedacht; es gab eine Lichterkette, zur Tatzeit um 19:02 Uhr läuteten die Kirchenglocken. In Korntal-Münchingen bei Stuttgart warf ein Unbekannter in der Nacht zu Sonntag einen brennenden Gegenstand in ein Geschäft mit israelischen Produkten; verletzt wurde niemand, der Staatsschutz ermittelt unter anderem wegen versuchten Mordes. Die deutschen Handballerinnen verloren das EM-Finale gegen Frankreich mit 18:28 (6:14) – ihre erste Niederlage im Turnier nach acht Siegen.",
+          "source": "ZDFheute (Newsticker: Magdeburg, Korntal, Handball), 20.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "Bundeswehr · Rüstung · Industrie",
-          "title": "Rüstungsdirektor Stawitzki wirft der Industrie Lieferverzug vor – Rheinmetall weist Kritik am Skyranger zurück",
-          "text": "Vizeadmiral Carsten Stawitzki, Rüstungsdirektor im Verteidigungsministerium, sieht bei mehreren Waffensystemen erhebliche Verzögerungen und macht dafür vor allem das Lieferkettenmanagement der Hersteller verantwortlich; er fordert, auch branchenfremde Zulieferer einzubinden. Seit 2022 hat das Ministerium nach seinen Angaben Aufträge über mehr als 270 Mrd. € vergeben. Das Flugabwehrsystem Skyranger 30 nannte er bisher ungenügend; Rheinmetall widerspricht und begründet fünf Monate Verzug mit einer vom Kunden gewünschten Anpassung.",
-          "source": "Hersfelder Zeitung/dpa (Stawitzki, Rheinmetall), 20.12.",
-          "url": "https://www.hersfelder-zeitung.de/wirtschaft/bundeswehr-ruestungsdirektor-stawitzki-rechnet-mit-industrie-ab-zr-94647364.html"
+          "tag": "Bahn · Verkehr · Sicherheit",
+          "title": "Verkehrsminister Bilger will Ticketschranken an ausgewählten Bahnhöfen testen – von Notz fordert besseren Schutz kritischer Infrastruktur",
+          "text": "Bundesverkehrsminister Steffen Bilger (CDU) sagte t-online, er halte Tests von Zugangsbeschränkungen zu Bahnsteigen für richtig, um die Sicherheit zu verbessern; man sei in intensiven Gesprächen mit der Bahn und werde bald etwas vorstellen. Wann und wo getestet wird, ließ er offen. Grünen-Fraktionsvize von Notz verlangte nach dem Bericht über eine mögliche russische Urheberschaft der Explosion in Serbien mehr Schutz kritischer Infrastruktur und ein regelmäßiges öffentliches Lagebild zu hybriden Angriffen.",
+          "source": "tagesschau.de (Bilger, Ticketschranken), 20.12.",
+          "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html"
         }
       ]
     },
@@ -73,32 +73,32 @@
       "title": "Berlin",
       "items": [
         {
+          "tag": "Bahn · S-Bahn · A100 · Verkehr",
+          "title": "Nach ICE-Unfall in Golm: Strecke ab Montagmorgen für mehrere Tage wieder komplett gesperrt – Ringbahn bis Montagfrüh unterbrochen",
+          "text": "Nach dem tödlichen Zusammenstoß eines ICE mit einem Auto in Potsdam-Golm müssen laut Bahn auf rund 600 Metern etwa 1.000 Schwellen ausgetauscht und die Leit- und Sicherungstechnik repariert werden. Die Strecke wird deshalb ab Montagmorgen nach jetzigem Stand für mehrere Tage erneut komplett gesperrt; Fernzüge werden umgeleitet und halten nicht in Potsdam Hauptbahnhof, Berlin-Wannsee und Zoologischer Garten, der RE1 soll regulär fahren. Wegen des Neubaus der Westendbrücke fahren bis Montag, 1:30 Uhr, keine S-Bahnen zwischen Halensee und Westend (Ersatzbusse für S41, S42, S46); die Machbarkeitsstudie zur A100-Verlängerung kommt laut Bundesverkehrsministerium erst im dritten Quartal 2027.",
+          "source": "rbb24 (ICE-Unfall, Streckensperrung), 20.12.",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/potsdam-golm-zug-pkw-unfall-entgleist-tote.html"
+        },
+        {
           "tag": "Polizei · Pyrotechnik · Brände",
           "title": "Polizei beschlagnahmt 39 Kugelbomben in Berlin und Brandenburg – Brandserie in Tiergarten",
-          "text": "Bei Wohnungsdurchsuchungen in Berlin und Brandenburg hat die Polizei 39 Kugelbomben, zwei Schreckschusswaffen und einen selbst gebauten Sprengkörper sichergestellt; Auslöser war die Beobachtung, dass ein 15-Jähriger die Sprengkörper verkaufte, ermittelt wird gegen mehrere Verdächtige zwischen 15 und 20 Jahren wegen Verstößen gegen das Sprengstoffgesetz. In Tiergarten setzten Unbekannte am Samstagabend zwischen 19:45 und 22:20 Uhr an der John-Foster-Dulles-Allee, am Kemperplatz, an der Lennéstraße und am Leipziger Platz drei Kleinkrafträder, drei E-Roller und einen Abfallcontainer in Brand; zwei Autos wurden beschädigt. In Gesundbrunnen starb laut rbb ein Mann nach einem Sturz von rund zehn Metern in einen Fahrstuhlschacht.",
+          "text": "Bei Wohnungsdurchsuchungen in Berlin und Brandenburg hat die Polizei 39 Kugelbomben, zwei Schreckschusswaffen und einen selbst gebauten Sprengkörper sichergestellt; Auslöser war die Beobachtung, dass ein 15-Jähriger die Sprengkörper verkaufte, ermittelt wird gegen mehrere Verdächtige zwischen 15 und 20 Jahren. In Tiergarten setzten Unbekannte am Samstagabend an mehreren Orten drei Kleinkrafträder, drei E-Roller und einen Abfallcontainer in Brand; zwei Autos wurden beschädigt. In Gesundbrunnen starb laut rbb ein Mann nach einem Sturz von rund zehn Metern in einen Fahrstuhlschacht.",
           "source": "rbb24 (Kugelbomben), 20.12.",
           "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-brandenburg-kugelbomben-schreckusswaffen-beschlagnahmt.html"
         },
         {
-          "tag": "A100 · Bahn · S-Bahn · Verkehr",
-          "title": "A100-Verlängerung: Machbarkeitsstudie erst im dritten Quartal 2027 – nach ICE-Unfall ein Gleis frei, Ringbahn bis Montagfrüh unterbrochen",
-          "text": "Die Machbarkeitsstudie für den Weiterbau der A100 nach Friedrichshain soll laut Bundesverkehrsministerium erst im dritten Quartal 2027 fertig werden statt wie zuletzt angekündigt in diesem Jahr; Gründe nannte das Ministerium nicht, gebaut werden könnte ohnehin erst nach 2030. Nach dem tödlichen ICE-Unfall in Potsdam-Golm fahren Züge von Berlin Richtung Magdeburg und Hannover wieder auf dem Regelweg, Züge Richtung Potsdam werden weiter umgeleitet, die Fernverkehrshalte Berlin-Wannsee und Potsdam Hauptbahnhof entfallen. Wegen des Neubaus der Westendbrücke fahren bis Montag, 1:30 Uhr, keine S-Bahnen zwischen Halensee und Westend (Ersatzbusse für S41, S42, S46).",
-          "source": "rbb24 (A100-Machbarkeitsstudie), 20.12.",
-          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-a100-verlaengerung-friedrichshain-machbarkeitsstudie-verzoegerung.html"
+          "tag": "Einzelhandel · Verkaufsoffener Sonntag",
+          "title": "Verkaufsoffener vierter Advent: Handelsverband Berlin-Brandenburg zieht vorsichtig optimistisches Fazit",
+          "text": "Das Weihnachtsgeschäft sei schleppend angelaufen und die Kaufzurückhaltung weiter spürbar, es tue sich aber etwas, sagte Verbandsgeschäftsführer Phillip Haverkamp; für einen halbwegs versöhnlichen Abschluss brauche der Handel einen starken Endspurt. Weil Online-Bestellungen nicht mehr rechtzeitig ankämen, rechnet er für die verbleibenden dreieinhalb Werktage mit einem kleinen Schub in den Läden. Verkaufsoffen war auch in Potsdam, Cottbus und Finsterwalde.",
+          "source": "rbb24 (Handelsverband, Fazit), 20.12.",
+          "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-brandenburg-weihnachtsgeschaeft-bilanz-sonntagsoeffnung.html"
         },
         {
-          "tag": "Polizei · Sicherheit · Weihnachtsmärkte",
-          "title": "Festgenommener islamistischer Gefährder bleibt bis 25. Dezember, 23:59 Uhr, in Gewahrsam",
-          "text": "Der in der Nacht zu Samstag festgenommene 23-Jährige aus der islamistischen Szene bleibt nach Angaben einer Polizeisprecherin bis zum ersten Weihnachtsfeiertag um 23:59 Uhr im Unterbindungsgewahrsam. Laut „Zeit“ hatte er trotz Verbots Weihnachtsmärkte betreten; die Auflagen waren nach dem Anschlag am Rande des Christopher Street Day gegen ihn verhängt worden.",
-          "source": "ZDFheute (Newsticker: Gewahrsam), 20.12.",
+          "tag": "Polizei · Staatsschutz · Sicherheit",
+          "title": "Steine auf SPD-Zentrale, Gefährder bis 25. Dezember in Gewahrsam, vier verletzte Polizisten bei Rigaer-Demo",
+          "text": "Am Willy-Brandt-Haus in Kreuzberg stellte die Polizei am Samstagmorgen gegen 6:20 Uhr zwei kleinere Schäden an der Glasfassade fest, davor lagen vier Pflastersteine; der Staatsschutz ermittelt wegen Sachbeschädigung. Der in der Nacht zu Samstag festgenommene 23-Jährige aus der islamistischen Szene bleibt laut Polizei bis zum 25. Dezember, 23:59 Uhr, im Unterbindungsgewahrsam. Bei der Solidaritätsdemo für die Rigaer Straße 94 mit rund 750 Teilnehmenden gab es am Samstagabend etwa 20 kurzzeitige Festnahmen, vier Beamte wurden verletzt.",
+          "source": "ZDFheute (Newsticker: SPD-Zentrale, Gewahrsam), 20.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
-          "tag": "Rigaer Straße · Polizei",
-          "title": "Rigaer Straße 94: Rund 750 Menschen bei Solidaritätsdemo, vier Polizisten verletzt, etwa 20 Festnahmen",
-          "text": "Bei der Demonstration am Samstagabend in Friedrichshain wurde laut Polizei Pyrotechnik eingesetzt, Teilnehmende vermummten sich, und die Arbeit von Pressevertretern wurde mit Stroboskopen behindert. Die Polizei zählte rund 20 kurzzeitige Festnahmen und Straftaten wie Landfriedensbruch; vier Beamte wurden verletzt, drei davon leicht. Am Dienstag waren in dem Haus vier Wohnungen geräumt worden.",
-          "source": "rbb24 (Demo, Festnahmen), 20.12.",
-          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-friedrichshain-rigaer-strasse-94-demo-polizei-verletzte-festnahmen.html"
         }
       ]
     },
@@ -108,38 +108,38 @@
       "items": [
         {
           "tag": "Ukraine · Russland",
-          "title": "Neuer Angriff auf die Krim-Brücke: Zugverkehr unterbrochen – Selenskyj beklagt Verzögerungen bei US-Flugabwehrraketen",
-          "text": "Nach Angaben des von Moskau eingesetzten Statthalters Aksjonow setzte die Ukraine mehr als 200 Drohnen und Raketen gegen die Brücke ein; der Eisenbahnverkehr ist unterbrochen, Fachleute des russischen Verkehrsministeriums untersuchen das Bauwerk. Kiew hat den Angriff nicht offiziell bestätigt; die Autotrasse ist seit einem Angriff im November nicht mehr befahrbar. Präsident Selenskyj kritisierte, die Unterschrift der USA unter Pakete für Abwehrraketen lasse zu lange auf sich warten, und meldete vier Tote in Saporischschja.",
+          "title": "Neuer Angriff auf die Krim-Brücke: Zugverkehr unterbrochen – Selenskyj meldet 180 getroffene Energieanlagen in einer Woche",
+          "text": "Nach Angaben des von Moskau eingesetzten Statthalters Aksjonow setzte die Ukraine mehr als 200 Drohnen und Raketen gegen die Brücke ein; der Eisenbahnverkehr ist unterbrochen, die Autotrasse ist seit einem Angriff im November nicht mehr befahrbar. Kiew hat den Angriff nicht offiziell bestätigt. Präsident Selenskyj zufolge trafen russische Luftangriffe in der vergangenen Woche 180 Objekte der Energieversorgung, am schwierigsten sei die Lage in den Regionen Dnipropetrowsk und Saporischschja.",
           "source": "tagesschau.de (Krim-Brücke), 20.12.",
           "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
         },
         {
-          "tag": "Israel · Proteste",
-          "title": "Israel: 45 Festnahmen und 43 verletzte Polizisten bei Protesten in Tel Aviv – Eisenkot warnt vor Eskalation",
-          "text": "Bei Protesten von Anhängern des abgewählten Ministerpräsidenten Netanjahu blockierten laut Polizei Tausende eine Autobahn, warfen Steine und Metallstangen und steckten ein Polizeifahrzeug in Brand. Regierungschef Eisenkot sagte im Kabinett, das Demonstrationsrecht sei gewährleistet, Gewalt gegen Polizisten aber eine rote Linie; Netanjahu hatte dazu aufgerufen, bis zum Sturz der Regierung weiter zu protestieren. Eisenkots Minderheitsregierung verfügt über 54 von 120 Sitzen.",
+          "tag": "Serbien · Russland · USA",
+          "title": "Explosionen in Baric: Serbische Ermittler äußern sich nicht zum Verdacht gegen Russland – Moskau dementiert",
+          "text": "Laut „New York Times“ machen US-Geheimdienste den russischen Militärgeheimdienst GRU für die Explosionen in der Sprengstofffabrik bei Belgrad verantwortlich, bei denen 16 Menschen starben und mehr als 1.700 verletzt wurden. Die serbische Sonderstaatsanwaltschaft für organisierte Kriminalität ermittelt wegen einer Straftat gegen die allgemeine Sicherheit und prüft, ob eine Sprengvorrichtung angebracht wurde; Interimspräsident Cupic spricht von mehr als 2.000 Anhaltspunkten und angeforderter internationaler Hilfe. Das russische Außenministerium weist die Vorwürfe zurück.",
+          "source": "tagesschau.de (Ermittlungen, Dementi), 20.12.",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html"
+        },
+        {
+          "tag": "Israel · Frankreich",
+          "title": "Israel: 45 Festnahmen und 43 verletzte Polizisten bei Protesten in Tel Aviv – Paris stellt bessere Beziehungen in Aussicht",
+          "text": "Bei Protesten von Anhängern des abgewählten Ministerpräsidenten Netanjahu blockierten laut Polizei Tausende eine Autobahn, warfen Steine und Metallstangen und steckten ein Polizeifahrzeug in Brand; Regierungschef Eisenkot nannte Gewalt gegen Polizisten eine rote Linie. Frankreichs Außenminister Barrot sagte nach einem Treffen mit seinem Amtskollegen Lapid, bei vollständiger Umsetzung der Zusagen der neuen Regierung sehe Paris keinen Anlass für weitere Sanktionen.",
           "source": "tagesschau.de (Eisenkot, Polizeibilanz), 20.12.",
           "url": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html"
         },
         {
-          "tag": "Libanon · Saudi-Arabien · Jemen",
-          "title": "Beirut: Ein Toter nach Großkundgebung der Hisbollah – Saudi-Arabien meldet Huthi-Drohnenangriff in Dschidda",
-          "text": "Nach einer Kundgebung Tausender Hisbollah-Anhänger im Zentrum Beiruts fielen laut der staatlichen Agentur NNA Schüsse; ein Anhänger der Miliz wurde nach Polizeiangaben getötet, mindestens vier Menschen wurden verletzt, der Schütze wurde festgenommen. Auslöser der seit Anfang Dezember andauernden Proteste ist die Beschlagnahmung von mehreren Hundert Kilogramm Sprengstoff der Miliz. Die von Saudi-Arabien geführte Militärkoalition meldete einen Huthi-Drohnenangriff auf ein Flüssiggasunternehmen in Dschidda und kündigte eine entschlossene Reaktion an.",
-          "source": "ZDFheute (Newsticker: Beirut, Dschidda), 20.12.",
+          "tag": "Libanon · Irak · Saudi-Arabien",
+          "title": "Beirut: Ein Toter nach Großkundgebung der Hisbollah – Irak meldet Drohnenangriff auf Öltanker",
+          "text": "Nach einer Kundgebung Tausender Hisbollah-Anhänger in Beirut fielen laut der staatlichen Agentur NNA Schüsse; ein Anhänger der Miliz wurde getötet, mindestens vier Menschen wurden verletzt, der Schütze wurde festgenommen. Der Irak meldete einen Drohnenangriff auf den Tanker „SHT2“ in seinen Hoheitsgewässern nahe Fau, Trümmer trafen einen zweiten Tanker; Verletzte gab es nicht, ein Verantwortlicher wurde nicht genannt. Die von Saudi-Arabien geführte Koalition hatte zuvor einen Huthi-Drohnenangriff auf ein Flüssiggasunternehmen in Dschidda gemeldet.",
+          "source": "tagesschau.de (Hisbollah-Proteste), 20.12.",
+          "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
+        },
+        {
+          "tag": "USA · China · Sudan",
+          "title": "US-Senat verabschiedet drei Gesetzentwürfe für strengere Kontrolle von KI-Chip-Exporten – 13 Tote bei Drohnenangriff im Sudan",
+          "text": "Die Entwürfe sehen unter anderem vor, dass Exporteure von KI-Chips jeden Verdacht einer illegalen Umleitung ihrer Lieferungen sofort melden müssen; zudem sollen Maßnahmen gegen Länder verschärft werden, die Exportbeschränkungen vor allem gegenüber China umgehen. Hintergrund ist die Nvidia-Affäre. In Süd-Darfur im Sudan wurden nach Angaben der Organisation Emergency Lawyers mindestens 13 Menschen, darunter vier Kinder, getötet, als eine Armeedrohne ein Fußballfeld in einem Flüchtlingslager in Nyala traf; unabhängig prüfen lässt sich das nicht.",
+          "source": "ZDFheute (Newsticker: Chip-Exporte, Sudan), 20.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
-          "tag": "Serbien · Russland · USA",
-          "title": "Bericht: US-Geheimdienste machen Russland für Explosionen in serbischer Sprengstofffabrik verantwortlich",
-          "text": "Laut „New York Times“ gehen die US-Geheimdienste davon aus, dass der russische Militärgeheimdienst GRU die Explosionen in der Fabrik Baric bei Belgrad herbeigeführt hat, bei denen 16 Menschen starben und mehr als 1.700 verletzt wurden. Offiziell ist die Ursache nicht geklärt; Serbien will internationale Experten hinzuziehen.",
-          "source": "tagesschau.de (Bericht der New York Times), 20.12.",
-          "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
-        },
-        {
-          "tag": "USA · Karibik · Frankreich",
-          "title": "US-Militär zerstört erneut mutmaßliches Drogenboot in der Karibik: vier Tote – Cyberangriff auf französische Bank teurer als gedacht",
-          "text": "Das Regionalkommando Southcom meldete die Zerstörung eines Boots, das auf etablierten Schmuggelrouten unterwegs gewesen sein soll; vier Menschen starben, nach drei Überlebenden wurde gesucht. Kritiker bezweifeln die völkerrechtliche Zulässigkeit der Angriffe, Belege für Drogenschmuggel legt Washington nicht vor. In Frankreich beziffert die Ermittlungsbehörde den Schaden eines Cyberangriffs auf die Bank Crédit Mutuel Arkéa laut „Les Echos“ auf 220 Mio. € statt zunächst rund 100 Mio. €; gegen neun Personen laufen Verfahren.",
-          "source": "tagesschau.de (US-Angriff in der Karibik), 20.12.",
-          "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html"
         }
       ]
     },
@@ -149,27 +149,27 @@
       "items": [
         {
           "tag": "Markt · Kurse · ETF-Flüsse",
-          "title": "Bitcoin rutscht auf rund 46.370 $ – Wochenbilanz der ETFs mit 902 Mio. $ Abfluss",
-          "text": "Bitcoin notierte gegen 16:40 Uhr MEZ bei 46.366 $ (−2,1 % in 24 Stunden, CoinGecko) und damit nahe dem Tagestief von 46.059 $; am Morgen um 07:47 Uhr waren es noch 46.596 $. Ether stand bei 1.531,66 $ (−2,1 %). Aus den US-Spot-Bitcoin-ETFs flossen in der Woche bis 18. Dezember netto 902,4 Mio. $ ab, nach 571,3 Mio. $ Zufluss in der Vorwoche; am Freitag gab es mit 12,6 Mio. $ erstmals nach sechs Abflusstagen wieder einen kleinen Zufluss. Um die Woche im Plus zu beenden, müsste Bitcoin bis Mitternacht UTC (Montag, 01:00 Uhr MEZ) über 47.601 $ steigen.",
-          "source": "CoinGecko (Bitcoin-Kurs, ca. 16:40 Uhr MEZ), 20.12.",
+          "title": "Bitcoin erholt sich auf rund 46.760 $ – Bitcoin-ETFs mit gut 900 Mio. $ Wochenabfluss, Ether-ETFs erstmals seit elf Wochen im Plus",
+          "text": "Bitcoin notierte gegen 21:40 Uhr MEZ bei 46.764 $ (−0,5 % in 24 Stunden, CoinGecko), nach 46.366 $ am Nachmittag und einem Tagestief von 46.059 $; Ether stand bei 1.550,29 $ (+0,2 %). Aus den US-Spot-Bitcoin-ETFs flossen von Montag bis Donnerstag 293,1, 250,8, 281,6 und 89,4 Mio. $ ab, am Freitag kamen 12,6 Mio. $ zurück; netto ergibt das rund 902 Mio. $ Wochenabfluss, die kumulierten Zuflüsse sanken auf 49,07 Mrd. $. Die Ether-ETFs sammelten 47,8 Mio. $ ein und beendeten damit eine Serie von elf Abflusswochen. Für eine positive Woche müsste Bitcoin bis Mitternacht UTC (Montag, 01:00 Uhr MEZ) über 47.601 $ schließen.",
+          "source": "CoinGecko (Bitcoin-Kurs, ca. 21:40 Uhr MEZ), 20.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Kurs hat die Erholung vom Samstag wieder abgegeben, die Stimmungsindizes zeigen weiter „extreme Angst“ (je nach Quelle 8 bis 13 Punkte). Am Wochenende ist der Handel dünn; neue Impulse kommen am Montag mit der Öffnung der US-Börsen und den nächsten ETF-Flussdaten, am Mittwoch folgt der PCE-Preisindex."
+          "impact": "Die leichte Erholung am Abend ändert das Bild kaum: Der Kurs liegt unter der Schwelle für eine positive Woche, der Wochenendhandel ist dünn. Die ETF-Abflüsse bei Bitcoin bleiben der größte Belastungsfaktor, der Zufluss bei Ether ist klein, aber der erste seit Ende September. Neue Impulse kommen am Montag mit der Öffnung der US-Börsen und den nächsten Flussdaten."
         },
         {
           "tag": "Sicherheit · Quantencomputer",
-          "title": "Quantensorgen belasten: OpenAI-Papier zu elliptischen Kurven verunsichert, Chainalysis meldet Umschichtungen von mehr als 30 Mrd. $",
-          "text": "CoinGecko führt den Kursrückgang auf neu aufgeflammte Sorgen um die Quantensicherheit von Bitcoin zurück. Ein am 19. Dezember veröffentlichtes Papier von OpenAI behandelt einen Teil der Vermutung von Birch und Swinnerton-Dyer, ein Problem aus der Theorie elliptischer Kurven; es zeigt laut BCoinTalk aber nicht, wie sich private Bitcoin-Schlüssel ableiten oder Transaktionen stören ließen. Nach Angaben von Chainalysis wurden binnen einer Woche Bitcoin im Wert von mehr als 30 Mrd. $ aus als quantenanfällig geltenden Adressen in sicherere Wallet-Formate verschoben; die Buchverluste der Anleger werden auf über 400 Mrd. $ beziffert.",
-          "source": "BCoinTalk (OpenAI-Papier, Buchverluste), 20.12.",
+          "title": "Quantensorgen belasten weiter: OpenAI-Papier zu elliptischen Kurven verunsichert, Chainalysis meldet Umschichtungen von mehr als 30 Mrd. $",
+          "text": "CoinGecko führt die Kursbewegung weiter auf die Debatte um die Sicherheit von Bitcoin angesichts von Fortschritten bei KI und Quantencomputern zurück. Ein am 19. Dezember veröffentlichtes Papier von OpenAI behandelt einen Teil der Vermutung von Birch und Swinnerton-Dyer, ein Problem aus der Theorie elliptischer Kurven; es zeigt laut BCoinTalk aber nicht, wie sich private Bitcoin-Schlüssel ableiten ließen. Nach Angaben von Chainalysis wurden binnen einer Woche Bitcoin im Wert von mehr als 30 Mrd. $ aus als quantenanfällig geltenden Adressen in sicherere Wallet-Formate verschoben; seit Ende Oktober verloren die Bitcoin-ETFs laut CryptoPotato rund 8 Mrd. $.",
+          "source": "BCoinTalk (OpenAI-Papier), 20.12.",
           "url": "https://bcointalk.com/news/bitcoin-openai-paper-etf-outflows",
           "impact": "Eine konkrete Bedrohung für Bitcoin-Schlüssel ist durch das Papier nicht belegt, das Thema trifft aber auf einen ohnehin nervösen Markt. Die Umschichtungen zeigen, dass Halter vorsorglich reagieren; für den Kurs zählt vorerst die Stimmung mehr als die technische Substanz."
         },
         {
-          "tag": "Regulierung · SEC · Tokenisierung",
-          "title": "US-Börsenaufsicht SEC hebt Handelsregeln von 2005 auf und erleichtert so den Handel tokenisierter Aktien",
-          "text": "Die SEC hat laut Bitcoin.com News die Regeln 611 und 610(e) aufgehoben; Regel 611 schrieb seit 2005 die Ausführung zum besten angezeigten Preis vor und galt als Hindernis für den Aktienhandel auf Blockchains. Die Aufhebung wird 180 Tage nach Veröffentlichung im Bundesanzeiger wirksam; Citadel Securities warnt vor schlechterer Preisbildung.",
+          "tag": "Regulierung · SEC · Chip-Exporte",
+          "title": "SEC hebt Handelsregeln von 2005 auf und erleichtert tokenisierte Aktien – US-Senat will KI-Chip-Exporte strenger kontrollieren",
+          "text": "Die SEC hat laut Bitcoin.com News die Regeln 611 und 610(e) aufgehoben; Regel 611 schrieb seit 2005 die Ausführung zum besten angezeigten Preis vor und galt als Hindernis für den Aktienhandel auf Blockchains. Wirksam wird das 180 Tage nach Veröffentlichung im Bundesanzeiger. Der US-Senat verabschiedete zudem drei Gesetzentwürfe, die Meldepflichten für Exporteure von KI-Chips und schärfere Maßnahmen gegen Umgehungen der China-Beschränkungen vorsehen.",
           "source": "Bitcoin.com News (SEC, Regel 611), 19.12.",
           "url": "https://news.bitcoin.com/regulation-and-legal/sec-repeals-rule-611-order-protection-tokenized-stocks/",
-          "impact": "Die Entscheidung beseitigt eine rechtliche Hürde für tokenisierte Wertpapiere und passt zur Linie der SEC. Wirksam wird sie frühestens Mitte 2027, direkte Kurseffekte sind daher nicht zu erwarten."
+          "impact": "Die SEC-Entscheidung beseitigt eine rechtliche Hürde für tokenisierte Wertpapiere, wirkt aber frühestens Mitte 2027. Die Chip-Gesetze betreffen zunächst Halbleiter- und KI-Werte; eine Reaktion der Tech-Aktien am Montag kann auch die Risikostimmung am Kryptomarkt beeinflussen."
         },
         {
           "tag": "Fed · Zinsen · Wall Street",
@@ -181,8 +181,8 @@
         },
         {
           "tag": "Termin",
-          "title": "So 20.12.: Handball-EM-Finale, Gedenken in Magdeburg, Sperrungen bei Bahn und S-Bahn",
-          "text": "Um 18 Uhr spielen die deutschen Handballerinnen in Katowice im EM-Finale gegen Frankreich. In Magdeburg wird zwei Jahre nach dem Anschlag auf den Weihnachtsmarkt der Opfer gedacht, um 19:02 Uhr läuten die Glocken. Zwischen Halensee und Westend fahren bis Montag, 1:30 Uhr, keine S-Bahnen; im Fernverkehr entfallen die Halte Berlin-Wannsee und Potsdam Hauptbahnhof. Der Bitcoin-Wochenschluss ist um Mitternacht UTC (Montag, 01:00 Uhr MEZ).",
+          "title": "So 20.12./Mo 21.12.: Bitcoin-Wochenschluss, Ringbahn, Streckensperrung bei Potsdam",
+          "text": "Der Bitcoin-Wochenschluss ist um Mitternacht UTC (Montag, 01:00 Uhr MEZ). Zwischen Halensee und Westend fahren bis Montag, 1:30 Uhr, keine S-Bahnen. Ab Montagmorgen ist die Bahnstrecke bei Potsdam-Golm für mehrere Tage wieder komplett gesperrt; Fernzüge halten nicht in Potsdam Hauptbahnhof, Berlin-Wannsee und Zoologischer Garten.",
           "source": "",
           "url": ""
         },

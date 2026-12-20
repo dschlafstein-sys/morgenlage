@@ -1,19 +1,19 @@
 {
   "date": "Sonntag, 20. Dezember 2026",
-  "stand": "01:58",
+  "stand": "06:42",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "46.859 $",
-      "change": "+2,5 % in 24 h (Abruf 20.12., ca. 01:50 MEZ · blockchain.com (46.859 $, +2,5 %) · 19.12., 21:40 Uhr: 47.014 $ · 16:40 Uhr: 47.374 $)",
-      "dir": "up"
+      "value": "46.346 $",
+      "change": "−1,3 % in 24 h (Abruf 20.12., ca. 06:40 MEZ · blockchain.com (46.346 $, −1,3 %) · 01:50 Uhr: 46.859 $ · 19.12., 21:40 Uhr: 47.014 $)",
+      "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.559 $",
-      "change": "+2,6 % in 24 h (Abruf 20.12., ca. 01:50 MEZ · blockchain.com (1.559 $, +2,6 %) · 19.12., 21:40 Uhr: 1.548 $ · 16:40 Uhr: 1.564 $)",
-      "dir": "up"
+      "value": "1.541 $",
+      "change": "−1,0 % in 24 h (Abruf 20.12., ca. 06:40 MEZ · blockchain.com (1.541 $, −1,0 %) · 01:50 Uhr: 1.559 $ · 19.12., 21:40 Uhr: 1.548 $)",
+      "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin stand gegen 01:50 Uhr bei 46.859 $ (+2,5 % in 24 Stunden), Ether bei 1.559 $ (+2,6 %); Bitcoin liegt damit wieder knapp unter der Marke von 47.000 $. Die US-Börsenaufsicht SEC hat zwei Handelsregeln von 2005 aufgehoben, die dem Handel tokenisierter Aktien im Weg standen, und Tether beziffert sein Reservepolster nach den Kursverlusten bei Bitcoin und Gold auf weiter über 6 Mrd. $. Der Markt preist für Januar unverändert eine Zinserhöhung der Fed ein.",
-    "Deutschland: Das SPD-Präsidium hat das Personalpaket für die künftige Doppelspitze Schwesig/Heil beschlossen: Es soll sechs statt fünf Stellvertreter geben, neu vorgeschlagen sind Bovenschulte, Burkhardt und Philipp. Rund 20 Krankenkassen senken zum 1. Januar ihren Zusatzbeitrag, Gesundheitsminister Linnemann kündigt für 2027 eine Kassenreform an. Im Streit um die Prüfung eines AfD-Verbotsverfahrens will Innenminister Dobrindt die vom Bundesrat geforderte Arbeitsgruppe laut einem Bericht nicht einberufen.",
-    "Berlin und Welt: Berlin hat am Samstagabend mit Andacht, Kerzen und 13 Glockenschlägen der Opfer vom Breitscheidplatz gedacht; der festgenommene 23-jährige Gefährder bleibt laut rbb bis einschließlich 25. Dezember in Präventivhaft. Am Sonntag bleiben die Strecke Potsdam–Werder und die Ringbahn zwischen Halensee und Westend gesperrt. US-Vizepräsident Vance wurde bei einer Rede vor konservativen Aktivisten in Phoenix mehrfach ausgebuht, in Frankreich gab es beim zehnten Protestsamstag 662 Festnahmen, und vor Lampedusa starben 20 Menschen bei einem Bootsunglück."
+    "Krypto und Märkte: Bitcoin stand gegen 06:40 Uhr bei 46.346 $ (−1,3 % in 24 Stunden), Ether bei 1.541 $ (−1,0 %); die Erholung vom Samstag bröckelt damit weiter, das Stimmungsbarometer von blockchain.com zeigt mit 13 Punkten „extreme Angst“. Die US-Börsenaufsicht SEC hat zwei Handelsregeln von 2005 aufgehoben, die dem Handel tokenisierter Aktien im Weg standen, und Tether beziffert sein Reservepolster nach den Kursverlusten bei Bitcoin und Gold auf weiter über 6 Mrd. $. Der Markt preist für Januar unverändert eine Zinserhöhung der Fed ein.",
+    "Deutschland: Im Streit um die Prüfung eines AfD-Verbotsverfahrens ruft Baden-Württembergs Ministerpräsident Özdemir Bund und Länder zum Kompromiss auf; die Unionsfraktion stützt Innenminister Dobrindt, die SPD besteht auf der Umsetzung des Bundesratsbeschlusses. Das SPD-Präsidium hat das Personalpaket für die künftige Doppelspitze Schwesig/Heil mit sechs statt fünf Stellvertretern beschlossen. Rund 20 Krankenkassen senken zum 1. Januar ihren Zusatzbeitrag, Gesundheitsminister Linnemann kündigt für 2027 eine Kassenreform an.",
+    "Berlin und Welt: US-Geheimdienste machen laut „New York Times“ den russischen Militärgeheimdienst GRU für die Explosionen in einer serbischen Sprengstofffabrik mit 16 Toten verantwortlich; offiziell ist die Ursache ungeklärt. In Tel Aviv kam es beim Protest von Netanjahu-Anhängern gegen die Regierung Eisenkot erneut zu Zusammenstößen mit der Polizei. In Berlin bleibt der festgenommene 23-jährige Gefährder laut rbb bis einschließlich 25. Dezember in Präventivhaft; am Sonntag sind die Strecke Potsdam–Werder und die Ringbahn zwischen Halensee und Westend gesperrt."
   ],
   "sections": [
     {
@@ -39,18 +39,18 @@
       "title": "Deutschland",
       "items": [
         {
+          "tag": "AfD · Bundesrat · Bundesregierung",
+          "title": "AfD-Verbotsprüfung: Özdemir drängt Bund und Länder zum Kompromiss – Union stützt Dobrindt, SPD pocht auf Bundesratsbeschluss",
+          "text": "Zwölf von 16 Ländern hatten am Freitag im Bundesrat dafür gestimmt, dass eine Bund-Länder-Arbeitsgruppe bis 1. November 2027 ergebnisoffen prüft, ob ein AfD-Verbotsantrag Erfolgschancen hätte. Innenminister Dobrindt (CSU) lehnt das Gremium ab, weil darin auch das AfD-regierte Sachsen-Anhalt säße und Zugang zu nachrichtendienstlichen Informationen bekäme; er schlägt ein Gremium aus sechs unabhängigen Richtern vor. Baden-Württembergs Ministerpräsident Cem Özdemir (Grüne) sagte der „Bild am Sonntag“, er teile die Bedenken zum Geheimschutz, das lasse sich aber organisatorisch lösen; es gehe nicht mehr um das Ob, sondern um das Wie der Zusammenarbeit. Der innenpolitische Sprecher der Unionsfraktion, Alexander Throm (CDU), nannte den Vorschlag der Länder nicht zu Ende gedacht. SPD-Generalsekretär Tim Klüssendorf und der SPD-Innenpolitiker Sebastian Fiedler verlangen dagegen, dass der Bund den Beschluss umsetzt; Linken-Fraktionsvize Clara Bünger nannte Dobrindts Weigerung respektlos. Die AfD-geführte Landesregierung in Sachsen-Anhalt hat unterdessen eine im November eingeführte Vorgabe zurückgenommen, nach der Beamtenanwärter erklären mussten, ob sie einer verfassungsfeindlichen Organisation angehört haben.",
+          "source": "tagesschau.de (Özdemir, Throm, Klüssendorf), 20.12.",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
+        },
+        {
           "tag": "SPD · Parteiführung",
           "title": "SPD-Präsidium beschließt Personalpaket: Künftig sechs statt fünf Stellvertreter hinter Schwesig und Heil",
           "text": "Nach der Entscheidung für Manuela Schwesig und Hubertus Heil als Doppelspitze hat das Präsidium am Samstag auch die übrige Führung vorgeschlagen. Neu als Vize nominiert sind Bremens Bürgermeister Andreas Bovenschulte, die Europaabgeordnete Delara Burkhardt und NRW-Landeschefin Sarah Philipp; Petra Köpping, Anke Rehlinger und Alexander Schweitzer sollen erneut antreten. Der sechste Stellvertreterposten wird laut tagesschau.de neu geschaffen, nachdem die Arbeitsgemeinschaft Migration und Vielfalt auf einer eigenen Kandidatin bestanden hatte; ihre Bewerberin Cansel Kiziltepe fand im Präsidium keine Mehrheit. Zusätzlich soll der Braunschweiger Oberbürgermeister Thorsten Kornblum einen festen Platz für die Kommunen erhalten, Tim Klüssendorf ist als Generalsekretär vorgesehen. Gewählt wird auf dem Parteitag am 16. und 17. Januar in Bremen.",
           "source": "tagesschau.de (SPD-Personalpaket), 19.12.",
           "url": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html"
-        },
-        {
-          "tag": "AfD · Bundesrat · Bundesregierung",
-          "title": "Dobrindt will Arbeitsgruppe zum AfD-Verbotsverfahren laut Bericht nicht einberufen – Sachsen-Anhalt ändert Belehrung für Beamte",
-          "text": "Zwölf von 16 Ländern hatten am Freitag im Bundesrat dafür gestimmt, dass eine Bund-Länder-Arbeitsgruppe den rechtlichen Umgang mit der AfD ergebnisoffen prüft und bis 1. November 2027 ein Ergebnis vorlegt. Innenminister Dobrindt (CSU) will das Gremium laut „Bild“ nicht einberufen, weil darin auch das AfD-regierte Sachsen-Anhalt säße; er schlägt ein Gremium aus sechs unabhängigen Richtern vor. Justizministerin Hubig (SPD) will ohne neue Verfahrensdebatten mit der Prüfung beginnen, Hamburgs Bürgermeister Tschentscher nannte das Votum ein starkes Signal an Dobrindt und die Bundesregierung. Die AfD-geführte Landesregierung in Sachsen-Anhalt hat unterdessen eine im November eingeführte Vorgabe zurückgenommen, nach der Beamtenanwärter erklären mussten, ob sie einer verfassungsfeindlichen Organisation angehört haben; laut Staatskanzlei gilt wieder der vorherige Stand.",
-          "source": "tagesschau.de (Dobrindt, Warken, Hubig), 18.12.",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html"
         },
         {
           "tag": "Gesundheit · Krankenkassen · Arbeit",
@@ -107,6 +107,13 @@
       "title": "Welt",
       "items": [
         {
+          "tag": "Serbien · Russland · USA",
+          "title": "Bericht: US-Geheimdienste machen Russland für Explosionen in serbischer Sprengstofffabrik verantwortlich",
+          "text": "Nach einem Bericht der „New York Times“ gehen die US-Geheimdienste davon aus, dass der russische Militärgeheimdienst GRU die Explosionen in der Sprengstofffabrik Baric südwestlich von Belgrad vor einer Woche herbeigeführt hat; die Zeitung beruft sich auf US-Regierungsvertreter und einen Geheimdienstvertreter eines verbündeten Landes. Bei dem Unglück starben 16 Menschen, mehr als 1.700 wurden verletzt. Offiziell ist die Ursache nicht geklärt, russische und serbische Stellen äußerten sich zunächst nicht zu dem Bericht. Serbiens Übergangspräsident Aleksandar Cupic kündigte an, internationale Experten hinzuzuziehen; die Staatsanwaltschaft schließe kein Szenario aus. Die Explosionen ereigneten sich wenige Wochen nach der Wahlniederlage der Partei des früheren Präsidenten Vucic, der enge Beziehungen zu Moskau pflegte.",
+          "source": "tagesschau.de (Bericht der New York Times), 20.12.",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+        },
+        {
           "tag": "Frankreich · Proteste",
           "title": "Frankreich: 662 Festnahmen beim zehnten Protestsamstag gegen hohe Lebenshaltungskosten",
           "text": "Nach Angaben des Innenministeriums gingen landesweit rund 73.000 Menschen auf die Straße, davon 5.500 in Paris; die Studentenvereinigung sprach von mehr als 100.000 Teilnehmern. 70.000 Sicherheitskräfte waren im Einsatz, die Polizei setzte Tränengas ein. Innenminister Laurent Nuñez meldete bis Samstagabend 662 Festnahmen; vor allem in Paris sei es zu Sachbeschädigungen und versuchten Plünderungen gekommen, rund um die Place de la République wurden Barrikaden errichtet. In vielen Städten hatten die Behörden Kundgebungen in den Innenstädten vorab untersagt. Die Protestwelle hatte Mitte September mit Schülerprotesten begonnen; am 17. Oktober war es bei Demonstrationen mit mehreren Hunderttausend Teilnehmern zu schweren Ausschreitungen gekommen.",
@@ -122,17 +129,10 @@
         },
         {
           "tag": "Nahost · Israel · Golf",
-          "title": "Tausende Netanjahu-Anhänger protestieren in Tel Aviv gegen Regierung Eisenkot – Huthis melden Angriffe auf Saudi-Arabien",
-          "text": "In Tel Aviv demonstrierten am Samstag Tausende Anhänger des abgewählten Ministerpräsidenten Netanjahu gegen die Koalition von Gadi Eisenkot; sie kritisieren vor allem, dass die Regierung im Parlament auf arabische Parteien angewiesen ist. Ein Hamas-Vertreter warf Eisenkot vor, die Waffenruhe im Gazastreifen zu missachten, nachdem dieser gesagt hatte, der Einsatz werde noch sehr lange dauern. Die Huthi-Miliz meldete Angriffe auf Kraftwerke und Militäreinrichtungen in Saudi-Arabien, darunter zwei Lager in Dschisan; eine saudische Bestätigung gab es zunächst nicht. Die USA haben neue Sanktionen gegen Irans Öl- und Petrochemiehandel angekündigt; der Schiffsverkehr durch die Straße von Hormus liegt laut der britischen Behörde UKMTO rund 80 % unter dem Vorkriegsniveau.",
-          "source": "ZDFheute (Newsticker: Tel Aviv, Hamas, Huthis), 19.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
-          "tag": "Vereinte Nationen · Mittelmeer",
-          "title": "Guterres-Nachfolge: Vetomächte sollen sich auf Übergangslösung verständigt haben – 20 Tote bei Bootsunglück vor Lampedusa",
-          "text": "Weil sich der UN-Sicherheitsrat bisher nicht auf einen Nachfolger für Generalsekretär António Guterres einigen konnte, wird eine Interimslösung angestrebt. Nach Angaben aus Diplomatenkreisen haben sich die fünf Vetomächte auf die langjährige UN-Diplomatin Catherine Pollard aus Guyana verständigt. Guterres scheidet am 31. Dezember aus dem Amt; eine Entscheidung könnte schon am Montag fallen, wenn der Sicherheitsrat mit allen 15 Mitgliedern erneut zusammenkommt. Vor der italienischen Insel Lampedusa ist ein Schlauchboot mit Migranten gesunken; laut ZDF starben 20 Menschen, darunter viele Frauen und Kinder (Euronews nannte zuvor 19 Tote).",
-          "source": "ZDFheute (Newsticker: Guterres-Nachfolge, Lampedusa), 19.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "title": "Tel Aviv: Erneut Zusammenstöße bei Protest von Netanjahu-Anhängern gegen Regierung Eisenkot – Huthis melden Angriffe auf Saudi-Arabien",
+          "text": "Das zweite Wochenende in Folge demonstrierten in Tel Aviv Tausende Anhänger des abgewählten Ministerpräsidenten Netanjahu gegen die Minderheitsregierung von Gadi Eisenkot, die mit 54 von 120 Mandaten auf arabische Abgeordnete angewiesen ist. Demonstranten blockierten erneut die Ayalon-Stadtautobahn; laut Polizei flogen Steine und Feuerwerkskörper, mehrere Beamte wurden verletzt, es gab Festnahmen. Netanjahu rief in einer Videobotschaft dazu auf, bis zum Sturz der Regierung weiter zu protestieren; Eisenkot nannte Demonstrationen ein Grundrecht, Angriffe auf jüdische wie arabische Bürger aber völlig inakzeptabel. Ein Hamas-Vertreter warf Eisenkot vor, die Waffenruhe im Gazastreifen zu missachten. Die Huthi-Miliz meldete Angriffe auf Kraftwerke und Militäreinrichtungen in Saudi-Arabien, darunter zwei Lager in Dschisan; eine saudische Bestätigung gab es zunächst nicht. Die USA haben neue Sanktionen gegen Irans Öl- und Petrochemiehandel angekündigt; der Schiffsverkehr durch die Straße von Hormus liegt laut der britischen Behörde UKMTO rund 80 % unter dem Vorkriegsniveau.",
+          "source": "tagesschau.de (Proteste in Tel Aviv), 20.12.",
+          "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
         },
         {
           "tag": "USA · Südkorea · Justiz",
@@ -149,16 +149,16 @@
       "items": [
         {
           "tag": "Markt · Kurse · ETF-Flüsse",
-          "title": "Bitcoin gibt in der Nacht leicht nach und notiert bei knapp 46.900 $ – Erholung stützt sich auf aufgelöste Short-Positionen, ETF-Woche bleibt negativ",
-          "text": "Bitcoin notierte gegen 01:50 Uhr MEZ bei 46.859 $ (+2,5 % in 24 Stunden, blockchain.com), Ether bei 1.559 $ (+2,6 %); am Samstagabend hatte Bitcoin mit 47.014 $ und am Nachmittag mit 47.374 $ etwas höher gelegen. Laut CoinDesk wurden Wetten auf fallende Kurse über mehr als 313 Mio. $ zwangsweise aufgelöst, davon 171,6 Mio. $ bei Bitcoin und 141,8 Mio. $ bei Ether. Die US-Spot-Bitcoin-ETFs verzeichneten am Freitag einen Nettozufluss von 12,6 Mio. $, den ersten nach sechs Abflusstagen; auf Wochensicht flossen 902,4 Mio. $ ab. In die Ether-ETFs flossen am Freitag 43 Mio. $ und in der Woche 47,7 Mio. $. Nach Berechnung von 24/7 Wall St. lag Bitcoin am Samstag knapp 10 % über seinem tiefsten Tagesschluss der vergangenen zwei Wochen (43.042 $ am 5. Dezember). Am 25. Dezember verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
-          "source": "blockchain.com (Bitcoin- und Ether-Kurs, Abruf ca. 01:50 Uhr MEZ), 20.12.",
+          "title": "Bitcoin rutscht am Morgen auf rund 46.350 $ – Erholung vom Samstag bröckelt, Stimmungsbarometer bei „extremer Angst“",
+          "text": "Bitcoin notierte gegen 06:40 Uhr MEZ bei 46.346 $ (−1,3 % in 24 Stunden, blockchain.com), Ether bei 1.541 $ (−1,0 %); um 01:50 Uhr hatte Bitcoin noch bei 46.859 $ gelegen, am Samstagnachmittag bei 47.374 $. Der gesamte Kryptomarkt ist laut blockchain.com rund 1,75 Billionen $ wert, der Bitcoin-Anteil liegt bei 53,2 %, der Fear-and-Greed-Index steht bei 13 Punkten („extreme Angst“). Beim Anstieg am Samstag wurden laut CoinDesk Wetten auf fallende Kurse über mehr als 313 Mio. $ zwangsweise aufgelöst, davon 171,6 Mio. $ bei Bitcoin und 141,8 Mio. $ bei Ether. Die US-Spot-Bitcoin-ETFs verzeichneten am Freitag einen Nettozufluss von 12,6 Mio. $, den ersten nach sechs Abflusstagen; auf Wochensicht flossen 902,4 Mio. $ ab. In die Ether-ETFs flossen am Freitag 43 Mio. $ und in der Woche 47,7 Mio. $. Am 25. Dezember verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
+          "source": "blockchain.com (Kurse, Marktwert, Stimmungsindex, Abruf ca. 06:40 Uhr MEZ), 20.12.",
           "url": "https://www.blockchain.com/explorer",
-          "impact": "Der Anstieg geht nach Einschätzung von CoinDesk vor allem auf Eindeckungen von Short-Positionen zurück, nicht auf breite neue Nachfrage; die ETF-Zuflüsse sind bisher klein. Seit Samstagnachmittag bröckelt der Kurs leicht, die Marke von 47.000 $ ist wieder unterschritten. Am Wochenende ist der Handel dünner; neue ETF-Daten kommen erst nach dem US-Handel am Montag."
+          "impact": "Der Anstieg vom Samstag ging nach Einschätzung von CoinDesk vor allem auf Eindeckungen von Short-Positionen zurück, nicht auf breite neue Nachfrage; seither gibt der Kurs nach und liegt gut 1.000 $ unter dem Stand vom Samstagnachmittag. Am Wochenende ist der Handel dünner; neue ETF-Daten kommen erst nach dem US-Handel am Montag."
         },
         {
           "tag": "Regulierung · SEC · Tokenisierung",
           "title": "US-Börsenaufsicht SEC hebt Handelsregeln von 2005 auf und erleichtert so den Handel tokenisierter Aktien",
-          "text": "Die SEC hat laut Bitcoin.com News die Regeln 611 und 610(e) aufgehoben. Regel 611, die sogenannte Order Protection Rule, schrieb seit 2005 vor, Aufträge zum jeweils besten angezeigten Preis auszuführen, und galt als Hindernis für den Handel von Aktien auf Blockchains. Die Aufhebung wird 180 Tage nach Veröffentlichung im US-Bundesanzeiger wirksam. Der Wertpapierhändler Citadel Securities hat widersprochen und warnt vor schlechterer Preisbildung und geringerer Liquidität. Bereits am Freitag hatte die SEC der Börse Bullish und dem Dienstleister Equiniti per No-Action-Letter erlaubt, Aktien in Token umzuwandeln. Der Zahlungsdienstleister Block zahlt im Vergleich um Cash-App-Geschäfte 964 Mio. $; Binance nimmt nach dem 22. EU-Sanktionspaket keine Transfers von KuCoin Global mehr an. Beim DeFi-Projekt Hylo verloren Einleger laut CoinDesk 9,9 Mio. $ durch einen Preisfehler, den ein Prüfer fünf Monate zuvor als weniger schwerwiegend eingestuft hatte.",
+          "text": "Die SEC hat laut Bitcoin.com News die Regeln 611 und 610(e) aufgehoben. Regel 611, die sogenannte Order Protection Rule, schrieb seit 2005 vor, Aufträge zum jeweils besten angezeigten Preis auszuführen, und galt als Hindernis für den Handel von Aktien auf Blockchains. Die Aufhebung wird 180 Tage nach Veröffentlichung im US-Bundesanzeiger wirksam. Der Wertpapierhändler Citadel Securities hat widersprochen und warnt vor schlechterer Preisbildung und geringerer Liquidität. Bereits am Freitag hatte die SEC der Börse Bullish und dem Dienstleister Equiniti per No-Action-Letter erlaubt, Aktien in Token umzuwandeln. Der Zahlungsdienstleister Block zahlt im Vergleich um Cash-App-Geschäfte 964 Mio. $; Binance nimmt nach dem 22. EU-Sanktionspaket keine Transfers von KuCoin Global mehr an. Beim DeFi-Projekt Hylo verloren Einleger laut CoinDesk 9,9 Mio. $ durch einen Preisfehler, den ein Prüfer fünf Monate zuvor als weniger schwerwiegend eingestuft hatte. In Japan sieht das Steuerkonzept der Regierungskoalition für das Fiskaljahr 2027 laut CryptoSlate vor, Fonds mit Krypto-Anlagen vom steuerfreien NISA-Wachstumskontingent (2,4 Mio. Yen pro Jahr) auszunehmen; das träfe auch künftige Bitcoin-ETFs.",
           "source": "Bitcoin.com News (SEC, Regel 611), 19.12.",
           "url": "https://news.bitcoin.com/regulation-and-legal/sec-repeals-rule-611-order-protection-tokenized-stocks/",
           "impact": "Die Entscheidung beseitigt eine rechtliche Hürde für den Aktienhandel auf Blockchains und passt zur Linie der SEC, Tokenisierung zu erleichtern; davon profitieren vor allem Plattformen und Netzwerke, auf denen solche Wertpapiere laufen. Wirksam wird sie frühestens Mitte 2027, direkte Kurseffekte sind daher nicht zu erwarten. Der Block-Vergleich und der Transferstopp zeigen zugleich, dass Geldwäsche- und Sanktionsregeln strenger durchgesetzt werden."

@@ -1,24 +1,24 @@
 {
-  "date": "Sonntag, 20. Dezember 2026",
-  "stand": "21:43",
+  "date": "Montag, 21. Dezember 2026",
+  "stand": "01:48",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "46.764 $",
-      "change": "−0,5 % in 24 h (Stand 20.12., ca. 21:40 MEZ · CoinGecko · 24-h-Spanne 46.059–47.280 $ · 16:40 Uhr: 46.366 $)",
+      "value": "46.200 $",
+      "change": "−1,5 % in 24 h (Stand 21.12., ca. 01:35 MEZ · CoinGecko · 24-h-Spanne 45.802–47.280 $ · Sonntag 21:40 Uhr: 46.764 $)",
       "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.550,29 $",
-      "change": "+0,2 % in 24 h (Stand 20.12., ca. 21:40 MEZ · CoinGecko · 24-h-Spanne 1.522–1.572 $ · 16:40 Uhr: 1.531,66 $)",
-      "dir": "up"
+      "value": "1.531,16 $",
+      "change": "−1,9 % in 24 h (Stand 21.12., ca. 01:35 MEZ · CoinGecko · 24-h-Spanne 1.519–1.572 $ · Sonntag 21:40 Uhr: 1.550,29 $)",
+      "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "4,00–4,25 %",
-      "change": "+0,25 Punkte am 9.12. (Markt preist für Januar rund 80 % Wahrscheinlichkeit einer weiteren Erhöhung um 0,25 Punkte ein (CME FedWatch laut Newsquawk, 18.12.) · nächste Entscheidung 27.1.2027)",
+      "change": "+0,25 Punkte am 9.12. (Markt preist für Januar rund 80 % Wahrscheinlichkeit einer weiteren Erhöhung um 0,25 Punkte ein (BigGo Finance, 20.12.) · nächste Entscheidung 27.1.2027)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin steht gegen 21:40 Uhr MEZ bei 46.764 $ (−0,5 % in 24 Stunden), Ether bei 1.550,29 $ (+0,2 %); beide haben sich vom Nachmittagstief etwas erholt. Aus den US-Spot-Bitcoin-ETFs flossen in der Woche gut 900 Mio. $ ab, die Ether-ETFs verbuchten mit 47,8 Mio. $ Zufluss ihre erste positive Woche nach elf Abflusswochen. Am Mittwoch kommt der US-PCE-Preisindex.",
-    "Deutschland: Im Streit um die Prüfung eines AfD-Verbotsverfahrens werben Özdemir, Wüst und weitere Länderchefs für einen Kompromiss mit Innenminister Dobrindt. 71 % der Einzelhändler sind laut HDE mit dem Weihnachtsgeschäft unzufrieden. Magdeburg gedachte zwei Jahre nach dem Anschlag auf den Weihnachtsmarkt der Opfer; die deutschen Handballerinnen verloren das EM-Finale gegen Frankreich 18:28.",
-    "Berlin und Welt: Nach dem ICE-Unfall in Potsdam-Golm wird die Strecke ab Montagmorgen für mehrere Tage erneut komplett gesperrt, Fernzüge halten dann nicht in Potsdam Hbf, Wannsee und Zoologischer Garten; die Ringbahn bleibt zwischen Halensee und Westend bis Montag, 1:30 Uhr, unterbrochen. Nach dem neuen Angriff auf die Krim-Brücke ruht dort der Zugverkehr, in Serbien äußern sich die Ermittler nicht zum Verdacht gegen Russland. Der US-Senat hat drei Gesetzentwürfe für strengere Kontrollen von KI-Chip-Exporten verabschiedet."
+    "Krypto und Märkte: Bitcoin steht gegen 01:35 Uhr MEZ bei 46.200 $ (−1,5 % in 24 Stunden), Ether bei 1.531,16 $ (−1,9 %); Bitcoin hat die Woche im Minus geschlossen. Aus den US-Spot-Bitcoin-ETFs flossen in der Vorwoche gut 900 Mio. $ ab. Heute wird Japans Leitzins von 1,50 % wirksam und der Nasdaq-100 neu zusammengesetzt, am Mittwoch kommt der US-PCE-Preisindex.",
+    "Deutschland: Im Streit um die Prüfung eines AfD-Verbotsverfahrens werben Özdemir, Wüst und weitere Länderchefs für einen Kompromiss mit Innenminister Dobrindt. 71 % der Einzelhändler sind laut HDE mit dem Weihnachtsgeschäft unzufrieden. Verkehrsminister Bilger will Ticketschranken an ausgewählten Bahnhöfen testen; Magdeburg gedachte zwei Jahre nach dem Anschlag auf den Weihnachtsmarkt der Opfer.",
+    "Berlin und Welt: Nach dem ICE-Unfall in Potsdam-Golm wird die Strecke ab heute Morgen für mehrere Tage komplett gesperrt, Fernzüge halten dann nicht in Potsdam Hbf, Wannsee und Zoologischer Garten. Beim Berliner Drugchecking war fast jede zweite von 1.858 Proben auffällig. Nach dem Angriff auf die Krim-Brücke ruht dort der Zugverkehr; in Australien traf eine Serie von Hackerangriffen nun das Innenministerium, und das US-Repräsentantenhaus soll heute über strengere Chip-Exportkontrollen abstimmen."
   ],
   "sections": [
     {
@@ -74,8 +74,8 @@
       "items": [
         {
           "tag": "Bahn · S-Bahn · A100 · Verkehr",
-          "title": "Nach ICE-Unfall in Golm: Strecke ab Montagmorgen für mehrere Tage wieder komplett gesperrt – Ringbahn bis Montagfrüh unterbrochen",
-          "text": "Nach dem tödlichen Zusammenstoß eines ICE mit einem Auto in Potsdam-Golm müssen laut Bahn auf rund 600 Metern etwa 1.000 Schwellen ausgetauscht und die Leit- und Sicherungstechnik repariert werden. Die Strecke wird deshalb ab Montagmorgen nach jetzigem Stand für mehrere Tage erneut komplett gesperrt; Fernzüge werden umgeleitet und halten nicht in Potsdam Hauptbahnhof, Berlin-Wannsee und Zoologischer Garten, der RE1 soll regulär fahren. Wegen des Neubaus der Westendbrücke fahren bis Montag, 1:30 Uhr, keine S-Bahnen zwischen Halensee und Westend (Ersatzbusse für S41, S42, S46); die Machbarkeitsstudie zur A100-Verlängerung kommt laut Bundesverkehrsministerium erst im dritten Quartal 2027.",
+          "title": "Nach ICE-Unfall in Golm: Strecke ab heute Morgen für mehrere Tage wieder komplett gesperrt – Ringbahn-Sperrung war bis 1:30 Uhr angesetzt",
+          "text": "Nach dem tödlichen Zusammenstoß eines ICE mit einem Auto in Potsdam-Golm müssen laut Bahn auf rund 600 Metern etwa 1.000 Schwellen ausgetauscht und die Leit- und Sicherungstechnik repariert werden. Die Strecke wird deshalb ab Montagmorgen nach jetzigem Stand für mehrere Tage erneut komplett gesperrt; Fernzüge werden umgeleitet, sind etwas länger unterwegs und halten nicht in Potsdam Hauptbahnhof, Berlin-Wannsee und Zoologischer Garten, der RE1 soll regulär fahren. Die Sperrung der Ringbahn zwischen Halensee und Westend wegen des Neubaus der Westendbrücke war bis Montag, 1:30 Uhr, angesetzt (Ersatzbusse für S41, S42, S46); die Machbarkeitsstudie zur A100-Verlängerung kommt laut Bundesverkehrsministerium erst im dritten Quartal 2027.",
           "source": "rbb24 (ICE-Unfall, Streckensperrung), 20.12.",
           "url": "https://www.rbb24.de/panorama/beitrag/2026/12/potsdam-golm-zug-pkw-unfall-entgleist-tote.html"
         },
@@ -94,11 +94,11 @@
           "url": "https://www.rbb24.de/wirtschaft/beitrag/2026/12/berlin-brandenburg-weihnachtsgeschaeft-bilanz-sonntagsoeffnung.html"
         },
         {
-          "tag": "Polizei · Staatsschutz · Sicherheit",
-          "title": "Steine auf SPD-Zentrale, Gefährder bis 25. Dezember in Gewahrsam, vier verletzte Polizisten bei Rigaer-Demo",
-          "text": "Am Willy-Brandt-Haus in Kreuzberg stellte die Polizei am Samstagmorgen gegen 6:20 Uhr zwei kleinere Schäden an der Glasfassade fest, davor lagen vier Pflastersteine; der Staatsschutz ermittelt wegen Sachbeschädigung. Der in der Nacht zu Samstag festgenommene 23-Jährige aus der islamistischen Szene bleibt laut Polizei bis zum 25. Dezember, 23:59 Uhr, im Unterbindungsgewahrsam. Bei der Solidaritätsdemo für die Rigaer Straße 94 mit rund 750 Teilnehmenden gab es am Samstagabend etwa 20 kurzzeitige Festnahmen, vier Beamte wurden verletzt.",
-          "source": "ZDFheute (Newsticker: SPD-Zentrale, Gewahrsam), 20.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "tag": "Gesundheit · Drogen · Sicherheit",
+          "title": "Drugchecking: Fast jede zweite getestete Drogenprobe in Berlin auffällig – Gefährder bleibt bis 25. Dezember in Gewahrsam",
+          "text": "Beim Berliner Drugchecking-Projekt wurden bis Ende November 1.858 Proben analysiert; fast jede zweite war laut dem Träger Vista zu hoch dosiert, verunreinigt oder falsch deklariert. Am häufigsten eingereicht wurden synthetische Cathinone wie Mephedron, vor MDMA, Kokain, Amphetaminen und Ketamin; das seit Jahresbeginn verbreitete N-Ethylpentedron (NEP), das teils als Mephedron verkauft wird, führte demnach zu mehreren Vergiftungen. Der in der Nacht zu Samstag festgenommene 23-Jährige aus der islamistischen Szene bleibt laut Polizei bis zum 25. Dezember, 23:59 Uhr, im Unterbindungsgewahrsam.",
+          "source": "rbb24 (Drugchecking-Bilanz), 20.12.",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-drugchecking-drogen-proben-verunreinigt-nep-vergiftungen.html"
         }
       ]
     },
@@ -128,18 +128,18 @@
           "url": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html"
         },
         {
-          "tag": "Libanon · Irak · Saudi-Arabien",
-          "title": "Beirut: Ein Toter nach Großkundgebung der Hisbollah – Irak meldet Drohnenangriff auf Öltanker",
-          "text": "Nach einer Kundgebung Tausender Hisbollah-Anhänger in Beirut fielen laut der staatlichen Agentur NNA Schüsse; ein Anhänger der Miliz wurde getötet, mindestens vier Menschen wurden verletzt, der Schütze wurde festgenommen. Der Irak meldete einen Drohnenangriff auf den Tanker „SHT2“ in seinen Hoheitsgewässern nahe Fau, Trümmer trafen einen zweiten Tanker; Verletzte gab es nicht, ein Verantwortlicher wurde nicht genannt. Die von Saudi-Arabien geführte Koalition hatte zuvor einen Huthi-Drohnenangriff auf ein Flüssiggasunternehmen in Dschidda gemeldet.",
+          "tag": "Libanon · Irak · Iran",
+          "title": "Beirut: Ein Toter nach Großkundgebung der Hisbollah – Irak meldet Drohnenangriff auf Öltanker, Iran schließt am Dienstag alle Behörden",
+          "text": "Nach einer Kundgebung Tausender Hisbollah-Anhänger in Beirut fielen laut der staatlichen Agentur NNA Schüsse; ein Anhänger der Miliz wurde getötet, mindestens vier Menschen wurden verletzt, der Schütze wurde festgenommen. Der Irak meldete einen Drohnenangriff auf den Tanker „SHT2“ in seinen Hoheitsgewässern nahe Fau, Trümmer trafen einen zweiten Tanker; Verletzte gab es nicht, ein Verantwortlicher wurde nicht genannt. Der Iran kündigte wegen anhaltender Gasengpässe an, am Dienstag alle Regierungseinrichtungen, Behörden und Schulen für einen Tag zu schließen, um Brennstoff zu sparen.",
           "source": "tagesschau.de (Hisbollah-Proteste), 20.12.",
           "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html"
         },
         {
-          "tag": "USA · China · Sudan",
-          "title": "US-Senat verabschiedet drei Gesetzentwürfe für strengere Kontrolle von KI-Chip-Exporten – 13 Tote bei Drohnenangriff im Sudan",
-          "text": "Die Entwürfe sehen unter anderem vor, dass Exporteure von KI-Chips jeden Verdacht einer illegalen Umleitung ihrer Lieferungen sofort melden müssen; zudem sollen Maßnahmen gegen Länder verschärft werden, die Exportbeschränkungen vor allem gegenüber China umgehen. Hintergrund ist die Nvidia-Affäre. In Süd-Darfur im Sudan wurden nach Angaben der Organisation Emergency Lawyers mindestens 13 Menschen, darunter vier Kinder, getötet, als eine Armeedrohne ein Fußballfeld in einem Flüchtlingslager in Nyala traf; unabhängig prüfen lässt sich das nicht.",
-          "source": "ZDFheute (Newsticker: Chip-Exporte, Sudan), 20.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "tag": "Australien · USA · Sudan",
+          "title": "Hackerangriff auf Australiens Innenministerium – US-Repräsentantenhaus soll heute über Chip-Exportkontrollen abstimmen",
+          "text": "Nach Angriffen auf die Handelsketten Woolworths, Aldi und Kmart hat es das australische Innenministerium getroffen; einige Online-Formulare und Portale wurden vorsorglich abgeschaltet. Inzwischen wurden mehr als 60 Unternehmen und Organisationen im Land angegriffen, bei Woolworths waren Daten von rund 14 Millionen Kunden betroffen. In den USA soll das Repräsentantenhaus laut BigGo Finance am Montag um 16 Uhr Ortszeit (22 Uhr MEZ) über vier Gesetze zur Exportkontrolle von KI-Chips abstimmen, nötig ist eine Zweidrittelmehrheit; der Senat hatte drei Entwürfe verabschiedet. In Süd-Darfur im Sudan wurden nach Angaben der Organisation Emergency Lawyers mindestens 13 Menschen getötet, als eine Armeedrohne ein Fußballfeld in einem Flüchtlingslager traf; unabhängig prüfen lässt sich das nicht.",
+          "source": "tagesschau.de (Cyberangriffe Australien), 20.12.",
+          "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html"
         }
       ]
     },
@@ -149,11 +149,11 @@
       "items": [
         {
           "tag": "Markt · Kurse · ETF-Flüsse",
-          "title": "Bitcoin erholt sich auf rund 46.760 $ – Bitcoin-ETFs mit gut 900 Mio. $ Wochenabfluss, Ether-ETFs erstmals seit elf Wochen im Plus",
-          "text": "Bitcoin notierte gegen 21:40 Uhr MEZ bei 46.764 $ (−0,5 % in 24 Stunden, CoinGecko), nach 46.366 $ am Nachmittag und einem Tagestief von 46.059 $; Ether stand bei 1.550,29 $ (+0,2 %). Aus den US-Spot-Bitcoin-ETFs flossen von Montag bis Donnerstag 293,1, 250,8, 281,6 und 89,4 Mio. $ ab, am Freitag kamen 12,6 Mio. $ zurück; netto ergibt das rund 902 Mio. $ Wochenabfluss, die kumulierten Zuflüsse sanken auf 49,07 Mrd. $. Die Ether-ETFs sammelten 47,8 Mio. $ ein und beendeten damit eine Serie von elf Abflusswochen. Für eine positive Woche müsste Bitcoin bis Mitternacht UTC (Montag, 01:00 Uhr MEZ) über 47.601 $ schließen.",
-          "source": "CoinGecko (Bitcoin-Kurs, ca. 21:40 Uhr MEZ), 20.12.",
+          "title": "Bitcoin fällt auf rund 46.200 $ und schließt die Woche im Minus – Bitcoin-ETFs mit gut 900 Mio. $ Wochenabfluss",
+          "text": "Bitcoin notierte gegen 01:35 Uhr MEZ bei 46.200 $ (−1,5 % in 24 Stunden, CoinGecko), nach 46.764 $ am Sonntagabend; die 24-Stunden-Spanne reicht von 45.802 bis 47.280 $. Ether stand bei 1.531,16 $ (−1,9 %). Für eine positive Woche hätte Bitcoin um Mitternacht UTC über 47.601 $ schließen müssen; da schon das 24-Stunden-Hoch darunter lag, endete die Woche im Minus. Aus den US-Spot-Bitcoin-ETFs flossen in der Woche bis 18. Dezember netto 902,4 Mio. $ ab, davon 433,2 Mio. $ aus BlackRocks IBIT und 394,7 Mio. $ aus dem Fidelity-Fonds; am Freitag gab es mit 12,6 Mio. $ den ersten Zufluss nach sechs Abflusstagen. Die Ether-ETFs verbuchten rund 47,7 Mio. $ Wochenzufluss, der Fear-&-Greed-Index stand am Sonntag bei 8 („extreme Angst“).",
+          "source": "CoinGecko (Bitcoin-Kurs, ca. 01:35 Uhr MEZ), 21.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Die leichte Erholung am Abend ändert das Bild kaum: Der Kurs liegt unter der Schwelle für eine positive Woche, der Wochenendhandel ist dünn. Die ETF-Abflüsse bei Bitcoin bleiben der größte Belastungsfaktor, der Zufluss bei Ether ist klein, aber der erste seit Ende September. Neue Impulse kommen am Montag mit der Öffnung der US-Börsen und den nächsten Flussdaten."
+          "impact": "Der Kurs hat die Erholung vom Sonntagabend wieder abgegeben und liegt nahe dem unteren Ende der 24-Stunden-Spanne; der Wochenendhandel war dünn. Die ETF-Abflüsse bei Bitcoin bleiben der größte Belastungsfaktor. Neue Impulse kommen heute mit dem Handelsstart in Asien und den USA und mit den nächsten Flussdaten nach US-Börsenschluss."
         },
         {
           "tag": "Sicherheit · Quantencomputer",
@@ -164,39 +164,39 @@
           "impact": "Eine konkrete Bedrohung für Bitcoin-Schlüssel ist durch das Papier nicht belegt, das Thema trifft aber auf einen ohnehin nervösen Markt. Die Umschichtungen zeigen, dass Halter vorsorglich reagieren; für den Kurs zählt vorerst die Stimmung mehr als die technische Substanz."
         },
         {
-          "tag": "Regulierung · SEC · Chip-Exporte",
-          "title": "SEC hebt Handelsregeln von 2005 auf und erleichtert tokenisierte Aktien – US-Senat will KI-Chip-Exporte strenger kontrollieren",
-          "text": "Die SEC hat laut Bitcoin.com News die Regeln 611 und 610(e) aufgehoben; Regel 611 schrieb seit 2005 die Ausführung zum besten angezeigten Preis vor und galt als Hindernis für den Aktienhandel auf Blockchains. Wirksam wird das 180 Tage nach Veröffentlichung im Bundesanzeiger. Der US-Senat verabschiedete zudem drei Gesetzentwürfe, die Meldepflichten für Exporteure von KI-Chips und schärfere Maßnahmen gegen Umgehungen der China-Beschränkungen vorsehen.",
-          "source": "Bitcoin.com News (SEC, Regel 611), 19.12.",
-          "url": "https://news.bitcoin.com/regulation-and-legal/sec-repeals-rule-611-order-protection-tokenized-stocks/",
-          "impact": "Die SEC-Entscheidung beseitigt eine rechtliche Hürde für tokenisierte Wertpapiere, wirkt aber frühestens Mitte 2027. Die Chip-Gesetze betreffen zunächst Halbleiter- und KI-Werte; eine Reaktion der Tech-Aktien am Montag kann auch die Risikostimmung am Kryptomarkt beeinflussen."
+          "tag": "Bank of Japan · Dollar · Nasdaq",
+          "title": "Wochenstart mit Gegenwind: Japans Leitzins von 1,50 % gilt ab heute, Dollar-Index auf 21-Monats-Hoch, Nasdaq-100 wird neu zusammengesetzt",
+          "text": "Die am Freitag mit 7:2 Stimmen beschlossene Erhöhung des japanischen Leitzinses von 1,25 auf 1,50 % – der höchste Stand seit rund 31 Jahren – wird am 21. Dezember wirksam; die Bank of Japan will die Zinsen je nach Wirtschafts- und Preisentwicklung weiter anheben. Der Dollar-Index schloss am Freitag laut BigGo Finance bei 106,45 und erreichte in der Woche ein 21-Monats-Hoch. Vor US-Handelsbeginn tritt zudem die jährliche Neuzusammensetzung des Nasdaq-100 in Kraft, bei der Anthropic aufgenommen wird; JPMorgan schätzt die damit verbundenen passiven Käufe auf rund 18,7 Mrd. $. Am Abend soll das Repräsentantenhaus über vier Gesetze zur Exportkontrolle von KI-Chips abstimmen.",
+          "source": "StockAnalysis (Bank of Japan, Zinsentscheid), 18.12.",
+          "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/",
+          "impact": "Ein starker Dollar und steigende Zinsen in Japan gelten als Belastung für Risikoanlagen, weil sie die globale Liquidität verknappen; Marktberichte führten den Bitcoin-Rückgang vom Freitag unter anderem auf den Zinsschritt zurück. Indexumstellung und Chip-Abstimmung können die Tech-Werte bewegen und damit auch die Stimmung am Kryptomarkt. Wegen der verkürzten Handelswoche ist die Liquidität insgesamt gering."
         },
         {
-          "tag": "Fed · Zinsen · Wall Street",
-          "title": "Zinsausblick bleibt Gegenwind: CBO erwartet Leitzins von 4,5 % bis Mitte 2027 – Rendite zehnjähriger US-Anleihen nahe 5 %",
-          "text": "Das Congressional Budget Office erwartet für 2026 eine PCE-Inflation von 3,7 % und einen Anstieg des effektiven Leitzinses auf 4,5 % bis Mitte 2027; New-York-Fed-Chef Williams hatte am Freitag eine restriktivere Geldpolitik für nötig erklärt. Die Wall Street schloss am Freitag fest (S&P 500 +1,46 % auf 7.301,33 Punkte, Nasdaq Composite +1,92 %), die Rendite zehnjähriger US-Staatsanleihen lag bei 4,975 %. Die nächste Fed-Entscheidung fällt am 27. Januar.",
-          "source": "Fortune (CBO-Prognose), 18.12.",
-          "url": "https://fortune.com/2026/12/18/cbo-economic-forecast-2027-inflation-fed-rate-hikes-labor-force/",
-          "impact": "Die Erwartung weiter steigender Zinsen und Renditen nahe 5 % bleiben ein Gegenwind für Krypto; ein Zinsschritt im Januar ist zu rund 80 % eingepreist. Nächster Datentest ist der PCE-Preisindex am Mittwoch."
+          "tag": "Fed · Zinsen · Inflation",
+          "title": "Zinsausblick: Markt preist rund 80 % für Fed-Erhöhung im Januar ein – PCE-Daten am Mittwoch sind der letzte Test davor",
+          "text": "Am Mittwoch um 14:30 Uhr MEZ kommen der US-PCE-Preisindex für November und die endgültige Schätzung zum Wachstum im dritten Quartal; erwartet werden laut BigGo Finance 3,7 % PCE-Jahresrate (zuvor 3,8 %) und unverändert 3,3 % in der Kernrate. Es sind die letzten PCE-Daten vor der Fed-Sitzung am 27. Januar, für die der Markt eine Erhöhung um 0,25 Punkte zu rund 80 % einpreist; für 2027 sind insgesamt etwa 58 Basispunkte eingepreist. New-York-Fed-Chef Williams hatte am Freitag gesagt, der Ausblick spreche für höhere Zinsen. Die Wall Street schloss am Freitag fest (S&P 500 +1,46 % auf 7.301,33 Punkte), die Rendite zehnjähriger US-Staatsanleihen blieb zum Wochenschluss knapp unter 5 %.",
+          "source": "BigGo Finance (PCE-Erwartungen, Zinswetten), 20.12.",
+          "url": "https://finance.biggo.com/news/0f494b17-ed61-462a-af50-3e7763d18c39",
+          "impact": "Die Erwartung weiter steigender Zinsen und Renditen nahe 5 % bleiben ein Gegenwind für Krypto. Fällt die Kerninflation am Mittwoch niedriger aus als erwartet, könnten die Zinswetten nachlassen; bleibt sie hartnäckig, dürften sie sich verfestigen."
         },
         {
           "tag": "Termin",
-          "title": "So 20.12./Mo 21.12.: Bitcoin-Wochenschluss, Ringbahn, Streckensperrung bei Potsdam",
-          "text": "Der Bitcoin-Wochenschluss ist um Mitternacht UTC (Montag, 01:00 Uhr MEZ). Zwischen Halensee und Westend fahren bis Montag, 1:30 Uhr, keine S-Bahnen. Ab Montagmorgen ist die Bahnstrecke bei Potsdam-Golm für mehrere Tage wieder komplett gesperrt; Fernzüge halten nicht in Potsdam Hauptbahnhof, Berlin-Wannsee und Zoologischer Garten.",
+          "title": "Mo: Streckensperrung bei Potsdam, Bank of Japan, Nasdaq-100, Chip-Abstimmung, ETF-Daten",
+          "text": "Ab Montagmorgen ist die Bahnstrecke bei Potsdam-Golm für mehrere Tage komplett gesperrt; Fernzüge halten nicht in Potsdam Hauptbahnhof, Berlin-Wannsee und Zoologischer Garten. In Japan gilt der Leitzins von 1,50 %, vor US-Handelsbeginn wird der Nasdaq-100 neu zusammengesetzt. Um 22 Uhr MEZ soll das US-Repräsentantenhaus über vier Gesetze zur Chip-Exportkontrolle abstimmen, nach US-Börsenschluss kommen die nächsten ETF-Flussdaten. SpaceX hat den 16. Starship-Testflug auf Montag verschoben.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "21.–25.12.: ETF-Daten, Eisenkot bei Trump, PCE-Daten, Feuerpause, Optionsverfall",
-          "text": "Am Montag, 21. Dezember, öffnen die US-Börsen wieder, nach Börsenschluss kommen die nächsten ETF-Flussdaten. Am Dienstag trifft Israels Ministerpräsident Eisenkot Trump in Mar-a-Lago. Am Mittwoch, 23. Dezember, kommen der US-PCE-Preisindex, Daten zum US-Bruttoinlandsprodukt und zu den Baubeginnen, am Donnerstag die wöchentlichen Erstanträge auf Arbeitslosenhilfe. Am 24. Dezember beginnt die erste Feuerpause in der Ukraine; am 25. Dezember endet um 23:59 Uhr der Gewahrsam des Berliner Gefährders, und es verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
+          "title": "22.–25.12.: Eisenkot bei Trump, Iran, PCE-Daten, Feuerpause, Optionsverfall",
+          "text": "Am Dienstag trifft Israels Ministerpräsident Eisenkot Trump in Mar-a-Lago; im Iran bleiben an diesem Tag Behörden und Schulen geschlossen. Am Mittwoch, 23. Dezember, kommen um 14:30 Uhr MEZ der US-PCE-Preisindex (erwartet 3,7 %, Kernrate 3,3 %), die endgültigen Daten zum US-Bruttoinlandsprodukt und die Auftragseingänge für langlebige Güter. Am 24. Dezember schließen die US-Börsen vorzeitig, am 25. Dezember bleiben sie geschlossen; am 24. beginnt die erste Feuerpause in der Ukraine. Am 25. Dezember endet um 23:59 Uhr der Gewahrsam des Berliner Gefährders, und es verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "ab 31.12.: Friedenspflicht, Stromsteuer, SPD-Parteitag, GENIUS Act, Fed",
-          "text": "Am 31. Dezember endet die Friedenspflicht bei VW und bei der BVG. Ab 1. Januar sinkt die Stromsteuer und an der Charité gilt der neue Entlastungstarif; am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden. Am 16. und 17. Januar wählt die SPD in Bremen ihre neue Spitze, am 18. Januar tritt in den USA der GENIUS Act in Kraft. Die Fed entscheidet am 27. Januar, EZB und Bank of England am 4. Februar.",
+          "title": "ab 31.12.: Friedenspflicht, Stromsteuer, SPD-Parteitag, GENIUS Act, Notenbanken",
+          "text": "Am 31. Dezember endet die Friedenspflicht bei VW und bei der BVG. Ab 1. Januar sinkt die Stromsteuer und an der Charité gilt der neue Entlastungstarif; am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden. Am 16. und 17. Januar wählt die SPD in Bremen ihre neue Spitze, am 18. Januar tritt in den USA der GENIUS Act in Kraft. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar.",
           "source": "",
           "url": ""
         }

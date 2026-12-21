@@ -1,24 +1,24 @@
 {
   "date": "Montag, 21. Dezember 2026",
-  "stand": "06:44",
+  "stand": "11:44",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "45.548,96 $",
-      "change": "−1,7 % in 24 h (Stand 21.12., ca. 06:40 MEZ · CoinGecko · 24-h-Spanne 45.457–47.280 $ · 7 Tage: −3,6 % · um 01:35 Uhr: 46.200 $)",
+      "value": "45.199,39 $",
+      "change": "−2,5 % in 24 h (Stand 21.12., ca. 11:40 MEZ · CoinGecko · 24-h-Spanne 45.112–47.280 $ · 7 Tage: −3,6 % · um 06:40 Uhr: 45.548,96 $)",
       "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.506,70 $",
-      "change": "−2,2 % in 24 h (Stand 21.12., ca. 06:40 MEZ · CoinGecko · 24-h-Spanne 1.495–1.572 $ · um 01:35 Uhr: 1.531,16 $)",
+      "value": "1.492,39 $",
+      "change": "−3,7 % in 24 h (Stand 21.12., ca. 11:40 MEZ · CoinGecko · 24-h-Spanne 1.490–1.572 $ · 7 Tage: +1,6 % · um 06:40 Uhr: 1.506,70 $)",
       "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "4,00–4,25 %",
-      "change": "+0,25 Punkte am 9.12. (Markt preist für Januar rund 80 % Wahrscheinlichkeit einer weiteren Erhöhung um 0,25 Punkte ein (BigGo Finance, 20.12.) · nächste Entscheidung 27.1.2027)",
+      "change": "+0,25 Punkte am 9.12. (Markt preist für Januar 84 % Wahrscheinlichkeit einer weiteren Erhöhung ein (CME FedWatch laut FinanceFeeds, 21.12.) · nächste Entscheidung 27.1.2027)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin ist im asiatischen Handel unter 46.000 $ gefallen und steht gegen 06:40 Uhr MEZ bei 45.548,96 $ (−1,7 % in 24 Stunden), Ether bei 1.506,70 $ (−2,2 %). Belastend wirken die ETF-Abflüsse der Vorwoche (902,4 Mio. $), die Zinserwartungen und die Quantendebatte; Brent-Öl steigt nach neuen Angriffen auf Schiffe in der Straße von Hormus auf über 90 $. Heute gilt Japans Leitzins von 1,50 %, am Mittwoch kommt der US-PCE-Preisindex.",
-    "Deutschland: Die Einkommensteuerreform kommt nicht mehr vor Weihnachten: Union und SPD geben sich gegenseitig die Schuld, eine spätere Einigung soll rückwirkend zum 1. Januar gelten. Nach den Explosionen in Serbien fordert der Chef des Verteidigungsausschusses, Röwekamp, ein gemeinsames Lagezentrum aller Sicherheitsbehörden. Der BR berichtet über Kontakte von AfD-Chefin Weidel zu einem mutmaßlich geheimdienstnahen Mittelsmann aus China in den Jahren 2016 und 2017.",
-    "Berlin und Welt: Die Bahnstrecke bei Potsdam-Golm ist ab heute Morgen für mehrere Tage komplett gesperrt, Fernzüge halten nicht in Potsdam Hbf, Wannsee und Zoologischer Garten. Bei der Berliner Staatsanwaltschaft sind laut einer Recherche 62.776 Verfahren offen, der Personalbedarf ist nur zu 86 % gedeckt. In der Straße von Hormus wurden erneut zwei Handelsschiffe getroffen; der UN-Sicherheitsrat berät heute über eine Übergangslösung für die Guterres-Nachfolge."
+    "Krypto und Märkte: Bitcoin ist weiter gefallen und steht gegen 11:40 Uhr MEZ bei 45.199,39 $ (−2,5 % in 24 Stunden), Ether ist mit 1.492,39 $ (−3,7 %) unter 1.500 $ gerutscht. Die Bitcoin-ETFs verloren in der Vorwoche 902,4 Mio. $, die Ether-ETFs verbuchten dagegen nach elf Abflusswochen erstmals wieder Zuflüsse von rund 48 Mio. $. Der Markt preist eine Fed-Erhöhung im Januar inzwischen zu 84 % ein; am Mittwoch kommt der US-PCE-Preisindex.",
+    "Deutschland: Im Streit um die Prüfung eines AfD-Verbotsverfahrens wirbt die designierte SPD-Chefin Schwesig für einen Kompromiss: Dobrindts Vorschlag eines Richtergremiums könne in der Bund-Länder-Arbeitsgruppe beraten werden. Das ifo-Beschäftigungsbarometer ist im Dezember auf 93,4 Punkte gefallen, vor allem die Autoindustrie plant weiteren Stellenabbau. Der DAX startete mit plus 0,8 % auf 25.578 Punkte in die verkürzte Weihnachtswoche.",
+    "Berlin und Welt: Die Todesopfer des ICE-Unfalls in Potsdam-Golm sind identifiziert, die Strecke ist seit dem Morgen komplett gesperrt, Fernzüge halten nicht in Potsdam Hbf, Wannsee und Zoologischer Garten. In der Nacht brannten in Berlin sechs Autos mit Bezug zur Immobilienbranche. In der Straße von Hormus wurden erneut zwei Handelsschiffe getroffen; der UN-Sicherheitsrat berät heute über eine Übergangslösung für die Guterres-Nachfolge."
   ],
   "sections": [
     {
@@ -39,32 +39,32 @@
       "title": "Deutschland",
       "items": [
         {
+          "tag": "AfD · Verbotsprüfung · Koalition",
+          "title": "AfD-Verbotsprüfung: Schwesig wirbt für Kompromiss mit Dobrindt – BR-Recherche zu Weidels China-Kontakt",
+          "text": "Innenminister Dobrindt (CSU) lehnt die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab und will ein Gremium aus Richtern einsetzen; er warnt, dass in der Arbeitsgruppe auch die AfD-Landesregierung von Sachsen-Anhalt säße. Die designierte SPD-Chefin Schwesig riet am Montag von öffentlichem Streit ab und schlug vor, Dobrindts Idee in der Arbeitsgruppe zu beraten, die auch das für das Frühjahr erwartete Urteil des Verwaltungsgerichts Köln einbeziehen solle. SPD-Fraktionsvize Eichwede hält eine Gruppe ohne Sachsen-Anhalt für möglich. Nach einer BR-Recherche plante Alice Weidel 2016 und 2017 von chinesischer Seite bezahlte Reisen über einen Kontaktmann, hinter dem Fachleute das Ministerium für Staatssicherheit vermuten; ihr Sprecher sieht keine nachrichtendienstliche Einflussnahme.",
+          "source": "tagesschau.de (AfD-Verbotsprüfung, Stand 11:31 Uhr), 21.12.",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html"
+        },
+        {
+          "tag": "Arbeitsmarkt · Konjunktur · Börse",
+          "title": "ifo-Beschäftigungsbarometer sinkt auf 93,4 Punkte: Firmen planen weiteren Stellenabbau – DAX startet im Plus",
+          "text": "Das Beschäftigungsbarometer des ifo-Instituts fiel im Dezember zum zweiten Mal in Folge, von 94,7 auf 93,4 Punkte. Vor allem die Autoindustrie plant mit deutlich weniger Personal, auch Handel und viele Dienstleister wollen Stellen streichen; die Elektroindustrie sucht dagegen weiter Fachkräfte, ihre Exporte lagen im Oktober mit 25,7 Mrd. Euro 13,9 % über dem Vorjahr. Der DAX legte zum Handelsstart 0,8 % auf 25.578 Punkte zu. Der Pharmakonzern Roche beendet laut Funke-Mediengruppe seinen Investitionsstopp und will 200 Mio. Euro in das Werk Penzberg stecken.",
+          "source": "tagesschau.de (ifo-Barometer), 21.12.",
+          "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html"
+        },
+        {
           "tag": "Koalition · Steuern · Entlastung",
           "title": "Einkommensteuerreform kommt nicht vor Weihnachten – Union und SPD geben sich gegenseitig die Schuld",
-          "text": "Die schwarz-rote Koalition hat es nicht geschafft, die inhaltlich ausverhandelte Reform so rechtzeitig zu beschließen, dass sie zum Jahresbeginn in Kraft tritt. Die Union will die höhere Reichensteuer nur zusammen mit Arbeitsmarktreformen wie längeren sachgrundlosen Befristungen mittragen; die SPD lehnt diese Verknüpfung ebenso ab wie den Vorschlag, nur die Entlastung für Familien vorzuziehen. Geplant sind ein höherer Grundfreibetrag, mehr Kinderfreibetrag und Kindergeld – laut Finanzminister Klingbeil bis zu 600 Euro Entlastung pro Jahr für kleine und mittlere Einkommen. Bei einer späteren Einigung soll die Reform rückwirkend zum 1. Januar gelten, was zusätzlichen Aufwand für Firmen und Ämter bedeuten würde.",
+          "text": "Die schwarz-rote Koalition hat die inhaltlich ausverhandelte Reform nicht so rechtzeitig beschlossen, dass sie zum Jahresbeginn in Kraft tritt. Die Union will die höhere Reichensteuer nur zusammen mit Arbeitsmarktreformen wie längeren sachgrundlosen Befristungen mittragen; die SPD lehnt diese Verknüpfung ab. Geplant sind ein höherer Grundfreibetrag, mehr Kinderfreibetrag und Kindergeld; bei einer späteren Einigung soll die Reform rückwirkend zum 1. Januar gelten. Sachsens Ministerpräsident Kretschmer (CDU) warnte die Koalition in der „Wirtschaftswoche“ vor einem „koalitionären Barrikadenkampf“.",
           "source": "tagesschau.de (Steuerreform), 21.12.",
           "url": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html"
         },
         {
-          "tag": "Sicherheit · Sabotage · Bundestag",
-          "title": "Nach Explosionen in Serbien: Röwekamp fordert gemeinsames Lagezentrum aller Sicherheitsbehörden",
-          "text": "Der Vorsitzende des Verteidigungsausschusses, Thomas Röwekamp (CDU), verlangt im RND ein gemeinsames Lagezentrum aller betroffenen Institutionen, das auch schnell Schutzmaßnahmen für zivile und industrielle Infrastruktur ergreifen kann. Grünen-Fraktionsvize Brugger sieht die deutsche Rüstungswirtschaft längst im Visier von Ausspähung und Sabotage; ihr Kollege von Notz fordert ein regelmäßiges öffentliches Lagebild zu hybriden Angriffen. Bisher gibt es nur einzelne gemeinsame Zentren von Bund und Ländern wie das Terrorabwehrzentrum GTAZ.",
-          "source": "tagesschau.de (Röwekamp, Brugger), 21.12.",
+          "tag": "Sicherheit · Sabotage · Antisemitismus",
+          "title": "Röwekamp fordert gemeinsames Lagezentrum aller Sicherheitsbehörden – Brandanschlag-Verdacht bei Stuttgart",
+          "text": "Nach Berichten über eine mögliche russische Verantwortung für die Explosionen in Serbien verlangt der Vorsitzende des Verteidigungsausschusses, Thomas Röwekamp (CDU), ein gemeinsames Lagezentrum aller deutschen Sicherheitsbehörden. In Korntal-Münchingen bei Stuttgart warfen Unbekannte einen brennenden Gegenstand in ein Geschäft, das Artikel aus Israel verkauft; der zuständige Landesminister sprach davon, man sei mit viel Glück einer Katastrophe entkommen.",
+          "source": "tagesschau.de (Röwekamp), 21.12.",
           "url": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html"
-        },
-        {
-          "tag": "AfD · China · Recherche",
-          "title": "BR-Recherche: Weidel plante 2016 und 2017 China-Reisen über Kontaktmann mit mutmaßlicher Geheimdienstnähe – AfD-Verbotsprüfung weiter strittig",
-          "text": "Nach E-Mails, die dem BR vorliegen, bereitete Alice Weidel ab Februar 2016 mit einem chinesischen Mitarbeiter der Außenhandelskammer in Peking eine von chinesischer Seite bezahlte Reise vor und traf ihn in Zürich; beide Reisen sagte die chinesische Seite kurzfristig ab. China-Fachleute ordnen die hinter der Einladung stehende Organisation dem Ministerium für Staatssicherheit zu. Weidels Sprecher erklärte, eine nachrichtendienstliche Einflussnahme sei zu keiner Zeit ersichtlich gewesen; der Grünen-Politiker von Notz sieht Aufklärungsbedarf. Im Streit um die Prüfung eines AfD-Verbotsverfahrens hatten am Sonntag Özdemir und Wüst für einen Kompromiss mit Innenminister Dobrindt geworben.",
-          "source": "tagesschau.de/BR (Weidel, China-Kontakt), 21.12.",
-          "url": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html"
-        },
-        {
-          "tag": "Einzelhandel · Konjunktur · Börse",
-          "title": "Weihnachtsgeschäft enttäuscht: 71 % der Händler laut HDE unzufrieden – Jahresendrally an der Börse bisher ausgefallen",
-          "text": "Nach einer Umfrage des Handelsverbands HDE unter 300 Unternehmen sind 71 % der Händler kurz vor Heiligabend mit ihren Umsätzen unzufrieden, nur 13 % zufrieden; für die restlichen Tage bis Neujahr erwarten 53 % einen negativen Verlauf. An den Aktienmärkten ist die oft erhoffte Jahresendrally laut tagesschau.de 2026 bislang ausgeblieben, viel Zeit dafür bleibt nicht mehr.",
-          "source": "tagesschau.de (HDE-Bilanz), 20.12.",
-          "url": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html"
         }
       ]
     },
@@ -73,32 +73,32 @@
       "title": "Berlin",
       "items": [
         {
-          "tag": "Bahn · S-Bahn · Verkehr",
-          "title": "Nach ICE-Unfall in Golm: Strecke ab heute Morgen für mehrere Tage komplett gesperrt",
-          "text": "Nach dem tödlichen Zusammenstoß eines ICE mit einem Auto in Potsdam-Golm müssen laut Bahn auf rund 600 Metern etwa 1.000 Schwellen getauscht und die Leit- und Sicherungstechnik repariert werden. Die Strecke wird deshalb ab Montagmorgen nach jetzigem Stand für mehrere Tage gesperrt; Fernzüge werden umgeleitet, brauchen etwas länger und halten nicht in Potsdam Hauptbahnhof, Berlin-Wannsee und Zoologischer Garten, der RE1 soll regulär fahren. Die Identität der beiden Toten wird per DNA-Probe geklärt, ob die Schranke geschlossen war, ist offen. Die Ringbahn-Sperrung zwischen Halensee und Westend wegen der Westendbrücke war nur bis Montag, 1:30 Uhr, angesetzt.",
-          "source": "rbb24 (ICE-Unfall, Streckensperrung), 20.12.",
+          "tag": "Bahn · Verkehr · Sperrung",
+          "title": "ICE-Unfall in Golm: Todesopfer identifiziert – Strecke seit heute Morgen komplett gesperrt",
+          "text": "Bei den beiden Toten des Zusammenstoßes von ICE und Auto in Potsdam-Golm handelt es sich nach Polizeiangaben vom Montag um eine 20-jährige Frau und einen 24-jährigen Mann; die Ermittlungen zum Hergang laufen, ob die Schranke geschlossen war, ist weiter offen. Die Strecke zwischen Potsdam-Park Sanssouci und Werder ist seit Montagmorgen wieder komplett gesperrt, womöglich für mehrere Tage: Auf rund 600 Metern müssen etwa 1.000 Schwellen getauscht und die Leit- und Sicherungstechnik repariert werden. Fernzüge werden umgeleitet, brauchen etwas länger und halten nicht in Potsdam Hauptbahnhof, Berlin-Wannsee und Zoologischer Garten; der RE1 soll regulär fahren.",
+          "source": "rbb24 (ICE-Unfall, Stand 11:11 Uhr), 21.12.",
           "url": "https://www.rbb24.de/panorama/beitrag/2026/12/potsdam-golm-zug-pkw-unfall-entgleist-tote.html"
+        },
+        {
+          "tag": "Polizei · Brandstiftung",
+          "title": "Sechs Autos mit Bezug zur Immobilienbranche in der Nacht in Brand gesetzt",
+          "text": "In der Nacht zu Montag brannten in Berlin sechs Fahrzeuge verschiedener Unternehmen mit Bezug zur Immobilienbranche, wie der Lagedienst der Polizei mitteilte; ob die Taten politisch motiviert waren, ist noch offen. Bereits am Sonntagabend hatten Unbekannte in Tiergarten zwischen 19:45 und 22:20 Uhr mehrere Motorroller und E-Roller sowie einen Abfallcontainer am Leipziger Platz angezündet, zwei Autos wurden beschädigt.",
+          "source": "rbb24 (Fahrzeugbrände), 21.12.",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/brand-auto-fahrzeug-berlin.html"
         },
         {
           "tag": "Justiz · Senat · Personal",
           "title": "Berliner Staatsanwaltschaft am Limit: 62.776 offene Verfahren, Personalbedarf nur zu 86 % gedeckt",
-          "text": "Zur Jahresmitte 2026 waren bei der Staatsanwaltschaft Berlin 62.776 Verfahren offen, knapp ein Drittel mehr als vor fünf Jahren; die durchschnittliche Verfahrensdauer stieg seit 2021 von unter vier auf fast fünf Monate. Laut einer Recherche der Electronic Media School waren im Juni nur 458 der 489 vorgesehenen Stellen besetzt, in den nächsten fünf Jahren gehen 77 Staatsanwältinnen und Staatsanwälte in den Ruhestand. Manche Dezernate haben mehr als 200 offene Ermittlungsverfahren.",
+          "text": "Zur Jahresmitte 2026 waren bei der Staatsanwaltschaft Berlin 62.776 Verfahren offen, knapp ein Drittel mehr als vor fünf Jahren; die durchschnittliche Verfahrensdauer stieg seit 2021 von unter vier auf fast fünf Monate. Laut einer Recherche der Electronic Media School waren im Juni nur 458 der 489 vorgesehenen Stellen besetzt, in den nächsten fünf Jahren gehen 77 Staatsanwältinnen und Staatsanwälte in den Ruhestand.",
           "source": "rbb24 (Staatsanwaltschaft), 21.12.",
           "url": "https://www.rbb24.de/panorama/beitrag/2026/12/staatsanwaltschaft-berlin-verfahren-personal-faelle-auslastung.html"
         },
         {
-          "tag": "Gesundheit · Arztpraxen",
-          "title": "GKV-Reform ab Januar: Berliner Fachärzte fürchten Einbußen, Kassenpatienten drohen längere Wartezeiten",
-          "text": "Ab Januar werden viele Beratungen und Untersuchungen, die Facharztpraxen bisher einzeln abrechnen konnten, in das gedeckelte Budget der Krankenkassen überführt; Einnahmen aus Terminvermittlungen entfallen ganz. Eine Gynäkologin aus Weißensee berichtet dem rbb, dass davon Leistungen betroffen sind, die rund 60 bis 70 % ihrer Einnahmen ausmachen. Die Kassenärztliche Vereinigung Berlin kritisiert, vor dem Spargesetz habe eine gründliche Analyse gefehlt.",
-          "source": "rbb24 (GKV-Reform, Fachärzte), 20.12.",
-          "url": "https://www.rbb24.de/politik/beitrag/2026/12/gesetzliche-krankenkassen-reform-praxisabrechnungen-fachaerzte.html"
-        },
-        {
-          "tag": "Polizei · Pyrotechnik · Handel",
-          "title": "Polizei beschlagnahmt 39 Kugelbomben – Handel hofft nach verkaufsoffenem Sonntag auf Endspurt",
-          "text": "Bei Wohnungsdurchsuchungen in Berlin und Brandenburg stellte die Polizei 39 Kugelbomben, zwei Schreckschusswaffen und einen selbst gebauten Sprengkörper sicher; ermittelt wird gegen mehrere Verdächtige zwischen 15 und 20 Jahren. Der Handelsverband Berlin-Brandenburg nennt das Weihnachtsgeschäft bislang schleppend und setzt auf die verbleibenden Werktage. Der in der Nacht zu Samstag festgenommene 23-Jährige aus der islamistischen Szene bleibt laut Polizei bis 25. Dezember, 23:59 Uhr, in Gewahrsam.",
-          "source": "rbb24 (Kugelbomben), 20.12.",
-          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-brandenburg-kugelbomben-schreckusswaffen-beschlagnahmt.html"
+          "tag": "Polizei · Fahndung · Pyrotechnik",
+          "title": "RAF-Fahndung: Fast täglich Hinweise zu Garweg und Staub, aber keine heiße Spur – 39 Kugelbomben beschlagnahmt",
+          "text": "Zu den untergetauchten mutmaßlichen Ex-RAF-Terroristen Burkhard Garweg (58) und Ernst-Volker Staub (72) gehen laut Landeskriminalamt Niedersachsen weiter fast täglich Hinweise ein, im laufenden Jahr eine niedrige dreistellige Zahl; eine heiße Spur gibt es derzeit nicht. Ihre mutmaßliche Komplizin Daniela Klette war im Februar 2024 in Berlin festgenommen worden. Bei Durchsuchungen in Berlin und Brandenburg stellte die Polizei am Wochenende 39 Kugelbomben und zwei Schreckschusswaffen sicher.",
+          "source": "rbb24 (RAF-Fahndung, Stand 10:04 Uhr), 21.12.",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-hamburg-fahndung-raf-terrorismus-spuren-garweg-staub-klette.html"
         }
       ]
     },
@@ -108,37 +108,37 @@
       "items": [
         {
           "tag": "Golf · Iran · Öl",
-          "title": "Straße von Hormus: Erneut zwei Handelsschiffe getroffen – Brent steigt über 90 $",
-          "text": "Nach Angaben der britischen Schifffahrtsbehörde UKMTO wurden ein Frachter und ein Tanker von unbekannten Geschossen getroffen, auf beiden brach Feuer aus; Berichte über Opfer gibt es nicht, ein Verantwortlicher wurde nicht genannt. Am Sonntag hatte der Irak einen Drohnenangriff auf den Tanker „SHT2“ nahe Fau gemeldet. Brent-Öl verteuerte sich im frühen asiatischen Handel um 0,8 % auf 90,77 $ je Barrel, nachdem es in der Vorwoche schon mehr als 6 % zugelegt hatte. Der Iran schließt am Dienstag wegen Gasengpässen für einen Tag alle Behörden und Schulen.",
-          "source": "ZDFheute (Newsticker: Hormus, Irak, Iran), 21.12.",
+          "title": "Straße von Hormus: Erneut zwei Handelsschiffe getroffen – Brent um 90 $",
+          "text": "Nach Angaben der britischen Schifffahrtsbehörde UKMTO wurden in der Nacht ein Frachter und ein Tanker von unbekannten Geschossen getroffen, auf beiden brach Feuer aus; Berichte über Opfer gibt es nicht, ein Verantwortlicher wurde nicht genannt. Brent-Öl verteuerte sich im frühen asiatischen Handel um 0,8 % auf 90,77 $ je Barrel, nachdem es in der Vorwoche bereits rund sieben Prozent zugelegt hatte.",
+          "source": "ZDFheute (Newsticker: Hormus), 21.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
+          "tag": "USA · Trump · Republikaner",
+          "title": "Trump attackiert 17 Republikaner mit „Friedhof“-Post auf Truth Social",
+          "text": "US-Präsident Trump veröffentlichte ein Bild mit Grabsteinen, auf denen die Namen von 17 überwiegend früheren oder nur noch bis 3. Januar amtierenden republikanischen Senatoren und Abgeordneten stehen. Den meisten wirft er vor, 2021 nach dem Sturm auf das Kapitol für das Amtsenthebungsverfahren gegen ihn gestimmt zu haben; genannt wird auch der scheidende Abgeordnete Thomas Massie. Warum Trump die Abrechnung gerade jetzt postete, blieb unklar.",
+          "source": "tagesschau.de (Trump, Republikaner), 21.12.",
+          "url": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html"
+        },
+        {
+          "tag": "Ukraine · Russland",
+          "title": "Ukraine: Fünf Tote in Saporischschja, Bahnverkehr über die Krim-Brücke unterbrochen – Debatte um Feuerpause zu Weihnachten",
+          "text": "Bei russischen Luftangriffen auf Saporischschja starben nach dpa-Angaben mindestens fünf Menschen, mindestens neun wurden verletzt. Ukrainische Angriffe auf die Eisenbahntrasse der Krim-Brücke führten zu Unterbrechungen des Zugverkehrs zwischen Kertsch und Taman und zu Stromausfällen auf der Halbinsel; laut Kreml funktionieren alternative Versorgungsrouten. Papst Leo XIV. rief beide Seiten auf, über Weihnachten und den Jahreswechsel eine Waffenruhe einzuhalten; Moskau bestätigte Pläne für zeitweise Feuerpausen, die Aussichten für Friedensgespräche gelten aber als gering.",
+          "source": "Frankfurter Rundschau (Ukraine-Überblick), 21.12.",
+          "url": "https://www.fr.de/politik/ukraine-news-angriffe-auf-saporischschja-und-die-krim-bruecke-zr-94648239.html"
+        },
+        {
           "tag": "Serbien · Polen · Russland",
-          "title": "Nach Explosionen in Serbien: Polen verstärkt Schutz des einzigen TNT-Herstellers der EU",
-          "text": "Polen hat den Schutz der Fabrik Nitro-Chem in Bydgoszcz verstärkt, die nach der Zerstörung des serbischen Werks der einzige TNT-Hersteller in der EU ist. Laut „New York Times“ machen US-Geheimdienste den russischen Militärgeheimdienst GRU für die Explosionen bei Belgrad mit 16 Toten verantwortlich; die serbischen Ermittler äußern sich dazu nicht, Moskau weist die Vorwürfe zurück.",
+          "title": "Nach Explosionen in Serbien: Polen verstärkt Schutz der TNT-Fabrik Nitro-Chem",
+          "text": "Polen hat den Schutz der Fabrik Nitro-Chem in Bydgoszcz verstärkt, einem der wenigen TNT-Hersteller der NATO. Laut „New York Times“ machen US-Geheimdienste den russischen Militärgeheimdienst GRU für die Explosionen bei Belgrad mit 16 Toten verantwortlich; die serbischen Ermittler äußern sich dazu nicht, Moskau weist die Vorwürfe zurück.",
           "source": "tagesschau.de (Nitro-Chem, Polen), 21.12.",
           "url": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html"
         },
         {
-          "tag": "Ukraine · Russland",
-          "title": "Ukraine: Mindestens fünf Tote bei russischen Luftangriffen auf Saporischschja – Zugverkehr über die Krim-Brücke unterbrochen",
-          "text": "Bei einer Serie russischer Luftangriffe auf Saporischschja starben am Sonntag nach Angaben einer Stadträtin mindestens fünf Menschen, mindestens neun wurden verletzt und 27 Wohnhäuser beschädigt. Nach russischen Angaben setzte die Ukraine mehr als 200 Drohnen und Raketen gegen die Krim-Brücke ein, der Eisenbahnverkehr ist unterbrochen; Kiew hat das nicht offiziell bestätigt. Präsident Selenskyj zufolge trafen russische Angriffe in der vergangenen Woche 180 Anlagen der Energieversorgung.",
-          "source": "ZDFheute (Ukraine-Liveblog: Saporischschja), 20.12.",
-          "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html"
-        },
-        {
-          "tag": "Israel · Libanon",
-          "title": "Israel: 45 Festnahmen bei Protesten in Tel Aviv – Ein Toter nach Hisbollah-Kundgebung in Beirut",
-          "text": "Bei Protesten von Anhängern des abgewählten Ministerpräsidenten Netanjahu wurden laut Polizei 45 Menschen festgenommen und 43 Polizisten verletzt; Regierungschef Eisenkot nannte Gewalt gegen Polizisten eine rote Linie. Eine Kommission soll unter der neuen Regierung die Hintergründe des Hamas-Angriffs vom 7. Oktober untersuchen. In Beirut wurde nach einer Großkundgebung der Hisbollah gegen ihre geplante Entwaffnung mindestens ein Mensch getötet.",
-          "source": "tagesschau.de (Eisenkot, Polizeibilanz), 20.12.",
-          "url": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html"
-        },
-        {
-          "tag": "UN · USA · Bangladesch",
-          "title": "UN-Sicherheitsrat berät heute über Übergangslösung für Guterres-Nachfolge – US-Repräsentantenhaus stimmt über Chip-Exportkontrollen ab",
-          "text": "Weil sich der Sicherheitsrat seit Monaten nicht auf eine Nachfolge für den am 31. Dezember ausscheidenden Generalsekretär Guterres einigen kann, soll in New York über eine kommissarische Leitung für etwa zwei Monate beraten werden. In den USA soll das Repräsentantenhaus laut BigGo Finance um 22 Uhr MEZ über vier Gesetze zur Exportkontrolle von KI-Chips abstimmen; der Senat hatte drei Entwürfe verabschiedet. In Bangladesch starben bei Zusammenstößen zwischen Sicherheitskräften und Anhängern der gestürzten Ex-Regierungschefin Hasina laut Medienberichten mindestens neun Menschen.",
-          "source": "ZDFheute (Newsticker: UN, Chip-Exporte, Bangladesch), 20.12.",
+          "tag": "UN · USA · Israel",
+          "title": "UN-Sicherheitsrat berät heute über Übergangslösung für Guterres-Nachfolge – US-Repräsentantenhaus vor Abstimmung über Chip-Exportkontrollen",
+          "text": "Weil sich der Sicherheitsrat seit Monaten nicht auf eine Nachfolge für den am 31. Dezember ausscheidenden Generalsekretär Guterres einigen kann, soll in New York über eine kommissarische Leitung beraten werden. In den USA berät das Repräsentantenhaus über Exportkontrollen für KI-Chips, die der Senat bereits verabschiedet hat; die Abstimmung ist laut BigGo Finance für 22 Uhr MEZ angesetzt. In Israel soll unter der neuen Regierung eine Kommission die Hintergründe des Hamas-Angriffs vom 7. Oktober untersuchen.",
+          "source": "ZDFheute (Newsticker: UN-Sicherheitsrat), 20.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -149,54 +149,54 @@
       "items": [
         {
           "tag": "Markt · Kurse · ETF-Flüsse",
-          "title": "Bitcoin fällt im Asienhandel unter 46.000 $ – Wochenabfluss von 902,4 Mio. $ aus den Bitcoin-ETFs",
-          "text": "Bitcoin notierte gegen 06:40 Uhr MEZ bei 45.548,96 $ (−1,7 % in 24 Stunden, −3,6 % in sieben Tagen, CoinGecko), nach 46.200 $ um 01:35 Uhr; das 24-Stunden-Tief liegt bei 45.457 $. Ether stand bei 1.506,70 $ (−2,2 %). Aus den US-Spot-Bitcoin-ETFs flossen in der Woche vom 14. bis 18. Dezember netto 902,4 Mio. $ ab, nach 571,3 Mio. $ Zufluss in der Woche davor; am Freitag gab es mit 12,6 Mio. $ den ersten Zufluss nach sechs Abflusstagen. Laut Investing.com liegt Bitcoin seit Jahresbeginn rund 48 % im Minus, Standard Chartered hat sein Kursziel für Ende 2026 auf 60.000 $ gesenkt. Der Fear-&-Greed-Index steht laut KuCoin bei 14 („extreme Angst“).",
-          "source": "CoinGecko (Bitcoin-Kurs, ca. 06:40 Uhr MEZ), 21.12.",
+          "title": "Bitcoin rutscht auf 45.200 $ – Wochenabfluss von 902,4 Mio. $ aus den Bitcoin-ETFs belastet weiter",
+          "text": "Bitcoin notierte gegen 11:40 Uhr MEZ bei 45.199,39 $ (−2,5 % in 24 Stunden, −3,6 % in sieben Tagen, CoinGecko), nach 45.548,96 $ um 06:40 Uhr; die 24-Stunden-Spanne reicht von 45.111,72 bis 47.280,29 $. Ether stand bei 1.492,39 $ (−3,7 %). Aus den US-Spot-Bitcoin-ETFs flossen vom 14. bis 18. Dezember netto 902,4 Mio. $ ab, im Dezember bisher 1,71 Mrd. $; am Freitag gab es mit 12,6 Mio. $ den ersten Zufluss nach sechs Abflusstagen. Bitcoin liegt seit Jahresbeginn rund 48 % im Minus und steuert laut FinanceFeeds auf das schwächste Jahr seit 2022 zu. Der Fear-&-Greed-Index steht bei 14 („extreme Angst“); CoinGecko nennt als Gründe für den Rückgang neue Sicherheitssorgen und die ETF-Abflüsse.",
+          "source": "CoinGecko (Bitcoin-Kurs, ca. 11:40 Uhr MEZ), 21.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Kurs liegt nahe dem 24-Stunden-Tief und hat die Marke von 46.000 $ verloren, die Marktberichte zuvor als Unterstützung nannten. Die ETF-Abflüsse bleiben der wichtigste Belastungsfaktor; ob der kleine Zufluss vom Freitag eine Wende einleitet, zeigen erst die Flussdaten nach US-Börsenschluss. In der verkürzten Weihnachtswoche ist die Liquidität dünn, Ausschläge können dadurch größer ausfallen."
+          "impact": "Der Kurs liegt nahe dem 24-Stunden-Tief und klar unter der Marke von 46.000 $. Die ETF-Abflüsse bleiben der wichtigste Belastungsfaktor; ob der kleine Zufluss vom Freitag eine Wende einleitet, zeigen erst die Flussdaten nach US-Börsenschluss. In der verkürzten Weihnachtswoche ist die Liquidität dünn, Ausschläge können dadurch größer ausfallen."
         },
         {
-          "tag": "Sicherheit · Quantencomputer",
-          "title": "Quantensorgen belasten weiter: CoinGecko nennt Sicherheitsdebatte und ETF-Abflüsse als Gründe für den Rückgang",
-          "text": "CoinGecko führt die Kursbewegung am Morgen weiter auf Sorgen um die Sicherheit von Bitcoin angesichts von Fortschritten bei Quantencomputern sowie auf die ETF-Abflüsse zurück; auch Investing.com nennt die Quantendebatte als Belastung. Ein am 19. Dezember veröffentlichtes OpenAI-Papier zu einem Problem aus der Theorie elliptischer Kurven zeigt laut BCoinTalk nicht, wie sich private Bitcoin-Schlüssel ableiten ließen. Nach Angaben von Chainalysis wurden binnen einer Woche Bitcoin im Wert von mehr als 30 Mrd. $ aus als quantenanfällig geltenden Adressen in sicherere Wallet-Formate verschoben.",
-          "source": "CoinGecko (Einordnung der Kursbewegung), 21.12.",
-          "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Eine konkrete Bedrohung für Bitcoin-Schlüssel ist nicht belegt, das Thema trifft aber auf einen ohnehin nervösen Markt. Die Umschichtungen zeigen, dass Halter vorsorglich reagieren; für den Kurs zählt vorerst die Stimmung mehr als die technische Substanz."
+          "tag": "Ether · ETF-Flüsse",
+          "title": "Ether fällt unter 1.500 $ – Ether-ETFs beenden Rekordserie von elf Abflusswochen",
+          "text": "Die US-Spot-Ether-ETFs verbuchten in der vergangenen Woche laut BeInCrypto Zuflüsse von rund 48 Mio. $ und beendeten damit eine Rekordserie von elf Abflusswochen, in der insgesamt 3,4 Mrd. $ abgezogen worden waren. Der Kurs gab trotzdem nach und liegt mit 1.492,39 $ knapp unter der viel beachteten Marke von 1.500 $; auf Sieben-Tage-Sicht steht Ether 1,6 % im Plus. Laut CoinGecko hat ein Großanleger über 27 Tage 3.504 Bitcoin in 114.745 Ether getauscht.",
+          "source": "BeInCrypto (Ether-ETFs), 21.12.",
+          "url": "https://beincrypto.com/ethereum-etfs-end-record-outflow-streak/",
+          "impact": "Die Zuflüsse in Ether-Fonds stehen im Kontrast zu den Abflüssen bei Bitcoin, sind mit 48 Mio. $ aber klein. Ob daraus ein Stimmungswechsel wird, hängt davon ab, ob sich Ether an der 1.500-$-Marke hält und die Zuflüsse in dieser Woche anhalten."
         },
         {
-          "tag": "Asien · Öl · Bank of Japan · Nasdaq",
-          "title": "Wochenstart: Asiens Aktien fest, Öl steigt nach Schiffsangriffen – Japans Leitzins von 1,50 % gilt ab heute",
-          "text": "Der MSCI Asia Pacific legte am Montagmorgen im Sog der festen Wall Street um 1,6 % zu; der Nasdaq hatte am Freitag 1,92 % auf 24.888,18 Punkte gewonnen, der S&P 500 1,46 % auf 7.301,33. Brent-Öl stieg nach den Angriffen in der Straße von Hormus um 0,8 % auf 90,77 $, WTI um 0,6 % auf 81,74 $. Die am Freitag beschlossene Erhöhung des japanischen Leitzinses auf 1,50 % – der höchste Stand seit 31 Jahren – wird heute wirksam; der Dollar-Index steht nach acht Wochengewinnen in Folge nahe einem 21-Monats-Hoch. Vor US-Handelsbeginn tritt die Neuzusammensetzung des Nasdaq-100 in Kraft, bei der Anthropic aufgenommen wird.",
-          "source": "GlobalEye24 (Asiens Börsen), 21.12.",
-          "url": "https://globaleye24.com/news/asian-stocks-rally-as-oil-climbs-on-middle-east-shipping-attacks-6350",
-          "impact": "Die Erholung der Aktienmärkte hat sich bislang nicht auf Krypto übertragen. Ein starker Dollar, höhere Zinsen in Japan und ein steigender Ölpreis, der die Inflationssorgen nährt, gelten als Gegenwind für Risikoanlagen. Indexumstellung und die Chip-Abstimmung am Abend können die Tech-Werte und damit auch die Stimmung am Kryptomarkt bewegen."
+          "tag": "Aktien · Tech · Bank of Japan",
+          "title": "Aktien erholen sich, Krypto nicht: DAX und Asien im Plus, Bitcoin koppelt sich vom Nasdaq ab",
+          "text": "Der DAX legte zum Handelsstart 0,8 % auf 25.578 Punkte zu; der Nasdaq 100 hatte am Freitag 1,5 % auf 27.827 Punkte gewonnen, der Nikkei schloss am Montag 1,6 % fester, Südkorea knapp 3 %. Laut einer von CoinLive zitierten Analyse stieg der Nasdaq 100 in der Vorwoche um 5,75 %, während Bitcoin rund 2 % verlor; in den ersten 49 Wochen 2026 habe Bitcoin keinen der Nasdaq-Gewinne, aber 98 % der Verluste mitgemacht. In Japan gilt seit heute der am Freitag beschlossene Leitzins von 1,50 %; das US-Repräsentantenhaus berät über Exportkontrollen für KI-Chips.",
+          "source": "tagesschau.de (Marktbericht, 10:16 Uhr), 21.12.",
+          "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
+          "impact": "Die Erholung der Tech-Werte überträgt sich bislang nicht auf Krypto, was auf eigene Belastungen wie ETF-Abflüsse und Zinserwartungen hindeutet. Ein stärkerer Dollar und ein Ölpreis um 90 $, der Inflationssorgen nährt, gelten als zusätzlicher Gegenwind. Die Chip-Abstimmung am Abend kann die Tech-Stimmung und damit auch den Kryptomarkt bewegen."
         },
         {
           "tag": "Fed · Zinsen · Inflation",
-          "title": "Zinsausblick: Markt preist rund 80 % für Fed-Erhöhung im Januar ein – PCE-Daten am Mittwoch sind der letzte Test davor",
-          "text": "Am Mittwoch um 14:30 Uhr MEZ kommen der US-PCE-Preisindex für November und die endgültige Schätzung zum Wachstum im dritten Quartal; erwartet werden laut BigGo Finance 3,7 % PCE-Jahresrate (zuvor 3,8 %) und unverändert 3,3 % in der Kernrate. Es sind die letzten PCE-Daten vor der Fed-Sitzung am 27. Januar, für die der Markt eine Erhöhung um 0,25 Punkte zu rund 80 % einpreist. Am Donnerstag folgen die Erstanträge auf Arbeitslosenhilfe; die Rendite zehnjähriger US-Staatsanleihen lag zum Wochenschluss knapp unter 5 %.",
-          "source": "BigGo Finance (PCE-Erwartungen, Zinswetten), 20.12.",
-          "url": "https://finance.biggo.com/news/0f494b17-ed61-462a-af50-3e7763d18c39",
-          "impact": "Die Erwartung weiter steigender Zinsen und Renditen nahe 5 % bleiben ein Gegenwind für Krypto. Fällt die Kerninflation am Mittwoch niedriger aus als erwartet, könnten die Zinswetten nachlassen; bleibt sie hartnäckig, dürften sie sich verfestigen."
+          "title": "Zinsausblick: Markt preist 84 % für Fed-Erhöhung im Januar ein – PCE-Daten am Mittwoch sind der letzte Test davor",
+          "text": "Händler sehen laut CME FedWatch inzwischen eine Wahrscheinlichkeit von 84 % für eine Zinserhöhung der Fed am 27. Januar, nach rund 80 % am Wochenende. Am Mittwoch um 14:30 Uhr MEZ kommen der US-PCE-Preisindex für November und die Daten zum Wachstum im dritten Quartal; erwartet werden laut BigGo Finance 3,7 % PCE-Jahresrate (zuvor 3,8 %) und unverändert 3,3 % in der Kernrate. Auch für die Aktienmärkte gelten die Inflationsdaten laut tagesschau.de als entscheidend für eine mögliche Jahresendrally.",
+          "source": "FinanceFeeds (CME FedWatch, Wochentermine), 21.12.",
+          "url": "https://financefeeds.com/bitcoin-price-45900-monday-worst-year-since-2022-etf-outflows-902-million-bull-51000-bear-42500/",
+          "impact": "Steigende Zinserwartungen bleiben ein Gegenwind für Krypto. Fällt die Kerninflation am Mittwoch niedriger aus als erwartet, könnten die Zinswetten nachlassen; bleibt sie hartnäckig, dürften sie sich verfestigen."
         },
         {
           "tag": "Termin",
-          "title": "Mo: Streckensperrung bei Potsdam, UN-Sicherheitsrat, Bank of Japan, Nasdaq-100, Chip-Abstimmung",
-          "text": "Ab Montagmorgen ist die Bahnstrecke bei Potsdam-Golm für mehrere Tage komplett gesperrt; Fernzüge halten nicht in Potsdam Hauptbahnhof, Berlin-Wannsee und Zoologischer Garten. Der UN-Sicherheitsrat berät in New York über eine Übergangslösung für die Guterres-Nachfolge. In Japan gilt der Leitzins von 1,50 %, vor US-Handelsbeginn wird der Nasdaq-100 neu zusammengesetzt. Um 22 Uhr MEZ soll das US-Repräsentantenhaus über vier Gesetze zur Chip-Exportkontrolle abstimmen, nach US-Börsenschluss kommen die nächsten ETF-Flussdaten. SpaceX hat den 16. Starship-Testflug auf Montag verschoben.",
+          "title": "Mo: Streckensperrung bei Potsdam, UN-Sicherheitsrat, Chip-Abstimmung, ETF-Daten",
+          "text": "Die Bahnstrecke bei Potsdam-Golm ist seit dem Morgen womöglich für mehrere Tage komplett gesperrt; Fernzüge halten nicht in Potsdam Hauptbahnhof, Berlin-Wannsee und Zoologischer Garten. Der UN-Sicherheitsrat berät in New York über eine Übergangslösung für die Guterres-Nachfolge. Um 22 Uhr MEZ soll das US-Repräsentantenhaus über Gesetze zur Chip-Exportkontrolle abstimmen. Im Tagesverlauf wird die wöchentliche Pflichtmitteilung von Strategy erwartet, nach US-Börsenschluss kommen die nächsten ETF-Flussdaten.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "22.–25.12.: Eisenkot bei Trump, Iran, PCE-Daten, Feuerpause, Optionsverfall",
-          "text": "Am Dienstag trifft Israels Ministerpräsident Eisenkot Trump in Mar-a-Lago; im Iran bleiben an diesem Tag Behörden und Schulen geschlossen. Am Mittwoch, 23. Dezember, kommen um 14:30 Uhr MEZ der US-PCE-Preisindex (erwartet 3,7 %, Kernrate 3,3 %), die endgültigen Daten zum US-Bruttoinlandsprodukt und das Protokoll der Oktober-Sitzung der Bank of Japan. Am 24. Dezember folgen die US-Erstanträge auf Arbeitslosenhilfe, die US-Börsen schließen vorzeitig und bleiben am 25. Dezember geschlossen; am 24. beginnt die erste Feuerpause in der Ukraine. Am 25. Dezember endet um 23:59 Uhr der Gewahrsam des Berliner Gefährders, und es verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
+          "text": "Am Dienstag trifft Israels Ministerpräsident Eisenkot Trump in Mar-a-Lago; im Iran bleiben an diesem Tag Behörden und Schulen geschlossen. Am Mittwoch, 23. Dezember, kommen um 14:30 Uhr MEZ der US-PCE-Preisindex (erwartet 3,7 %, Kernrate 3,3 %) und die Daten zum US-Bruttoinlandsprodukt im dritten Quartal. Am 24. Dezember folgen die US-Erstanträge auf Arbeitslosenhilfe, die US-Börsen schließen vorzeitig und bleiben am 25. Dezember geschlossen; am 24. beginnt die erste Feuerpause in der Ukraine. Am 25. Dezember endet um 23:59 Uhr der Gewahrsam des Berliner Gefährders, und es verfallen Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "ab 31.12.: Guterres, Friedenspflicht, GKV-Reform, SPD-Parteitag, GENIUS Act, Notenbanken",
-          "text": "Am 31. Dezember enden die Amtszeit von UN-Generalsekretär Guterres und die Friedenspflicht bei VW und bei der BVG. Ab 1. Januar sinkt die Stromsteuer, die neue Vergütung der Arztpraxen greift und an der Charité gilt der neue Entlastungstarif; am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden. Am 16. und 17. Januar wählt die SPD in Bremen ihre neue Spitze, am 18. Januar tritt in den USA der GENIUS Act in Kraft. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar.",
+          "text": "Am 31. Dezember enden die Amtszeit von UN-Generalsekretär Guterres und die Friedenspflicht bei VW und bei der BVG; für Bitcoin entscheidet sich die Jahresbilanz. Ab 1. Januar sinkt die Stromsteuer, die neue Vergütung der Arztpraxen greift und an der Charité gilt der neue Entlastungstarif; am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden. Am 16. und 17. Januar wählt die SPD in Bremen ihre neue Spitze, am 18. Januar tritt in den USA der GENIUS Act in Kraft. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar.",
           "source": "",
           "url": ""
         }

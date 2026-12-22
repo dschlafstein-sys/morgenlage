@@ -1,206 +1,206 @@
 {
-  "date": "Dienstag, 22. Dezember 2026",
-  "stand": "16:43",
-  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
-  "tiles": [
+ "date": "Dienstag, 22. Dezember 2026",
+ "stand": "21:43",
+ "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
+ "tiles": [
+  {
+   "label": "Bitcoin",
+   "value": "46.350 $",
+   "change": "+4,0 % in 24 h (Stand 22.12., 21:40 MEZ · CoinGecko · um 17:23 MEZ: 45.309 $ (GNcrypto) · um 16:39 MEZ: 45.520 $)",
+   "dir": "up"
+  },
+  {
+   "label": "Ether",
+   "value": "1.502 $",
+   "change": "+2,6 % in 24 h (Stand 22.12., 21:40 MEZ · CoinGecko · um 16:39 MEZ: 1.474 $ · um 12:31 MEZ: 1.475 $ (finanzen.net))",
+   "dir": "up"
+  },
+  {
+   "label": "US-Leitzins (Fed)",
+   "value": "4,00–4,25 %",
+   "change": "+0,25 Punkte am 9.12. (Für Januar wird überwiegend eine weitere Erhöhung auf 4,25–4,50 % erwartet (Invezz, 22.12.; CME FedWatch 84 % laut FinanceFeeds, 21.12.) · EZB-Einlagensatz seit 17.12. bei 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
+   "dir": "warn"
+  },
+  {
+   "label": "US-Inflation (CPI)",
+   "value": "3,7 %",
+   "change": "−0,1 % zum Vormonat (Jahresrate November, veröffentlicht 10.12. · Kernrate 2,9 % · PCE-Preisindex folgt am Mittwoch, 23.12., 14:30 MEZ · Ziel der Fed: 2,0 %)",
+   "dir": "warn"
+  }
+ ],
+ "brief": [
+  "Krypto und Märkte: Bitcoin ist am Abend auf 46.350 $ gestiegen (+4,0 % in 24 Stunden, Stand 21:40 Uhr MEZ), Ether auf 1.502 $ (+2,6 %); am späten Nachmittag hatte Bitcoin noch bei rund 45.300 $ gelegen. An der Wall Street lag der Nasdaq 100 um 20 Uhr MEZ 1,5 % im Minus, Nvidia verlor nach den Chip-Exportgesetzen und einer Bonitätsherabstufung gut 4 %; der Dow hielt sich nahezu unverändert. Der DAX schloss 0,59 % höher bei 25.939,93 Punkten. Am Mittwoch um 14:30 Uhr MEZ folgt der PCE-Preisindex.",
+  "Deutschland: Nach der Absage von Kanzler Merz an eine Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung kritisieren fünf SPD-Regierungschefs den Kanzler; das Kanzleramt sagte später Gespräche mit den Ländern zu, Kanzleramtschefin Warken hält eine einvernehmliche Lösung für möglich. Vier Commerzbank-Vorstände um Chefin Bettina Orlopp bieten Aufhebungsverträge an. Die öffentlichen Schulden stiegen im dritten Quartal um 1,9 % auf 2.807,1 Mrd. Euro.",
+  "Berlin und Welt: In Moabit überfielen Unbekannte am Vormittag einen Geldtransporter am Schultheiß-Quartier, es fielen Schüsse, ein Mitarbeiter wurde leicht verletzt, die Täter flüchteten in einem weißen Mercedes. Nahe der Straße von Hormus wurde am Morgen ein Flüssiggastanker von einem Geschoss getroffen, im Irak meldeten Sicherheitskräfte einen Drohnenangriff auf einen weiteren Tanker. US-Präsident Trump empfängt gegen 23 Uhr MEZ Israels Ministerpräsidenten Eisenkot; der Kreml hält an der ab 24. Dezember geplanten Feuerpause in der Ukraine fest."
+ ],
+ "sections": [
+  {
+   "id": "deutschland",
+   "title": "Deutschland",
+   "items": [
     {
-      "label": "Bitcoin",
-      "value": "45.520 $",
-      "change": "+1,1 % in 24 h (Stand 22.12., 16:39 MEZ · CoinGecko · um 14:15 MEZ: rund 45.190 $ (CoinGecko laut AktienCheck) · um 11:41 MEZ: 45.585 $ · 24-h-Spanne 44.547–45.853 $ (Stand 14:15 MEZ))",
-      "dir": "up"
+     "tag": "AfD · Verbotsprüfung · Bund und Länder",
+     "title": "AfD-Verbotsprüfung: SPD-Länderchefs kritisieren Merz’ Absage – Kanzleramt sagt Gespräche mit den Ländern zu",
+     "text": "Bundeskanzler Merz (CDU) hatte im Podcast „Machtwechsel“ erklärt, die vom Bundesrat am 18. Dezember mit den Stimmen von zwölf Ländern geforderte Bund-Länder-Arbeitsgruppe werde es nicht geben; der Bundesrat könne selbst einen Verbotsantrag stellen. Die SPD-Regierungschefs Bovenschulte (Bremen), Rehlinger (Saarland), Lies (Niedersachsen), Tschentscher (Hamburg) und Schwesig (Mecklenburg-Vorpommern) kritisierten das, der Vorsitzende der Innenministerkonferenz Grote (SPD) warnte vor einer Belastung des Bund-Länder-Verhältnisses. Laut Reuters ruderte das Kanzleramt später teilweise zurück und sagte Gespräche über den juristischen Umgang mit der AfD zu; Kanzleramtschefin Warken (CDU) hält eine einvernehmliche Lösung für möglich. Schleswig-Holsteins Ministerpräsident Günther (CDU) erwartet, dass sich Bund und Länder im neuen Jahr zusammensetzen; Innenminister Dobrindt (CSU) schlägt ein Gremium aus sechs Richtern vor.",
+     "source": "Reuters via onvista (Merz, Kanzleramt, 16:45 Uhr), 22.12.",
+     "url": "https://www.onvista.de/news/2026/12-22-merz-brueskiert-laender-bundesrat-kann-afd-verbot-selbst-beantragen-0-20-26596115"
     },
     {
-      "label": "Ether",
-      "value": "1.474 $",
-      "change": "−0,2 % in 24 h (Stand 22.12., 16:39 MEZ · CoinGecko · um 14:09 MEZ: 1.464 $ (Coinbase laut Company Chronicle) · um 11:41 MEZ: 1.478 $)",
-      "dir": "down"
+     "tag": "Banken · Commerzbank · UniCredit",
+     "title": "Commerzbank: Vier Vorstände um Chefin Orlopp bieten Aufhebungsverträge an",
+     "text": "Vorstandschefin Bettina Orlopp, ihr Stellvertreter Michael Kotzbauer, Finanzvorstand Carsten Schmitt und Personalvorständin Sabine Mlnarsky haben dem Aufsichtsrat angeboten, Aufhebungsvereinbarungen zu schließen; sie bleiben bis zum Antritt ihrer Nachfolger im Amt. Im Gegenzug zog Großaktionär UniCredit den Antrag zurück, auf der außerordentlichen Hauptversammlung am 4. Februar über einen Vertrauensentzug abstimmen zu lassen. Dort soll UniCredit-Chef Andrea Orcel den Aufsichtsratsvorsitz von Jens Weidmann übernehmen; wer die Bank künftig führt, ist offen.",
+     "source": "tagesschau.de (Commerzbank-Vorstände, Stand 09:30 Uhr), 22.12.",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html"
     },
     {
-      "label": "US-Leitzins (Fed)",
-      "value": "4,00–4,25 %",
-      "change": "+0,25 Punkte am 9.12. (Für Januar wird überwiegend eine weitere Erhöhung auf 4,25–4,50 % erwartet (Invezz, 22.12.; CME FedWatch 84 % laut FinanceFeeds, 21.12.) · zehnjährige US-Rendite 5,01 % (Yahoo Finance, 22.12.) · nächste Entscheidung 27.1.2027)",
-      "dir": "warn"
+     "tag": "Börse · DAX · Chipwerte",
+     "title": "DAX schließt 0,59 % höher bei 25.939,93 Punkten – vierter Gewinntag in Folge, Chipwerte schwach",
+     "text": "Der DAX beendete den Handel am Dienstag mit einem Plus von 0,59 % bei 25.939,93 Punkten und damit knapp unter dem höchsten Stand seit Mitte November; seit Jahresbeginn liegt er knapp 6 % vorn. Der MDAX stieg um 0,75 % auf 30.832,00 Punkte, der Euro Stoxx 50 um 0,21 %. Bayer gewann 1,5 %, auch Mercedes-Benz, Volkswagen und BMW zählten zu den Gewinnern; laut Herstellerverband ACEA wuchs der EU-Automarkt im November um 7,8 %. Infineon war mit −2,3 % Schlusslicht im DAX, weil der US-Kongress schärfere Chip-Exportregeln beschlossen hat; PVA Tepla verlor nach einer gesenkten Prognose 4,4 %.",
+     "source": "dpa-AFX via finanzen.net (Aktien Frankfurt Schluss, 17:55 Uhr), 22.12.",
+     "url": "https://www.finanzen.net/nachricht/aktien/roundup-aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-16129684"
     },
     {
-      "label": "US-Inflation (CPI)",
-      "value": "3,7 %",
-      "change": "−0,1 % zum Vormonat (Jahresrate November, veröffentlicht 10.12. · Kernrate 2,9 % · PCE-Preisindex folgt am Mittwoch, 23.12., 14:30 MEZ · Ziel der Fed: 2,0 %)",
-      "dir": "warn"
+     "tag": "Staatsfinanzen · Schulden · Statistisches Bundesamt",
+     "title": "Öffentliche Schulden steigen im dritten Quartal um 1,9 % auf 2.807,1 Mrd. Euro",
+     "text": "Bund, Länder, Gemeinden und Sozialversicherung waren Ende September nach Angaben des Statistischen Bundesamts mit 2.807,1 Mrd. Euro verschuldet, 1,9 % mehr als im Vorquartal. Die Schulden des Bundes wuchsen um 2,3 % auf 1.950,4 Mrd. Euro, vor allem durch die Sondervermögen für Infrastruktur und Klimaneutralität sowie für die Bundeswehr. Die Länder kamen auf 650,3 Mrd. Euro (+0,6 %), die Kommunen auf 206,4 Mrd. Euro (+2,6 %).",
+     "source": "Statistisches Bundesamt (Pressemitteilung Nr. 452), 22.12.",
+     "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_452_713.html"
     }
-  ],
-  "brief": [
-    "Krypto und Märkte: Bitcoin steht um 16:39 Uhr MEZ bei 45.520 $ (+1,1 % in 24 Stunden), Ether bei 1.474 $ (−0,2 %). Das US-Verbrauchervertrauen des Conference Board brach im Dezember von 102,4 auf 92,2 Punkte ein, erwartet worden waren 102,0. Die Wall Street eröffnete uneinheitlich: Nasdaq −1,2 %, S&P 500 −0,6 %, Dow leicht im Plus, Nvidia rund −3,8 % nach den Chip-Exportgesetzen. Der DAX lag am Nachmittag noch 0,35 % im Plus bei 25.877 Punkten. Am Mittwoch um 14:30 Uhr MEZ folgt der PCE-Preisindex.",
-    "Deutschland: Vier Commerzbank-Vorstände um Chefin Bettina Orlopp bieten Aufhebungsverträge an und machen den Weg für eine neue Führung unter Großaktionär UniCredit frei. Kanzler Merz lehnt die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung ab; der Hamburger Senat verlangt, dass er sich mit den Ländern abstimmt, Innenminister Dobrindt schlägt ein Expertengremium aus Richtern vor. Die öffentlichen Schulden stiegen im dritten Quartal um 1,9 % auf 2.807,1 Mrd. Euro.",
-    "Berlin und Welt: Iran meldet einen Angriff auf ein US-Patriot-System in Kuwait, iranische Staatsmedien berichten von zwei durch Seeminen getroffenen Tankern in der Straße von Hormus; am späten Abend deutscher Zeit empfängt US-Präsident Trump Israels Ministerpräsidenten Eisenkot. Nach 27 Festnahmen an der Rigaer Straße 94 fordert die Gewerkschaft der Polizei politische Rückendeckung. Bahnfahrten zwischen Berlin und Hannover dauern wegen der Umleitung rund 80 Minuten länger, durch die Sperrung bei Potsdam kommen etwa zehn Minuten hinzu."
-  ],
-  "sections": [
+   ]
+  },
+  {
+   "id": "berlin",
+   "title": "Berlin",
+   "items": [
     {
-      "id": "deutschland",
-      "title": "Deutschland",
-      "items": [
-        {
-          "tag": "Banken · Commerzbank · UniCredit",
-          "title": "Commerzbank: Vier Vorstände um Chefin Orlopp bieten Aufhebungsverträge an",
-          "text": "Vorstandschefin Bettina Orlopp, ihr Stellvertreter Michael Kotzbauer, Finanzvorstand Carsten Schmitt und Personalvorständin Sabine Mlnarsky haben dem Aufsichtsrat angeboten, Aufhebungsvereinbarungen zu schließen; sie bleiben bis zum Antritt ihrer Nachfolger im Amt. Im Gegenzug zog Großaktionär UniCredit den Antrag zurück, auf der außerordentlichen Hauptversammlung am 4. Februar über einen Vertrauensentzug abstimmen zu lassen. Dort soll UniCredit-Chef Andrea Orcel den Aufsichtsratsvorsitz von Jens Weidmann übernehmen; wer die Bank künftig führt, ist offen.",
-          "source": "tagesschau.de (Commerzbank-Vorstände, Stand 09:30 Uhr), 22.12.",
-          "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html"
-        },
-        {
-          "tag": "Staatsfinanzen · Schulden · Statistisches Bundesamt",
-          "title": "Öffentliche Schulden steigen im dritten Quartal um 1,9 % auf 2.807,1 Mrd. Euro",
-          "text": "Bund, Länder, Gemeinden und Sozialversicherung waren Ende September nach Angaben des Statistischen Bundesamts mit 2.807,1 Mrd. Euro verschuldet, 1,9 % mehr als im Vorquartal. Die Schulden des Bundes wuchsen um 2,3 % auf 1.950,4 Mrd. Euro, vor allem durch die Sondervermögen für Infrastruktur und Klimaneutralität sowie für die Bundeswehr. Die Länder kamen auf 650,3 Mrd. Euro (+0,6 %), die Kommunen auf 206,4 Mrd. Euro (+2,6 %).",
-          "source": "Statistisches Bundesamt (Pressemitteilung Nr. 452), 22.12.",
-          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_452_713.html"
-        },
-        {
-          "tag": "AfD · Verbotsprüfung · Bund und Länder",
-          "title": "Merz lehnt Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung ab – Hamburg und Schwesig drängen auf gemeinsames Vorgehen",
-          "text": "Bundeskanzler Merz (CDU) sagte im Podcast „Machtwechsel“, die vom Bundesrat am 18. Dezember mit den Stimmen von zwölf Ländern geforderte Arbeitsgruppe werde es nicht geben; der Bundesrat könne selbst einen Verbotsantrag stellen, die Bundesregierung werde nicht tätig, und im Bundestag gebe es keine Mehrheit. Der Hamburger Senat forderte am Nachmittag, der Kanzler solle die Zusammenarbeit mit den Ländern fortsetzen, und erwartet eine gemeinsame Haltung von Union und SPD; Sachsen-Anhalt solle der Arbeitsgruppe wegen Befangenheit nicht angehören. Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig (SPD) wirbt für eine ergebnisoffene Prüfung bis zum 1. November. Bundesinnenminister Dobrindt (CSU) schlägt laut Reuters stattdessen ein unabhängiges Expertengremium aus Richtern vor.",
-          "source": "dpa via Yahoo Nachrichten (Hamburger Senat, 14:43 Uhr), 22.12.",
-          "url": "https://de.nachrichten.yahoo.com/hamburger-senat-merz-afd-frage-134318869.html"
-        },
-        {
-          "tag": "Börse · DAX · Autoindustrie",
-          "title": "DAX am Nachmittag noch 0,35 % im Plus – Schwung der Weihnachtsrally lässt nach, Chipwerte unter Druck",
-          "text": "Der DAX notierte gegen 14:20 Uhr 0,35 % höher bei 25.877 Punkten, nachdem er am Vormittag bis auf 26.069 Punkte gestiegen war; seit Jahresbeginn beträgt der Zuwachs 5,7 %. Der MDAX gewann 0,44 % auf 30.737 Punkte, der Euro Stoxx 50 gab seine Gewinne ab. Bayer führte den DAX mit +1,9 % an, auch Mercedes-Benz, Volkswagen und BMW lagen vorn; laut Herstellerverband ACEA wuchs der EU-Automarkt im November um 7,8 %. Infineon verlor wegen der vom US-Kongress beschlossenen Chip-Exportregeln 2,6 %, Aixtron 4,4 % und PVA Tepla 5,5 %. Hornbach legte nach bestätigter Jahresprognose rund 1 % zu.",
-          "source": "dpa-AFX via finanzen.net (Aktien Frankfurt, 14:20 Uhr), 22.12.",
-          "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schwung-der-weihnachtsrally-laesst-etwas-nach-16129058"
-        }
-      ]
+     "tag": "Moabit · Polizei · Raubüberfall",
+     "title": "Moabit: Überfall auf Geldtransporter am Schultheiß-Quartier – Schüsse, Täter flüchten mit Beute",
+     "text": "Gegen 11:35 Uhr hielt in der Stromstraße ein Auto neben einem Geldtransporter, dessen Mitarbeiter gerade Geldkassetten ausluden; laut Polizei fielen Schüsse, offenbar mit scharfer Munition, außerdem wurde Pfefferspray versprüht. Ein Mitarbeiter wurde leicht verletzt. Die Polizei geht von mehreren Tätern aus, die in einem beim Überfall beschädigten weißen Mercedes flüchteten; die Höhe der Beute ist nicht bekannt. Die Stromstraße war zwischen Turmstraße und Perleberger Straße in Richtung Wedding längere Zeit gesperrt, Hinweise nimmt die Polizei über ihr Hinweisportal entgegen.",
+     "source": "Tagesspiegel (Überfall auf Geldtransporter, Stand 16:30 Uhr), 22.12.",
+     "url": "https://www.tagesspiegel.de/berlin/raububerfall-auf-geldtransporter-schusse-am-berliner-schultheiss-quartier--tater-fluchten-mit-beute-16444559.html"
     },
     {
-      "id": "berlin",
-      "title": "Berlin",
-      "items": [
-        {
-          "tag": "Bahn · Verkehr · Sperrung",
-          "title": "Bahn: Berlin–Hannover rund 80 Minuten länger – Sperrung bei Potsdam kostet weitere zehn Minuten",
-          "text": "Wegen der Generalsanierung der Strecke Berlin–Lehrte, die bis Dezember 2027 dauern soll, fahren die Züge über Potsdam, Magdeburg und Braunschweig und brauchen rund 80 Minuten länger. Zusätzlich summierten sich die Verspätungen vom 1. Oktober bis 25. November auf 877.020 Minuten, wie aus einer Antwort des Verkehrsministeriums an den Linken-Abgeordneten Görke hervorgeht. Weil nach dem ICE-Unfall bei Potsdam-Golm der Potsdamer Hauptbahnhof nicht angefahren werden kann, kommen derzeit etwa zehn Minuten hinzu; ICE halten auch nicht in Wannsee und am Zoo. Zwischen Berlin und Hamburg ist die Strecke nach dem inzwischen gelöschten Lagerhallenbrand in Neustadt (Dosse) wieder frei.",
-          "source": "Tagesspiegel/dpa (Berlin–Hannover, Stand 05:44 Uhr), 22.12.",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-exorbitante-summe-an-verspatungenbahnstrecke-berlin--hannover-nicht-nur-wegen-umleitung-deutlich-langer-16442707.html"
-        },
-        {
-          "tag": "Senat · Koalition · Beamtenbesoldung",
-          "title": "Rot-Grün-Rot: Besoldungsnachzahlung von 2,3 Mrd. Euro wohl nur für Beamte mit Widerspruch oder Klage",
-          "text": "SPD, Grüne und Linke diskutieren laut Tagesspiegel, die vom Bundesverfassungsgericht verlangten Nachzahlungen für 2008 bis 2020 nur an Beamte zu leisten, die Widerspruch eingelegt oder geklagt haben. Das würde insgesamt 2,3 Mrd. Euro kosten statt bis zu 7,2 Mrd. Euro bei einer vollständigen Nachzahlung, verteilt auf drei Jahre zu je 750 Mio. Euro; ein Reparaturgesetz soll bis Ende März beschlossen werden. Die Hauptstadtzulage könnte ab 2028 zumindest teilweise wegfallen. Für das Haushaltsloch von rund 5 Mrd. Euro gibt es weiter keine Lösung, der Koalitionsvertrag soll am 4. Januar vorgestellt werden.",
-          "source": "Tagesspiegel (Beamtenbesoldung, 21:54 Uhr), 21.12.",
-          "url": "https://tagesspiegel.de/berlin/beamtenbesoldung-nachzahlung-und-ende-der-hauptstadtzulage-diesen-plan-diskutiert-rot-grun-rot-fur-berlins-landesbeschaftigte-16435503.html"
-        },
-        {
-          "tag": "Friedrichshain · Rigaer Straße · Polizei",
-          "title": "Rigaer Straße 94: Nach 27 Festnahmen fordert die Polizeigewerkschaft politische Rückendeckung",
-          "text": "Nach Aufrufen, gewaltsam in den abgesperrten Bereich um das Haus einzudringen, stoppte die Polizei am Montagabend Vermummte in den Seitenstraßen und nahm 27 Menschen fest; vier Einsatzkräfte wurden verletzt. GdP-Landeschef Stephan Weh verlangte am Dienstag klare politische Rückendeckung und warf der Landespolitik vor, falsche Signale zu senden. Der vom Eigentümer eingesetzte Sicherheitsdienst hatte am Montag zwei weitere Wohnungen geräumt, Bewohner dürfen nach eigenen Angaben nicht ins Haus zurück. Wegen mehrerer Autobrände in vier Bezirken in der Nacht zum Montag ermittelt der Staatsschutz.",
-          "source": "dpa via Berliner Abendblatt (GdP, 10:55 Uhr), 22.12.",
-          "url": "https://berliner-abendblatt.de/berlin-news/rigaer-94-gewerkschaft-fordert-rueckendeckung-fuer-polizei-id359026"
-        },
-        {
-          "tag": "Polizei · Sicherheit · Weihnachtsmärkte",
-          "title": "Als Gefährder eingestufter Islamist bleibt bis zum zweiten Weihnachtsfeiertag in Gewahrsam",
-          "text": "Ein 23-jähriger, als Gefährder eingestufter Islamist aus Berlin kommt laut Tagesspiegel wegen Terrorgefahr für Weihnachtsmärkte erst am zweiten Weihnachtsfeiertag wieder frei und erhält dann erneut eine Fußfessel. Er soll ein Verbot missachtet und Weihnachtsmärkte auch außerhalb Berlins aufgesucht haben; seit dem Anschlag auf den CSD im Sommer wurde er dem Bericht zufolge verschärft beobachtet.",
-          "source": "Tagesspiegel (Gefährder, Fußfessel), 21.12.",
-          "url": "https://www.tagesspiegel.de/berlin/gefahr-fur-weihnachtsmarkte-festgenommener-islamist-aus-berlin-bekommt-wieder-eine-fussfessel-16441474.html"
-        }
-      ]
+     "tag": "Friedrichshain · Rigaer Straße · Polizei",
+     "title": "Rigaer Straße 94: Abschnitt bleibt gesperrt – Polizeigewerkschaft fordert nach 27 Festnahmen politische Rückendeckung",
+     "text": "Der Straßenabschnitt beiderseits des Hauses bleibt laut Berliner Zeitung abgesperrt, nur Anwohner dürfen hinein; am Rand harrt ein Protestlager mit etwa einem Dutzend Menschen aus. Am Montagabend hatte die Polizei nach Aufrufen, gewaltsam in den abgesperrten Bereich einzudringen, 27 Menschen festgenommen, vier Einsatzkräfte wurden verletzt. GdP-Landeschef Stephan Weh verlangte am Dienstag klare politische Rückendeckung und warf der Landespolitik vor, falsche Signale zu senden. Der vom Eigentümer eingesetzte Sicherheitsdienst hatte am Montag zwei weitere Wohnungen geräumt.",
+     "source": "Berliner Zeitung (Lage an den Sperren, 17:01 Uhr), 22.12.",
+     "url": "https://www.berliner-zeitung.de/article/nach-der-schlacht-duerfen-die-strassensperren-an-der-rigaer-strasse-passiert-werden-10728324"
     },
     {
-      "id": "welt",
-      "title": "Welt",
-      "items": [
-        {
-          "tag": "Iran · Kuwait · Golf",
-          "title": "Iran meldet Angriff auf US-Patriot-System in Kuwait – Berichte über Minentreffer auf zwei Tanker in der Straße von Hormus",
-          "text": "Die Revolutionsgarde erklärte, sie habe ein US-Patriot-System auf dem Stützpunkt Ali al-Salem beschossen, als Reaktion auf eine Verletzung des iranischen Luftraums und einen gescheiterten US-Angriff bei Dschask. Kuwaits Armee meldete den Einsatz der Luftabwehr gegen Raketen und Drohnen und laut AP weder Opfer noch Schäden; eine US-Stellungnahme lag zunächst nicht vor. Iranische Staatsmedien berichteten am Dienstag, zwei Öltanker seien in der Straße von Hormus von Seeminen getroffen worden; die britische Behörde UKMTO meldete für Montag einen Tanker mit zwei Geschosstreffern. Im Irak wurden am Montag bei einem Drohnenangriff auf ein Fahrzeug nach iranischen Angaben drei Iraner getötet; Irans Sicherheitsratssekretär Resai kündigte Vergeltung an.",
-          "source": "tagesschau.de (Angriffe Kuwait/Irak, Stand 09:58 Uhr), 22.12.",
-          "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
-        },
-        {
-          "tag": "Israel · USA · Verteidigungsgesetz",
-          "title": "Eisenkot trifft am späten Abend Trump in Mar-a-Lago – Iran als Hauptthema, US-Verteidigungsgesetz im Senat blockiert",
-          "text": "Israels Ministerpräsident Gadi Eisenkot ist in Florida gelandet und trifft US-Präsident Trump erstmals persönlich; Fox News nennt 17 Uhr Ortszeit (23 Uhr MEZ), die dpa-AFX-Tagesvorschau hatte 22 Uhr MEZ angegeben. Eisenkot bezeichnete Iran als Hauptthema und kündigte an, bei Atom- und anderen unkonventionellen Waffen keine Kompromisse zu machen; laut Weißem Haus geht es außerdem um den Gaza-Friedensplan und die Lage im Westjordanland. Im US-Senat verfehlte das Verteidigungsgesetz über 1,15 Billionen $ am Sonntag mit 56 zu 42 Stimmen die nötigen 60 Stimmen, weil die Demokraten eine Beschränkung weiterer Offensivoperationen gegen Iran verlangen; sie wollen es nach dem 3. Januar neu aufrufen.",
-          "source": "Fox News (Trump–Eisenkot, Vorbericht), 22.12.",
-          "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda"
-        },
-        {
-          "tag": "Ukraine · Russland",
-          "title": "Ukraine: Mindestens fünf Tote bei nächtlichen Drohnenangriffen – Merz sieht Friedenschance frühestens im Frühjahr",
-          "text": "Bei russischen Drohnenangriffen in der Nacht zum Dienstag wurden laut Behörden im ukrainisch kontrollierten Teil des Donbass drei Kommunalarbeiter getötet, in Saporischschja zwei Menschen getötet und 18 verletzt. Die Flugabwehr fing nach ukrainischen Angaben 101 von 126 Drohnen ab; Präsident Selenskyj warnte vor einem geplanten großen Raketenangriff. Kanzler Merz sagte, im Frühjahr gebe es vielleicht eine Chance auf Frieden, im Winter wahrscheinlich noch nicht. Kremlsprecher Peskow erklärte laut Anadolu, Moskau sei keine ukrainische Bitte bekannt, die drei Feuerpausen über die Feiertage zu verlängern.",
-          "source": "Kreisbote/Ippen (Ukraine-Lage, Stand 06:14 Uhr), 22.12.",
-          "url": "https://www.kreisbote.de/politik/ukraine-news-selenskyj-warnt-vor-neuem-russischen-grossangriff-zr-94650071.html"
-        },
-        {
-          "tag": "USA · Exportkontrollen · KI-Chips",
-          "title": "US-Kongress verschärft Chip-Exportkontrollen – EU und China protestieren, Chipaktien fallen",
-          "text": "Nach dem Senat hat auch das Repräsentantenhaus mit 331 Stimmen ohne Gegenstimme ein Paket aus AI Overwatch Act, Chip Security Act und Match Act gebilligt; die Unterschrift von Präsident Trump steht noch aus. Der Match Act kann neben der Lieferung weiterer Maschinentypen nach China auch die Wartung bereits verkaufter Anlagen untersagen und trifft vor allem den niederländischen Ausrüster ASML sowie dessen deutsche Zulieferer wie Zeiss SMT und Trumpf. EU-Kommissionspräsidentin von der Leyen kritisierte extraterritoriale Exportkontrollen gegenüber engsten Partnern, Peking forderte, Handelsfragen nicht zu politisieren. Zum US-Handelsstart verloren Nvidia rund 3,8 %, AMD 6,5 % und Micron 5,3 %.",
-          "source": "tagesschau.de (Chip-Exportkontrollen, Stand 08:48 Uhr), 22.12.",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
-        },
-        {
-          "tag": "Vereinte Nationen · Guterres-Nachfolge",
-          "title": "UN-Sicherheitsrat nominiert Catherine Pollard als Übergangs-Generalsekretärin",
-          "text": "Weil sich der Sicherheitsrat nicht auf eine Nachfolge für António Guterres einigen konnte, soll die UN-Untergeneralsekretärin Catherine Pollard aus Guyana die Vereinten Nationen ab Januar für zwei Monate kommissarisch führen; die Generalversammlung muss noch zustimmen. Sie wäre die erste Frau an der Spitze der UN. Die bisherigen Favoritinnen Rebeca Grynspan und Lana Nusseibeh scheiterten am Widerstand einzelner Staaten.",
-          "source": "tagesschau.de (UN-Übergangslösung, Stand 22:55 Uhr), 21.12.",
-          "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
-        }
-      ]
+     "tag": "Bahn · Verkehr · Sperrung",
+     "title": "Bahn: Berlin–Hannover rund 80 Minuten länger – Sperrung bei Potsdam kostet weitere zehn Minuten",
+     "text": "Wegen der Generalsanierung der Strecke Berlin–Lehrte, die bis Dezember 2027 dauern soll, fahren die Züge über Potsdam, Magdeburg und Braunschweig und brauchen rund 80 Minuten länger. Zusätzlich summierten sich die Verspätungen vom 1. Oktober bis 25. November auf 877.020 Minuten, wie aus einer Antwort des Verkehrsministeriums an den Linken-Abgeordneten Görke hervorgeht. Weil nach dem ICE-Unfall bei Potsdam-Golm der Potsdamer Hauptbahnhof nicht angefahren werden kann, kommen derzeit etwa zehn Minuten hinzu; ICE halten auch nicht in Wannsee und am Zoo. Zwischen Berlin und Hamburg ist die Strecke nach dem inzwischen gelöschten Lagerhallenbrand in Neustadt (Dosse) wieder frei.",
+     "source": "Tagesspiegel/dpa (Berlin–Hannover, Stand 05:44 Uhr), 22.12.",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-exorbitante-summe-an-verspatungenbahnstrecke-berlin--hannover-nicht-nur-wegen-umleitung-deutlich-langer-16442707.html"
     },
     {
-      "id": "krypto",
-      "title": "Krypto & Finanzen",
-      "items": [
-        {
-          "tag": "Markt · Kurse · ETF-Flüsse",
-          "title": "Bitcoin bei rund 45.500 $ – Bitcoin-ETFs verlieren am Montag 216,6 Mio. $, Ether-ETFs mit drittem Zufluss",
-          "text": "Bitcoin notierte um 16:39 Uhr MEZ bei 45.520 $ (+1,1 % in 24 Stunden, CoinGecko), nach rund 45.190 $ gegen 14:15 Uhr; Ether stand bei 1.474 $ (−0,2 %). In 24 Stunden wurden laut Coinglass Positionen über 270 Mio. $ liquidiert, davon 211 Mio. $ Long; der Fear-&-Greed-Index steht bei 12 („extreme Angst“). Aus den US-Spot-Bitcoin-ETFs flossen am Montag laut Farside netto 216,6 Mio. $ ab, davon 102,0 Mio. $ aus BlackRocks IBIT und 100,8 Mio. $ aus Fidelitys FBTC. Die Ether-ETFs nahmen 26,6 Mio. $ ein, in drei Handelstagen zusammen knapp 119 Mio. $.",
-          "source": "CoinGecko (Kurse, Stand 16:39 MEZ), 22.12.",
-          "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Kurs hält sich trotz der ETF-Abflüsse und des schwachen US-Handelsstarts über 45.000 $, die Stimmung bleibt laut Index aber auf sehr niedrigem Niveau. Bei Ether drehen die Fondsflüsse nach elf Abflusswochen erstmals ins Plus. In der verkürzten Weihnachtswoche ist die Liquidität dünn, Ausschläge können in beide Richtungen größer ausfallen."
-        },
-        {
-          "tag": "Konjunktur · Wall Street · Chipwerte",
-          "title": "US-Verbrauchervertrauen bricht auf 92,2 Punkte ein – Nasdaq eröffnet 1,2 % tiefer",
-          "text": "Der Index des Conference Board fiel im Dezember um 10,2 auf 92,2 Punkte; Ökonomen hatten laut Reuters 102,0 erwartet, der Novemberwert wurde von 103,3 auf 102,4 nach unten korrigiert. Die Lagebeurteilung sank um 11,4 auf 119,9 Punkte, der Erwartungsindex um 9,2 auf 73,8; die Inflationserwartungen auf Zwölfmonatssicht liegen bei 5,4 %. Das Institut verweist auf Kursverluste am Aktienmarkt, höhere Zinsen, anhaltende Inflation und Sorgen um den Arbeitsmarkt. Zum Handelsstart verlor der Nasdaq Composite 1,2 %, der S&P 500 rund 0,6 %, der Dow Jones lag 22 Punkte im Plus. Um 19 Uhr MEZ folgt eine Auktion 20-jähriger US-Staatsanleihen.",
-          "source": "Conference Board via PR Newswire (Verbrauchervertrauen), 22.12.",
-          "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
-          "impact": "Ein deutlich schwächeres Verbrauchervertrauen und fallende Tech-Aktien dämpfen die Risikobereitschaft; Bitcoin, der häufig mit dem Nasdaq läuft, hat darauf bislang kaum reagiert. An den Zinserwartungen ändert die Zahl zunächst wenig: Laut Invezz wird für Januar weiter überwiegend eine Erhöhung um 0,25 Punkte erwartet. Richtungsweisend dürfte der PCE-Preisindex am Mittwoch sein."
-        },
-        {
-          "tag": "Unternehmenskäufe · BitMine · Strategy",
-          "title": "BitMine beendet nach 76 Wochen seine Ether-Käufe – Strategy kauft nur 1.500 Bitcoin",
-          "text": "BitMine hat mit einem letzten Kauf von 6.548 Ether das selbst gesetzte Ziel von 5 % des Ether-Angebots erreicht (6.115.953 Ether) und kauft laut Verwaltungsratschef Tom Lee nicht weiter zu; auf dem Bestand lasten geschätzt 11 Mrd. $ Buchverlust, rund 85 % sind laut Cointelegraph im Staking gebunden. Strategy erwarb 1.500 Bitcoin für 68,3 Mio. $ zu durchschnittlich 45.551 $ und hält nun 855.000 Bitcoin mit einem Einstandspreis von durchschnittlich 75.340 $.",
-          "source": "CoinDesk (BitMine beendet Ether-Käufe), 21.12.",
-          "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
-          "impact": "Mit BitMine fällt einer der beständigsten Käufer am Ether-Markt weg, und Strategy kauft nur noch in kleinem Umfang. Beide Unternehmen sitzen auf Einstandspreisen deutlich über dem aktuellen Kurs. Die Nachfrage von Unternehmen stützt den Markt damit derzeit weniger als in früheren Phasen."
-        },
-        {
-          "tag": "Regulierung · USA · EU",
-          "title": "US-Kongress verbietet Wetten auf Kriege und Todesfälle an Prognosemärkten – Bitget mit MiCA-Lizenz",
-          "text": "Der US-Kongress hat laut tagesschau.de bestimmte Wetten auf sogenannten Prediction Markets untersagt, darunter Wetten auf Terrorismus, Attentate, Krieg und Militäroperationen der USA; Präsident Trump muss noch zustimmen. In Europa hat die Kryptobörse Bitget nach eigenen Angaben von der österreichischen Finanzmarktaufsicht FMA eine Lizenz nach der EU-Verordnung MiCA erhalten und will ihren Europasitz in Wien einrichten. Am 18. Januar tritt in den USA der GENIUS Act in Kraft.",
-          "source": "tagesschau.de (Wetten auf Prognosemärkten), 22.12.",
-          "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
-          "impact": "Prognosemärkte werden zum Teil über Krypto-Infrastruktur abgewickelt; das Verbot begrenzt deren Angebot, betrifft aber nicht den Handel mit Kryptowährungen selbst. In Europa entscheidet zunehmend die MiCA-Zulassung über den Marktzugang von Börsen. Für die Kurse ist beides kurzfristig zweitrangig."
-        },
-        {
-          "tag": "Termin",
-          "title": "Di: Anleiheauktion, Eisenkot bei Trump",
-          "text": "Das US-Verbrauchervertrauen für Dezember ist mit 92,2 Punkten (nach 102,4) veröffentlicht. Um 19 Uhr MEZ folgt eine Auktion 20-jähriger US-Staatsanleihen. Am späten Abend (17 Uhr Ortszeit, 23 Uhr MEZ laut Fox News) empfängt Trump Israels Ministerpräsidenten Eisenkot in Mar-a-Lago. Die Bahnstrecke bei Potsdam-Golm bleibt gesperrt.",
-          "source": "",
-          "url": ""
-        },
-        {
-          "tag": "Termin",
-          "title": "23.–25.12.: PCE-Daten, letzter Handelstag, Feuerpause, Optionsverfall",
-          "text": "Am Mittwoch, 23. Dezember, kommen um 14:30 Uhr MEZ der US-PCE-Preisindex (erwartet 3,7 %, Kernrate 3,3 %) und die dritte Schätzung zum US-Bruttoinlandsprodukt im dritten Quartal; es ist der letzte Handelstag vor Weihnachten an der Frankfurter Börse. Am 24. Dezember folgen die US-Erstanträge auf Arbeitslosenhilfe, die US-Börsen schließen vorzeitig und bleiben am 25. Dezember geschlossen; am 24. beginnt die erste Feuerpause in der Ukraine. Am 25. Dezember um 9 Uhr verfallen bei Deribit Bitcoin-Optionen im Nominalwert von rund 9,5 Mrd. $.",
-          "source": "",
-          "url": ""
-        },
-        {
-          "tag": "Termin",
-          "title": "ab 31.12.: Guterres, Pollard, Friedenspflicht, US-Kongress, Koalitionsvertrag, GENIUS Act, Notenbanken, Commerzbank",
-          "text": "Am 31. Dezember enden die Amtszeit von UN-Generalsekretär Guterres und die Friedenspflicht bei VW und bei der BVG; für Bitcoin entscheidet sich die Jahresbilanz. Ab Januar soll Catherine Pollard die UN für zwei Monate kommissarisch führen, die IG Metall will bei VW zu Warnstreiks aufrufen. Am 3. Januar übernehmen die Demokraten die Mehrheit in beiden Kammern des US-Kongresses, am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden. Am 18. Januar tritt in den USA der GENIUS Act in Kraft, am 23. Januar planen DGB und Verdi Kundgebungen in Berlin, München und Dortmund. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar; ebenfalls am 4. Februar findet die außerordentliche Hauptversammlung der Commerzbank statt.",
-          "source": "",
-          "url": ""
-        }
-      ]
+     "tag": "Senat · Koalition · Beamtenbesoldung",
+     "title": "Rot-Grün-Rot: Besoldungsnachzahlung von 2,3 Mrd. Euro wohl nur für Beamte mit Widerspruch oder Klage",
+     "text": "SPD, Grüne und Linke diskutieren laut Tagesspiegel, die vom Bundesverfassungsgericht verlangten Nachzahlungen für 2008 bis 2020 nur an Beamte zu leisten, die Widerspruch eingelegt oder geklagt haben. Das würde insgesamt 2,3 Mrd. Euro kosten statt bis zu 7,2 Mrd. Euro bei einer vollständigen Nachzahlung, verteilt auf drei Jahre zu je 750 Mio. Euro; ein Reparaturgesetz soll bis Ende März beschlossen werden. Die Hauptstadtzulage könnte ab 2028 zumindest teilweise wegfallen. Für das Haushaltsloch von rund 5 Mrd. Euro gibt es weiter keine Lösung, der Koalitionsvertrag soll am 4. Januar vorgestellt werden.",
+     "source": "Tagesspiegel (Beamtenbesoldung, 21:54 Uhr), 21.12.",
+     "url": "https://tagesspiegel.de/berlin/beamtenbesoldung-nachzahlung-und-ende-der-hauptstadtzulage-diesen-plan-diskutiert-rot-grun-rot-fur-berlins-landesbeschaftigte-16435503.html"
     }
-  ]
+   ]
+  },
+  {
+   "id": "welt",
+   "title": "Welt",
+   "items": [
+    {
+     "tag": "Iran · Golf · Schifffahrt",
+     "title": "Straße von Hormus: Flüssiggastanker von Geschoss getroffen – Iran meldet Angriff auf US-Patriot-System in Kuwait",
+     "text": "Nahe der Straße von Hormus wurde am Dienstagmorgen ein Flüssiggastanker von einem Geschoss getroffen, wie die britische Behörde UKMTO mitteilte; das Feuer an Bord wurde gelöscht, von der Besatzung wird niemand vermisst. Irakische Sicherheitskräfte meldeten einen Drohnenangriff auf den Tanker „MT Trident 9“ in irakischen Hoheitsgewässern, an Deck wurde ein verdächtiger Gegenstand gefunden. Bereits am Montag waren zwei Projektile in den Rumpf eines Tankers vor der irakischen Küste eingeschlagen. Die Revolutionsgarde erklärte, sie habe ein US-Patriot-System auf dem Stützpunkt Ali al-Salem in Kuwait beschossen; Kuwaits Armee meldete den Einsatz der Luftabwehr und laut AP weder Opfer noch Schäden.",
+     "source": "dpa-AFX via Ariva (Angriffe in der Straße von Hormus, 16:15 Uhr), 22.12.",
+     "url": "https://www.ariva.de/news/roundup-behoerde-wieder-angriff-in-strasse-von-hormus-12249672"
+    },
+    {
+     "tag": "Israel · USA · Iran",
+     "title": "Eisenkot trifft gegen 23 Uhr MEZ Trump in Mar-a-Lago – Abkehr vom Ziel eines Regimewechsels in Iran erwartet",
+     "text": "Israels Ministerpräsident Gadi Eisenkot trifft US-Präsident Trump erstmals persönlich; Fox News nennt 17 Uhr Ortszeit (23 Uhr MEZ), Ergebnisse lagen bis zum Redaktionsstand nicht vor. Laut CBS News will Eisenkot darlegen, dass sich die iranische Führung nicht aus der Luft stürzen lasse und das Ziel sein müsse, Irans Atomprogramm und die rund 440 Kilogramm hoch angereichertes Uran zu beseitigen. Außerdem will er um eine Verlängerung der Ende 2028 auslaufenden US-Militärhilfe von rund 3,8 Mrd. $ pro Jahr um fünf Jahre bitten; auch der Gaza-Friedensplan und das Westjordanland stehen auf der Tagesordnung. Im US-Senat hatte das Verteidigungsgesetz über 1,15 Billionen $ am Sonntag mit 56 zu 42 Stimmen die nötigen 60 Stimmen verfehlt.",
+     "source": "CBS News (Eisenkot vor Treffen mit Trump, 16:30 MEZ), 22.12.",
+     "url": "https://cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting"
+    },
+    {
+     "tag": "Ukraine · Russland",
+     "title": "Ukraine: Kreml hält an Feuerpause ab 24. Dezember fest – mindestens fünf Tote bei nächtlichen Drohnenangriffen",
+     "text": "Kremlsprecher Peskow bekräftigte am Dienstag laut MS Aktuell die vereinbarte Waffenruhe; ukrainische Angriffe auf die Krimbrücke änderten daran nichts. Sie soll am 24. Dezember um 00:01 Uhr Moskauer Zeit beginnen und 48 Stunden dauern, zwei weitere Pausen sind ab 31. Dezember und 6. Januar geplant. Präsident Selenskyj kündigte dem Bericht zufolge die Freilassung weiterer 700 ukrainischer Kriegsgefangener an und warnte vor neuen russischen Raketenangriffen. In der Nacht zum Dienstag wurden laut Behörden im ukrainisch kontrollierten Teil des Donbass drei Kommunalarbeiter und in Saporischschja zwei Menschen getötet. Kanzler Merz sieht eine Friedenschance frühestens im Frühjahr.",
+     "source": "MS Aktuell (Kreml zur Waffenruhe), 22.12.",
+     "url": "https://ms-aktuell.de/welt/putin-waffenruhe-22-12-2026/"
+    },
+    {
+     "tag": "USA · Exportkontrollen · KI-Chips",
+     "title": "US-Kongress verschärft Chip-Exportkontrollen – Chipausrüster verlieren mehr als 6 %, Nvidia-Bonität herabgestuft",
+     "text": "Nach dem Senat hat auch das Repräsentantenhaus mit 331 Stimmen ohne Gegenstimme ein Paket aus AI Overwatch Act, Chip Security Act und Match Act gebilligt; die Unterschrift von Präsident Trump steht noch aus. Der Match Act kann auch die Wartung bereits nach China verkaufter Anlagen untersagen und trifft vor allem den niederländischen Ausrüster ASML sowie deutsche Zulieferer wie Zeiss SMT und Trumpf; EU-Kommissionspräsidentin von der Leyen und Peking protestierten. An der Wall Street verloren Applied Materials, KLA und Lam Research am Dienstag jeweils mehr als 6 %, Nvidia 4,2 %; laut dpa-AFX wurde zudem Nvidias langfristige Bonitätsnote von AA auf AA- mit negativem Ausblick gesenkt. Im Nasdaq 100 fielen Cadence um 12,2 % und Synopsys um 10,1 % (Stand 20 Uhr MEZ).",
+     "source": "dpa-AFX via onvista (Aktien New York, 18:57 Uhr), 22.12.",
+     "url": "https://www.onvista.de/news/2026/12-22-aktien-new-york-dow-stabil-erschwerte-us-chip-exporte-belasten-techwerte-0-10-26596141"
+    },
+    {
+     "tag": "Vereinte Nationen · Guterres-Nachfolge",
+     "title": "UN-Sicherheitsrat nominiert Catherine Pollard als Übergangs-Generalsekretärin",
+     "text": "Weil sich der Sicherheitsrat nicht auf eine Nachfolge für António Guterres einigen konnte, soll die UN-Untergeneralsekretärin Catherine Pollard aus Guyana die Vereinten Nationen ab Januar für zwei Monate kommissarisch führen; die Generalversammlung muss noch zustimmen. Sie wäre die erste Frau an der Spitze der UN. Die bisherigen Favoritinnen Rebeca Grynspan und Lana Nusseibeh scheiterten am Widerstand einzelner Staaten.",
+     "source": "tagesschau.de (UN-Übergangslösung, Stand 22:55 Uhr), 21.12.",
+     "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
+    }
+   ]
+  },
+  {
+   "id": "krypto",
+   "title": "Krypto & Finanzen",
+   "items": [
+    {
+     "tag": "Markt · Kurse · ETF-Flüsse",
+     "title": "Bitcoin steigt am Abend auf rund 46.350 $ – Bitcoin-ETFs verlieren am Montag 216,6 Mio. $, Ether-ETFs mit drittem Zufluss",
+     "text": "Bitcoin notierte um 21:40 Uhr MEZ bei 46.350 $ (+4,0 % in 24 Stunden, CoinGecko), nach 45.309 $ um 17:23 Uhr MEZ; Ether stand bei 1.502 $ (+2,6 %). Ein Auslöser für den Anstieg am Abend war in den ausgewerteten Quellen nicht belegt. Am Nachmittag bezifferte GNcrypto die Liquidationen am gesamten Kryptomarkt in 24 Stunden auf rund 293 Mio. $, davon 172 Mio. $ Long. Aus den US-Spot-Bitcoin-ETFs flossen am Montag laut Farside netto 216,6 Mio. $ ab, davon 102,0 Mio. $ aus BlackRocks IBIT und 100,8 Mio. $ aus Fidelitys FBTC; im Dezember summieren sich die Abflüsse auf rund 1,92 Mrd. $. Die Ether-ETFs nahmen 26,6 Mio. $ ein, der dritte Zufluss in Folge.",
+     "source": "CoinGecko (Kurse, Stand 21:40 MEZ), 22.12.",
+     "url": "https://www.coingecko.com/en/coins/bitcoin",
+     "impact": "Bitcoin hat sich am Abend vom schwachen Tech-Sektor gelöst und liegt wieder über 46.000 $, obwohl die ETF-Abflüsse im Dezember anhalten. Wintermute rechnet laut GNcrypto über die Feiertage mit einer Spanne von 42.500 bis 48.000 $. In der verkürzten Weihnachtswoche ist die Liquidität dünn, Ausschläge können in beide Richtungen größer ausfallen."
+    },
+    {
+     "tag": "Konjunktur · Wall Street · Chipwerte",
+     "title": "US-Verbrauchervertrauen bricht auf 92,2 Punkte ein – Nasdaq 100 am Abend 1,5 % im Minus, Dow kaum verändert",
+     "text": "Der Index des Conference Board fiel im Dezember um 10,2 auf 92,2 Punkte; Ökonomen hatten laut Reuters 102,0 erwartet, der Novemberwert wurde von 103,3 auf 102,4 nach unten korrigiert. Die Lagebeurteilung sank um 11,4 auf 119,9 Punkte, der Erwartungsindex um 9,2 auf 73,8; die Inflationserwartungen auf Zwölfmonatssicht liegen bei 5,4 %. An der Wall Street stand der Nasdaq 100 um 20 Uhr MEZ bei 27.491,52 Punkten (−1,46 %); gegen 19 Uhr lag der S&P 500 0,5 % tiefer bei 7.315 Punkten, der Dow Jones kaum verändert bei 49.806 Punkten. Gilead gewann nach der Zulassung einer Zelltherapie durch die FDA 4,1 %. Der US-Handel endet um 22 Uhr MEZ, Schlusskurse lagen bis zum Redaktionsstand nicht vor.",
+     "source": "Conference Board via PR Newswire (Verbrauchervertrauen), 22.12.",
+     "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+     "impact": "Ein deutlich schwächeres Verbrauchervertrauen und fallende Tech-Aktien dämpfen üblicherweise die Risikobereitschaft; Bitcoin, der häufig mit dem Nasdaq läuft, ist am Abend dennoch gestiegen. An den Zinserwartungen ändert die Zahl zunächst wenig: Laut Invezz wird für Januar weiter überwiegend eine Erhöhung um 0,25 Punkte erwartet. Richtungsweisend dürfte der PCE-Preisindex am Mittwoch sein."
+    },
+    {
+     "tag": "Unternehmenskäufe · BitMine · Strategy",
+     "title": "BitMine beendet nach 76 Wochen seine Ether-Käufe – Strategy kauft nur 1.500 Bitcoin",
+     "text": "BitMine hat mit einem letzten Kauf von 6.548 Ether das selbst gesetzte Ziel von 5 % des Ether-Angebots erreicht (6.115.953 Ether) und kauft laut Verwaltungsratschef Tom Lee nicht weiter zu; auf dem Bestand lasten geschätzt 11 Mrd. $ Buchverlust, rund 85 % sind laut Cointelegraph im Staking gebunden. Strategy erwarb 1.500 Bitcoin für 68,3 Mio. $ zu durchschnittlich 45.551 $ und hält nun 855.000 Bitcoin mit einem Einstandspreis von durchschnittlich 75.340 $.",
+     "source": "CoinDesk (BitMine beendet Ether-Käufe), 21.12.",
+     "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+     "impact": "Mit BitMine fällt einer der beständigsten Käufer am Ether-Markt weg, und Strategy kauft nur noch in kleinem Umfang. Beide Unternehmen sitzen auf Einstandspreisen deutlich über dem aktuellen Kurs. Die Nachfrage von Unternehmen stützt den Markt damit derzeit weniger als in früheren Phasen."
+    },
+    {
+     "tag": "Regulierung · USA · EU",
+     "title": "US-Kongress verbietet Wetten auf Kriege und Todesfälle an Prognosemärkten – Bitget mit MiCA-Lizenz",
+     "text": "Der US-Kongress hat laut tagesschau.de bestimmte Wetten auf sogenannten Prediction Markets untersagt, darunter Wetten auf Terrorismus, Attentate, Krieg und Militäroperationen der USA; Präsident Trump muss noch zustimmen. In Europa hat die Kryptobörse Bitget nach eigenen Angaben von der österreichischen Finanzmarktaufsicht FMA eine Lizenz nach der EU-Verordnung MiCA erhalten und will ihren Europasitz in Wien einrichten. Am 18. Januar tritt in den USA der GENIUS Act in Kraft.",
+     "source": "tagesschau.de (Wetten auf Prognosemärkten), 22.12.",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
+     "impact": "Prognosemärkte werden zum Teil über Krypto-Infrastruktur abgewickelt; das Verbot begrenzt deren Angebot, betrifft aber nicht den Handel mit Kryptowährungen selbst. In Europa entscheidet zunehmend die MiCA-Zulassung über den Marktzugang von Börsen. Für die Kurse ist beides kurzfristig zweitrangig."
+    },
+    {
+     "tag": "Termin",
+     "title": "Di: US-Börsenschluss, Eisenkot bei Trump",
+     "text": "Die US-Börsen schließen um 22 Uhr MEZ. Gegen 23 Uhr MEZ (17 Uhr Ortszeit laut Fox News) empfängt Trump Israels Ministerpräsidenten Eisenkot in Mar-a-Lago. Die Bahnstrecke bei Potsdam-Golm bleibt gesperrt.",
+     "source": "",
+     "url": ""
+    },
+    {
+     "tag": "Termin",
+     "title": "23.–25.12.: PCE-Daten, letzter Handelstag, Feuerpause, Optionsverfall",
+     "text": "Am Mittwoch, 23. Dezember, kommen um 14:30 Uhr MEZ der US-PCE-Preisindex (erwartet 3,7 %, Kernrate 3,3 %) und die dritte Schätzung zum US-Bruttoinlandsprodukt im dritten Quartal; es ist der letzte Handelstag vor Weihnachten an der Frankfurter Börse. Am 24. Dezember folgen um 14:30 Uhr die US-Erstanträge auf Arbeitslosenhilfe, die US-Börsen schließen um 19 Uhr MEZ und bleiben am 25. Dezember geschlossen; am 24. um 00:01 Uhr Moskauer Zeit beginnt die erste 48-stündige Feuerpause in der Ukraine. Am 25. Dezember um 9 Uhr verfallen bei Deribit Bitcoin-Optionen im Nominalwert von rund 9,5 Mrd. $.",
+     "source": "",
+     "url": ""
+    },
+    {
+     "tag": "Termin",
+     "title": "ab 31.12.: Guterres, Pollard, Friedenspflicht, US-Kongress, Koalitionsvertrag, GENIUS Act, Notenbanken, Commerzbank",
+     "text": "Am 31. Dezember enden die Amtszeit von UN-Generalsekretär Guterres und die Friedenspflicht bei VW und bei der BVG; für Bitcoin entscheidet sich die Jahresbilanz. Ab Januar soll Catherine Pollard die UN für zwei Monate kommissarisch führen, die IG Metall will bei VW zu Warnstreiks aufrufen. Am 3. Januar übernehmen die Demokraten die Mehrheit in beiden Kammern des US-Kongresses, am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden. Am 18. Januar tritt in den USA der GENIUS Act in Kraft, am 23. Januar planen DGB und Verdi Kundgebungen in Berlin, München und Dortmund. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar; ebenfalls am 4. Februar findet die außerordentliche Hauptversammlung der Commerzbank statt.",
+     "source": "",
+     "url": ""
+    }
+   ]
+  }
+ ]
 }

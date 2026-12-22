@@ -1,24 +1,24 @@
 {
   "date": "Dienstag, 22. Dezember 2026",
-  "stand": "11:45",
+  "stand": "16:43",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "45.585 $",
-      "change": "+0,9 % in 24 h (Stand 22.12., 11:41 MEZ · CoinGecko · um 10:15 MEZ: 45.592 $ (Coinbase laut AktienCheck) · um 08:45 MEZ: rund 44.850 $ (finanzen.net) · um 06:20 MEZ: 45.563 $)",
+      "value": "45.520 $",
+      "change": "+1,1 % in 24 h (Stand 22.12., 16:39 MEZ · CoinGecko · um 14:15 MEZ: rund 45.190 $ (CoinGecko laut AktienCheck) · um 11:41 MEZ: 45.585 $ · 24-h-Spanne 44.547–45.853 $ (Stand 14:15 MEZ))",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.478 $",
-      "change": "−0,9 % in 24 h (Stand 22.12., 11:41 MEZ · CoinGecko · um 10:15 MEZ: 1.476 $ (Coinbase laut AktienCheck) · Spanne am Morgen 1.444–1.513 $ · um 06:20 MEZ: 1.489 $)",
+      "value": "1.474 $",
+      "change": "−0,2 % in 24 h (Stand 22.12., 16:39 MEZ · CoinGecko · um 14:09 MEZ: 1.464 $ (Coinbase laut Company Chronicle) · um 11:41 MEZ: 1.478 $)",
       "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "4,00–4,25 %",
-      "change": "+0,25 Punkte am 9.12. (Markt preist für Januar 84 % Wahrscheinlichkeit einer weiteren Erhöhung ein (CME FedWatch laut FinanceFeeds, 21.12.) · zehnjährige US-Rendite 5,01 % (finanzen.net, 22.12.) · nächste Entscheidung 27.1.2027)",
+      "change": "+0,25 Punkte am 9.12. (Für Januar wird überwiegend eine weitere Erhöhung auf 4,25–4,50 % erwartet (Invezz, 22.12.; CME FedWatch 84 % laut FinanceFeeds, 21.12.) · zehnjährige US-Rendite 5,01 % (Yahoo Finance, 22.12.) · nächste Entscheidung 27.1.2027)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Krypto und Märkte: Bitcoin steht um 11:41 Uhr MEZ bei 45.585 $ (+0,9 % in 24 Stunden), Ether bei 1.478 $ (−0,9 %). Aus den US-Spot-Bitcoin-ETFs flossen am Montag nach endgültigen Farside-Daten netto 216,6 Mio. $ ab, die Ether-ETFs verbuchten mit 26,6 Mio. $ den dritten Zufluss in Folge. Der DAX steigt gegen Mittag um 0,7 % auf 25.978 Punkte und lag zeitweise über 26.000. Um 16 Uhr kommt das US-Verbrauchervertrauen, am Mittwoch der PCE-Preisindex.",
-    "Deutschland: Vier Commerzbank-Vorstände um Chefin Bettina Orlopp bieten Aufhebungsverträge an und machen den Weg für eine neue Führung unter Großaktionär UniCredit frei. Die öffentlichen Schulden stiegen im dritten Quartal um 1,9 % auf 2.807,1 Mrd. Euro. Kanzler Merz lehnt die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung ab.",
-    "Berlin und Welt: Iran meldet einen Angriff auf ein US-Patriot-System in Kuwait und droht nach dem Tod von drei Iranern im Irak mit Rache; um 22 Uhr MEZ empfängt US-Präsident Trump Israels Ministerpräsidenten Eisenkot. Bahnfahrten zwischen Berlin und Hannover dauern wegen der Umleitung rund 80 Minuten länger, durch die Sperrung bei Potsdam kommen etwa zehn Minuten hinzu. Rot-Grün-Rot plant laut Tagesspiegel Besoldungsnachzahlungen von 2,3 Mrd. Euro nur für Beamte mit Widerspruch oder Klage."
+    "Krypto und Märkte: Bitcoin steht um 16:39 Uhr MEZ bei 45.520 $ (+1,1 % in 24 Stunden), Ether bei 1.474 $ (−0,2 %). Das US-Verbrauchervertrauen des Conference Board brach im Dezember von 102,4 auf 92,2 Punkte ein, erwartet worden waren 102,0. Die Wall Street eröffnete uneinheitlich: Nasdaq −1,2 %, S&P 500 −0,6 %, Dow leicht im Plus, Nvidia rund −3,8 % nach den Chip-Exportgesetzen. Der DAX lag am Nachmittag noch 0,35 % im Plus bei 25.877 Punkten. Am Mittwoch um 14:30 Uhr MEZ folgt der PCE-Preisindex.",
+    "Deutschland: Vier Commerzbank-Vorstände um Chefin Bettina Orlopp bieten Aufhebungsverträge an und machen den Weg für eine neue Führung unter Großaktionär UniCredit frei. Kanzler Merz lehnt die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung ab; der Hamburger Senat verlangt, dass er sich mit den Ländern abstimmt, Innenminister Dobrindt schlägt ein Expertengremium aus Richtern vor. Die öffentlichen Schulden stiegen im dritten Quartal um 1,9 % auf 2.807,1 Mrd. Euro.",
+    "Berlin und Welt: Iran meldet einen Angriff auf ein US-Patriot-System in Kuwait, iranische Staatsmedien berichten von zwei durch Seeminen getroffenen Tankern in der Straße von Hormus; am späten Abend deutscher Zeit empfängt US-Präsident Trump Israels Ministerpräsidenten Eisenkot. Nach 27 Festnahmen an der Rigaer Straße 94 fordert die Gewerkschaft der Polizei politische Rückendeckung. Bahnfahrten zwischen Berlin und Hannover dauern wegen der Umleitung rund 80 Minuten länger, durch die Sperrung bei Potsdam kommen etwa zehn Minuten hinzu."
   ],
   "sections": [
     {
@@ -54,17 +54,17 @@
         },
         {
           "tag": "AfD · Verbotsprüfung · Bund und Länder",
-          "title": "Merz lehnt Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung ab – Schwesig wirbt für gemeinsame Lösung",
-          "text": "Bundeskanzler Merz (CDU) sagte im Podcast „Machtwechsel“, die vom Bundesrat mit den Stimmen von zwölf Ländern geforderte Arbeitsgruppe werde es nicht geben; der Bundesrat könne selbst tätig werden, die Bundesregierung werde das derzeit nicht tun, und im Bundestag gebe es keine Mehrheit dafür. Ein Verbotsverfahren ersetze nicht die politische Auseinandersetzung. Er stellt sich damit gegen fünf CDU-Ministerpräsidenten, darunter Wüst und Günther. Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig (SPD) sprach sich laut ZDF für eine gemeinsame Lösung aus; die Arbeitsgruppe solle bis zum 1. November ergebnisoffen prüfen.",
-          "source": "tagesschau.de (Merz zur AfD-Verbotsprüfung, Stand 10:14 Uhr), 22.12.",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+          "title": "Merz lehnt Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung ab – Hamburg und Schwesig drängen auf gemeinsames Vorgehen",
+          "text": "Bundeskanzler Merz (CDU) sagte im Podcast „Machtwechsel“, die vom Bundesrat am 18. Dezember mit den Stimmen von zwölf Ländern geforderte Arbeitsgruppe werde es nicht geben; der Bundesrat könne selbst einen Verbotsantrag stellen, die Bundesregierung werde nicht tätig, und im Bundestag gebe es keine Mehrheit. Der Hamburger Senat forderte am Nachmittag, der Kanzler solle die Zusammenarbeit mit den Ländern fortsetzen, und erwartet eine gemeinsame Haltung von Union und SPD; Sachsen-Anhalt solle der Arbeitsgruppe wegen Befangenheit nicht angehören. Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig (SPD) wirbt für eine ergebnisoffene Prüfung bis zum 1. November. Bundesinnenminister Dobrindt (CSU) schlägt laut Reuters stattdessen ein unabhängiges Expertengremium aus Richtern vor.",
+          "source": "dpa via Yahoo Nachrichten (Hamburger Senat, 14:43 Uhr), 22.12.",
+          "url": "https://de.nachrichten.yahoo.com/hamburger-senat-merz-afd-frage-134318869.html"
         },
         {
           "tag": "Börse · DAX · Autoindustrie",
-          "title": "DAX zeitweise über 26.000 Punkten – Autowerte vorn, Chipwerte unter Druck",
-          "text": "Der DAX lag gegen 11:30 Uhr 0,74 % im Plus bei 25.978 Punkten und stieg zwischenzeitlich bis auf 26.069 Punkte; seit Jahresbeginn beträgt der Zuwachs 6,1 %. Mercedes-Benz, Volkswagen und BMW gewannen bis zu 2,3 %; laut Herstellerverband ACEA wuchs der EU-Automarkt im November um 7,8 %. Infineon verlor wegen der vom US-Kongress beschlossenen Chip-Exportregeln 2,4 %. Hornbach bestätigte nach einem Quartalsumsatz von 1,659 Mrd. Euro (+7,8 %) die Jahresprognose, der Überschuss sank wegen Abschreibungen um 26,1 % auf 7,5 Mio. Euro.",
-          "source": "dpa-AFX via cash.ch (Aktien Frankfurt, 11:30 Uhr), 22.12.",
-          "url": "https://cash.ch/news/aktien-frankfurt-dax-setzt-weihnachtsrally-fort-994473"
+          "title": "DAX am Nachmittag noch 0,35 % im Plus – Schwung der Weihnachtsrally lässt nach, Chipwerte unter Druck",
+          "text": "Der DAX notierte gegen 14:20 Uhr 0,35 % höher bei 25.877 Punkten, nachdem er am Vormittag bis auf 26.069 Punkte gestiegen war; seit Jahresbeginn beträgt der Zuwachs 5,7 %. Der MDAX gewann 0,44 % auf 30.737 Punkte, der Euro Stoxx 50 gab seine Gewinne ab. Bayer führte den DAX mit +1,9 % an, auch Mercedes-Benz, Volkswagen und BMW lagen vorn; laut Herstellerverband ACEA wuchs der EU-Automarkt im November um 7,8 %. Infineon verlor wegen der vom US-Kongress beschlossenen Chip-Exportregeln 2,6 %, Aixtron 4,4 % und PVA Tepla 5,5 %. Hornbach legte nach bestätigter Jahresprognose rund 1 % zu.",
+          "source": "dpa-AFX via finanzen.net (Aktien Frankfurt, 14:20 Uhr), 22.12.",
+          "url": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schwung-der-weihnachtsrally-laesst-etwas-nach-16129058"
         }
       ]
     },
@@ -88,10 +88,10 @@
         },
         {
           "tag": "Friedrichshain · Rigaer Straße · Polizei",
-          "title": "Rigaer Straße 94: 27 Festnahmen am Montagabend – Staatsschutz ermittelt nach Autobränden in vier Bezirken",
-          "text": "Nach Aufrufen, gewaltsam in den abgesperrten Bereich um das Haus einzudringen, stellte die Polizei am Montagabend rund 50 Vermummte fest und nahm 27 Menschen fest; vier Einsatzkräfte wurden verletzt, zwei davon im Krankenhaus behandelt. Zuvor hatte ein vom Eigentümer eingesetzter Sicherheitsdienst zwei weitere Wohnungen geräumt. In der Nacht zum Montag brannten zudem in Friedrichshain-Kreuzberg, Lichtenberg, Pankow und Tempelhof-Schöneberg mehrere Autos; der Staatsschutz prüft ein politisches Motiv und einen Zusammenhang der Taten.",
-          "source": "rbb24 (Festnahmen, Stand 22:12 Uhr), 21.12.",
-          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-rigaer-strasse-94-protest-festnahmen.html"
+          "title": "Rigaer Straße 94: Nach 27 Festnahmen fordert die Polizeigewerkschaft politische Rückendeckung",
+          "text": "Nach Aufrufen, gewaltsam in den abgesperrten Bereich um das Haus einzudringen, stoppte die Polizei am Montagabend Vermummte in den Seitenstraßen und nahm 27 Menschen fest; vier Einsatzkräfte wurden verletzt. GdP-Landeschef Stephan Weh verlangte am Dienstag klare politische Rückendeckung und warf der Landespolitik vor, falsche Signale zu senden. Der vom Eigentümer eingesetzte Sicherheitsdienst hatte am Montag zwei weitere Wohnungen geräumt, Bewohner dürfen nach eigenen Angaben nicht ins Haus zurück. Wegen mehrerer Autobrände in vier Bezirken in der Nacht zum Montag ermittelt der Staatsschutz.",
+          "source": "dpa via Berliner Abendblatt (GdP, 10:55 Uhr), 22.12.",
+          "url": "https://berliner-abendblatt.de/berlin-news/rigaer-94-gewerkschaft-fordert-rueckendeckung-fuer-polizei-id359026"
         },
         {
           "tag": "Polizei · Sicherheit · Weihnachtsmärkte",
@@ -108,17 +108,17 @@
       "items": [
         {
           "tag": "Iran · Kuwait · Golf",
-          "title": "Iran meldet Angriff auf US-Patriot-System in Kuwait und droht nach Drohnenschlag im Irak mit Rache",
-          "text": "Die Revolutionsgarde erklärte, sie habe ein US-Patriot-System auf dem Stützpunkt Ali al-Salem beschossen, als Reaktion auf eine Verletzung des iranischen Luftraums und einen gescheiterten US-Angriff bei Dschask. Kuwaits Armee meldete den Einsatz der Luftabwehr gegen Raketen und Drohnen, nannte aber weder Schäden noch Opfer; das US-Regionalkommando äußerte sich zunächst nicht. Im Irak wurden am Montag bei einem Drohnenangriff auf ein Fahrzeug vier Menschen getötet, darunter drei Iraner; Irans Sicherheitsratssekretär Resai kündigte Vergeltung an. Nahe Sohar (Oman) wurde laut der britischen Behörde UKMTO am Montag ein weiterer Tanker getroffen. Brent kostete am frühen Morgen 90,73 $.",
+          "title": "Iran meldet Angriff auf US-Patriot-System in Kuwait – Berichte über Minentreffer auf zwei Tanker in der Straße von Hormus",
+          "text": "Die Revolutionsgarde erklärte, sie habe ein US-Patriot-System auf dem Stützpunkt Ali al-Salem beschossen, als Reaktion auf eine Verletzung des iranischen Luftraums und einen gescheiterten US-Angriff bei Dschask. Kuwaits Armee meldete den Einsatz der Luftabwehr gegen Raketen und Drohnen und laut AP weder Opfer noch Schäden; eine US-Stellungnahme lag zunächst nicht vor. Iranische Staatsmedien berichteten am Dienstag, zwei Öltanker seien in der Straße von Hormus von Seeminen getroffen worden; die britische Behörde UKMTO meldete für Montag einen Tanker mit zwei Geschosstreffern. Im Irak wurden am Montag bei einem Drohnenangriff auf ein Fahrzeug nach iranischen Angaben drei Iraner getötet; Irans Sicherheitsratssekretär Resai kündigte Vergeltung an.",
           "source": "tagesschau.de (Angriffe Kuwait/Irak, Stand 09:58 Uhr), 22.12.",
           "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
         },
         {
           "tag": "Israel · USA · Verteidigungsgesetz",
-          "title": "Eisenkot trifft heute Abend Trump in Mar-a-Lago – US-Verteidigungsgesetz im Senat blockiert",
-          "text": "Israels Ministerpräsident Gadi Eisenkot wird um 22 Uhr MEZ zu seinem ersten Treffen mit US-Präsident Trump in Florida erwartet; nach seinen Worten geht es um Israels Sicherheit und das gemeinsame Vorgehen mit den USA. Im US-Senat verfehlte das Verteidigungsgesetz über 1,15 Billionen $ am Sonntag mit 56 zu 42 Stimmen die nötigen 60 Stimmen, weil die Demokraten eine Beschränkung weiterer Offensivoperationen gegen Iran verlangen. Trump warf ihnen am Montag vor, Iran damit Hoffnung zu machen; die Demokraten wollen das Gesetz nach dem 3. Januar neu aufrufen.",
-          "source": "dpa-AFX via onvista (Tagesvorschau), 22.12.",
-          "url": "https://www.onvista.de/news/2026/12-22-tagesvorschau-termine-am-22-dezember-2026-0-10-26595780"
+          "title": "Eisenkot trifft am späten Abend Trump in Mar-a-Lago – Iran als Hauptthema, US-Verteidigungsgesetz im Senat blockiert",
+          "text": "Israels Ministerpräsident Gadi Eisenkot ist in Florida gelandet und trifft US-Präsident Trump erstmals persönlich; Fox News nennt 17 Uhr Ortszeit (23 Uhr MEZ), die dpa-AFX-Tagesvorschau hatte 22 Uhr MEZ angegeben. Eisenkot bezeichnete Iran als Hauptthema und kündigte an, bei Atom- und anderen unkonventionellen Waffen keine Kompromisse zu machen; laut Weißem Haus geht es außerdem um den Gaza-Friedensplan und die Lage im Westjordanland. Im US-Senat verfehlte das Verteidigungsgesetz über 1,15 Billionen $ am Sonntag mit 56 zu 42 Stimmen die nötigen 60 Stimmen, weil die Demokraten eine Beschränkung weiterer Offensivoperationen gegen Iran verlangen; sie wollen es nach dem 3. Januar neu aufrufen.",
+          "source": "Fox News (Trump–Eisenkot, Vorbericht), 22.12.",
+          "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda"
         },
         {
           "tag": "Ukraine · Russland",
@@ -129,8 +129,8 @@
         },
         {
           "tag": "USA · Exportkontrollen · KI-Chips",
-          "title": "US-Kongress verschärft Chip-Exportkontrollen – EU und China protestieren",
-          "text": "Nach dem Senat hat auch das Repräsentantenhaus mit 331 Stimmen ohne Gegenstimme ein Paket aus AI Overwatch Act, Chip Security Act und Match Act gebilligt; die Unterschrift von Präsident Trump steht noch aus. Der Match Act kann neben der Lieferung weiterer Maschinentypen nach China auch die Wartung bereits verkaufter Anlagen untersagen und trifft vor allem den niederländischen Ausrüster ASML sowie dessen deutsche Zulieferer wie Zeiss SMT und Trumpf. EU-Kommissionspräsidentin von der Leyen kritisierte extraterritoriale Exportkontrollen gegenüber engsten Partnern, Peking forderte, Handelsfragen nicht zu politisieren.",
+          "title": "US-Kongress verschärft Chip-Exportkontrollen – EU und China protestieren, Chipaktien fallen",
+          "text": "Nach dem Senat hat auch das Repräsentantenhaus mit 331 Stimmen ohne Gegenstimme ein Paket aus AI Overwatch Act, Chip Security Act und Match Act gebilligt; die Unterschrift von Präsident Trump steht noch aus. Der Match Act kann neben der Lieferung weiterer Maschinentypen nach China auch die Wartung bereits verkaufter Anlagen untersagen und trifft vor allem den niederländischen Ausrüster ASML sowie dessen deutsche Zulieferer wie Zeiss SMT und Trumpf. EU-Kommissionspräsidentin von der Leyen kritisierte extraterritoriale Exportkontrollen gegenüber engsten Partnern, Peking forderte, Handelsfragen nicht zu politisieren. Zum US-Handelsstart verloren Nvidia rund 3,8 %, AMD 6,5 % und Micron 5,3 %.",
           "source": "tagesschau.de (Chip-Exportkontrollen, Stand 08:48 Uhr), 22.12.",
           "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
         },
@@ -149,19 +149,19 @@
       "items": [
         {
           "tag": "Markt · Kurse · ETF-Flüsse",
-          "title": "Bitcoin bei rund 45.600 $ – Bitcoin-ETFs verlieren am Montag 216,6 Mio. $, Ether-ETFs mit drittem Zufluss",
-          "text": "Bitcoin notierte um 11:41 Uhr MEZ bei 45.585 $ (+0,9 % in 24 Stunden, CoinGecko), nachdem der Kurs gegen 08:45 Uhr bei rund 44.850 $ gelegen hatte; Ether stand bei 1.478 $ (−0,9 %). Aus den US-Spot-Bitcoin-ETFs flossen am Montag laut Farside netto 216,6 Mio. $ ab, davon 102,0 Mio. $ aus BlackRocks IBIT und 100,8 Mio. $ aus Fidelitys FBTC; vom 14. bis 21. Dezember waren es rund 1,12 Mrd. $. Die Ether-ETFs nahmen 26,6 Mio. $ ein, in drei Handelstagen zusammen knapp 119 Mio. $. Im Gesamtjahr summieren sich die Abflüsse aus den Bitcoin-ETFs laut SoSoValue auf rund 7,8 Mrd. $.",
-          "source": "CoinGecko (Kurse, Stand 11:41 MEZ), 22.12.",
+          "title": "Bitcoin bei rund 45.500 $ – Bitcoin-ETFs verlieren am Montag 216,6 Mio. $, Ether-ETFs mit drittem Zufluss",
+          "text": "Bitcoin notierte um 16:39 Uhr MEZ bei 45.520 $ (+1,1 % in 24 Stunden, CoinGecko), nach rund 45.190 $ gegen 14:15 Uhr; Ether stand bei 1.474 $ (−0,2 %). In 24 Stunden wurden laut Coinglass Positionen über 270 Mio. $ liquidiert, davon 211 Mio. $ Long; der Fear-&-Greed-Index steht bei 12 („extreme Angst“). Aus den US-Spot-Bitcoin-ETFs flossen am Montag laut Farside netto 216,6 Mio. $ ab, davon 102,0 Mio. $ aus BlackRocks IBIT und 100,8 Mio. $ aus Fidelitys FBTC. Die Ether-ETFs nahmen 26,6 Mio. $ ein, in drei Handelstagen zusammen knapp 119 Mio. $.",
+          "source": "CoinGecko (Kurse, Stand 16:39 MEZ), 22.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der endgültige ETF-Abfluss vom Montag fällt fast doppelt so hoch aus wie nach den vorläufigen Daten und bleibt der wichtigste Belastungsfaktor; der Kurs hält sich dennoch über dem Morgentief. Bei Ether drehen die Fondsflüsse nach elf Abflusswochen erstmals ins Plus. In der verkürzten Weihnachtswoche ist die Liquidität dünn, Ausschläge können in beide Richtungen größer ausfallen."
+          "impact": "Der Kurs hält sich trotz der ETF-Abflüsse und des schwachen US-Handelsstarts über 45.000 $, die Stimmung bleibt laut Index aber auf sehr niedrigem Niveau. Bei Ether drehen die Fondsflüsse nach elf Abflusswochen erstmals ins Plus. In der verkürzten Weihnachtswoche ist die Liquidität dünn, Ausschläge können in beide Richtungen größer ausfallen."
         },
         {
-          "tag": "Börsen · Chipwerte · Renditen",
-          "title": "Europa im Plus, Asien wegen Chip-Exportregeln schwächer – US-Rendite bei 5,01 %",
-          "text": "Der DAX lag gegen Mittag 0,74 % höher bei 25.978 Punkten, der Euro Stoxx 50 gewann 0,4 %. In Asien verlor der Kospi gut zwei Prozent, belastet von SK Hynix, der Nikkei fiel um gut ein halbes Prozent auf 61.014 Punkte; in Frankfurt gaben Infineon 2,4 % und Aixtron 4,4 % nach. Der S&P 500 hatte am Montag bei 7.349,16 Punkten geschlossen, die Rendite zehnjähriger US-Staatsanleihen liegt bei 5,01 %. Um 16 Uhr MEZ kommt das US-Verbrauchervertrauen, um 19 Uhr eine Auktion 20-jähriger US-Anleihen.",
-          "source": "dpa-AFX via cash.ch (Aktien Frankfurt, 11:30 Uhr), 22.12.",
-          "url": "https://cash.ch/news/aktien-frankfurt-dax-setzt-weihnachtsrally-fort-994473",
-          "impact": "Die Risikostimmung ist geteilt: Europas Standardwerte steigen, Technologie- und Chipwerte stehen unter Druck. Für Bitcoin, der häufig mit Tech-Aktien läuft, ist das kein Rückenwind, und Renditen über 5 % machen verzinste Anlagen attraktiver. Richtungsweisend dürfte erst der PCE-Preisindex am Mittwoch sein."
+          "tag": "Konjunktur · Wall Street · Chipwerte",
+          "title": "US-Verbrauchervertrauen bricht auf 92,2 Punkte ein – Nasdaq eröffnet 1,2 % tiefer",
+          "text": "Der Index des Conference Board fiel im Dezember um 10,2 auf 92,2 Punkte; Ökonomen hatten laut Reuters 102,0 erwartet, der Novemberwert wurde von 103,3 auf 102,4 nach unten korrigiert. Die Lagebeurteilung sank um 11,4 auf 119,9 Punkte, der Erwartungsindex um 9,2 auf 73,8; die Inflationserwartungen auf Zwölfmonatssicht liegen bei 5,4 %. Das Institut verweist auf Kursverluste am Aktienmarkt, höhere Zinsen, anhaltende Inflation und Sorgen um den Arbeitsmarkt. Zum Handelsstart verlor der Nasdaq Composite 1,2 %, der S&P 500 rund 0,6 %, der Dow Jones lag 22 Punkte im Plus. Um 19 Uhr MEZ folgt eine Auktion 20-jähriger US-Staatsanleihen.",
+          "source": "Conference Board via PR Newswire (Verbrauchervertrauen), 22.12.",
+          "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+          "impact": "Ein deutlich schwächeres Verbrauchervertrauen und fallende Tech-Aktien dämpfen die Risikobereitschaft; Bitcoin, der häufig mit dem Nasdaq läuft, hat darauf bislang kaum reagiert. An den Zinserwartungen ändert die Zahl zunächst wenig: Laut Invezz wird für Januar weiter überwiegend eine Erhöhung um 0,25 Punkte erwartet. Richtungsweisend dürfte der PCE-Preisindex am Mittwoch sein."
         },
         {
           "tag": "Unternehmenskäufe · BitMine · Strategy",
@@ -181,8 +181,8 @@
         },
         {
           "tag": "Termin",
-          "title": "Di: US-Verbrauchervertrauen, Anleiheauktion, Baywa, Eisenkot bei Trump",
-          "text": "Um 14 Uhr legt Baywa die Jahreszahlen 2025 vor, um 14:15 Uhr MEZ kommen die wöchentlichen ADP-Beschäftigungsdaten. Um 16 Uhr folgen das US-Verbrauchervertrauen des Conference Board für Dezember (Prognosen zwischen 101,5 und 103,3, nach 103,3 im November) und der Richmond-Fed-Index, um 19 Uhr eine Auktion 20-jähriger US-Staatsanleihen. Um 22 Uhr MEZ empfängt Trump Israels Ministerpräsidenten Eisenkot. Die Bahnstrecke bei Potsdam-Golm bleibt gesperrt.",
+          "title": "Di: Anleiheauktion, Eisenkot bei Trump",
+          "text": "Das US-Verbrauchervertrauen für Dezember ist mit 92,2 Punkten (nach 102,4) veröffentlicht. Um 19 Uhr MEZ folgt eine Auktion 20-jähriger US-Staatsanleihen. Am späten Abend (17 Uhr Ortszeit, 23 Uhr MEZ laut Fox News) empfängt Trump Israels Ministerpräsidenten Eisenkot in Mar-a-Lago. Die Bahnstrecke bei Potsdam-Golm bleibt gesperrt.",
           "source": "",
           "url": ""
         },

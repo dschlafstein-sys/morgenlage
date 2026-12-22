@@ -1,24 +1,24 @@
 {
- "date": "Montag, 21. Dezember 2026",
- "stand": "21:44",
+ "date": "Dienstag, 22. Dezember 2026",
+ "stand": "01:43",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "44.612,62 $",
-   "change": "−4,6 % in 24 h (Stand 21.12., ca. 21:40 MEZ · CoinGecko · 24-h-Spanne 44.547–46.788 $ · um 16:40 Uhr: 44.982,26 $)",
+   "value": "44.962,99 $",
+   "change": "−2,6 % in 24 h (Stand 22.12., ca. 01:39 MEZ · CoinGecko · 24-h-Spanne 44.547–46.193 $ · am 21.12. um 21:40 Uhr: 44.612,62 $)",
    "dir": "down"
   },
   {
    "label": "Ether",
-   "value": "1.464,78 $",
-   "change": "−5,5 % in 24 h (Stand 21.12., ca. 21:40 MEZ · CoinGecko · 24-h-Spanne 1.462–1.551 $ · um 16:40 Uhr: 1.476,44 $)",
+   "value": "1.484,97 $",
+   "change": "−2,9 % in 24 h (Stand 22.12., ca. 01:39 MEZ · CoinGecko · 24-h-Spanne 1.462–1.529 $ · am 21.12. um 21:40 Uhr: 1.464,78 $)",
    "dir": "down"
   },
   {
    "label": "US-Leitzins (Fed)",
    "value": "4,00–4,25 %",
-   "change": "+0,25 Punkte am 9.12. (Markt preist für Januar 84 % Wahrscheinlichkeit einer weiteren Erhöhung ein (CME FedWatch laut FinanceFeeds, 21.12.) · zweijährige US-Rendite 4,85 % (CoinDesk, 21.12.) · nächste Entscheidung 27.1.2027)",
+   "change": "+0,25 Punkte am 9.12. (Markt preist für Januar 84 % Wahrscheinlichkeit einer weiteren Erhöhung ein (CME FedWatch laut FinanceFeeds, 21.12.) · zehnjährige US-Rendite zum Handelsschluss 5,01 % (AP, 21.12.) · nächste Entscheidung 27.1.2027)",
    "dir": "warn"
   },
   {
@@ -29,9 +29,9 @@
   }
  ],
  "brief": [
-  "Krypto und Märkte: Bitcoin ist weiter gefallen und steht gegen 21:40 Uhr MEZ bei 44.612,62 $ (−4,6 % in 24 Stunden), Ether bei 1.464,78 $ (−5,5 %). BitMine beendet nach 76 Wochen seine Ether-Käufe, Strategy kaufte in der Vorwoche nur 1.500 Bitcoin. Die Rendite zehnjähriger US-Staatsanleihen liegt wieder über 5 %; der DAX schloss 1,3 % höher bei 25.787 Punkten, am Mittwoch kommt der US-PCE-Preisindex.",
-  "Deutschland: Die IG Metall will bei Volkswagen ab Anfang Januar zu Warnstreiks aufrufen; VW nennt das unangemessen. Der Eigenanteil für einen Pflegeheimplatz ist laut IW binnen zwei Jahren um 15,9 % auf im Mittel 3.361 Euro gestiegen. Im Streit um die AfD-Verbotsprüfung hält Innenminister Dobrindt an einem Gremium aus sechs Bundesrichtern fest, mehrere Länder drängen auf ein abgestimmtes Vorgehen.",
-  "Berlin und Welt: In der Rigaer Straße 94 hat ein privater Sicherheitsdienst zwei weitere Wohnungen geräumt, der Anwalt der Bewohner hält das für rechtswidrig. Die Bahnstrecke bei Potsdam-Golm bleibt nach dem ICE-Unfall womöglich mehrere Tage gesperrt. In der Straße von Hormus wurden erneut zwei Handelsschiffe getroffen, Brent kostete am Nachmittag 88,63 $; in Serbien wurde Ex-Ministerpräsident Vucevic wegen Korruptionsverdachts verhaftet."
+  "Krypto und Märkte: Bitcoin steht gegen 01:39 Uhr MEZ bei 44.962,99 $ (−2,6 % in 24 Stunden), Ether bei 1.484,97 $ (−2,9 %); beide liegen damit etwas über dem Stand vom Montagabend. Die Wall Street schloss zum vierten Mal in Folge im Plus (S&P 500 +0,7 % auf 7.349,16 Punkte), die Rendite zehnjähriger US-Staatsanleihen stieg auf 5,01 %, Brent auf 90,61 $. Am Mittwoch kommt der US-PCE-Preisindex.",
+  "Deutschland: Die IG Metall will bei Volkswagen ab Anfang Januar zu Warnstreiks aufrufen. EZB-Bankenaufseherin Tuominen rät wegen zunehmender Cyberangriffe auf Banken, für den Notfall Bargeld im Haus zu haben; die Zahl der gemeldeten Vorfälle hat sich 2026 auf 90 verdoppelt. Im Streit um die AfD-Verbotsprüfung legt CSU-Landesgruppenchef Hoffmann den Ländern eine eigene Arbeitsgruppe ohne den Bund nahe.",
+  "Berlin und Welt: An der Rigaer Straße 94 hat die Polizei am Montagabend 27 Menschen festgenommen, vier Einsatzkräfte wurden verletzt. Der UN-Sicherheitsrat hat Catherine Pollard als Übergangs-Generalsekretärin für zwei Monate ab Januar nominiert. Israels Ministerpräsident Eisenkot trifft heute US-Präsident Trump in Mar-a-Lago und will vor allem über Iran sprechen."
  ],
  "sections": [
   {
@@ -41,30 +41,30 @@
     {
      "tag": "Tarif · Volkswagen · Warnstreik",
      "title": "VW-Tarifstreit: IG Metall will ab Anfang Januar zu Warnstreiks aufrufen",
-     "text": "Die Tarifkommission der IG Metall hat einstimmig beschlossen, nach dem Ende der Friedenspflicht am 31. Dezember zu Arbeitsniederlegungen aufzurufen; Zeitpunkt und Umfang will die Gewerkschaft nach dem Jahreswechsel nennen. Sie fordert fünf Prozent mehr Geld für gut 120.000 Beschäftigte. Volkswagen will dagegen Nullrunden für 2027 und 2028, den Wegfall von Zulagen und eine Aufweichung der 35-Stunden-Woche durchsetzen und hält Warnstreiks zum jetzigen Zeitpunkt für unangemessen, weil die Verhandlungsmöglichkeiten nicht ausgeschöpft seien.",
+     "text": "Die Tarifkommission der IG Metall hat einstimmig beschlossen, nach dem Ende der Friedenspflicht am 31. Dezember zu Arbeitsniederlegungen aufzurufen; Zeitpunkt und Umfang will die Gewerkschaft nach dem Jahreswechsel nennen. Sie fordert fünf Prozent mehr Geld für gut 120.000 Beschäftigte. Volkswagen will dagegen Nullrunden für 2027 und 2028, den Wegfall von Zulagen und eine Aufweichung der 35-Stunden-Woche durchsetzen und hält Warnstreiks zum jetzigen Zeitpunkt für unangemessen.",
      "source": "tagesschau.de (VW-Tarifkonflikt), 21.12.",
      "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html"
     },
     {
-     "tag": "Pflege · Kosten",
-     "title": "Pflegeheim: Eigenanteil steigt binnen zwei Jahren um 15,9 % auf im Mittel 3.361 Euro",
-     "text": "Nach dem „Pflegeatlas“ des arbeitgebernahen Instituts der deutschen Wirtschaft zahlen Pflegebedürftige für einen vollstationären Heimplatz im ersten Jahr im Mittel 3.361 Euro im Monat, 15,9 % mehr als 2024. Am stärksten stiegen die Kosten in Sachsen-Anhalt (+21,3 %), Sachsen (+18,5 %) und Thüringen (+18,3 %); am teuersten ist Baden-Württemberg mit 3.708 Euro, unter den Städten Düsseldorf mit 4.017 Euro. Ausgewertet wurden rund 10.800 Heime, Treiber sind vor allem die Kosten der unmittelbaren Pflege einschließlich Personal.",
-     "source": "tagesschau.de (Pflegeheimkosten, Stand 18:26 Uhr), 21.12.",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html"
+     "tag": "Banken · Cyberangriffe · Bargeld",
+     "title": "EZB-Aufseherin rät wegen Cyberangriffen auf Banken zu Bargeld für den Notfall",
+     "text": "Die Zahl der Cybervorfälle, die Banken der EZB gemeldet haben, hat sich 2026 gegenüber dem Vorjahr von 45 auf 90 verdoppelt; seit April habe sich die Lage deutlich verschärft, sagte Bankenaufseherin Anneli Tuominen dem Handelsblatt. Ersparnisse seien nicht in Gefahr, Kunden müssten sich aber auf mehr Verzögerungen und zeitweise Ausfälle einstellen und sollten nicht nur auf digitale Zahlungswege setzen. Tuominen fordert zudem eine spezialisierte EU-Behörde für große, grenzüberschreitende Cyberangriffe. Am Montag meldete auch der Deutsche Akademische Austauschdienst einen Angriff auf seine IT, bei dem vermutlich Daten abgeflossen sind.",
+     "source": "tagesschau.de (EZB-Aufseherin, Bargeld), 21.12.",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html"
     },
     {
      "tag": "AfD · Verbotsprüfung · Bund und Länder",
-     "title": "AfD-Verbotsprüfung: Dobrindt bleibt beim Richtergremium – Länder drängen auf gemeinsames Vorgehen",
-     "text": "Innenminister Dobrindt (CSU) lehnt die vom Bundesrat mit den Stimmen von zwölf Ländern geforderte Bund-Länder-Arbeitsgruppe ab und will stattdessen sechs unabhängige Bundesrichter Gutachten zur Verfassungstreue von Parteien erstellen lassen; er verweist darauf, dass in einer Arbeitsgruppe auch das AfD-regierte Sachsen-Anhalt säße. Hessens Ministerpräsident Rhein (CDU) unterstützt ihn. Bremens Bürgermeister Bovenschulte (SPD) hält ein zweistufiges richterliches Verfahren für unnötig, weil ohnehin das Bundesverfassungsgericht entscheide; Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig zeigte sich irritiert über Dobrindts Vorgehen.",
-     "source": "tagesschau.de (AfD-Verbotsprüfung, Stand 17:53 Uhr), 21.12.",
+     "title": "AfD-Verbotsprüfung: Dobrindt bleibt beim Richtergremium – CSU legt Ländern Arbeitsgruppe ohne Bund nahe",
+     "text": "Innenminister Dobrindt (CSU) lehnt die vom Bundesrat mit den Stimmen von zwölf Ländern geforderte Bund-Länder-Arbeitsgruppe ab und will stattdessen sechs unabhängige Bundesrichter Gutachten zur Verfassungstreue von Parteien erstellen lassen. CSU-Landesgruppenchef Alexander Hoffmann sagte im Bundestag, die Länder könnten selbst ein Verbotsverfahren einleiten und auch ohne den Bund eine Arbeitsgruppe einsetzen. Mehrere Länder drängen weiter auf ein abgestimmtes Vorgehen; Bremens Bürgermeister Bovenschulte (SPD) hält ein zweistufiges richterliches Verfahren für unnötig.",
+     "source": "tagesschau.de (AfD-Verbotsprüfung), 21.12.",
      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html"
     },
     {
-     "tag": "Börse · KI · Energie",
-     "title": "DAX schließt 1,3 % im Plus – Telekom plant „KI-Gigafactory“, DGB warnt vor Gasmangel",
-     "text": "Der DAX beendete den Handel mit plus 1,26 % bei 25.786,97 Punkten, dem dritten Gewinntag in Folge; die Telekom-Aktie gewann 1,75 %, nachdem der Konzern ein Großrechenzentrum in Bayern angekündigt hatte. Infineon meldete einen mehrjährigen Liefervertrag für Siliziumkarbid mit dem japanischen Anbieter Resonac. Der DGB warnte laut ZDF, bei Speicherständen von nur rund 45 % könnten energieintensive Betriebe zum Abschalten gezwungen sein, und machte Wirtschaftsministerin Reiche verantwortlich. An den Börsen wird in dieser Woche nur bis einschließlich Mittwoch gehandelt.",
-     "source": "tagesschau.de (Marktbericht, Stand 18:33 Uhr), 21.12.",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html"
+     "tag": "Pflege · Kosten",
+     "title": "Pflegeheim: Eigenanteil steigt binnen zwei Jahren um 15,9 % auf im Mittel 3.361 Euro",
+     "text": "Nach dem „Pflegeatlas“ des arbeitgebernahen Instituts der deutschen Wirtschaft zahlen Pflegebedürftige für einen vollstationären Heimplatz im ersten Jahr im Mittel 3.361 Euro im Monat, 15,9 % mehr als 2024. Am stärksten stiegen die Kosten in Sachsen-Anhalt (+21,3 %), Sachsen (+18,5 %) und Thüringen (+18,3 %); am teuersten ist Baden-Württemberg mit 3.708 Euro. Ausgewertet wurden rund 10.800 Heime, Treiber sind vor allem die Kosten der unmittelbaren Pflege einschließlich Personal.",
+     "source": "tagesschau.de (Pflegeheimkosten), 21.12.",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html"
     }
    ]
   },
@@ -73,32 +73,32 @@
    "title": "Berlin",
    "items": [
     {
-     "tag": "Friedrichshain · Rigaer Straße",
-     "title": "Rigaer Straße 94: Sicherheitsdienst räumt zwei weitere Wohnungen – Anwalt der Bewohner nennt Vorgehen rechtswidrig",
-     "text": "Mitarbeiter des vom Eigentümer eingesetzten Sicherheitsdienstes haben am Montag zwei weitere Wohnungen in der Rigaer Straße 94 geräumt, wie der Anwalt der britischen Eigentümergesellschaft Lafona Investment bestätigte. Die Mietverträge seien gekündigt und die Kündigungen gerichtlich bestätigt worden; angetroffene Personen hätten sich auf Verträge mit dem Verein „Freunde der Kadterschmiede“ berufen, die der Eigentümer nicht anerkennt. Der Anwalt des Vereins, Lukas Theune, kritisierte, Räumungen ohne richterlichen Beschluss seien unzulässig, über die Gültigkeit der Verträge müsse ein Zivilgericht entscheiden.",
-     "source": "rbb24 (Rigaer Straße 94, Stand 20:23 Uhr), 21.12.",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-rigaer-strasse-94-raeumung-wohnungen-sicherheitsdienst.html"
+     "tag": "Friedrichshain · Rigaer Straße · Polizei",
+     "title": "Rigaer Straße 94: Polizei nimmt 27 Menschen fest – vier Einsatzkräfte verletzt",
+     "text": "Nach Aufrufen in sozialen Medien, gewaltsam in den abgesperrten Bereich um das Haus einzudringen, stellte die Polizei am Montag gegen 18 Uhr rund 50 dunkel gekleidete, vermummte Personen fest, die teils Pyrotechnik zündeten. 27 Menschen wurden in Nebenstraßen festgenommen, vier Einsatzkräfte verletzt, zwei davon im Krankenhaus behandelt. Zuvor hatte ein vom Eigentümer eingesetzter Sicherheitsdienst zwei weitere Wohnungen geräumt; der Anwalt der Bewohner hält Räumungen ohne richterlichen Beschluss für unzulässig.",
+     "source": "rbb24 (Festnahmen, Stand 22:12 Uhr), 21.12.",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-rigaer-strasse-94-protest-festnahmen.html"
     },
     {
      "tag": "Bahn · Verkehr · Sperrung",
-     "title": "ICE-Unfall in Golm: Strecke womöglich mehrere Tage gesperrt – Fernzüge halten nicht in Wannsee und am Zoo",
-     "text": "Nach dem Zusammenstoß von ICE und Auto in Potsdam-Golm mit zwei Toten ist der Abschnitt zwischen Potsdam-Park Sanssouci und Werder seit Montagmorgen wieder komplett gesperrt: Auf rund 600 Metern müssen etwa 1.000 Schwellen getauscht und die Leit- und Sicherungstechnik repariert werden, die Bahn rechnet mit mehreren Tagen. Fernzüge werden umgeleitet und fahren nicht über Potsdam Hauptbahnhof, Berlin-Wannsee und Zoologischer Garten, der RE1 soll regulär verkehren. Ob die Halbschranke geschlossen war, ist offen; die Polizei braucht mehrere Gutachten.",
-     "source": "rbb24 (ICE-Unfall, Stand 16:14 Uhr), 21.12.",
+     "title": "Bahn: Strecke bei Potsdam-Golm weiter gesperrt – Berlin–Hamburg nach Großbrand wieder frei",
+     "text": "Nach dem ICE-Unfall in Potsdam-Golm mit zwei Toten bleibt der Abschnitt zwischen Potsdam-Park Sanssouci und Werder gesperrt; die Bahn rechnet mit mehreren Tagen. Fernzüge werden umgeleitet und halten nicht in Potsdam Hauptbahnhof, Berlin-Wannsee und Zoologischer Garten, der RE1 soll regulär fahren. Wegen eines Lagerhausbrands am Bahnhof Neustadt (Dosse) war am Montag zudem der Fernverkehr zwischen Berlin und Hamburg mehrere Stunden unterbrochen; seit dem frühen Abend fahren die Züge wieder ohne Umleitung, verletzt wurde niemand.",
+     "source": "rbb24 (ICE-Unfall Golm), 21.12.",
      "url": "https://www.rbb24.de/panorama/beitrag/2026/12/potsdam-golm-zug-pkw-unfall-entgleist-tote.html"
     },
     {
      "tag": "Senat · Koalition · Haushalt",
-     "title": "Wegner hofft auf Scheitern von Rot-Grün-Rot – Verhandler ohne Lösung für Fünf-Milliarden-Loch",
-     "text": "Der Regierende Bürgermeister Kai Wegner (CDU) sagte dem rbb, er habe eine gewisse Hoffnung, dass die Koalitionsverhandlungen von SPD, Grünen und Linken scheitern und eine Regierung „aus der Mitte“ möglich wird. Laut Tagesspiegel haben die Verhandler noch keinen Weg gefunden, das Haushaltsloch von rund 5 Mrd. Euro zu schließen; fest eingeplant seien bisher etwa 500 Mio. Euro Mehreinnahmen. Der Koalitionsvertrag soll am 4. Januar vorgestellt werden.",
-     "source": "rbb24 (Wegner-Interview), 21.12.",
-     "url": "https://www.rbb24.de/politik/beitrag/2026/12/interview-kai-wegner-regierender-buergermeister-berlin-koalition.html"
+     "title": "Koalitionsverhandlungen: Chefverhandler am Zug – noch keine Lösung für Fünf-Milliarden-Loch",
+     "text": "Bei den Verhandlungen von SPD, Grünen und Linken haben laut Tagesspiegel die Fachgruppen ihre Arbeit beendet, die verbliebenen Konflikte müssen nun die Chefverhandler lösen. Für das Haushaltsloch von rund 5 Mrd. Euro gibt es noch keinen Weg; fest eingeplant seien bisher etwa 500 Mio. Euro Mehreinnahmen. Der Regierende Bürgermeister Kai Wegner (CDU) sagte dem rbb, er habe eine gewisse Hoffnung, dass die Gespräche scheitern. Der Koalitionsvertrag soll am 4. Januar vorgestellt werden.",
+     "source": "Tagesspiegel (Koalitionsverhandlungen), 21.12.",
+     "url": "https://www.tagesspiegel.de/berlin/am-4-januar-soll-der-vertrag-stehen-bei-den-berliner-koalitionsverhandlungen-gehts-jetzt-ans-eingemachte-16428276.html"
     },
     {
-     "tag": "Polizei · Diebstahl · Brandstiftung",
-     "title": "Erneut Linienbus gestohlen und beschädigt im Grunewald gefunden – sechs Firmenwagen in Brand gesetzt",
-     "text": "Ein von einem Werkstattgelände in Reinickendorf gestohlener Linienbus wurde am Sonntagabend gegen 20:15 Uhr stark beschädigt auf einem Parkplatz an der Teufelsseechaussee entdeckt; die Suche nach den Tätern, auch mit Hubschrauber, blieb erfolglos. Es ist der dritte Busdiebstahl im Dezember. In der Nacht zu Montag brannten außerdem sechs Fahrzeuge von Unternehmen mit Bezug zur Immobilienbranche; ob die Taten politisch motiviert waren, ist offen.",
-     "source": "rbb24 (Busdiebstahl, Stand 17:17 Uhr), 21.12.",
-     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/bus-gestohlen-beschaedigt-grunewald.html"
+     "tag": "Polizei · Sicherheit · Weihnachtsmärkte",
+     "title": "Als Gefährder eingestufter Islamist bleibt bis zum zweiten Weihnachtsfeiertag in Gewahrsam",
+     "text": "Ein 23-jähriger, als Gefährder eingestufter Islamist aus Berlin kommt laut Tagesspiegel wegen Terrorgefahr für Weihnachtsmärkte erst am zweiten Weihnachtsfeiertag wieder frei und erhält dann erneut eine Fußfessel. Er wurde dem Bericht zufolge seit dem Anschlag auf den CSD im Sommer verschärft beobachtet. Außerdem wurde am Sonntagabend ein in Reinickendorf gestohlener Linienbus stark beschädigt im Grunewald gefunden, der dritte Busdiebstahl im Dezember.",
+     "source": "Tagesspiegel (Gefährder, Fußfessel), 21.12.",
+     "url": "https://www.tagesspiegel.de/berlin/gefahr-fur-weihnachtsmarkte-festgenommener-islamist-aus-berlin-bekommt-wieder-eine-fussfessel-16441474.html"
     }
    ]
   },
@@ -107,39 +107,39 @@
    "title": "Welt",
    "items": [
     {
+     "tag": "Vereinte Nationen · Guterres-Nachfolge",
+     "title": "UN-Sicherheitsrat nominiert Catherine Pollard als Übergangs-Generalsekretärin",
+     "text": "Weil sich der Sicherheitsrat nicht auf eine Nachfolge für António Guterres einigen konnte, soll die UN-Untergeneralsekretärin Catherine Pollard aus Guyana die Vereinten Nationen ab Januar für zwei Monate kommissarisch führen; die Generalversammlung muss noch zustimmen. Sie wäre die erste Frau an der Spitze der UN. Die bisherigen Favoritinnen Rebeca Grynspan und Lana Nusseibeh scheiterten am Widerstand einzelner Staaten; laut Experten wird erstmals in der Geschichte der UN eine Übergangsleitung bestimmt.",
+     "source": "tagesschau.de (UN-Übergangslösung, Stand 22:55 Uhr), 21.12.",
+     "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
+    },
+    {
      "tag": "Golf · Iran · Öl",
-     "title": "Straße von Hormus: Erneut zwei Handelsschiffe getroffen – Brent am Nachmittag bei 88,63 $",
-     "text": "Nach Angaben der britischen Schifffahrtsbehörde UKMTO wurden ein Massengutfrachter und ein Tanker getroffen, auf beiden brach Feuer aus; Verletzte wurden nicht gemeldet. Die von Saudi-Arabien geführte Koalition macht zudem die Huthi für einen Angriff auf den Hafen Jazan verantwortlich. Brent kostete um 15:39 Uhr MEZ 88,63 $ je Barrel (+0,93 % zum Vortag), nachdem der Preis am frühen Morgen bis 90,53 $ gestiegen war.",
-     "source": "aktiencheck.de (Ölpreis, Stand 20:23 Uhr), 21.12.",
-     "url": "https://aktiencheck.de/en/artikel/oelpreis-brent-vierter-anstieg-ueberangebot-2027-iran-hormus-21-12-2026"
+     "title": "Straße von Hormus: Zwei Handelsschiffe getroffen – Brent schließt bei 90,61 $",
+     "text": "Nach Angaben der britischen Schifffahrtsbehörde UKMTO wurden am Montag ein Massengutfrachter und ein Tanker getroffen, auf beiden brach Feuer aus; Verletzte wurden nicht gemeldet. Die von Saudi-Arabien geführte Koalition macht zudem die Huthi für einen Angriff auf den Hafen Jazan verantwortlich. Brent verteuerte sich laut AP bis zum US-Handelsschluss um 0,7 % auf 90,61 $ je Barrel.",
+     "source": "Invezz (Hormus, Jazan), 21.12.",
+     "url": "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/"
     },
     {
      "tag": "Ukraine · Russland",
-     "title": "Schwere Schäden an Dnipro-Brücken in Saporischschja – Saluschnyj reicht Rücktritt als Botschafter ein",
-     "text": "Nach russischen Luftangriffen gibt es laut ZDF Anzeichen für schwere Schäden an den Dnipro-Brücken in Saporischschja; Präsident Selenskyj sprach von einer extrem schwierigen Lage und entsandte den Sekretär des Sicherheitsrates in die Stadt. Der frühere Oberbefehlshaber Walerij Saluschnyj hat sein Amt als Botschafter in London niedergelegt und gilt als möglicher Präsidentschaftskandidat. Über die Krim-Brücke fahren nach dem ukrainischen Angriff wieder vereinzelt Züge; zu den Schäden macht Moskau keine Angaben.",
-     "source": "ZDFheute (Newsticker: Saporischschja, Saluschnyj), 21.12.",
+     "title": "Selenskyj warnt vor neuem russischem Großangriff – schwere Schäden an Dnipro-Brücken in Saporischschja",
+     "text": "Präsident Selenskyj rief die Bevölkerung auf, auf Raketenalarm zu achten, und warnte vor einem neuen Großangriff. Bei Drohnenangriffen wurden laut Behörden im ukrainisch kontrollierten Teil des Donbass drei Kommunalarbeiter und in Saporischschja zwei Menschen getötet; dort gibt es Anzeichen für schwere Schäden an den Dnipro-Brücken. Der frühere Oberbefehlshaber Walerij Saluschnyj hat sein Amt als Botschafter in London niedergelegt; über die Krim-Brücke fahren nach dem ukrainischen Angriff wieder vereinzelt Züge.",
+     "source": "ZDFheute (Newsticker: Selenskyj, Saporischschja), 21.12.",
      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     },
     {
-     "tag": "Polen · Russland · Sabotage",
-     "title": "Polen meldet Festnahme von vier mutmaßlichen russischen Agenten",
-     "text": "Laut Innenminister Siemoniak wurden vier polnische Staatsbürger gefasst: Zwei sollen einen Brandanschlag auf ein Lager mit Reifen für die ukrainische Armee in Danzig geplant haben, zwei weitere im Juli im Auftrag des russischen Militärgeheimdienstes GRU ein Gebäude in Riga angezündet haben. Ein Italiener soll als Mittelsmann gedient haben; gegen alle wird wegen Spionage ermittelt.",
-     "source": "tagesschau.de (Agenten in Polen), 21.12.",
-     "url": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html"
+     "tag": "Serbien · Russland · Korruption",
+     "title": "Serbien: Hinweise auf russische Beteiligung an Explosion in Sprengstofffabrik – Regierung schweigt",
+     "text": "Nach Berichten von New York Times, Radio Free Europe und Bloomberg gibt es in US-Geheimdienstkreisen Hinweise, dass Russland hinter der Explosionsserie in der Sprengstofffabrik Prva Iskra in Baric stecken könnte; dabei starben mindestens 16 Menschen, 212 Verletzte liegen noch in Krankenhäusern. Die geschäftsführende Regierung äußert sich bislang nicht, Serbien bezieht rund 80 % seines Erdgases aus Russland. Unabhängig davon kam Ex-Ministerpräsident Milos Vucevic am Montag wegen Korruptionsverdachts in Untersuchungshaft.",
+     "source": "tagesschau.de (Analyse Serbien, Stand 21:51 Uhr), 21.12.",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html"
     },
     {
-     "tag": "Serbien · Korruption",
-     "title": "Serbien: Ex-Ministerpräsident Vucevic wegen Korruptionsverdachts verhaftet",
-     "text": "Milos Vucevic und acht weitere Verdächtige kamen für 48 Stunden in Untersuchungshaft. Die Staatsanwaltschaft wirft ihm Einflussnahme, Amtsmissbrauch, Geldwäsche und Steuerhinterziehung aus seiner Zeit als Bürgermeister von Novi Sad (2012 bis 2022) vor; es geht um rund 324.000 Euro und eine Straße, die nie gebaut wurde. Ex-Präsident Vucic, dessen Fortschrittspartei im Oktober abgewählt wurde, sprach von einem offenen Angriff auf die Partei.",
-     "source": "tagesschau.de (Vucevic verhaftet, Stand 14:44 Uhr), 21.12.",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html"
-    },
-    {
-     "tag": "USA · Trump · Kongress",
-     "title": "Trump attackiert 17 Republikaner mit „Friedhof“-Post – Repräsentantenhaus berät Exportkontrollen für KI-Chips",
-     "text": "US-Präsident Trump veröffentlichte auf Truth Social ein Bild mit Grabsteinen, auf denen die Namen von 17 überwiegend früheren oder scheidenden republikanischen Kongressmitgliedern stehen. Das Repräsentantenhaus berät über ein vom Senat bereits verabschiedetes Gesetz zu Exportkontrollen, das Chinas Zugang zu sensibler US-Technologie unterbinden soll; Abgeordnete bemühen sich zudem weiter, Finanzminister Bessent im Fall Nvidia als Zeugen vorzuladen.",
-     "source": "tagesschau.de (Trump, Republikaner), 21.12.",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html"
+     "tag": "Israel · USA · Iran",
+     "title": "Eisenkot trifft heute Trump in Mar-a-Lago – Iran soll wichtigstes Thema sein",
+     "text": "Israels neuer Ministerpräsident Gadi Eisenkot wird am Dienstag zum Antrittsbesuch bei US-Präsident Trump in Florida erwartet; es gebe noch viel zu tun, um Iran am Besitz von Atomwaffen zu hindern, sagte er vor der Abreise. Vor Mitgliedern des Gaza-Friedensrats bekräftigte er die Entmachtung der Hamas als vordringliches Ziel. Staatspräsident Herzog erklärte, Israel übernehme die volle Verantwortung für den Tod von vier nepalesischen UN-Blauhelmsoldaten beim versehentlichen Beschuss einer UN-Einrichtung in Südsyrien.",
+     "source": "ZDFheute (Newsticker: Eisenkot, Herzog), 21.12.",
+     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     }
    ]
   },
@@ -149,11 +149,19 @@
    "items": [
     {
      "tag": "Markt · Kurse · ETF-Flüsse",
-     "title": "Bitcoin rutscht auf 44.600 $ – Kurs nahe dem Tagestief, ETF-Abflüsse belasten weiter",
-     "text": "Bitcoin notierte gegen 21:40 Uhr MEZ bei 44.612,62 $ (−4,6 % in 24 Stunden, CoinGecko), nach 44.982,26 $ um 16:40 Uhr; die 24-Stunden-Spanne reicht von 44.547,28 bis 46.788,43 $. Ether stand bei 1.464,78 $ (−5,5 %, Spanne 1.461,87 bis 1.551,26 $). CoinGecko nennt als Gründe hohe ETF-Abflüsse und Gegenwind von der Konjunkturseite; die US-Spot-Bitcoin-ETFs verloren in der Vorwoche laut SoSoValue 902 Mio. $ und damit mehr als die 502 Mio. $ Zuflüsse der Woche davor. Laut CoinDesk steuert Bitcoin mit knapp 50 % Minus auf den ersten zweiten Jahresverlust in Folge zu.",
-     "source": "CoinGecko (Bitcoin-Kurs, ca. 21:40 Uhr MEZ), 21.12.",
+     "title": "Bitcoin hält sich knapp unter 45.000 $ – Kurs bewegt sich seit dem US-Handel in enger Spanne",
+     "text": "Bitcoin notierte gegen 01:39 Uhr MEZ bei 44.962,99 $ (−2,6 % in 24 Stunden, CoinGecko), nach 44.612,62 $ am Montag um 21:40 Uhr; die 24-Stunden-Spanne reicht von 44.547,28 bis 46.193,33 $. Ether stand bei 1.484,97 $ (−2,9 %, Spanne 1.461,87 bis 1.529,49 $). Laut CoinDesk bewegte sich Bitcoin nach dem Rückgang vom späten Sonntag während des US-Handels kaum. Die US-Spot-Bitcoin-ETFs verzeichnen im Dezember bis einschließlich 18.12. netto 1,7 Mrd. $ Abflüsse (TFTC/SoSoValue), nach dem Rekordabfluss von 6,38 Mrd. $ im November; die Daten für Montag lagen noch nicht vor.",
+     "source": "CoinGecko (Bitcoin-Kurs, ca. 01:39 Uhr MEZ), 22.12.",
      "url": "https://www.coingecko.com/en/coins/bitcoin",
-     "impact": "Der Kurs liegt knapp über dem 24-Stunden-Tief und hat sich seit dem Nachmittag weiter von der Marke von 45.000 $ entfernt. Die ETF-Abflüsse bleiben der wichtigste Belastungsfaktor. In der verkürzten Weihnachtswoche ist die Liquidität dünn, Ausschläge können dadurch größer ausfallen."
+     "impact": "Der Kurs hat sich über Nacht leicht vom 24-Stunden-Tief gelöst, bleibt aber unter 45.000 $. Die ETF-Abflüsse sind weiter der wichtigste Belastungsfaktor. In der verkürzten Weihnachtswoche ist die Liquidität dünn, Ausschläge können dadurch größer ausfallen."
+    },
+    {
+     "tag": "Wall Street · Renditen · Fed",
+     "title": "Wall Street mit viertem Gewinntag in Folge – zehnjährige US-Rendite bei 5,01 %, Krypto zieht nicht mit",
+     "text": "Der S&P 500 stieg am Montag um 0,7 % auf 7.349,16 Punkte, der Dow Jones um 225,20 auf 49.799,83 und der Nasdaq Composite um 129,10 auf 25.017,28 Punkte. Die Rendite zehnjähriger US-Staatsanleihen kletterte laut AP von 4,98 auf 5,01 %; viele Fed-Vertreter erwarten demnach im kommenden Jahr mindestens zwei Zinserhöhungen. Die Anthropic-Aktie verlor am ersten Tag im Nasdaq 100 gut 4 %. Laut einer von CoinDesk zitierten Studie hat Bitcoin in den ersten 49 Wochen des Jahres keinen der Nasdaq-Gewinne mitgemacht, aber 98 % der Verluste.",
+     "source": "AP via 96.1 BBB (US-Börsenschluss), 21.12.",
+     "url": "https://www.961bbb.com/2026/12/21/20158/",
+     "impact": "Steigende Renditen machen verzinste Anlagen attraktiver und belasten zinslose Werte wie Bitcoin; die Erholung der Aktienmärkte überträgt sich bisher nicht auf Krypto. Fällt die PCE-Inflation am Mittwoch niedriger aus als erwartet, könnten die Zinswetten nachlassen; bleibt sie hartnäckig, dürften sie sich verfestigen."
     },
     {
      "tag": "Unternehmenskäufe · BitMine · Strategy",
@@ -166,37 +174,29 @@
     {
      "tag": "Regulierung · EU · USA",
      "title": "Bitget erhält MiCA-Lizenz aus Österreich – US-Senat bestätigte am Sonntag Kommissare für SEC und CFTC",
-     "text": "Die Kryptobörse Bitget hat nach eigenen Angaben von der österreichischen Finanzmarktaufsicht FMA eine Lizenz nach der EU-Verordnung MiCA erhalten und will ihren Europasitz in Wien einrichten; die Zulassung gilt im gesamten Europäischen Wirtschaftsraum. Die Börse war im September um 352 Mio. $ gehackt worden. In den USA hatte der Senat am Sonntag laut The Company Chronicle je zwei neue Kommissare für die Börsenaufsicht SEC und die Derivateaufsicht CFTC bestätigt.",
+     "text": "Die Kryptobörse Bitget hat nach eigenen Angaben von der österreichischen Finanzmarktaufsicht FMA eine Lizenz nach der EU-Verordnung MiCA erhalten und will ihren Europasitz in Wien einrichten; die Zulassung gilt im gesamten Europäischen Wirtschaftsraum. In den USA hatte der Senat am Sonntag laut The Company Chronicle je zwei neue Kommissare für die Börsenaufsicht SEC und die Derivateaufsicht CFTC bestätigt.",
      "source": "CoinDesk (Live-Ticker: Bitget, MiCA), 21.12.",
      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
      "impact": "Die MiCA-Lizenz zeigt, dass große Börsen den europäischen Markt zunehmend über eine einzelne nationale Zulassung erschließen. In den USA können vollständiger besetzte Aufsichtsgremien Vorhaben wieder zügiger beschließen; welche Linie die neuen Mitglieder vertreten, zeigt sich erst an konkreten Entscheidungen."
     },
     {
-     "tag": "Fed · Zinsen · Aktien",
-     "title": "US-Renditen steigen wieder über 5 % – Aktien fester, Krypto nicht; PCE-Daten am Mittwoch",
-     "text": "Die Rendite zehnjähriger US-Staatsanleihen stieg laut CoinDesk am Montag um weitere fünf Basispunkte auf über 5 %, die zweijährige auf 4,85 %, womit der Markt praktisch eine weitere Zinserhöhung der Fed einpreist. Der DAX schloss 1,26 % höher bei 25.786,97 Punkten, der Dow Jones lag am frühen Abend 0,2 % im Plus, die Nasdaq leicht im Minus; die Anthropic-Aktie verlor nach der Aufnahme in den Nasdaq 100 rund 8 %. Am Mittwoch folgt der US-PCE-Preisindex, an den Börsen wird in dieser Woche nur bis Mittwoch gehandelt.",
-     "source": "CoinDesk (Live-Ticker: Renditen, Anthropic), 21.12.",
-     "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
-     "impact": "Steigende Renditen machen verzinste Anlagen attraktiver und belasten zinslose Werte wie Bitcoin; das passt dazu, dass Krypto die Erholung der Aktienmärkte bislang nicht mitmacht. Fällt die PCE-Inflation am Mittwoch niedriger aus als erwartet, könnten die Zinswetten nachlassen; bleibt sie hartnäckig, dürften sie sich verfestigen."
-    },
-    {
      "tag": "Termin",
-     "title": "Mo: Streckensperrung bei Potsdam, UN-Sicherheitsrat, Chip-Gesetz, ETF-Daten",
-     "text": "Die Bahnstrecke bei Potsdam-Golm bleibt womöglich mehrere Tage gesperrt. Der UN-Sicherheitsrat wollte in New York förmlich über eine Übergangsleitung für die Zeit nach Guterres entscheiden; als Kandidatin gilt die UN-Spitzenbeamtin Catherine Pollard. Das US-Repräsentantenhaus berät über die Exportkontrollen für KI-Chips. Nach US-Börsenschluss kommen die nächsten ETF-Flussdaten.",
+     "title": "Di: Eisenkot bei Trump, Hornbach, Baywa, ETF-Daten, Streckensperrung",
+     "text": "Israels Ministerpräsident Eisenkot trifft Trump in Mar-a-Lago. Hornbach legt den Quartalsbericht vor, Baywa Jahreszahlen. Im Lauf des Tages werden die ETF-Flussdaten vom Montag erwartet. Die Bahnstrecke bei Potsdam-Golm bleibt gesperrt.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
-     "title": "22.–25.12.: Hornbach, Eisenkot bei Trump, PCE-Daten, Feuerpause, Optionsverfall",
-     "text": "Am Dienstag legen Hornbach den Quartalsbericht und Baywa Jahreszahlen vor; Israels Ministerpräsident Eisenkot trifft Trump in Mar-a-Lago. Am Mittwoch, 23. Dezember, kommen um 14:30 Uhr MEZ der US-PCE-Preisindex (erwartet 3,7 %, Kernrate 3,3 %) und die Daten zum US-Bruttoinlandsprodukt im dritten Quartal; es ist der letzte Handelstag vor Weihnachten an der Frankfurter Börse. Am 24. Dezember folgen die US-Erstanträge auf Arbeitslosenhilfe, die US-Börsen schließen vorzeitig und bleiben am 25. Dezember geschlossen; am 24. beginnt die erste Feuerpause in der Ukraine. Am 25. Dezember verfallen laut The Company Chronicle Bitcoin-Optionen im Wert von rund 9,5 Mrd. $.",
+     "title": "23.–25.12.: PCE-Daten, letzter Handelstag, Feuerpause, Optionsverfall",
+     "text": "Am Mittwoch, 23. Dezember, kommen um 14:30 Uhr MEZ der US-PCE-Preisindex (erwartet 3,7 %, Kernrate 3,3 %) und die Daten zum US-Bruttoinlandsprodukt im dritten Quartal; es ist der letzte Handelstag vor Weihnachten an der Frankfurter Börse. Am 24. Dezember folgen die US-Erstanträge auf Arbeitslosenhilfe, die US-Börsen schließen vorzeitig und bleiben am 25. Dezember geschlossen; am 24. beginnt die erste Feuerpause in der Ukraine. Am 25. Dezember verfallen laut The Company Chronicle Bitcoin-Optionen im Wert von rund 9,5 Mrd. $.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
-     "title": "ab 31.12.: Guterres, Friedenspflicht, Warnstreiks, Koalitionsvertrag, GENIUS Act, Notenbanken",
-     "text": "Am 31. Dezember enden die Amtszeit von UN-Generalsekretär Guterres und die Friedenspflicht bei VW und bei der BVG; für Bitcoin entscheidet sich die Jahresbilanz. Ab Anfang Januar will die IG Metall bei VW zu Warnstreiks aufrufen; am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, vom 8. bis 10. Januar ist an der Westendbrücke der A100 erneut eine S-Bahn-Sperrung vorgesehen, dann sollen die letzten zwei Stahlträger eingehoben werden. Am 16. und 17. Januar wählt die SPD in Bremen ihre neue Spitze, am 18. Januar tritt in den USA der GENIUS Act in Kraft. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar.",
+     "title": "ab 31.12.: Guterres, Pollard, Friedenspflicht, Warnstreiks, Koalitionsvertrag, GENIUS Act, Notenbanken",
+     "text": "Am 31. Dezember enden die Amtszeit von UN-Generalsekretär Guterres und die Friedenspflicht bei VW und bei der BVG; für Bitcoin entscheidet sich die Jahresbilanz. Ab Januar soll Catherine Pollard die UN für zwei Monate kommissarisch führen, die IG Metall will bei VW zu Warnstreiks aufrufen. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, vom 8. bis 10. Januar ist an der Westendbrücke der A100 erneut eine S-Bahn-Sperrung vorgesehen. Am 18. Januar tritt in den USA der GENIUS Act in Kraft. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar.",
      "source": "",
      "url": ""
     }

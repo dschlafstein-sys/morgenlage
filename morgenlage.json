@@ -1,18 +1,18 @@
 {
- "date": "Dienstag, 22. Dezember 2026",
- "stand": "21:43",
+ "date": "Mittwoch, 23. Dezember 2026",
+ "stand": "01:42",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "46.350 $",
-   "change": "+4,0 % in 24 h (Stand 22.12., 21:40 MEZ · CoinGecko · um 17:23 MEZ: 45.309 $ (GNcrypto) · um 16:39 MEZ: 45.520 $)",
+   "value": "47.966 $",
+   "change": "+6,6 % in 24 h (abgerufen 23.12., 01:40 MEZ · CoinGecko · um 21:40 MEZ: 46.350 $ · um 17:23 MEZ: 45.309 $ (GNcrypto))",
    "dir": "up"
   },
   {
    "label": "Ether",
-   "value": "1.502 $",
-   "change": "+2,6 % in 24 h (Stand 22.12., 21:40 MEZ · CoinGecko · um 16:39 MEZ: 1.474 $ · um 12:31 MEZ: 1.475 $ (finanzen.net))",
+   "value": "1.556 $",
+   "change": "+4,9 % in 24 h (Stand 23.12., 00:27 MEZ · CoinGecko · um 21:40 MEZ: 1.502 $ · um 16:39 MEZ: 1.474 $)",
    "dir": "up"
   },
   {
@@ -24,14 +24,14 @@
   {
    "label": "US-Inflation (CPI)",
    "value": "3,7 %",
-   "change": "−0,1 % zum Vormonat (Jahresrate November, veröffentlicht 10.12. · Kernrate 2,9 % · PCE-Preisindex folgt am Mittwoch, 23.12., 14:30 MEZ · Ziel der Fed: 2,0 %)",
+   "change": "−0,1 % zum Vormonat (Jahresrate November, veröffentlicht 10.12. · Kernrate 2,9 % · PCE-Preisindex folgt heute, 23.12., 14:30 MEZ · Ziel der Fed: 2,0 %)",
    "dir": "warn"
   }
  ],
  "brief": [
-  "Krypto und Märkte: Bitcoin ist am Abend auf 46.350 $ gestiegen (+4,0 % in 24 Stunden, Stand 21:40 Uhr MEZ), Ether auf 1.502 $ (+2,6 %); am späten Nachmittag hatte Bitcoin noch bei rund 45.300 $ gelegen. An der Wall Street lag der Nasdaq 100 um 20 Uhr MEZ 1,5 % im Minus, Nvidia verlor nach den Chip-Exportgesetzen und einer Bonitätsherabstufung gut 4 %; der Dow hielt sich nahezu unverändert. Der DAX schloss 0,59 % höher bei 25.939,93 Punkten. Am Mittwoch um 14:30 Uhr MEZ folgt der PCE-Preisindex.",
-  "Deutschland: Nach der Absage von Kanzler Merz an eine Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung kritisieren fünf SPD-Regierungschefs den Kanzler; das Kanzleramt sagte später Gespräche mit den Ländern zu, Kanzleramtschefin Warken hält eine einvernehmliche Lösung für möglich. Vier Commerzbank-Vorstände um Chefin Bettina Orlopp bieten Aufhebungsverträge an. Die öffentlichen Schulden stiegen im dritten Quartal um 1,9 % auf 2.807,1 Mrd. Euro.",
-  "Berlin und Welt: In Moabit überfielen Unbekannte am Vormittag einen Geldtransporter am Schultheiß-Quartier, es fielen Schüsse, ein Mitarbeiter wurde leicht verletzt, die Täter flüchteten in einem weißen Mercedes. Nahe der Straße von Hormus wurde am Morgen ein Flüssiggastanker von einem Geschoss getroffen, im Irak meldeten Sicherheitskräfte einen Drohnenangriff auf einen weiteren Tanker. US-Präsident Trump empfängt gegen 23 Uhr MEZ Israels Ministerpräsidenten Eisenkot; der Kreml hält an der ab 24. Dezember geplanten Feuerpause in der Ukraine fest."
+  "Krypto und Märkte: Bitcoin ist in der Nacht auf 47.966 $ gestiegen (+6,6 % in 24 Stunden, 01:40 Uhr MEZ), Ether auf 1.556 $ (+4,9 %, 00:27 Uhr); ein belegter Auslöser fehlt. Die Wall Street schloss im Minus: Nasdaq Composite −1,1 %, S&P 500 −0,4 %, Nvidia −4,6 % nach den Chip-Exportgesetzen. Heute um 14:30 Uhr MEZ folgt der PCE-Preisindex.",
+  "Welt: Trump sagte nach seinem ersten Treffen mit Israels Ministerpräsident Eisenkot, es gebe keine unmittelbaren Pläne für neue Angriffe auf Iran; ein Vorgehen Israels gegen die Hamas würde er unterstützen. Nahe der Straße von Hormus wurde am Dienstag erneut ein Tanker getroffen, Brent-Öl stieg um 3,7 % auf 93,90 $. In der Ukraine soll am 24. Dezember um 00:01 Uhr Moskauer Zeit die erste 48-stündige Feuerpause beginnen.",
+  "Deutschland und Berlin: Im Streit um die AfD-Verbotsprüfung sagte das Kanzleramt nach Kritik von fünf SPD-Regierungschefs Gespräche mit den Ländern zu; vier Commerzbank-Vorstände um Chefin Orlopp bieten Aufhebungsverträge an. In Berlin sind die Täter des Geldtransporter-Überfalls in Moabit nach letztem Stand flüchtig. Heute Abend werden 28.500 Fans zum Union-Weihnachtssingen erwartet, ab 16:30 Uhr drohen Staus in Köpenick."
  ],
  "sections": [
   {
@@ -94,11 +94,11 @@
      "url": "https://www.tagesspiegel.de/berlin/dpa-exorbitante-summe-an-verspatungenbahnstrecke-berlin--hannover-nicht-nur-wegen-umleitung-deutlich-langer-16442707.html"
     },
     {
-     "tag": "Senat · Koalition · Beamtenbesoldung",
-     "title": "Rot-Grün-Rot: Besoldungsnachzahlung von 2,3 Mrd. Euro wohl nur für Beamte mit Widerspruch oder Klage",
-     "text": "SPD, Grüne und Linke diskutieren laut Tagesspiegel, die vom Bundesverfassungsgericht verlangten Nachzahlungen für 2008 bis 2020 nur an Beamte zu leisten, die Widerspruch eingelegt oder geklagt haben. Das würde insgesamt 2,3 Mrd. Euro kosten statt bis zu 7,2 Mrd. Euro bei einer vollständigen Nachzahlung, verteilt auf drei Jahre zu je 750 Mio. Euro; ein Reparaturgesetz soll bis Ende März beschlossen werden. Die Hauptstadtzulage könnte ab 2028 zumindest teilweise wegfallen. Für das Haushaltsloch von rund 5 Mrd. Euro gibt es weiter keine Lösung, der Koalitionsvertrag soll am 4. Januar vorgestellt werden.",
-     "source": "Tagesspiegel (Beamtenbesoldung, 21:54 Uhr), 21.12.",
-     "url": "https://tagesspiegel.de/berlin/beamtenbesoldung-nachzahlung-und-ende-der-hauptstadtzulage-diesen-plan-diskutiert-rot-grun-rot-fur-berlins-landesbeschaftigte-16435503.html"
+     "tag": "Köpenick · Verkehr · Großveranstaltung",
+     "title": "Union-Weihnachtssingen am Mittwochabend: 28.500 Fans erwartet – Staus in Köpenick ab 16:30 Uhr, Ersatzbusse statt Straßenbahn",
+     "text": "In der Alten Försterei findet am Mittwoch, 23. Dezember, das ausverkaufte Weihnachtssingen des 1. FC Union statt (Einlass 17 Uhr, Beginn 19 Uhr, Ende 21 Uhr). Die Verkehrsinformationszentrale warnt ab 16:30 Uhr vor erheblichen Behinderungen auf der Bahnhofstraße, der Spindlersfelder Straße und der Straße An der Wuhlheide; der ADAC erwartet zudem den stärksten Reiseverkehr vor Heiligabend, die A10 gilt als staugefährdet. Wegen Bauarbeiten in der Altstadt Köpenick fahren zwischen Schloßplatz und S-Bahnhof Köpenick Ersatzbusse statt der Straßenbahnlinien 27, 61, 62, 63, 67 und 68; die S3 fährt im Ferienfahrplan zwischen Charlottenburg und Ostbahnhof nur alle 20 Minuten. An Heiligabend gilt bei der S-Bahn bis etwa 17 Uhr der Samstagsfahrplan, danach ein 20-Minuten-Takt.",
+     "source": "Berliner Kurier (Weihnachtssingen, Verkehr, 19:30 Uhr), 22.12.",
+     "url": "https://www.berliner-kurier.de/article/union-weihnachtssingen-berlin-koepenick-stau-verkehr-10729000"
     }
    ]
   },
@@ -115,10 +115,10 @@
     },
     {
      "tag": "Israel · USA · Iran",
-     "title": "Eisenkot trifft gegen 23 Uhr MEZ Trump in Mar-a-Lago – Abkehr vom Ziel eines Regimewechsels in Iran erwartet",
-     "text": "Israels Ministerpräsident Gadi Eisenkot trifft US-Präsident Trump erstmals persönlich; Fox News nennt 17 Uhr Ortszeit (23 Uhr MEZ), Ergebnisse lagen bis zum Redaktionsstand nicht vor. Laut CBS News will Eisenkot darlegen, dass sich die iranische Führung nicht aus der Luft stürzen lasse und das Ziel sein müsse, Irans Atomprogramm und die rund 440 Kilogramm hoch angereichertes Uran zu beseitigen. Außerdem will er um eine Verlängerung der Ende 2028 auslaufenden US-Militärhilfe von rund 3,8 Mrd. $ pro Jahr um fünf Jahre bitten; auch der Gaza-Friedensplan und das Westjordanland stehen auf der Tagesordnung. Im US-Senat hatte das Verteidigungsgesetz über 1,15 Billionen $ am Sonntag mit 56 zu 42 Stimmen die nötigen 60 Stimmen verfehlt.",
-     "source": "CBS News (Eisenkot vor Treffen mit Trump, 16:30 MEZ), 22.12.",
-     "url": "https://cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting"
+     "title": "Trump nach erstem Treffen mit Eisenkot: keine unmittelbaren Pläne für neue Angriffe auf Iran",
+     "text": "US-Präsident Trump hat Israels Ministerpräsidenten Gadi Eisenkot am Dienstag erstmals persönlich in Mar-a-Lago empfangen. Trump sagte, es gebe keinen konkreten Plan für ein erneutes militärisches Vorgehen gegen Iran, man warte ab; dem Land gehe es wirtschaftlich und militärisch schlecht. Ein Vorgehen Israels gegen die Hamas würde er unterstützen, weil diese ihre Waffen nicht niederlege – die Entscheidung liege bei Eisenkot. Außerdem erwartet Trump, dass Israel Gebiete an Syrien zurückgibt, und sieht Saudi-Arabien kurz vor einem Beitritt zu den Abraham-Abkommen. Eisenkot dankte für den Beitrag der USA zu Israels Sicherheit; Vereinbarungen oder Beschlüsse wurden nicht gemeldet.",
+     "source": "ORF (Trump und Eisenkot, 01:25 Uhr), 23.12.",
+     "url": "https://orf.at/stories/3451819"
     },
     {
      "tag": "Ukraine · Russland",
@@ -129,17 +129,10 @@
     },
     {
      "tag": "USA · Exportkontrollen · KI-Chips",
-     "title": "US-Kongress verschärft Chip-Exportkontrollen – Chipausrüster verlieren mehr als 6 %, Nvidia-Bonität herabgestuft",
-     "text": "Nach dem Senat hat auch das Repräsentantenhaus mit 331 Stimmen ohne Gegenstimme ein Paket aus AI Overwatch Act, Chip Security Act und Match Act gebilligt; die Unterschrift von Präsident Trump steht noch aus. Der Match Act kann auch die Wartung bereits nach China verkaufter Anlagen untersagen und trifft vor allem den niederländischen Ausrüster ASML sowie deutsche Zulieferer wie Zeiss SMT und Trumpf; EU-Kommissionspräsidentin von der Leyen und Peking protestierten. An der Wall Street verloren Applied Materials, KLA und Lam Research am Dienstag jeweils mehr als 6 %, Nvidia 4,2 %; laut dpa-AFX wurde zudem Nvidias langfristige Bonitätsnote von AA auf AA- mit negativem Ausblick gesenkt. Im Nasdaq 100 fielen Cadence um 12,2 % und Synopsys um 10,1 % (Stand 20 Uhr MEZ).",
-     "source": "dpa-AFX via onvista (Aktien New York, 18:57 Uhr), 22.12.",
-     "url": "https://www.onvista.de/news/2026/12-22-aktien-new-york-dow-stabil-erschwerte-us-chip-exporte-belasten-techwerte-0-10-26596141"
-    },
-    {
-     "tag": "Vereinte Nationen · Guterres-Nachfolge",
-     "title": "UN-Sicherheitsrat nominiert Catherine Pollard als Übergangs-Generalsekretärin",
-     "text": "Weil sich der Sicherheitsrat nicht auf eine Nachfolge für António Guterres einigen konnte, soll die UN-Untergeneralsekretärin Catherine Pollard aus Guyana die Vereinten Nationen ab Januar für zwei Monate kommissarisch führen; die Generalversammlung muss noch zustimmen. Sie wäre die erste Frau an der Spitze der UN. Die bisherigen Favoritinnen Rebeca Grynspan und Lana Nusseibeh scheiterten am Widerstand einzelner Staaten.",
-     "source": "tagesschau.de (UN-Übergangslösung, Stand 22:55 Uhr), 21.12.",
-     "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
+     "title": "US-Kongress verschärft Chip-Exportkontrollen – Halbleiterindex verliert 4,6 %, Nvidia-Bonität herabgestuft",
+     "text": "Nach dem Senat hat auch das Repräsentantenhaus mit 331 Stimmen ohne Gegenstimme ein Paket aus AI Overwatch Act, Chip Security Act und Match Act gebilligt; die Unterschrift von Präsident Trump steht noch aus. Der Match Act kann auch die Wartung bereits nach China verkaufter Anlagen untersagen und trifft vor allem den niederländischen Ausrüster ASML sowie deutsche Zulieferer wie Zeiss SMT und Trumpf; EU-Kommissionspräsidentin von der Leyen und Peking protestierten. An der Wall Street fiel der Halbleiterindex PHLX am Dienstag um 4,6 %, Nvidia schloss 4,6 % tiefer bei 134,93 $; laut dpa-AFX wurde zudem Nvidias langfristige Bonitätsnote von AA auf AA- mit negativem Ausblick gesenkt. Der Ausverkauf beendete laut AP die längste Gewinnserie der Wall Street seit Oktober.",
+     "source": "AP via myMotherLode (US-Börsenschluss), 22.12.",
+     "url": "https://mymotherlode.com/news/national/11410433/how-major-us-stock-indexes-fared-tuesday-12-22-2026.html"
     }
    ]
   },
@@ -149,19 +142,19 @@
    "items": [
     {
      "tag": "Markt · Kurse · ETF-Flüsse",
-     "title": "Bitcoin steigt am Abend auf rund 46.350 $ – Bitcoin-ETFs verlieren am Montag 216,6 Mio. $, Ether-ETFs mit drittem Zufluss",
-     "text": "Bitcoin notierte um 21:40 Uhr MEZ bei 46.350 $ (+4,0 % in 24 Stunden, CoinGecko), nach 45.309 $ um 17:23 Uhr MEZ; Ether stand bei 1.502 $ (+2,6 %). Ein Auslöser für den Anstieg am Abend war in den ausgewerteten Quellen nicht belegt. Am Nachmittag bezifferte GNcrypto die Liquidationen am gesamten Kryptomarkt in 24 Stunden auf rund 293 Mio. $, davon 172 Mio. $ Long. Aus den US-Spot-Bitcoin-ETFs flossen am Montag laut Farside netto 216,6 Mio. $ ab, davon 102,0 Mio. $ aus BlackRocks IBIT und 100,8 Mio. $ aus Fidelitys FBTC; im Dezember summieren sich die Abflüsse auf rund 1,92 Mrd. $. Die Ether-ETFs nahmen 26,6 Mio. $ ein, der dritte Zufluss in Folge.",
-     "source": "CoinGecko (Kurse, Stand 21:40 MEZ), 22.12.",
+     "title": "Bitcoin steigt in der Nacht auf knapp 48.000 $ – Anstieg begann am Dienstagabend, ETF-Abflüsse vom Montag bei 216,6 Mio. $",
+     "text": "Bitcoin notierte gegen 01:40 Uhr MEZ bei 47.966 $ (+6,6 % in 24 Stunden, CoinGecko), nach 46.350 $ um 21:40 Uhr; Ether stand um 00:27 Uhr MEZ bei 1.556 $ (+4,9 %). Laut einem Marktbericht lag Bitcoin kurz nach 21 Uhr MEZ noch bei etwa 45.400 $ und überschritt bis 22 Uhr die Marke von 47.000 $. Der Bericht bringt den Anstieg mit am Abend veröffentlichten Kryptografie-Notizen des KI-Unternehmens Anthropic in Verbindung, nennt den Zusammenhang aber selbst wahrscheinlich, nicht belegt; die Sorge vor Angriffen auf die Verschlüsselung hatte den Kurs Anfang Dezember bis auf 40.833 $ gedrückt. Aus den US-Spot-Bitcoin-ETFs flossen am Montag laut Farside netto 216,6 Mio. $ ab, die Ether-ETFs nahmen 26,6 Mio. $ ein; Zahlen für Dienstag lagen bis zum Redaktionsstand nicht vor.",
+     "source": "CoinGecko (Bitcoin-Kurs, abgerufen 01:40 MEZ), 23.12.",
      "url": "https://www.coingecko.com/en/coins/bitcoin",
-     "impact": "Bitcoin hat sich am Abend vom schwachen Tech-Sektor gelöst und liegt wieder über 46.000 $, obwohl die ETF-Abflüsse im Dezember anhalten. Wintermute rechnet laut GNcrypto über die Feiertage mit einer Spanne von 42.500 bis 48.000 $. In der verkürzten Weihnachtswoche ist die Liquidität dünn, Ausschläge können in beide Richtungen größer ausfallen."
+     "impact": "Bitcoin hat sich vom schwachen Tech-Sektor gelöst und liegt am oberen Rand der Spanne von 42.500 bis 48.000 $, die Wintermute laut GNcrypto über die Feiertage erwartet. Ein belegter Auslöser fehlt, und die ETF-Abflüsse im Dezember halten nach letztem Stand an. In der verkürzten Weihnachtswoche ist die Liquidität dünn, Ausschläge können in beide Richtungen größer ausfallen."
     },
     {
      "tag": "Konjunktur · Wall Street · Chipwerte",
-     "title": "US-Verbrauchervertrauen bricht auf 92,2 Punkte ein – Nasdaq 100 am Abend 1,5 % im Minus, Dow kaum verändert",
-     "text": "Der Index des Conference Board fiel im Dezember um 10,2 auf 92,2 Punkte; Ökonomen hatten laut Reuters 102,0 erwartet, der Novemberwert wurde von 103,3 auf 102,4 nach unten korrigiert. Die Lagebeurteilung sank um 11,4 auf 119,9 Punkte, der Erwartungsindex um 9,2 auf 73,8; die Inflationserwartungen auf Zwölfmonatssicht liegen bei 5,4 %. An der Wall Street stand der Nasdaq 100 um 20 Uhr MEZ bei 27.491,52 Punkten (−1,46 %); gegen 19 Uhr lag der S&P 500 0,5 % tiefer bei 7.315 Punkten, der Dow Jones kaum verändert bei 49.806 Punkten. Gilead gewann nach der Zulassung einer Zelltherapie durch die FDA 4,1 %. Der US-Handel endet um 22 Uhr MEZ, Schlusskurse lagen bis zum Redaktionsstand nicht vor.",
-     "source": "Conference Board via PR Newswire (Verbrauchervertrauen), 22.12.",
-     "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
-     "impact": "Ein deutlich schwächeres Verbrauchervertrauen und fallende Tech-Aktien dämpfen üblicherweise die Risikobereitschaft; Bitcoin, der häufig mit dem Nasdaq läuft, ist am Abend dennoch gestiegen. An den Zinserwartungen ändert die Zahl zunächst wenig: Laut Invezz wird für Januar weiter überwiegend eine Erhöhung um 0,25 Punkte erwartet. Richtungsweisend dürfte der PCE-Preisindex am Mittwoch sein."
+     "title": "Wall Street schließt im Minus: Nasdaq −1,1 %, S&P 500 −0,4 % – US-Verbrauchervertrauen bricht auf 92,2 Punkte ein",
+     "text": "Der Nasdaq Composite schloss am Dienstag 1,1 % tiefer bei 24.745,98 Punkten, der S&P 500 verlor 0,4 % auf 7.318,07 Punkte, der Dow Jones blieb mit 49.781,23 Punkten nahezu unverändert; die Mehrheit der Aktien im S&P 500 legte laut AP zu. Die Rendite zehnjähriger US-Staatsanleihen lag bei rund 5,01 %, Brent-Öl verteuerte sich um 3,7 % auf 93,90 $. Der Index des Conference Board für das Verbrauchervertrauen fiel im Dezember um 10,2 auf 92,2 Punkte; Ökonomen hatten laut Reuters 102,0 erwartet. Die Inflationserwartungen der Verbraucher auf Zwölfmonatssicht liegen bei 5,4 %.",
+     "source": "AP via myMotherLode (US-Börsenschluss), 22.12.",
+     "url": "https://mymotherlode.com/news/national/11410433/how-major-us-stock-indexes-fared-tuesday-12-22-2026.html",
+     "impact": "Fallende Tech-Aktien, teureres Öl und Anleiherenditen um 5 % sprechen eher gegen Risikoanlagen; Bitcoin ist dennoch gestiegen. An den Zinserwartungen hat sich nach letztem Stand wenig geändert: Laut Invezz wird für Januar weiter überwiegend eine Erhöhung um 0,25 Punkte erwartet. Richtungsweisend dürfte der PCE-Preisindex am Mittwoch um 14:30 Uhr MEZ sein."
     },
     {
      "tag": "Unternehmenskäufe · BitMine · Strategy",
@@ -181,15 +174,15 @@
     },
     {
      "tag": "Termin",
-     "title": "Di: US-Börsenschluss, Eisenkot bei Trump",
-     "text": "Die US-Börsen schließen um 22 Uhr MEZ. Gegen 23 Uhr MEZ (17 Uhr Ortszeit laut Fox News) empfängt Trump Israels Ministerpräsidenten Eisenkot in Mar-a-Lago. Die Bahnstrecke bei Potsdam-Golm bleibt gesperrt.",
+     "title": "Mi: PCE-Daten, letzter Handelstag in Frankfurt, Union-Weihnachtssingen",
+     "text": "Um 14:30 Uhr MEZ kommen der US-PCE-Preisindex für November (erwartet 3,7 %, Kernrate 3,3 %) und die dritte Schätzung zum US-Bruttoinlandsprodukt im dritten Quartal. An der Frankfurter Börse ist es der letzte Handelstag vor Weihnachten. In Berlin beginnt um 19 Uhr das Union-Weihnachtssingen in der Alten Försterei, Staus in Köpenick ab 16:30 Uhr; die Bahnstrecke bei Potsdam-Golm bleibt gesperrt.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
-     "title": "23.–25.12.: PCE-Daten, letzter Handelstag, Feuerpause, Optionsverfall",
-     "text": "Am Mittwoch, 23. Dezember, kommen um 14:30 Uhr MEZ der US-PCE-Preisindex (erwartet 3,7 %, Kernrate 3,3 %) und die dritte Schätzung zum US-Bruttoinlandsprodukt im dritten Quartal; es ist der letzte Handelstag vor Weihnachten an der Frankfurter Börse. Am 24. Dezember folgen um 14:30 Uhr die US-Erstanträge auf Arbeitslosenhilfe, die US-Börsen schließen um 19 Uhr MEZ und bleiben am 25. Dezember geschlossen; am 24. um 00:01 Uhr Moskauer Zeit beginnt die erste 48-stündige Feuerpause in der Ukraine. Am 25. Dezember um 9 Uhr verfallen bei Deribit Bitcoin-Optionen im Nominalwert von rund 9,5 Mrd. $.",
+     "title": "24.–25.12.: Feuerpause, verkürzter US-Handel, Optionsverfall",
+     "text": "Am 24. Dezember um 00:01 Uhr Moskauer Zeit beginnt die erste 48-stündige Feuerpause in der Ukraine. Um 14:30 Uhr MEZ folgen die US-Erstanträge auf Arbeitslosenhilfe, die US-Börsen schließen um 19 Uhr MEZ und bleiben am 25. Dezember geschlossen. Am 25. Dezember um 9 Uhr verfallen bei Deribit Bitcoin-Optionen im Nominalwert von rund 9,5 Mrd. $.",
      "source": "",
      "url": ""
     },

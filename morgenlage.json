@@ -1,37 +1,37 @@
 {
  "date": "Mittwoch, 23. Dezember 2026",
- "stand": "06:43",
+ "stand": "11:43",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "46.998 $",
-   "change": "+2,6 % in 24 h (Stand 23.12., 05:03 MEZ · CoinGecko · 24-h-Spanne 44.668–49.271 $ · Hoch 49.580 $ in der frühen Asien-Sitzung (Coinotag) · um 01:40 MEZ: 47.966 $)",
+   "value": "47.266 $",
+   "change": "+4,3 % in 24 h (Stand 23.12., ca. 10:20 MEZ · Yahoo Finance · um 09:41 MEZ: 47.222 $ (finanzen.net, −1,5 % zum Vortagesschluss) · 24-h-Spanne 44.668–49.271 $ (CoinGecko) · Hoch knapp 49.600 $ in der Nacht)",
    "dir": "up"
   },
   {
    "label": "Ether",
-   "value": "1.517 $",
-   "change": "+0,9 % in 24 h (Stand 23.12., 04:26 MEZ · CoinGecko · 24-h-Spanne 1.448–1.579 $ · um 00:27 MEZ: 1.556 $)",
+   "value": "1.520 $",
+   "change": "+3,0 % in 24 h (Stand 23.12., 10:25 MEZ · CoinGecko · 24-h-Spanne 1.457–1.579 $ · um 09:41 MEZ: 1.520 $ (finanzen.net, −1,7 % zum Vortagesschluss))",
    "dir": "up"
   },
   {
    "label": "US-Leitzins (Fed)",
    "value": "4,00–4,25 %",
-   "change": "+0,25 Punkte am 9.12. (Für Januar wird überwiegend eine weitere Erhöhung auf 4,25–4,50 % erwartet (Invezz, 22.12.; CME FedWatch 84 % laut FinanceFeeds, 21.12.) · EZB-Einlagensatz seit 17.12. bei 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
+   "change": "+0,25 Punkte am 9.12. (CME FedWatch: 82,7 % Wahrscheinlichkeit für eine weitere Erhöhung im Januar (Yahoo Finance, 23.12.) · EZB-Einlagensatz seit 17.12. bei 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
    "dir": "warn"
   },
   {
    "label": "US-Inflation (CPI)",
    "value": "3,7 %",
-   "change": "−0,1 % zum Vormonat (Jahresrate November, veröffentlicht 10.12. · Kernrate 2,9 % · PCE-Preisindex folgt heute, 23.12., 14:30 MEZ · Ziel der Fed: 2,0 %)",
+   "change": "−0,1 % zum Vormonat (Jahresrate November, veröffentlicht 10.12. · Kernrate 2,9 % · PCE-Preisindex folgt heute, 23.12., 14:30 MEZ (Kernrate erwartet 3,3 %) · Ziel der Fed: 2,0 %)",
    "dir": "warn"
   }
  ],
  "brief": [
-  "Krypto und Märkte: Bitcoin ist in der frühen Asien-Sitzung bis auf 49.580 $ gestiegen und danach auf 46.998 $ zurückgefallen (+2,6 % in 24 Stunden, 05:03 Uhr MEZ); Ether steht bei 1.517 $ (+0,9 %, 04:26 Uhr). Aus den US-Bitcoin-ETFs flossen am Dienstag weitere 85,6 Mio. $ ab. Trump lässt offen, ob er die Chip-Exportgesetze unterschreibt; die Nasdaq-100-Futures lagen am Morgen 0,7 % im Minus. Heute um 14:30 Uhr MEZ folgt der PCE-Preisindex.",
-  "Welt: Russland hat Kiew am Dienstagabend mit ballistischen Raketen angegriffen, eine Nacht vor der vereinbarten Feuerpause, die heute um 22:01 Uhr MEZ beginnen soll; in Kiew starb mindestens ein Mensch, in Saporischschja mindestens sechs. Trump sagte nach seinem Treffen mit Israels Ministerpräsident Eisenkot, es gebe keinen konkreten Plan für neue Angriffe auf Iran.",
-  "Deutschland und Berlin: Ab 1. Januar gibt es an den deutschen Grenzen weniger feste Kontrollpunkte und mehr mobile Streifen. Im Streit um die AfD-Verbotsprüfung rechnen Kanzleramt und Länder mit Gesprächen Anfang 2027. In Berlin erklärte das Landgericht mehrere Durchsuchungen nach dem Strommast-Anschlag von Adlershof für rechtswidrig; heute beginnen die Weihnachtsferien, am Abend werden 28.500 Fans zum Union-Weihnachtssingen erwartet."
+  "Krypto und Märkte: Bitcoin hält sich nach dem Sprung bis knapp 49.600 $ bei rund 47.270 $ (+4,3 % in 24 Stunden, ca. 10:20 Uhr MEZ), Ether bei 1.520 $ (+3,0 %, 10:25 Uhr). Aus den US-Bitcoin-ETFs flossen am Dienstag laut Farside 77,3 Mio. $ ab, aus den Ether-ETFs 32,5 Mio. $. Die Nasdaq-100-Futures notieren am Vormittag unverändert, Trump lässt die Unterschrift unter die Chip-Exportkontrollen weiter offen. Um 14:30 Uhr MEZ kommt der PCE-Preisindex (Kernrate erwartet 3,3 %).",
+  "Welt: Bei den russischen Angriffen vor der Feuerpause, die heute um 22:01 Uhr MEZ beginnen soll, starben in Kiew nach neuem Stand mindestens zwei Menschen, in Saporischschja mindestens sechs. Trump sagte nach dem Treffen mit Israels Ministerpräsident Eisenkot, es gebe keinen konkreten Plan für neue Angriffe auf Iran. In Bolivien sind 35 Bergleute nach Überschwemmungen in einer Goldmine eingeschlossen.",
+  "Deutschland und Berlin: Altbundespräsident Gauck äußert sich skeptisch zu einem AfD-Verbotsverfahren und kritisiert fehlende Führung; Bund und Länder wollen Anfang 2027 über die Prüfung sprechen. Dax-Konzerne dürften für 2026 die Rekordsumme von 58,4 Mrd. Euro ausschütten. In Berlin sind die Täter des Geldtransporter-Überfalls von Moabit weiter flüchtig; nach einer Störung am Morgen kann es auf der Ringbahn noch zu Verspätungen kommen, am Abend werden 28.500 Fans zum Union-Weihnachtssingen erwartet."
  ],
  "sections": [
   {
@@ -39,32 +39,32 @@
    "title": "Deutschland",
    "items": [
     {
+     "tag": "AfD · Verbotsprüfung · Bund und Länder",
+     "title": "AfD-Verbotsprüfung: Gauck skeptisch gegenüber Verbotsverfahren – Gespräche von Bund und Ländern Anfang 2027",
+     "text": "Altbundespräsident Joachim Gauck sagte der „Frankfurter Allgemeinen Zeitung“, ein langes Verbotsverfahren könne der AfD Sympathien bei unpolitischen Wählern verschaffen; die Frage werde politisch entschieden, nicht juristisch. Zugleich bemängelte er fehlende Führung und Orientierung, bei Kanzler Merz (CDU) sei der Wille erkennbar, das Können aber noch nicht bewiesen. Merz hatte die vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe abgelehnt; Kanzleramtschefin Warken kündigte Gespräche mit den Ländern an, die Ländervertreter für Anfang 2027 erwarten. Thüringens Ministerpräsident Voigt (CDU) nannte den Vorschlag von Innenminister Dobrindt (CSU) für ein Gremium aus sechs Richtern eine positive Initiative; der Verfassungsrechtler Christoph Möllers hält ein solches Bundesgremium laut LTO-Presseschau für verfassungswidrig.",
+     "source": "dpa via Handelsblatt (Gauck, 11:13 Uhr), 23.12.",
+     "url": "https://www.handelsblatt.com/politik/deutschland/altbundespraesident-gauck-afd-regierung-herausforderung-kritik-an-merz/100279958.html"
+    },
+    {
+     "tag": "Börse · Dividenden · Dax",
+     "title": "Dax-Konzerne vor Rekordausschüttung von 58,4 Mrd. Euro – Autobauer zahlen deutlich weniger",
+     "text": "Die Dekabank erwartet, dass die 90 Unternehmen aus Dax und MDax für das Geschäftsjahr 2026 zusammen rund 66,8 Mrd. Euro ausschütten, knapp 2 Mrd. Euro oder etwa 3 % mehr als im Vorjahr. Auf die 40 Dax-Konzerne entfällt die Rekordsumme von 58,4 Mrd. Euro, mit Aktienrückkäufen fast 100 Mrd. Euro; 30 dürften die Dividende je Aktie anheben, vier senken. Größte Zahler sind Allianz (6,8 Mrd.), Deutsche Telekom (5,3 Mrd.) und Siemens (4,2 Mrd.). BMW, Mercedes-Benz und Volkswagen kommen zusammen nur noch auf rund 6,3 Mrd. Euro, nach 15,4 Mrd. Euro im Jahr 2023. Der Dax stand am Morgen laut Aktiencheck bei 26.167 Punkten; heute ist der letzte Handelstag in Frankfurt vor Weihnachten.",
+     "source": "dpa-AFX via Ariva (Dividenden, 09:40 Uhr), 23.12.",
+     "url": "https://www.ariva.de/news/wdh-dividenden-rekord-fuer-dax-aktionaere-erwartet-12250229"
+    },
+    {
      "tag": "Migration · Grenzkontrollen · Bundespolizei",
      "title": "Grenzkontrollen: Ab 1. Januar weniger feste Kontrollpunkte, mehr mobile Streifen",
-     "text": "Nach Angaben des Bundesinnenministeriums setzt die Bundespolizei vom Jahreswechsel an stärker auf mobile Kontrollen im 30-Kilometer-Streifen hinter der Grenze und baut feste Kontrollstellen ab; zuerst hatte „Bild“ berichtet. Rund 12.000 Bundespolizisten bleiben im Einsatz, Zurückweisungen soll es weiter geben. Das Ministerium begründet den Schritt mit sinkenden Asylantragszahlen. Die Kontrollen sind bis 15. März bei der EU-Kommission angemeldet, bis dahin will die Bundesregierung über das weitere Vorgehen entscheiden. Für Pendler und Lieferverkehr sollen die Wartezeiten sinken.",
+     "text": "Nach Angaben des Bundesinnenministeriums setzt die Bundespolizei vom Jahreswechsel an stärker auf mobile Kontrollen im 30-Kilometer-Streifen hinter der Grenze und baut feste Kontrollstellen ab. Rund 12.000 Bundespolizisten bleiben im Einsatz, Zurückweisungen soll es weiter geben; das Ministerium begründet den Schritt mit sinkenden Asylantragszahlen. Die Kontrollen sind bis 15. März bei der EU-Kommission angemeldet. Für Pendler und Lieferverkehr sollen die Wartezeiten sinken.",
      "source": "dpa via Nordkurier (Grenzkontrollen, 21:05 Uhr), 22.12.",
      "url": "https://www.nordkurier.de/politik/ab-januar-kommen-anderungen-an-den-deutschen-grenzen-5106246"
     },
     {
-     "tag": "AfD · Verbotsprüfung · Bund und Länder",
-     "title": "AfD-Verbotsprüfung: Kanzleramt und Länder stellen Gespräche für Anfang 2027 in Aussicht",
-     "text": "Bundeskanzler Merz (CDU) hatte die vom Bundesrat mit den Stimmen von zwölf Ländern geforderte Bund-Länder-Arbeitsgruppe im Podcast „Machtwechsel“ abgelehnt. Kanzleramtschefin Warken (CDU) kündigte danach Gespräche mit den Ländern an, einen Termin gibt es noch nicht; sie verwies auf den Vorschlag von Innenminister Dobrindt (CSU) für ein Gremium aus sechs Richtern. Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig (SPD) zeigte sich bei RTL/ntv zuversichtlich, dass sich Bund und Länder zu Jahresbeginn einigen, verlangte von Merz aber eine Erklärung. Berlins Regierender Bürgermeister Wegner und Thüringens Ministerpräsident Voigt (beide CDU) halten die Arbeitsgruppe und Dobrindts Vorschlag für vereinbar.",
-     "source": "dpa via nord24 (Streit über AfD-Vorprüfung, 04:48 Uhr), 23.12.",
-     "url": "https://www.nord24.de/politik/streit-ueber-afd-vorpruefung-loesung-im-neuen-jahr-439617.html"
-    },
-    {
-     "tag": "Energie · Atomkraft · Wirtschaftsministerium",
-     "title": "Wirtschaftsministerin Reiche hofft auf Rückkehr zur Atomkraft – Grüne widersprechen",
-     "text": "Katherina Reiche (CDU) sagte dem Sender Euronews, sie sei optimistisch, dass in Deutschland eine Umkehr beim Atomausstieg eingeleitet werden könne. Sie verwies auf 17 EU-Staaten, die Kernkraftprojekte gemeinsam finanzieren und bauen wollen, auf Investitionen von Unternehmen in neue Reaktoren und auf den Einfluss in Gremien für Sicherheitsstandards. Der Grünen-Energiepolitiker Michael Kellner warf ihr vor, von Problemen wie leeren Gasspeichern und der ausstehenden EU-Genehmigung für das neue EEG abzulenken; die beihilferechtliche Genehmigung des bisherigen EEG läuft zum Jahresende aus.",
-     "source": "dpa-AFX via onvista (Reiche zur Atomkraft, 17:25 Uhr), 22.12.",
-     "url": "https://www.onvista.de/news/2026/12-22-roundup-reiche-hofft-auf-baldige-atomkraft-wende-0-10-26596125"
-    },
-    {
-     "tag": "Banken · Commerzbank · UniCredit",
-     "title": "Commerzbank: Vier Vorstände um Chefin Orlopp bieten Aufhebungsverträge an",
-     "text": "Vorstandschefin Bettina Orlopp, ihr Stellvertreter Michael Kotzbauer, Finanzvorstand Carsten Schmitt und Personalvorständin Sabine Mlnarsky haben dem Aufsichtsrat Aufhebungsvereinbarungen angeboten und bleiben bis zum Antritt ihrer Nachfolger im Amt. Im Gegenzug zog Großaktionär UniCredit den Antrag zurück, auf der außerordentlichen Hauptversammlung am 4. Februar über einen Vertrauensentzug abstimmen zu lassen. Dort soll UniCredit-Chef Andrea Orcel den Aufsichtsratsvorsitz von Jens Weidmann übernehmen; wer die Bank künftig führt, ist offen. Außerdem: Bei der Deutschen Bahn will Aufsichtsratschef Werner Gatzer laut ZDF sein Amt abgeben, als Nachfolger ist Christoph Franz vorgeschlagen.",
-     "source": "tagesschau.de (Commerzbank-Vorstände, Stand 09:30 Uhr), 22.12.",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html"
+     "tag": "Karlsruhe · Pflege · Kommunen",
+     "title": "Verfassungsgericht weist Kommunen-Klage gegen Angehörigen-Entlastungsgesetz ab – außerdem: Umfrage zu Social Media, Stromsparcheck",
+     "text": "Das Bundesverfassungsgericht hat die Verfassungsbeschwerde von sieben nordrhein-westfälischen Kommunen gegen das Angehörigen-Entlastungsgesetz zurückgewiesen, wie die LTO-Presseschau berichtet. Seit 2020 müssen Kinder oder Eltern erst ab 100.000 Euro Jahreseinkommen für Pflegekosten von Angehörigen aufkommen; die Mehrkosten tragen die Sozialhilfeträger. Das Gericht sah die kommunale Selbstverwaltung nicht verletzt, weil die Hilfe zur Pflege den Kommunen durch Landesrecht zugewiesen ist. Außerdem: In einer Umfrage für das Institut der deutschen Wirtschaft unter mehr als 5.400 Erwachsenen befürworten 81 % ein Social-Media-Verbot für unter 13-Jährige. Umweltminister Schneider will den „Stromsparcheck“ für Haushalte mit geringem Einkommen von 110 auf 160 Beratungsstellen ausbauen.",
+     "source": "LTO (Presseschau: BVerfG), 23.12.",
+     "url": "https://www.lto.de/recht/presseschau/p/presseschau-23-12-2026-pruefung-afd-verbot-entlastungsgesetz-pflege-bverfg-maradona-tod-urteil?r=rss"
     }
    ]
   },
@@ -73,32 +73,32 @@
    "title": "Berlin",
    "items": [
     {
-     "tag": "Justiz · Adlershof · Strommast-Anschlag",
-     "title": "Landgericht: Durchsuchungen nach Strommast-Anschlag von Adlershof waren rechtswidrig",
-     "text": "Das Landgericht Berlin I hat mehrere Durchsuchungen und die Entnahme von Körperzellen bei den vier Beschuldigten für rechtswidrig erklärt, wie eine Gerichtssprecherin bestätigte. Das Gericht bemängelte formale Fehler und sah keinen Anfangsverdacht. Bei dem Brandanschlag am 9. September 2025 waren Hochspannungskabel zum Technologiepark Adlershof zerstört worden; zunächst waren rund 50.000 Kunden ohne Strom, der Schaden für Unternehmen wird auf 30 bis 70 Mio. Euro geschätzt.",
-     "source": "Tagesspiegel/dpa (Strommast-Anschlag, 16:23 Uhr), 22.12.",
-     "url": "https://www.tagesspiegel.de/berlin/dpa-justiz-durchsuchungen-nach-berliner-strommast-anschlag-rechtswidrig-16446337.html"
-    },
-    {
      "tag": "Moabit · Polizei · Raubüberfall",
-     "title": "Moabit: Nach Überfall auf Geldtransporter sind die Täter nach letztem Stand flüchtig",
-     "text": "Am Dienstag gegen 11:35 Uhr überfielen Unbekannte in der Stromstraße am Schultheiß-Quartier einen Geldtransporter, dessen Mitarbeiter gerade Geldkassetten ausluden; laut Polizei fielen Schüsse, außerdem wurde Pfefferspray versprüht, ein Mitarbeiter wurde leicht verletzt. Die Täter flüchteten in einem beim Überfall beschädigten weißen Mercedes. Nach dem letzten veröffentlichten Stand vom Dienstagnachmittag sind sie nicht gefasst, das Auto ist nicht gefunden, zur Beute macht die Polizei keine Angaben; sie bittet um Zeugenhinweise.",
-     "source": "t-online (Täter auf der Flucht, Stand 15:59 Uhr), 22.12.",
-     "url": "https://berlin.t-online.de/region/berlin/id_101589168/geldtransporter-ueberfall-in-berlin-moabit-taeter-auf-der-flucht.html"
+     "title": "Moabit: Täter nach Überfall auf Geldtransporter weiter auf der Flucht",
+     "text": "Auch am Mittwochmorgen war nach dem Überfall vom Dienstag gegen 11:35 Uhr in der Stromstraße niemand festgenommen. Unbekannte waren mit einem Auto neben den Geldtransporter gefahren, dessen Mitarbeiter gerade Geldkassetten verluden; mindestens ein Schuss soll gefallen sein, außerdem wurde Reizgas eingesetzt, ein Mitarbeiter wurde leicht verletzt. Die Täter flüchteten mit Beute, zu deren Art und Höhe die Polizei nichts sagt; auch die Zahl der Verdächtigen ist offen. Gesucht wird stadtweit nach einem bei der Tat beschädigten weißen Mercedes, die Polizei bittet um Hinweise.",
+     "source": "Tagesspiegel/dpa (Angreifer noch nicht gefasst, 08:18 Uhr), 23.12.",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-kriminalitat-geldtransporter-uberfall-angreifer-noch-nicht-gefasst-16447603.html"
     },
     {
-     "tag": "Friedrichshain · Rigaer Straße · Polizei",
-     "title": "Rigaer Straße 94: Abschnitt bleibt gesperrt – Polizeigewerkschaft fordert nach 27 Festnahmen politische Rückendeckung",
-     "text": "Der Straßenabschnitt beiderseits des Hauses bleibt laut Berliner Zeitung abgesperrt, nur Anwohner dürfen hinein; am Rand harrt ein Protestlager mit etwa einem Dutzend Menschen aus. Am Montagabend hatte die Polizei nach Aufrufen, gewaltsam in den abgesperrten Bereich einzudringen, 27 Menschen festgenommen, vier Einsatzkräfte wurden verletzt. GdP-Landeschef Stephan Weh verlangte am Dienstag klare politische Rückendeckung. Neuere Meldungen lagen bis zum Redaktionsstand nicht vor.",
-     "source": "Berliner Zeitung (Lage an den Sperren, 17:01 Uhr), 22.12.",
-     "url": "https://www.berliner-zeitung.de/article/nach-der-schlacht-duerfen-die-strassensperren-an-der-rigaer-strasse-passiert-werden-10728324"
+     "tag": "S-Bahn · Ringbahn · Störung",
+     "title": "S-Bahn: Nach Gegenständen im Gleis in Jungfernheide noch Verspätungen auf dem Ring möglich",
+     "text": "Wegen Gegenständen im Gleis am Bahnhof Jungfernheide war der Zugverkehr am Morgen zwischen Westend und Beusselstraße unterbrochen. Nach dem Stand von 07:50 Uhr sind die Gegenstände beseitigt, auf den Ringbahnlinien S41 und S42 kann es aber noch zu Verspätungen und Ausfällen kommen. Die S85 fuhr nur zwischen Flughafen BER und Waidmannslust; zwischen Waidmannslust und Frohnau sollten Fahrgäste die S1 nutzen. Ob die Einschränkungen inzwischen aufgehoben sind, ging aus den Meldungen bis zum Redaktionsstand nicht hervor.",
+     "source": "Berliner Zeitung (S-Bahn-Störung, Update 07:50 Uhr), 23.12.",
+     "url": "https://www.berliner-zeitung.de/article/berliner-s-bahn-stoerung-zwischen-westend-und-beusselstrasse-10729806"
     },
     {
      "tag": "Verkehr · Ferienbeginn · Köpenick",
      "title": "Ferienbeginn und Union-Weihnachtssingen: Heute voller auf den Straßen – Staus in Köpenick ab 16:30 Uhr",
-     "text": "In Berlin und Brandenburg beginnen heute die Weihnachtsferien; die Verkehrsinformationszentrale rechnet mit mehr Reiseverkehr, Engstellen sind Baustellen auf der A100 (Höhe Detmolder Straße sowie zwischen Dreieck Funkturm und Spandauer Damm), der A115 zwischen Spanischer Allee und Dreilinden und der A10. In der Alten Försterei findet am Abend das ausverkaufte Weihnachtssingen des 1. FC Union mit 28.500 Fans statt (Einlass 17 Uhr, Beginn 19 Uhr, Ende 21 Uhr); ab 16:30 Uhr drohen Staus auf der Bahnhofstraße, der Spindlersfelder Straße und An der Wuhlheide. Wegen Bauarbeiten in der Altstadt Köpenick fahren zwischen Schloßplatz und S-Bahnhof Köpenick Ersatzbusse statt der Straßenbahnlinien 27, 61, 62, 63, 67 und 68. An Heiligabend gilt bei der S-Bahn bis etwa 17 Uhr der Samstagsfahrplan, danach ein 20-Minuten-Takt.",
+     "text": "In Berlin und Brandenburg beginnen heute die Weihnachtsferien; die Verkehrsinformationszentrale rechnet mit mehr Reiseverkehr, Engstellen sind Baustellen auf der A100, der A115 zwischen Spanischer Allee und Dreilinden und der A10. In der Alten Försterei findet am Abend das ausverkaufte Weihnachtssingen des 1. FC Union mit 28.500 Fans statt (Einlass 17 Uhr, Beginn 19 Uhr, Ende 21 Uhr); ab 16:30 Uhr drohen Staus auf der Bahnhofstraße, der Spindlersfelder Straße und An der Wuhlheide. Wegen Bauarbeiten in der Altstadt Köpenick fahren zwischen Schloßplatz und S-Bahnhof Köpenick Ersatzbusse statt der Straßenbahnlinien 27, 61, 62, 63, 67 und 68. An Heiligabend gilt bei der S-Bahn bis etwa 17 Uhr der Samstagsfahrplan, danach ein 20-Minuten-Takt.",
      "source": "Berliner Kurier (Weihnachtssingen, Verkehr, 19:30 Uhr), 22.12.",
      "url": "https://www.berliner-kurier.de/article/union-weihnachtssingen-berlin-koepenick-stau-verkehr-10729000"
+    },
+    {
+     "tag": "Justiz · Adlershof · Rigaer Straße",
+     "title": "Landgericht: Durchsuchungen nach Strommast-Anschlag von Adlershof waren rechtswidrig – Rigaer Straße weiter abgesperrt",
+     "text": "Das Landgericht Berlin I hat mehrere Durchsuchungen und die Entnahme von Körperzellen bei den vier Beschuldigten für rechtswidrig erklärt; es bemängelte formale Fehler und sah keinen Anfangsverdacht. Bei dem Brandanschlag am 9. September 2025 waren Hochspannungskabel zum Technologiepark Adlershof zerstört worden, zunächst waren rund 50.000 Kunden ohne Strom. An der Rigaer Straße 94 in Friedrichshain hat die Polizei die Absperrung nach Angaben von Bewohnern bis 5. Januar verlängert, hinein kommt nur, wer sich ausweist; am Montagabend waren dort 27 Menschen festgenommen und vier Einsatzkräfte verletzt worden.",
+     "source": "Tagesspiegel/dpa (Strommast-Anschlag, 16:23 Uhr), 22.12.",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-justiz-durchsuchungen-nach-berliner-strommast-anschlag-rechtswidrig-16446337.html"
     }
    ]
   },
@@ -108,37 +108,37 @@
    "items": [
     {
      "tag": "Ukraine · Russland",
-     "title": "Russland greift Kiew eine Nacht vor der Feuerpause mit ballistischen Raketen an",
-     "text": "In Kiew wurden am Dienstagabend laut der Agentur Unian etwa 15 Einschläge gezählt; Bürgermeister Klitschko meldete Treffer an Infrastrukturanlagen und ein beschädigtes neunstöckiges Wohnhaus, in mehreren Stadtteilen fielen Strom und Wasser aus. In Kiew starb mindestens ein Mensch, fünf wurden verletzt; in Saporischschja wurden nach Angaben des Zivilschutzes bei Angriffen mit Gleitbomben mindestens sechs Menschen getötet und neun verletzt. Der Kreml hatte am Dienstag bekräftigt, an der 48-stündigen Feuerpause festzuhalten, die am 24. Dezember um 00:01 Uhr Moskauer Zeit (heute 22:01 Uhr MEZ) beginnen soll. Präsident Selenskyj kündigte nach einem Telefonat mit Trump die baldige Lieferung von Abfangraketen an; Nato-Generalsekretär Rutte begrüßte die Feuerpausen, Außenminister Wadephul bezweifelt baldige ernsthafte Verhandlungen.",
-     "source": "Tagesspiegel (Ukraine-Liveblog, Stand 23:13 Uhr), 22.12.",
-     "url": "https://www.tagesspiegel.de/internationales/liveblog/eine-nacht-vor-der-geplanten-waffenruhe-heftige-raketenangriffe-auf-kyjiw--etwa-15-einschlage-gezahlt-16206302.html"
+     "title": "Vor der Feuerpause: Mindestens acht Tote bei russischen Angriffen auf Kiew und Saporischschja",
+     "text": "Wenige Stunden vor der ersten von drei zweitägigen Feuerpausen griff Russland Kiew am späten Dienstagabend mit ballistischen Raketen an; die Agentur Unian zählte etwa 15 Einschläge, später folgte eine weitere Angriffswelle. Die Behörden meldeten in Kiew mindestens zwei Tote und 18 Verletzte, in mehreren Stadtteilen fielen Strom und Wasser aus. In Saporischschja starben bei fast dreistündigen Angriffen mindestens sechs Menschen; Präsident Selenskyj warf Moskau vor, die Stadt teilen und alle Brücken zerstören zu wollen. Russlands Verteidigungsministerium meldete seinerseits den Abschuss von mehr als 850 ukrainischen Drohnen, was sich nicht überprüfen lässt. Die von den USA vermittelte Feuerpause soll am 24. Dezember um 00:01 Uhr Moskauer Zeit beginnen (heute 22:01 Uhr MEZ); Außenminister Wadephul bezweifelt baldige ernsthafte Verhandlungen.",
+     "source": "ZDFheute (Tote vor Feuerpause, 09:31 Uhr), 23.12.",
+     "url": "https://zdfheute.de/politik/ausland/angriffe-weihnachten-waffenruhe-ukraine-krieg-russland-100.html"
     },
     {
      "tag": "Israel · USA · Iran",
      "title": "Trump nach erstem Treffen mit Eisenkot: kein konkreter Plan für neue Angriffe auf Iran",
-     "text": "US-Präsident Trump hat Israels Ministerpräsidenten Gadi Eisenkot am Dienstag erstmals persönlich in Mar-a-Lago empfangen. Er sagte, es gebe keinen konkreten Plan für ein erneutes militärisches Vorgehen gegen Iran, man warte ab. Ein Vorgehen Israels gegen die Hamas würde er unterstützen, weil diese ihre Waffen nicht niederlege – die Entscheidung liege bei Eisenkot. Vereinbarungen oder Beschlüsse wurden nicht gemeldet.",
+     "text": "US-Präsident Trump hat Israels Ministerpräsidenten Gadi Eisenkot am Dienstag erstmals persönlich in Mar-a-Lago empfangen. Er sagte, es gebe keinen konkreten Plan für ein erneutes militärisches Vorgehen gegen Iran, man warte ab; dem Land gehe es wirtschaftlich und militärisch schlecht. Ein Vorgehen Israels gegen die Hamas würde er unterstützen – die Entscheidung liege bei Eisenkot. Vereinbarungen oder Beschlüsse wurden nicht gemeldet.",
      "source": "ORF (Trump und Eisenkot, 01:25 Uhr), 23.12.",
      "url": "https://orf.at/stories/3451819"
     },
     {
      "tag": "USA · Exportkontrollen · KI-Chips",
-     "title": "Chip-Exportkontrollen: Trump lässt Unterschrift offen – Asiens Börsen uneinheitlich",
-     "text": "Nach den einstimmigen Voten von Senat und Repräsentantenhaus sagte Trump am Dienstag auf die Frage, ob er das Gesetzespaket unterschreibe, das werde man sehen, er prüfe es gerade; dem Wall Street Journal nannte er Vorbehalte, weil das Gesetz die Kurse von Chipherstellern drücken könne. Am Mittwoch fiel der Nikkei um knapp 1 %, Taiwans Leitindex um 2,8 % (TSMC −3 %); der Hang Seng stieg um 2,6 %, weil Anleger in den Kontrollen einen Schub für Chinas eigene Chipindustrie sehen. An der Wall Street hatten Halbleiterindex und Nvidia am Dienstag je rund 4,6 % verloren. Nvidia-Chef Jensen Huang erklärte laut ZDF, das Unternehmen habe einen schriftlichen Nachfolgeplan.",
+     "title": "Chip-Exportkontrollen: Trump lässt Unterschrift weiter offen – China kündigt Reaktion an",
+     "text": "Nach den einstimmigen Voten von Senat und Repräsentantenhaus sagte Trump auf die Frage nach seiner Unterschrift, das werde man sehen; dem Wall Street Journal nannte er Vorbehalte, laut Politico sorgt er sich um den Handel mit China. Peking hat nach dem Marktüberblick von Newsquawk eine Reaktion angekündigt, falls das Paket Gesetz wird. Nvidia verlor am Dienstag 4,6 % auf 134,93 $; die Ratingagentur S&P stufte das Unternehmen laut Newsquawk auf AA- mit negativem Ausblick herab. In Asien gaben am Mittwoch vor allem Chipwerte in Tokio und Taipeh nach, der Hang Seng stieg um 2,6 %.",
      "source": "ABC News (Trump zur Unterschrift), 22.12.",
      "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
     },
     {
      "tag": "Iran · Golf · Schifffahrt",
-     "title": "Straße von Hormus: Erneut Tanker getroffen – Ölpreis bleibt nahe den jüngsten Hochs",
-     "text": "Nahe der Straße von Hormus wurde am Dienstagmorgen ein Flüssiggastanker von einem Geschoss getroffen, wie die britische Behörde UKMTO mitteilte; das Feuer an Bord wurde gelöscht. Die iranische Revolutionsgarde erklärte, ein US-Patriot-System auf dem Stützpunkt Ali al-Salem in Kuwait beschossen zu haben; Kuwait meldete den Einsatz der Luftabwehr und laut AP weder Opfer noch Schäden. Öl verteuerte sich am Dienstag um mehr als 3 % und hielt sich am Mittwoch nahe den jüngsten Hochs.",
-     "source": "dpa-AFX via Ariva (Angriffe in der Straße von Hormus, 16:15 Uhr), 22.12.",
-     "url": "https://www.ariva.de/news/roundup-behoerde-wieder-angriff-in-strasse-von-hormus-12249672"
+     "title": "Straße von Hormus: Weitere Tankerbrände gemeldet – Ölpreis gibt am Mittwoch nach",
+     "text": "Nach dem Treffer auf einen Flüssiggastanker am Dienstag meldete Irans Marine laut Newsquawk weitere Tankerbrände östlich der Straße von Hormus nach Minentreffern, einen davon am frühen Mittwoch. Die iranische Revolutionsgarde erklärte, ein US-Patriot-System auf dem Stützpunkt Ali al-Salem in Kuwait beschossen zu haben; Kuwait meldete den Einsatz der Luftabwehr und laut AP weder Opfer noch Schäden. Brent-Öl gab am frühen Mittwoch um 1,8 % auf 92,20 $ nach, nachdem es am Dienstag um 3,7 % gestiegen war; private Lagerdaten zeigten einen Aufbau der US-Rohölbestände um 2,5 Mio. Barrel.",
+     "source": "Newsquawk via StockNow (Marktüberblick Europa), 23.12.",
+     "url": "https://stocknow.ai/en/breaking-news/t9shc5ktof7kytk7v80sc1ee/newsquawk-daily-european-opening-news-23rd-december-2026"
     },
     {
-     "tag": "Kurz gemeldet · Peru · USA · Raumfahrt",
-     "title": "Kurz gemeldet: 23 Tote bei Schlammlawine in Peru – Clint Eastwood gestorben – SpaceX fängt beide Starship-Stufen",
-     "text": "In Peru riss eine Schlammlawine zwei Busse und mehrere Autos von einer Straße; mindestens 23 Menschen starben, etwa 38 wurden verletzt. Der Schauspieler und Regisseur Clint Eastwood ist nach Angaben seiner Sprecherin im Alter von 96 Jahren auf seiner Ranch in Kalifornien eines natürlichen Todes gestorben. SpaceX hat erstmals beide Stufen des Starship wieder eingefangen, die Oberstufe nach rund 24 Stunden in der Umlaufbahn.",
-     "source": "ZDFheute (Newsticker, Stand 06:10 Uhr), 23.12.",
+     "tag": "Kurz gemeldet · Bolivien · Argentinien · USA",
+     "title": "Kurz gemeldet: 35 Bergleute in Bolivien eingeschlossen – Schuldsprüche im Maradona-Prozess – Clint Eastwood gestorben",
+     "text": "In Bolivien sind nach Überschwemmungen 35 Bergleute in einer Goldmine in Mapiri im Departamento La Paz eingeschlossen; in der Region starben sechs Menschen. In San Isidro in Argentinien wurden alle sechs Angeklagten aus dem medizinischen Team von Diego Maradona wegen fahrlässiger Tötung verurteilt. Der Schauspieler und Regisseur Clint Eastwood ist nach Angaben seiner Sprecherin im Alter von 96 Jahren auf seiner Ranch in Kalifornien eines natürlichen Todes gestorben.",
+     "source": "ZDFheute (Newsticker: Bolivien, 07:09 Uhr), 23.12.",
      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     }
    ]
@@ -149,54 +149,54 @@
    "items": [
     {
      "tag": "Markt · Kurse · ETF-Flüsse",
-     "title": "Bitcoin steigt bis auf 49.580 $ und fällt auf rund 47.000 $ zurück – ETF-Abflüsse halten an",
-     "text": "Bitcoin erreichte in den ersten Stunden der Asien-Sitzung 49.580 $, den höchsten Stand seit Anfang Dezember, und notierte um 05:03 Uhr MEZ bei 46.998 $ (+2,6 % in 24 Stunden, CoinGecko); Ether stand um 04:26 Uhr MEZ bei 1.517 $ (+0,9 %). Investing.com bringt den Anstieg mit vorläufigen Kryptografie-Notizen in Verbindung, die das KI-Unternehmen Anthropic auf GitHub veröffentlicht hat und die unter anderem einen Vorschlag für ein gegen Quantencomputer geschütztes Bitcoin-Transaktionsformat untersuchen. Laut CoinGlass wurden binnen vier Stunden Wetten auf fallende Kurse über rund 340 Mio. $ aufgelöst. Aus den US-Spot-Bitcoin-ETFs flossen laut Farside am Dienstag netto 85,6 Mio. $ ab, nach 216,6 Mio. $ am Montag; der Fear-&-Greed-Index steht laut KuCoin bei 10 („extreme Angst“).",
-     "source": "CoinGecko (Bitcoin-Kurs, Stand 05:03 MEZ), 23.12.",
-     "url": "https://www.coingecko.com/coins/bitcoin",
-     "impact": "Der Anstieg wurde zum Teil durch aufgelöste Short-Positionen getrieben und ist bereits wieder abgebröckelt; die 50.000-$-Marke wurde nicht erreicht. Die ETF-Abflüsse im Dezember gehen weiter, institutionelle Nachfrage stützt den Kurs also bislang nicht. In der verkürzten Weihnachtswoche ist die Liquidität dünn, Ausschläge können in beide Richtungen größer ausfallen."
+     "title": "Bitcoin hält sich nach Sprung bis knapp 49.600 $ bei rund 47.200 $ – ETF-Abflüsse kleiner, aber anhaltend",
+     "text": "Bitcoin war am Dienstag von rund 45.000 $ bis knapp 49.600 $ gestiegen und notierte am Mittwochvormittag bei rund 47.270 $ (Yahoo Finance, ca. 10:20 Uhr MEZ; +4,3 % in 24 Stunden), gegenüber dem Vortagesschluss ein Minus von etwa 1,5 %. Ether stand um 10:25 Uhr MEZ bei 1.520 $ (+3,0 %, CoinGecko). Binnen 24 Stunden wurden laut finanzen.net Bitcoin-Terminpositionen über rund 301 Mio. $ zwangsweise aufgelöst, davon etwa 252 Mio. $ Wetten auf fallende Kurse. Zeitlich fiel der Sprung mit Forschungsnotizen von Anthropic zu einem gegen Quantencomputer geschützten Bitcoin-Format zusammen; ob sie der Auslöser waren, ist offen. Aus den US-Spot-Bitcoin-ETFs flossen laut Farside am Dienstag netto 77,3 Mio. $ ab (Montag: 216,6 Mio. $), im Dezember bisher rund 2 Mrd. $; die Ether-ETFs verloren 32,5 Mio. $. Der Fear-&-Greed-Index fiel von 12 auf 10 („extreme Angst“).",
+     "source": "finanzen.net (Kryptomarkt, 10:15 Uhr), 23.12.",
+     "url": "https://www.finanzen.net/nachricht/devisen/kryptomarkt-bitcoin-faellt-nach-kurssprung-auf-47-000-us-dollar-zurueck-pce-daten-im-fokus-00-16130651",
+     "impact": "Der Anstieg ging zu einem guten Teil auf aufgelöste Short-Positionen zurück und hat die 50.000-$-Marke nicht erreicht. Die ETF-Abflüsse sind kleiner geworden, halten aber an – institutionelle Nachfrage stützt den Kurs bislang nicht. Analysten nennen Widerstand bei 48.000–50.000 $ und Unterstützung bei 44.000–45.000 $; im dünnen Feiertagshandel können Ausschläge größer ausfallen."
     },
     {
      "tag": "Tech · Chipwerte · Futures",
-     "title": "Nasdaq-100-Futures 0,7 % im Minus – Trump unentschieden beim Chip-Gesetz",
-     "text": "Der Nasdaq Composite hatte am Dienstag 1,1 % tiefer bei 24.745,98 Punkten geschlossen, der S&P 500 0,4 % tiefer bei 7.318,07 Punkten; Halbleiterindex und Nvidia verloren je rund 4,6 %. Am Mittwochmorgen lagen die Nasdaq-100-Futures um 03:38 Uhr MEZ weitere 0,7 % im Minus, in Asien gaben vor allem Chipwerte in Tokio und Taipeh nach. Trump ließ offen, ob er die vom Kongress einstimmig beschlossenen Exportkontrollen unterschreibt.",
-     "source": "Investing.com via Yahoo Finance (Asiens Börsen, Futures), 23.12.",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-mixed-traders-weigh-033829522.html",
-     "impact": "Bitcoin hat sich in den vergangenen 24 Stunden vom schwachen Tech-Sektor abgekoppelt, was selten lange anhält. Eine Unterschrift oder ein Veto Trumps könnte die Chipwerte und damit die Risikostimmung insgesamt kurzfristig bewegen. Schwache Futures sprechen für einen vorsichtigen US-Handelsstart."
+     "title": "US-Futures am Vormittag kaum verändert – Chip-Gesetz und Nvidia-Herabstufung belasten Tech",
+     "text": "Die Futures auf den S&P 500 lagen am Vormittag 0,1 % im Plus, die auf den Dow 0,3 %, die Nasdaq-100-Futures notierten unverändert (Yahoo Finance, ca. 10:20 Uhr MEZ). Am Dienstag hatte der Nasdaq 100 laut Newsquawk 1,3 % auf 27.528 Punkte verloren, der S&P 500 knapp 0,5 % auf 7.315 Punkte. Nvidia fiel um 4,6 % auf 134,93 $, S&P senkte laut Newsquawk die Bonitätsnote auf AA- mit negativem Ausblick. Trump ließ weiter offen, ob er die vom Kongress beschlossenen Exportkontrollen unterschreibt. Die Futures auf den Euro Stoxx 50 lagen 0,6 % im Plus.",
+     "source": "Yahoo Finance (Liveblog, Futures), 23.12.",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+     "impact": "Die Stabilisierung der Tech-Futures nimmt etwas Druck von Risikoanlagen, nachdem sich Bitcoin am Dienstag vom schwachen Chipsektor abgekoppelt hatte. Eine Unterschrift oder ein Veto Trumps kann die Chipwerte und damit die Risikostimmung kurzfristig bewegen. Die Richtung für den US-Handel dürften aber die PCE-Daten um 14:30 Uhr vorgeben."
     },
     {
      "tag": "Makro · Inflation · Renditen",
-     "title": "Vor den PCE-Daten: US-Renditen über 5 %, Öl teurer, Verbrauchervertrauen eingebrochen",
-     "text": "Um 14:30 Uhr MEZ kommen der PCE-Preisindex für November, das von der Fed bevorzugte Inflationsmaß, und die dritte Schätzung zum US-Bruttoinlandsprodukt im dritten Quartal. Die Rendite zehnjähriger US-Staatsanleihen liegt weiter über 5 %; Brent-Öl schloss am Dienstag 3,7 % höher bei 93,90 $ und verbuchte laut KuCoin die erste Serie von fünf Gewinntagen seit über drei Monaten. Der Index des Conference Board für das Verbrauchervertrauen war im Dezember um 10,2 auf 92,2 Punkte gefallen.",
-     "source": "KuCoin (Marktbericht: Renditen, Öl), 23.12.",
-     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026",
-     "impact": "Hohe Renditen und teureres Öl sprechen gegen rasche Zinssenkungen und belasten Risikoanlagen grundsätzlich. Fällt der PCE-Wert höher aus als erwartet, dürfte die für Januar eingepreiste Zinserhöhung als sicher gelten; ein niedrigerer Wert würde Druck nehmen. Wegen des dünnen Feiertagshandels kann die Reaktion stärker ausfallen als üblich."
+     "title": "PCE-Daten um 14:30 Uhr: Kernrate von 3,3 % erwartet – Zinserhöhung im Januar zu 83 % eingepreist",
+     "text": "Um 14:30 Uhr MEZ kommen der PCE-Preisindex für November, das von der Fed bevorzugte Inflationsmaß, und die dritte Schätzung zum US-Bruttoinlandsprodukt im dritten Quartal (erwartet +4,3 % annualisiert). Für die PCE-Kernrate rechnen Ökonomen mit +0,2 % zum Vormonat nach +0,3 % und mit 3,3 % zum Vorjahr; die Gesamtrate lag im Oktober bei 3,8 %. Die Rendite zehnjähriger US-Staatsanleihen liegt bei rund 5,0 %, CME FedWatch zeigt laut Yahoo Finance eine Wahrscheinlichkeit von 82,7 % für eine weitere Zinserhöhung im Januar. Brent-Öl gab am frühen Mittwoch auf 92,20 $ nach. Der Index des Conference Board für das Verbrauchervertrauen war im Dezember um 10,2 auf 92,2 Punkte gefallen, erwartet worden waren 102.",
+     "source": "Yahoo Finance (Liveblog: Erwartungen, FedWatch), 23.12.",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+     "impact": "Fällt der PCE-Wert höher aus als erwartet, dürfte die für Januar eingepreiste Zinserhöhung als sicher gelten, was Risikoanlagen belastet; ein niedrigerer Wert würde Druck nehmen. Hohe Renditen sprechen grundsätzlich gegen rasche Lockerung. Wegen des dünnen Feiertagshandels kann die Reaktion stärker ausfallen als üblich."
     },
     {
-     "tag": "Regulierung · USA · Stablecoins",
-     "title": "Prognosemärkte: Kongress verbietet Wetten auf Krieg und Attentate, CFTC verklagt Kalifornien",
-     "text": "Der US-Kongress hat den sogenannten DEATH BETS Act verabschiedet, der Kontrakte auf Krieg, Terrorismus, Attentate und US-Militäroperationen einschränkt; Trumps Unterschrift steht aus. Die Aufsichtsbehörde CFTC verklagt zugleich Kalifornien wegen dessen Verbots von Ereigniskontrakten auf der Plattform Kalshi. Südkorea plant für 2027 eine zweite Stufe seines Digital-Asset-Gesetzes, die Stablecoins regelt; Ecuadors Nationalversammlung billigte einen Reformentwurf, der Stablecoins in das Zahlungssystem einbezieht. In den USA tritt am 18. Januar der GENIUS Act in Kraft.",
-     "source": "KuCoin (Marktbericht: Regulierung), 23.12.",
-     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-23-2026",
-     "impact": "Die Regeln für Prognosemärkte, die teils über Krypto-Infrastruktur laufen, werden in den USA gerade zwischen Bund und Bundesstaaten ausgefochten. Stablecoin-Gesetze in weiteren Ländern erweitern den regulierten Rahmen für Dollar-Token. Für die Kurse ist beides kurzfristig zweitrangig."
+     "tag": "Regulierung · USA · CFTC",
+     "title": "CFTC will Regeln für gehebelten Kryptohandel ohne neues Gesetz schaffen – Prognosemärkte unter Druck",
+     "text": "CFTC-Chef Michael Selig erklärte am Dienstag, die Behörde arbeite auf Grundlage bestehender Befugnisse an Bundesregeln für den Kryptohandel von Privatanlegern mit Hebel, Margin oder Finanzierung, weil der Kongress kein umfassendes Marktstrukturgesetz verabschiedet hat. Vorgesehen sind Vorgaben zu Registrierung, Kundenschutz und Marktaufsicht; die Kommentarfrist zu einer ersten Konsultation endete am 14. Dezember, einen Termin für einen Regelentwurf gibt es nicht. Daneben hat der Kongress den sogenannten DEATH BETS Act verabschiedet, der Wetten auf Krieg, Terror und Attentate auf Prognosemärkten einschränkt; Trumps Unterschrift steht aus. Am 18. Januar tritt in den USA der GENIUS Act für Stablecoins in Kraft.",
+     "source": "TechBullion (CFTC, Krypto-Regeln), 23.12.",
+     "url": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/",
+     "impact": "Die CFTC würde damit einen Teil der Lücke füllen, die das ausgebliebene Marktstrukturgesetz hinterlässt; für US-Handelsplätze mit Hebelprodukten bedeutet das absehbar Registrierungspflichten. Bis zu einem konkreten Entwurf bleibt das ohne unmittelbare Folgen. Für die Kurse ist das Thema kurzfristig zweitrangig."
     },
     {
      "tag": "Termin",
      "title": "Mi: PCE-Daten, letzter Handelstag in Frankfurt, Ferienbeginn, Union-Weihnachtssingen",
-     "text": "Um 14:30 Uhr MEZ kommen der US-PCE-Preisindex für November (erwartet 3,7 %, Kernrate 3,3 %) und die dritte Schätzung zum US-Bruttoinlandsprodukt im dritten Quartal. An der Frankfurter Börse ist es der letzte Handelstag vor Weihnachten. In Berlin und Brandenburg beginnen die Weihnachtsferien; um 19 Uhr startet das Union-Weihnachtssingen in der Alten Försterei, Staus in Köpenick ab 16:30 Uhr. Um 22:01 Uhr MEZ soll die erste 48-stündige Feuerpause in der Ukraine beginnen.",
+     "text": "Um 14:30 Uhr MEZ kommen der US-PCE-Preisindex für November (Kernrate erwartet 3,3 %), die dritte Schätzung zum US-Bruttoinlandsprodukt im dritten Quartal sowie Einkommen und Ausgaben der Verbraucher. An der Frankfurter Börse ist es der letzte Handelstag vor Weihnachten. In Berlin und Brandenburg beginnen die Weihnachtsferien; um 19 Uhr startet das Union-Weihnachtssingen in der Alten Försterei, Staus in Köpenick ab 16:30 Uhr. Um 22:01 Uhr MEZ soll die erste 48-stündige Feuerpause in der Ukraine beginnen.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
      "title": "24.–25.12.: Feuerpause, verkürzter US-Handel, Optionsverfall",
-     "text": "Die Feuerpause in der Ukraine gilt ab 24. Dezember, 00:01 Uhr Moskauer Zeit, für 48 Stunden. Am 24. Dezember um 14:30 Uhr MEZ folgen die US-Erstanträge auf Arbeitslosenhilfe, die US-Börsen schließen um 19 Uhr MEZ und bleiben am 25. Dezember geschlossen. Am 25. Dezember verfallen laut Investing.com Bitcoin-Optionen im Wert von rund 12 Mrd. $.",
+     "text": "Die Feuerpause in der Ukraine gilt ab 24. Dezember, 00:01 Uhr Moskauer Zeit, für 48 Stunden. Am 24. Dezember um 14:30 Uhr MEZ folgen die US-Erstanträge auf Arbeitslosenhilfe, die US-Börsen schließen um 19 Uhr MEZ und bleiben am 25. Dezember geschlossen. Am 25. Dezember um 09:00 Uhr MEZ verfallen auf Deribit Bitcoin-Optionen über rund 203.700 BTC im Nominalwert von etwa 9,3 bis 9,6 Mrd. $ (Aktiencheck, finanzen.net).",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
-     "title": "ab 31.12.: Guterres, Friedenspflicht, Grenzkontrollen, US-Kongress, Koalitionsvertrag, GENIUS Act, Notenbanken, Commerzbank",
-     "text": "Am 31. Dezember enden die Amtszeit von UN-Generalsekretär Guterres und die Friedenspflicht bei VW und bei der BVG, weitere Feuerpausen in der Ukraine sind ab 31. Dezember und 6. Januar geplant; für Bitcoin entscheidet sich die Jahresbilanz. Ab 1. Januar gelten die flexibleren Grenzkontrollen. Am 3. Januar übernehmen die Demokraten die Mehrheit in beiden Kammern des US-Kongresses, am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden. Am 18. Januar tritt in den USA der GENIUS Act in Kraft, am 23. Januar planen DGB und Verdi Kundgebungen in Berlin, München und Dortmund. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar; ebenfalls am 4. Februar findet die außerordentliche Hauptversammlung der Commerzbank statt.",
+     "title": "ab 30.12.: Guterres, Friedenspflicht, Grenzkontrollen, US-Kongress, Koalitionsvertrag, GENIUS Act, Notenbanken, Bundespräsidentenwahl, Commerzbank",
+     "text": "Am 31. Dezember enden die Amtszeit von UN-Generalsekretär Guterres und die Friedenspflicht bei VW und bei der BVG, weitere Feuerpausen in der Ukraine sind zu Neujahr und zum orthodoxen Weihnachtsfest Anfang Januar geplant; für Bitcoin entscheidet sich die Jahresbilanz. Ab 1. Januar gelten die flexibleren Grenzkontrollen. Am 3. Januar übernehmen die Demokraten die Mehrheit in beiden Kammern des US-Kongresses, am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden. Am 18. Januar tritt in den USA der GENIUS Act in Kraft. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar. Am 30. Januar ist die Wahl des Bundespräsidenten geplant, am 4. Februar die außerordentliche Hauptversammlung der Commerzbank.",
      "source": "",
      "url": ""
     }

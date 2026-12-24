@@ -1,24 +1,24 @@
 {
   "date": "Donnerstag, 24. Dezember 2026",
-  "stand": "11:48",
+  "stand": "16:49",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "48.317 $",
-      "change": "+2,1 % in 24 h (Stand 24.12., 11:40 MEZ · CoinGecko (48.316,98 $) · 24-h-Spanne 46.148–48.296 $ · um 09:41 MEZ: 48.084 $ (finanzen.ch))",
+      "value": "49.335 $",
+      "change": "+6,5 % in 24 h (Stand 24.12., ca. 16:40 MEZ · CoinGecko (49.335,17 $) · 24-h-Spanne 46.272–49.807 $ · um 15:51 MEZ: 48.809 $ (finanzen.net) · CoinGecko-Zeitraumtabelle nennt abweichend +4,6 %)",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.568 $",
-      "change": "+3,4 % in 24 h (Stand 24.12., 11:40 MEZ · CoinGecko (1.568,19 $) · 24-h-Spanne 1.485–1.573 $)",
+      "value": "1.586 $",
+      "change": "+6,4 % in 24 h (Stand 24.12., ca. 16:40 MEZ · CoinGecko (1.586,18 $) · 24-h-Spanne 1.488–1.599 $ · CoinGecko-Zeitraumtabelle nennt abweichend +4,5 %)",
       "dir": "up"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "4,00–4,25 %",
-      "change": "+0,25 Punkte am 9.12. (CME FedWatch: rund 85 % Wahrscheinlichkeit für eine weitere Erhöhung im Januar · US-Rendite 10 Jahre 5,02 % zum Handelsschluss am 23.12. · EZB-Einlagensatz seit 17.12. bei 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
+      "change": "+0,25 Punkte am 9.12. (Rund 85 % Wahrscheinlichkeit für eine weitere Erhöhung im Januar · US-Rendite 10 Jahre 5,02 % zum Handelsschluss am 23.12. · EZB-Einlagensatz seit 17.12. bei 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
       "dir": "warn"
     },
     {
@@ -29,15 +29,29 @@
     }
   ],
   "brief": [
-    "Welt: Die Weihnachts-Feuerpause in der Ukraine gilt seit Mittwochabend; nach ukrainischen Angaben blieb es weitgehend ruhig, Russland meldet dagegen 346 ukrainische Verstöße. Merz, Macron, Tusk und die EU-Spitzen fordern eine durchgehende Waffenruhe bis 8. Januar. In der Straße von Hormus sind laut iranischer Armee vier weitere Tanker nach Minentreffern in Brand geraten (elf in zwei Tagen); Brent notiert am Vormittag dennoch bei rund 90,2 $.",
-    "Krypto und Märkte: Bitcoin stand um 11:40 Uhr MEZ bei 48.317 $ (+2,1 % in 24 Stunden), Ether bei 1.568 $ (+3,4 %). Die US-Spot-Bitcoin-ETFs verbuchten am Mittwoch erstmals seit zwei Tagen wieder Nettozuflüsse (19,8 Mio. $). Die US-PCE-Inflation von 3,8 % hält die Erwartung einer Fed-Zinserhöhung im Januar bei rund 85 %. Heute verkürzter US-Handel bis 19 Uhr MEZ, morgen großer Optionsverfall bei dünner Liquidität.",
-    "Deutschland und Berlin: DIHK-Präsident Adrian warnt vor einer „schleichenden Deindustrialisierung“ wegen hoher Energiekosten. Asylklagen dauern vor den Verwaltungsgerichten wieder länger, im Schnitt 15,5 Monate. In der Koalition findet die Kritik von Altbundespräsident Gauck an Kanzler Merz teils Zustimmung. In Berlin fahren BVG und S-Bahn heute nach Samstagsfahrplan, die S-Bahn ab etwa 17 Uhr nur noch alle 20 Minuten; die S26 entfällt dann."
+    "Welt: Die Weihnachts-Feuerpause in der Ukraine hält bislang weitgehend: Selenskyj meldet keine Raketen-, Gleitbomben- oder großen Drohnenangriffe, aber Beschuss in Frontnähe mit zivilen Toten; Moskau spricht von 346 ukrainischen Verstößen. Der Kreml sieht keine Gespräche über die von Kiew und den Europäern geforderte Verlängerung bis 8. Januar. In der Straße von Hormus zählt Iran elf brennende Schiffe in zwei Tagen; Trump nennt das Chip-Exportgesetz ein Risiko für einen „großen Handelskrieg“, seine Frist läuft am 1. Januar ab.",
+    "Krypto und Märkte: Bitcoin stand gegen 16:40 Uhr MEZ bei 49.335 $ (+6,5 % in 24 Stunden, Tageshoch 49.807 $), Ether bei 1.586 $ (+6,4 %). Die Wall Street legt im verkürzten Handel leicht zu, der Dow notiert über 50.400 Punkten. Glassnode beziffert die November-Abflüsse der US-Bitcoin-ETFs auf 99.200 BTC, den höchsten Wert seit dem Start. Morgen um 09:00 Uhr MEZ verfallen auf Deribit Bitcoin-Optionen über rund 10 Mrd. $; die US-Börsen schließen heute um 19 Uhr MEZ.",
+    "Deutschland und Berlin: Nach Altbundespräsident Gauck greift auch Ex-CSU-Chef Seehofer Kanzler Merz an und wirft ihm „Wortbrüche“ vor. Die Wirtschaftsweise Schnitzer hält einen Hausverkauf im Pflegefall für zumutbar und lehnt einen Deckel für Heim-Eigenanteile ab. In der Rigaer Straße 94 kontrolliert ein Sicherheitsdienst inzwischen bis zu 18 der 31 Wohnungen. Die Berliner S-Bahn fährt ab etwa 17 Uhr nur noch alle 20 Minuten, die S26 entfällt dann."
   ],
   "sections": [
     {
       "id": "deutschland",
       "title": "Deutschland",
       "items": [
+        {
+          "tag": "Bundespolitik · Union · Kanzler",
+          "title": "Nach Gauck nun Seehofer: Ex-CSU-Chef wirft Merz „Wortbrüche“ vor und verlangt „plausible Reformen“",
+          "text": "Der frühere bayerische Ministerpräsident und CSU-Chef Horst Seehofer hat Kanzler Friedrich Merz laut Tagesspiegel scharf kritisiert: Zusagen aus dem Wahlkampf in der Finanz- und Sozialpolitik seien nicht eingehalten worden, Ankündigungen allein reichten nicht. Auch die Vorschläge zur Rente hält er für unzureichend; die Distanz der etablierten Parteien zu den Bürgern habe die AfD gestärkt. CSU-Vize Manfred Weber forderte die schwarz-rote Koalition auf, sich „am Riemen zu reißen“. Am Wochenende hatte bereits Altbundespräsident Joachim Gauck der Regierung Führungsschwäche vorgehalten. Bundespräsident Steinmeier wirbt in seiner letzten Weihnachtsansprache, die am 25. Dezember ausgestrahlt wird, für Dankbarkeit und Zusammenhalt.",
+          "source": "Tagesspiegel (Seehofer-Kritik, 12:10 Uhr), 24.12.",
+          "url": "https://www.tagesspiegel.de/politik/ex-csu-chef-sieht-wortbruche-seehofer-rugt-merz-scharf-und-fordert-plausible-reformen-16451271.html"
+        },
+        {
+          "tag": "Sozialpolitik · Pflege · Rente",
+          "title": "Wirtschaftsweise Schnitzer: Hausverkauf im Pflegefall zumutbar – Deckel für Heim-Eigenanteile „nicht zu bezahlen“",
+          "text": "Monika Schnitzer, Vorsitzende des Sachverständigenrats, spricht sich für härtere Einschnitte in der Pflege aus: Die Pflegeversicherung sei kein Programm zum Schutz von Erben, der Verkauf des Eigenheims im Pflegefall zumutbar. Eine Deckelung der Eigenanteile für Heimplätze lehnt sie ab, den monatlichen Entlastungsbetrag der Pflegeversicherung will sie streichen. Zur Entlastung der Rentenkasse schlägt sie vor, die ausgeweitete Mütterrente und die Witwenrente abzuschaffen. Für das neue Jahr rechnet sie wegen gesetzlicher Änderungen mit deutlich höheren Spritpreisen.",
+          "source": "Tagesspiegel (Schnitzer zu Pflege und Rente, 12:31 Uhr), 24.12.",
+          "url": "https://www.tagesspiegel.de/politik/kein-programm-zum-erbenschutz-wirtschaftsweise-schnitzer-halt-hausverkauf-im-pflegefall-fur-zumutbar-16451433.html"
+        },
         {
           "tag": "Wirtschaft · Energiekosten · Standort",
           "title": "DIHK-Präsident Adrian warnt vor „schleichender Deindustrialisierung“ – Gaspreise sechsmal so hoch wie in den USA",
@@ -46,25 +60,11 @@
           "url": "https://de.nachrichten.yahoo.com/dihk-hohe-energiekosten-sorgen-f%C3%BCr-033007046.html"
         },
         {
-          "tag": "Bundespolitik · Koalition · Bundespräsident",
-          "title": "Gauck-Kritik an Merz findet in der Koalition teils Zustimmung – Steinmeier wirbt in letzter Weihnachtsansprache für Dankbarkeit",
-          "text": "Altbundespräsident Joachim Gauck hat der Bundesregierung in der „Frankfurter Allgemeinen Sonntagszeitung“ Führungsschwäche vorgehalten, die Populisten nütze; bei Kanzler Friedrich Merz sei der Wille erkennbar, das Vermögen bislang nicht. Der SPD-Abgeordnete Lars Castellucci nannte das laut Tagesspiegel harte Worte, die aber der Wahrnehmung vieler Menschen entsprächen; aus CDU-Kreisen hieß es, das Problem liege nicht allein beim Kanzler. Eine Reaktion von Merz nennt der Bericht nicht. Bundespräsident Frank-Walter Steinmeier wirbt in seiner letzten Weihnachtsansprache, die am 25. Dezember ausgestrahlt wird, für Dankbarkeit und Engagement; seine Amtszeit endet im März.",
-          "source": "Tagesspiegel (Gauck-Kritik, Reaktionen, 14:17 Uhr), 23.12.",
-          "url": "https://www.tagesspiegel.de/politik/koalitionsvertreter-unterstutzen-gauck-kritik-am-kanzler-ich-wunsche-mir-dass-herr-merz-daruber-nachdenkt-16449319.html"
-        },
-        {
           "tag": "Justiz · Asyl · Verwaltungsgerichte",
           "title": "Asylklagen dauern wieder länger: im Schnitt 15,5 Monate bis zur Entscheidung",
-          "text": "Verfahren zu Klagen gegen Asylbescheide haben in den ersten neun Monaten des Jahres im Durchschnitt 15,5 Monate gedauert. Am längsten brauchten die Gerichte laut ZDF-Nachrichtenticker in Sachsen mit 20,5 Monaten.",
+          "text": "Verfahren zu Klagen gegen Asylbescheide haben in den ersten neun Monaten des Jahres nach Angaben des Bundesinnenministeriums im Durchschnitt 15,5 Monate gedauert. Am längsten brauchten die Gerichte in Sachsen mit 20,5 Monaten, am schnellsten waren sie in Rheinland-Pfalz mit 9,7 Monaten.",
           "source": "ZDFheute (Newsticker, 07:46 Uhr), 24.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
-          "tag": "Energie · Netzentgelte · Unternehmen",
-          "title": "Netzentgelt-Reform: Stromerzeuger und große Speicher sollen ab 2029 mitzahlen – Industrierabatte bis Ende 2031 verlängert",
-          "text": "Die Bundesnetzagentur hat am Mittwoch eine grundlegende Reform der Netzentgelte vorgestellt: Erzeuger und Betreiber großer Batteriespeicher sollen ab 2029 zusammen bis zu 2 Mrd. Euro zu den Netzkosten beisteuern. Haushalte mit eigener Solaranlage zahlen ab 2029 einen höheren Grundpreis, laut Behörde weniger als 100 Euro im Jahr; Balkonkraftwerke sind ausgenommen. Die Netzentgeltrabatte für industrielle Großverbraucher werden bis Ende 2031 verlängert, die Umsetzung soll im Januar 2027 beginnen.",
-          "source": "dpa via Handelsblatt (Netzentgelte, 11:59 Uhr), 23.12.",
-          "url": "https://www.handelsblatt.com/politik/deutschland/energie-bundesnetzagentur-beteiligt-stromerzeuger-ab-2029-an-netzkosten/100279970.html"
         }
       ]
     },
@@ -74,10 +74,24 @@
       "items": [
         {
           "tag": "Verkehr · Heiligabend · BVG und S-Bahn",
-          "title": "Heiligabend: BVG fährt nach Samstagsfahrplan, S-Bahn ab etwa 17 Uhr im 20-Minuten-Takt – S26 entfällt dann",
-          "text": "Die BVG fährt an Heiligabend nach Samstagsfahrplan, die U-Bahnen verkehren in der Nacht zum 25. Dezember durchgehend. Bei der S-Bahn gilt bis etwa 17 Uhr der Samstagsfahrplan, danach fahren die meisten Linien alle 20 Minuten, die Ringbahn S41/S42 alle 10 Minuten; die S26 fährt nach 17 Uhr nicht mehr. Am 25. und 26. Dezember gilt bei beiden der Sonntagsfahrplan. Die Tram-Sperrungen in Mitte bleiben: M1 und 12 fahren bis 1. Februar nicht zwischen Am Kupfergraben bzw. Hackescher Markt und Naturkundemuseum (Ersatzbusse).",
+          "title": "Heiligabend: S-Bahn ab etwa 17 Uhr im 20-Minuten-Takt, S26 entfällt – U-Bahn fährt die Nacht durch",
+          "text": "Die BVG fährt an Heiligabend nach Samstagsfahrplan, die U-Bahnen verkehren in der Nacht zum 25. Dezember durchgehend. Bei der S-Bahn fahren ab etwa 17 Uhr die meisten Linien nur noch alle 20 Minuten, die Ringbahn S41/S42 alle 10 Minuten; die S26 fährt dann nicht mehr. Am 25. und 26. Dezember gilt bei beiden der Sonntagsfahrplan. Die Tram-Sperrungen in Mitte bleiben: M1 und 12 fahren bis 1. Februar nicht zwischen Am Kupfergraben bzw. Hackescher Markt und Naturkundemuseum (Ersatzbusse).",
           "source": "Berliner Zeitung (Fahrpläne an Weihnachten, 09:27 Uhr), 24.12.",
           "url": "https://www.berliner-zeitung.de/article/berliner-fahrplaene-an-weihnachten-und-silvester-10733069"
+        },
+        {
+          "tag": "Landespolitik · Friedrichshain · Rigaer Straße",
+          "title": "Rigaer 94: Sicherheitsdienst kontrolliert bis zu 18 der 31 Wohnungen – Proteste und Festnahmen im Kiez",
+          "text": "Nach der polizeilichen Räumung einiger Wohnungen im Haus Rigaer Straße 94 hat die Eigentümerfirma Lafone Limited laut Tagesspiegel weitere Wohnungen in Besitz genommen: 18 von 31 Wohnungen sind demnach unter ihrer Kontrolle, 17 davon bewacht ein Sicherheitsdienst. Bewohner legten Mietverträge eines Nachbarschaftsvereins vor, die die Eigentümerin nicht anerkennt. Bei Protesten gab es mehrere Festnahmen; die Polizei lässt offen, wie lange der Bereich abgesperrt bleibt. Unterstützer der Bewohner hatten zuvor das Wahlkreisbüro der Linken-Politikerin Elif Eralp besetzt.",
+          "source": "Tagesspiegel (Rigaer 94, Sicherheitsdienst, 12:35 Uhr), 24.12.",
+          "url": "https://www.tagesspiegel.de/berlin/rigaer-strasse-94-in-friedrichshain-sicherheitsdienst-kontrolliert-bis-zu-18-wohnungen-im-haus-16443819.html"
+        },
+        {
+          "tag": "Senat · Unterbringung · Pankow und Treptow-Köpenick",
+          "title": "Pilotprojekt: Geflüchtete und Wohnungslose teilen sich künftig Unterkünfte in zwei Bezirken",
+          "text": "In Pankow und Treptow-Köpenick sollen Geflüchtete und wohnungslose Menschen künftig gemeinsam in zwei Unterkünften mit jeweils 50 Plätzen leben. Hintergrund ist eine Reform, nach der das Landesamt für Flüchtlingsangelegenheiten und Unterbringung (LFU) auch für Wohnungslose zuständig wird; Ziel sind einheitliche Standards, etwa bei Sozialberatung, Kita- und Schulanbindung. In Berlin haben nach Schätzungen 40.000 bis 50.000 Menschen keine reguläre Bleibe, dazu kommen rund 34.000 untergebrachte Geflüchtete.",
+          "source": "dpa via Tagesspiegel (Pilotprojekt, 10:45 Uhr), 24.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-gefluchtete-und-wohnungslose-wohnen-kunftig-zusammen-16450985.html"
         },
         {
           "tag": "Polizei · Silvester · Böllerverbot",
@@ -85,20 +99,6 @@
           "text": "Die Berliner Polizei richtet zum Jahreswechsel drei Verbotszonen ein: am Alexanderplatz, auf einem Abschnitt der Sonnenallee in Neukölln und erstmals im Märkischen Viertel in Reinickendorf. Sie gelten vom 31. Dezember, 18 Uhr, bis 1. Januar, 6 Uhr; Feuerwerk und Waffen einschließlich Messern sind dort untersagt. Die bisherigen Zonen in Schöneberg und Kreuzberg entfallen.",
           "source": "Tagesspiegel (Böllerverbotszonen, 21:45 Uhr), 23.12.",
           "url": "https://www.tagesspiegel.de/berlin/in-mitte-neukolln-und-reinickendorf-berliner-polizei-verhangt-nur-noch-drei-bollerverbotszonen-fur-silvester--eine-ist-neu-16450872.html"
-        },
-        {
-          "tag": "Feuerwehr · Schöneberg · Wittenbergplatz",
-          "title": "Wittenbergplatz: Fünf Autos nahe dem KaDeWe in Brand – keine Verletzten, wohl technischer Defekt",
-          "text": "Am Mittwochabend fing nach Polizeiangaben gegen 17:40 Uhr am Wittenbergplatz ein Auto Feuer, die Flammen griffen auf weitere Fahrzeuge über; die Polizei spricht von fünf betroffenen Autos. Verletzt wurde niemand. Der Einsatzleiter der Feuerwehr geht von einem technischen Defekt aus, Hinweise auf Fremdverschulden gibt es bisher nicht.",
-          "source": "Tagesspiegel (Feuer am Wittenbergplatz, Update 19:10 Uhr), 23.12.",
-          "url": "https://www.tagesspiegel.de/berlin/feuer-am-berliner-wittenbergplatz-funf-autos-brennen-unweit-vom-kadewe-16450758.html"
-        },
-        {
-          "tag": "Landespolitik · Friedrichshain · Rigaer Straße",
-          "title": "Streit um die „Rigaer 94“: Unterstützer besetzen Wahlkreisbüro der Linken-Politikerin Elif Eralp",
-          "text": "Nach der Räumung von Wohnungen im Haus Rigaer Straße 94 in Friedrichshain haben Unterstützer der Bewohner laut Tagesspiegel das Wahlkreisbüro der Linken-Politikerin Elif Eralp besetzt. Angaben zu Dauer und Ausgang der Aktion lagen in den ausgewerteten Quellen nicht vor.",
-          "source": "Tagesspiegel (Rigaer 94, Wahlkreisbüro), 23.12.",
-          "url": "https://www.tagesspiegel.de/berlin/kampf-um-die-rigaer-94-in-friedrichshain-unterstutzer-besetzen-wahlkreisburo-von-elif-eralp-16448753.html"
         }
       ]
     },
@@ -108,17 +108,24 @@
       "items": [
         {
           "tag": "Ukraine · Russland · Europa",
-          "title": "Ukraine: Feuerpause weitgehend ruhig, Moskau meldet 346 Verstöße – Europäer fordern Waffenruhe bis 8. Januar",
-          "text": "Die von den USA vermittelte 48-stündige Weihnachts-Feuerpause gilt seit Mittwoch, 22:01 Uhr MEZ, bis Freitagabend. Nach ukrainischen Angaben blieb es weitgehend ruhig, es gab nur kurzzeitig Luftalarm in Donezk, Luhansk und auf der Krim; Russland erklärte, sich an die Vereinbarung zu halten, meldete am Donnerstag aber 346 ukrainische Verstöße. Die USA haben laut dem ukrainischen Unterhändler Arachamija einen Überwachungsmechanismus eingerichtet. Kanzler Merz, Macron, Meloni, Tusk, der britische Premier sowie Costa und von der Leyen fordern in einer gemeinsamen Erklärung eine durchgehende Waffenruhe vom 24. Dezember bis 8. Januar und schließen sich damit Präsident Selenskyj an. Laut Selenskyj ist zudem ein Austausch von jeweils 700 Gefangenen geplant.",
-          "source": "dpa via web.de (Europäer drängen auf längere Waffenruhe, 10:53 Uhr), 24.12.",
-          "url": "https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-europaeische-spitzen-draengen-laengere-weihnachts-waffenruhe-43084958"
+          "title": "Ukraine: Feuerpause hält weitgehend – Kreml sieht keine Gespräche über Verlängerung, Moskau meldet 346 Verstöße",
+          "text": "Die von den USA vermittelte 48-stündige Weihnachts-Feuerpause gilt seit Mittwoch, 22:01 Uhr MEZ, bis Freitagabend. Präsident Selenskyj meldete, seit Tagesbeginn habe es keine russischen Raketen-, Gleitbomben- oder massiven Drohnenangriffe gegeben; in Frontnähe gebe es aber weiter Artilleriebeschuss und Drohneneinsätze, dabei seien Zivilisten getötet worden. Russlands Verteidigungsministerium spricht von 346 ukrainischen Verstößen, zugleich von geringerer Intensität der Kämpfe an der gesamten Front; unabhängig überprüfen lassen sich die Angaben nicht. Kremlsprecher Peskow sagte, über eine Verlängerung sei nicht gesprochen worden, es gelte die Absprache über drei Feuerpausen. Selenskyj und die Spitzen Deutschlands, Frankreichs, Großbritanniens, Italiens, Polens und der EU fordern eine durchgehende Waffenruhe bis 8. Januar. Beide Seiten tauschten laut „Kommersant“ erneut Gefallene aus: 251 Tote gingen an die Ukraine, 22 an Russland. Bei russischen Angriffen vor Beginn der Feuerpause starben am Mittwoch nach ukrainischen Angaben 14 Menschen, 93 wurden verletzt.",
+          "source": "AFP via Yahoo Nachrichten (346 Verstöße, Peskow, 11:56 Uhr), 24.12.",
+          "url": "https://de.nachrichten.yahoo.com/russland-wirft-ukraine-hunderte-verst%C3%B6%C3%9Fe-105657064.html"
         },
         {
           "tag": "Golf · Schifffahrt · Ölpreis",
-          "title": "Straße von Hormus: Iran meldet vier weitere brennende Tanker nach Minentreffern – Brent trotzdem bei rund 90 $",
-          "text": "Nach Angaben der iranischen Armee sind zwischen Mittwochabend und Donnerstagmorgen vier weitere Öltanker im Osten der Straße von Hormus auf Seeminen gelaufen und in Brand geraten; damit seien es elf Schiffe in zwei Tagen, Opfer wurden nicht gemeldet. Die Armee erklärte, die Meerenge bleibe für Schiffe, die ihre Vorgaben missachten, geschlossen; wer die Minen gelegt hat, sagt sie nicht. Katar verurteilte einen Angriff auf seinen Flüssiggastanker „Al Shamal“ als gefährliche Eskalation und macht Iran verantwortlich. Der Irak stoppte am Mittwoch nach Drohnenangriffen auf Tanker vor Basra laut einem Sicherheitsvertreter seine Ölexporte. Brent notierte am Donnerstagvormittag dennoch bei rund 90,23 $ (−0,5 %), nach 90,65 $ zum Handelsschluss am Mittwoch.",
-          "source": "Tasnim (Mitteilung der iranischen Armee), 24.12.",
-          "url": "https://www.tasnimnews.ir/en/news/2026/12/24/3779844/four-more-tankers-strike-sea-mines-in-strait-of-hormuz"
+          "title": "Straße von Hormus: Iran zählt elf brennende Schiffe in zwei Tagen – ein Toter vor Oman gemeldet",
+          "text": "Nach Angaben der iranischen Armee sind zwischen Mittwochabend und Donnerstagmorgen vier weitere Öltanker im Osten der Straße von Hormus auf Seeminen gelaufen und in Brand geraten; damit seien es elf Schiffe in zwei Tagen. Die Tanker hätten ihre Ortungssysteme abgeschaltet und Irans Durchfahrtsregeln missachtet. Medien aus dem Umfeld der Revolutionsgarden berichten von mindestens einem Toten und vier Verletzten bei einem Tanker nahe der Küste Omans; die Garden melden zudem die Zerstörung eines vierten unbemannten US-Boots. Unabhängig bestätigt ist das nicht. Die britische Seefahrtsbehörde UKMTO meldete am Donnerstag einen Treffer auf einen Schlepper vor Shinas (Oman). Der Irak konnte am Mittwoch nach Drohnenangriffen auf drei Tanker vor Basra kein Öl exportieren. Vergangene Woche passierten laut Kpler und MarineTraffic 126 Schiffe die Meerenge, 41,4 % weniger als in der Vorwoche. Brent notierte am Vormittag (10:13 Uhr) bei rund 90,23 $ (−0,5 %).",
+          "source": "Euronews (Mitteilung der iranischen Armee, 10:28 Uhr), 24.12.",
+          "url": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
+        },
+        {
+          "tag": "USA · China · Handel",
+          "title": "Zollpause mit China bis 10. Juli 2027 verlängert – Trump warnt bei Chip-Gesetz vor „großem Handelskrieg“",
+          "text": "Chinas Handelsministerium hat am Donnerstag bestätigt, dass die Zollpause mit den USA um sechs Monate bis zum 10. Juli 2027 verlängert wird; sie wäre am 10. Januar ausgelaufen. Offen bleibt das vom Kongress ohne Gegenstimme beschlossene Gesetz für strengere Exportregeln bei KI-Chips (Repräsentantenhaus 331 zu 0): Präsident Trump schrieb dem „Wall Street Journal“, es werde wahrscheinlich einen großen Handelskrieg auslösen, er prüfe es im Detail. Seine Frist für Unterschrift oder Veto endet am 1. Januar; die Demokraten, die ab 3. Januar beide Kammern führen, wollen das Gesetz notfalls erneut beschließen. China erwägt laut Reuters ein Exportverbot für Seltene Erden.",
+          "source": "dpa via Berliner Morgenpost (Zollpause verlängert, 06:23 Uhr), 24.12.",
+          "url": "https://www.morgenpost.de/politik/article414030022/china-und-die-usa-verlaengern-zollpause-doch-schon-bald-droht-neuer-streit.html"
         },
         {
           "tag": "USA · Iran · Saudi-Arabien",
@@ -128,18 +135,11 @@
           "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-24-2026/4169327"
         },
         {
-          "tag": "USA · China · Handel",
-          "title": "USA und China verlängern Zollpause bis 10. Juli 2027 – Streit um Chip-Exportgesetz bleibt offen",
-          "text": "Chinas Handelsministerium hat am Donnerstag bestätigt, dass die Zollpause mit den USA um sechs Monate bis zum 10. Juli 2027 verlängert wird; sie wäre am 10. Januar ausgelaufen. Einzelheiten wollen beide Seiten noch bekanntgeben. Offen bleibt, ob Präsident Trump das vom Kongress beschlossene Gesetz zu strengeren Exportregeln für KI-Chips unterschreibt; Peking hat für diesen Fall Gegenmaßnahmen angedroht.",
-          "source": "dpa via Berliner Morgenpost (Zollpause verlängert, 06:23 Uhr), 24.12.",
-          "url": "https://www.morgenpost.de/politik/article414030022/china-und-die-usa-verlaengern-zollpause-doch-schon-bald-droht-neuer-streit.html"
-        },
-        {
-          "tag": "Kurz gemeldet · UN · Frankreich · KI · ESC",
-          "title": "Kurz gemeldet: Catherine Pollard führt die UN übergangsweise – Frankreich zieht Präsidentschaftswahl vor – Altman fordert KI-Aufsichtsbehörde",
-          "text": "Die UN-Generalversammlung hat Catherine Pollard für die Zeit vom 1. Januar bis 28. Februar 2027 zur geschäftsführenden Generalsekretärin bestimmt; sie ist die erste Frau an der Spitze der Vereinten Nationen. Frankreich wählt seinen Präsidenten 2027 eine Woche früher, am 11. April und voraussichtlich am 25. April. OpenAI-Chef Sam Altman spricht sich für eine US-Bundesbehörde aus, die die leistungsstärksten KI-Systeme beaufsichtigt. Spaniens Sender RTVE nimmt aus Protest gegen die Teilnahme Israels nicht am Eurovision Song Contest 2027 teil.",
-          "source": "Anadolu (Morgenüberblick), 24.12.",
-          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-24-2026/4169327"
+          "tag": "Kurz gemeldet · Finnland · Starlink · UN · Frankreich · KI",
+          "title": "Kurz gemeldet: Finnland schießt Flugobjekt aus Russland ab – SpaceX bestätigt Starlink-Drosselung – Pollard führt die UN übergangsweise",
+          "text": "Finnlands Armee hat nach einem Tagesspiegel-Bericht ein aus Russland kommendes Flugobjekt über eigenem Gebiet abgeschossen. SpaceX hat erstmals bestätigt, seine Starlink-Verbindung für die ukrainische Armee in Teilen des Kriegsgebiets eingeschränkt zu haben; die militärische Nutzung sei unerlaubt gewesen. Die UN-Generalversammlung hat Catherine Pollard für die Zeit vom 1. Januar bis 28. Februar 2027 zur geschäftsführenden Generalsekretärin bestimmt. Frankreich wählt seinen Präsidenten 2027 eine Woche früher, am 11. April und voraussichtlich am 25. April. OpenAI-Chef Sam Altman spricht sich für eine US-Bundesbehörde aus, die die leistungsstärksten KI-Systeme beaufsichtigt.",
+          "source": "Tagesspiegel (Finnland), 24.12.",
+          "url": "https://www.tagesspiegel.de/internationales/wir-waren-stets-bereit-das-feuer-zu-eroffnen-finnland-schiesst-flugobjekt-aus-russland-uber-eigenem-gebiet-ab-16450197.html"
         }
       ]
     },
@@ -149,54 +149,54 @@
       "items": [
         {
           "tag": "Markt · Kurse · ETF-Flüsse",
-          "title": "Bitcoin steigt über 48.000 $ – US-Spot-ETFs am Mittwoch wieder mit Nettozuflüssen",
-          "text": "Bitcoin notierte um 11:40 Uhr MEZ bei 48.317 $ (CoinGecko) und damit 2,1 % über dem Stand von 24 Stunden zuvor; die Spanne der letzten 24 Stunden reicht von 46.148 bis 48.296 $. Ether stand bei 1.568 $ (+3,4 %). Die US-Spot-Bitcoin-ETFs verzeichneten am Mittwoch laut Farside netto 19,8 Mio. $ Zuflüsse und beendeten damit zwei Tage mit Abflüssen: BlackRocks IBIT nahm 58,7 Mio. $ ein, aus Grayscales GBTC flossen 39,2 Mio. $ ab. Seit Wochenbeginn bleibt ein Minus von 274,1 Mio. $, im Dezember summieren sich die Abflüsse laut SoSoValue auf rund 1,98 Mrd. $.",
-          "source": "CoinGecko (Bitcoin-Kurs, 11:40 Uhr MEZ), 24.12.",
+          "title": "Bitcoin klettert bis auf 49.807 $ und nähert sich der Marke von 50.000 $ – Ether bei 1.586 $",
+          "text": "Bitcoin notierte gegen 16:40 Uhr MEZ bei 49.335 $ (CoinGecko), 6,5 % über dem Stand von 24 Stunden zuvor; die 24-Stunden-Spanne reicht von 46.272 bis 49.807 $. Um 15:51 Uhr hatte der Kurs laut finanzen.net noch bei rund 48.809 $ gelegen. Ether stand bei 1.586 $ (+6,4 %). CoinGecko nennt als Treiber die Arbeiten an quantensicherer Verschlüsselung und die ETF-Zuflüsse: Die US-Spot-Bitcoin-ETFs nahmen am Mittwoch laut Farside netto 19,8 Mio. $ ein (IBIT +58,7 Mio. $, GBTC −39,2 Mio. $). Seit Wochenbeginn bleibt ein Minus von 274,1 Mio. $, im Dezember von rund 2 Mrd. $. Der Fear-and-Greed-Index steht laut Aktiencheck bei 13 („extreme Angst“). An der Wall Street legten Krypto-Aktien vorbörslich zu (Coinbase +3,2 %, Strategy +4 %).",
+          "source": "CoinGecko (Bitcoin-Kurs, 16:40 Uhr MEZ), 24.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Die Erholung setzt sich fort, der Kurs bleibt aber unter dem Wochenhoch und unter 50.000 $. Der kleine Zufluss vom Mittwoch beruht fast allein auf einem Fonds; die Monatsbilanz der ETFs ist weiter deutlich negativ."
+          "impact": "Die Erholung hat sich am Nachmittag beschleunigt, der Kurs liegt knapp unter der runden Marke von 50.000 $. Die Stimmungsindikatoren bleiben sehr schwach und die ETF-Monatsbilanz deutlich negativ; an Feiertagen mit dünnem Handel fallen Ausschläge in beide Richtungen größer aus."
         },
         {
-          "tag": "Technik · Quantensicherheit · Regulierung",
-          "title": "Quantensicherheit rückt in den Fokus: US-Abgeordnete mahnen 48 Finanzinstitute, Entwickler prüfen neues Bitcoin-Format",
-          "text": "Laut Investing.com hat Anthropic vorläufige Kryptografie-Notizen veröffentlicht, die unter anderem einen Vorschlag des Bitcoin-Entwicklers Antoine Poinsot für ein quantensicheres Transaktionsformat bewerten; binnen vier Stunden danach wurden laut CoinGlass rund 340 Mio. $ an Wetten auf fallende Kurse liquidiert. Abgeordnete beider Parteien im US-Repräsentantenhaus fordern 48 Finanzorganisationen in einem Brief auf, die Umstellung auf Post-Quanten-Standards vorrangig zu behandeln; Fristen oder Sanktionen enthält das Schreiben nicht. Für Januar 2027 ist eine Prüfung des Bitcoin-Verbesserungsvorschlags BIP 363 angesetzt.",
-          "source": "Investing.com (Quantensicherheit, aktualisiert 24.12.)",
-          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
-          "impact": "Die Sorge, dass Quantencomputer die Verschlüsselung von Kryptowerten angreifen könnten, gilt als langfristiges Risiko; konkrete Arbeit an Gegenmaßnahmen wird am Markt eher als Entlastung gelesen. Verbindliche Vorgaben oder Termine für eine Umstellung gibt es bisher nicht."
+          "tag": "On-Chain · ETF-Abflüsse · Stablecoins",
+          "title": "Glassnode: US-Bitcoin-ETFs verloren im November 99.200 BTC – Kapital floss in Bargeld statt in andere Kryptowerte",
+          "text": "Laut einer Glassnode-Auswertung flossen im November netto 99.200 Bitcoin (rund 6,2 Mrd. $) aus den US-Bitcoin-ETFs ab, so viel wie nie seit ihrem Start im Januar 2024; an 18 von 20 Handelstagen gab es Abflüsse. Ether-ETFs verloren mit 807.000 ETH ebenfalls einen Rekordwert. Das Angebot der Stablecoins USDT und USDC schrumpfte in den 30 Tagen bis 13. November um 12,4 Mrd. $. Unternehmen mit Bitcoin-Beständen verkauften netto 29.100 BTC, vor allem die Miner Riot und MARA; Strategy kaufte rund 4.000 BTC.",
+          "source": "Aktiencheck (Glassnode-Auswertung, 16:16 Uhr), 24.12.",
+          "url": "https://aktiencheck.de/artikel/bitcoin-kurs-glassnode-etf-abfluesse-stablecoins-cash-24-12-2026-16-uhr",
+          "impact": "Die Zahlen beschreiben den November und erklären den damaligen Kursrückgang von 23 %; sie sagen wenig über die laufende Erholung. Wichtig ist der Befund, dass Geld den Kryptomarkt insgesamt verlassen hat, statt nur umgeschichtet zu werden – für eine nachhaltige Wende müssten ETF-Flüsse und Stablecoin-Angebot wieder wachsen."
         },
         {
-          "tag": "Makro · Inflation · Fed",
-          "title": "US-PCE-Inflation bei 3,8 %, Kernrate 3,4 % – Markt sieht Zinserhöhung im Januar zu rund 85 %",
-          "text": "Der PCE-Preisindex, das von der Fed bevorzugte Inflationsmaß, lag im November 3,8 % über dem Vorjahr (erwartet 3,7 %); die Kernrate stieg von 3,3 auf 3,4 %, den höchsten Wert seit November 2023. Das US-Wachstum im dritten Quartal wurde mit annualisiert 4,3 % bestätigt, die Erstanträge auf Arbeitslosenhilfe blieben mit 181.000 unter der Prognose. CME FedWatch zeigt rund 85 % Wahrscheinlichkeit für eine Erhöhung um 0,25 Punkte am 27. Januar; die zehnjährige US-Rendite schloss am Mittwoch bei 5,02 %.",
+          "tag": "Makro · Inflation · Fed · Wall Street",
+          "title": "US-PCE-Inflation bei 3,8 % hält Zinserhöhung im Januar wahrscheinlich – Dow im verkürzten Handel über 50.400 Punkten",
+          "text": "Der PCE-Preisindex, das von der Fed bevorzugte Inflationsmaß, lag im November 3,8 % über dem Vorjahr (erwartet 3,7 %), die Kernrate stieg auf 3,4 %. Händler sehen weiter rund 85 % Wahrscheinlichkeit für eine Zinserhöhung um 0,25 Punkte am 27. Januar. An der Wall Street stand der Dow Jones um 16:13 Uhr MEZ bei 50.465 Punkten (+0,7 %), der Nasdaq 100 bei 28.080 Punkten (+0,8 %); der Euro kostete 1,0716 $ (+0,4 %). Konjunkturdaten stehen an Heiligabend nicht an, der Handel endet um 19 Uhr MEZ.",
           "source": "dpa-AFX via Ariva (Konjunktur-Überblick, 17:00 Uhr), 23.12.",
           "url": "https://www.ariva.de/news/dpa-afx-ueberblick-konjunktur-vom-23-12-2026-17-00-uhr-12250743",
-          "impact": "Die Inflation liegt klar über dem Fed-Ziel von 2 %, der Arbeitsmarkt bleibt robust; das stützt die Erwartung weiter steigender Zinsen. Höhere Zinsen und Renditen um 5 % belasten Risikoanlagen grundsätzlich, ein großer Teil ist aber bereits eingepreist."
+          "impact": "Die Inflation liegt klar über dem Fed-Ziel von 2 %, das stützt die Erwartung weiter steigender Zinsen und belastet Risikoanlagen grundsätzlich. Freundliche Aktienmärkte und ein etwas schwächerer Dollar geben heute Rückenwind; ein großer Teil der Zinserwartung ist bereits eingepreist."
         },
         {
           "tag": "Derivate · Optionsverfall · Liquidität",
-          "title": "Großer Optionsverfall am ersten Weihnachtstag – Schätzungen reichen von gut 9 bis rund 12 Mrd. $",
-          "text": "Am 25. Dezember um 09:00 Uhr MEZ verfallen auf Deribit Bitcoin-Optionen in Milliardenhöhe: Aktiencheck nennt mehr als 9 Mrd. $, Crypto News Australia rund 11,5 Mrd. $, Investing.com etwa 12 Mrd. $; laut Crypto News Australia überwiegen Positionen, die auf fallende Kurse setzen. Der Handelsplatz Wintermute warnt laut Investing.com, die geringere Feiertagsliquidität könne Kursausschläge verstärken. Die US-Börsen schließen heute bereits um 19 Uhr MEZ und bleiben am Freitag geschlossen.",
-          "source": "Investing.com (Optionsverfall, Wintermute), 24.12.",
-          "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
-          "impact": "Rund um große Verfallstermine nehmen Kursschwankungen häufig zu, vor allem wenn wenig gehandelt wird. Eine Richtung lässt sich daraus nicht ableiten; nach dem Verfall entfällt ein Teil der Absicherungsgeschäfte."
+          "title": "Optionsverfall am ersten Weihnachtstag: rund 10 Mrd. $ auf Deribit, große Positionen bei 45.000 und 50.000 $",
+          "text": "Am 25. Dezember um 09:00 Uhr MEZ verfallen auf Deribit Bitcoin-Optionen über rund 10 Mrd. $; andere Schätzungen reichen von gut 9 bis etwa 12 Mrd. $. Der Handelsplatz QCP Capital verweist auf große Positionen bei 45.000 und 50.000 $ – der aktuelle Kurs liegt nahe an der oberen Marke. Wintermute warnt laut Investing.com, die geringe Feiertagsliquidität könne Ausschläge verstärken. Die US-Börsen bleiben am Freitag geschlossen.",
+          "source": "Aktiencheck (Optionsverfall, QCP, 16:16 Uhr), 24.12.",
+          "url": "https://aktiencheck.de/artikel/bitcoin-kurs-glassnode-etf-abfluesse-stablecoins-cash-24-12-2026-16-uhr",
+          "impact": "Rund um große Verfallstermine nehmen Kursschwankungen häufig zu, vor allem bei dünnem Handel und wenn der Kurs nahe an stark besetzten Marken liegt. Eine Richtung lässt sich daraus nicht ableiten; nach dem Verfall entfällt ein Teil der Absicherungsgeschäfte."
         },
         {
           "tag": "Termin",
           "title": "Do 24.12.: Heiligabend, verkürzter Handel",
-          "text": "Die US-Börsen schließen um 19 Uhr MEZ, der US-Anleihemarkt um 20 Uhr; London schließt um 13:30, Paris um 14:05 Uhr, Frankfurt, Zürich und Wien bleiben geschlossen. Bei der Berliner S-Bahn gilt bis etwa 17 Uhr der Samstagsfahrplan, danach meist ein 20-Minuten-Takt. Die Feuerpause in der Ukraine gilt seit Mittwochabend.",
+          "text": "Die US-Börsen schließen um 19 Uhr MEZ, der US-Anleihemarkt um 20 Uhr; Frankfurt, Zürich und Wien blieben geschlossen. Die Berliner S-Bahn fährt ab etwa 17 Uhr meist im 20-Minuten-Takt, die U-Bahn die Nacht durch. Um 22 Uhr feiert Papst Leo XIV. die Christmette im Petersdom. Die Feuerpause in der Ukraine gilt bis Freitagabend.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "Fr 25.12.: Optionsverfall, Ende der ersten Feuerpause",
-          "text": "Um 09:00 Uhr MEZ verfallen auf Deribit Bitcoin-Optionen im Milliardenwert (Schätzungen: gut 9 bis rund 12 Mrd. $). Die erste 48-stündige Feuerpause in der Ukraine endet am Freitagabend. Die Börsen bleiben fast weltweit geschlossen; am Abend wird Steinmeiers Weihnachtsansprache ausgestrahlt.",
+          "text": "Um 09:00 Uhr MEZ verfallen auf Deribit Bitcoin-Optionen über rund 10 Mrd. $. Die erste 48-stündige Feuerpause in der Ukraine endet am Freitagabend. Die Börsen bleiben fast weltweit geschlossen; am Abend wird Steinmeiers Weihnachtsansprache ausgestrahlt. In Berlin gilt bei BVG und S-Bahn am 25. und 26. Dezember der Sonntagsfahrplan.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "ab 30.12.: Weitere Feuerpausen, Friedenspflicht, US-Kongress, Koalitionsvertrag, GENIUS Act, Notenbanken, Bundespräsidentenwahl",
-          "text": "Zwei weitere 48-stündige Feuerpausen in der Ukraine sind für den 31. Dezember/1. Januar und den 6./7. Januar vereinbart. Am 31. Dezember enden die Amtszeit von UN-Generalsekretär Guterres und die Friedenspflicht bei VW und bei der BVG. Am 3. Januar tritt der neue US-Kongress zusammen, am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden. Am 18. Januar tritt in den USA der GENIUS Act in Kraft. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar. Am 30. Januar ist die Wahl des Bundespräsidenten geplant.",
+          "title": "ab 28.12.: Strategy-Bericht, Chip-Gesetz, weitere Feuerpausen, US-Kongress, Koalitionsvertrag, GENIUS Act, Notenbanken",
+          "text": "Am 28. Dezember wird der nächste Bericht von Strategy erwartet. Zwei weitere 48-stündige Feuerpausen in der Ukraine sind für den 31. Dezember/1. Januar und den 6./7. Januar vereinbart. Am 31. Dezember enden die Amtszeit von UN-Generalsekretär Guterres und die Friedenspflicht bei VW und bei der BVG. Am 1. Januar läuft Trumps Frist für das Chip-Exportgesetz ab, am 3. Januar tritt der neue US-Kongress zusammen, am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden. Am 18. Januar tritt in den USA der GENIUS Act in Kraft. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar. Am 30. Januar ist die Wahl des Bundespräsidenten geplant.",
           "source": "",
           "url": ""
         }

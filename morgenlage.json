@@ -1,24 +1,24 @@
 {
- "date": "Mittwoch, 23. Dezember 2026",
- "stand": "21:44",
+ "date": "Donnerstag, 24. Dezember 2026",
+ "stand": "01:42",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "46.941 $",
-   "change": "rund +5 % in 24 h (Stand 23.12., ca. 20:20 MEZ · TradingView-Kurs laut CoinTurk · um 18:31 MEZ: 46.853 $, rund −2,3 % gegenüber dem Vortagesschluss (Aktiencheck) · Tagestief 46.133 $, Nachthoch 49.588 $ (Binance laut crypto.news))",
-   "dir": "up"
+   "value": "47.056 $",
+   "change": "−2,6 % in 24 h (Stand 24.12., 00:28 MEZ · CoinGlass (47.055,60 $) · 24-h-Spanne 46.104–48.250 $ · Wochenhoch 49.588 $ (Binance))",
+   "dir": "down"
   },
   {
    "label": "Ether",
-   "value": "1.516 $",
-   "change": "+1,0 % in 24 h (Stand 23.12., ohne Uhrzeitangabe (MetaMask, 1.516,48 $) · Kurszeile bei crypto.news gegen 19:15 MEZ: 1.511,77 $ · um 12:31 MEZ: 1.512,76 $, −2,1 % zum Vortag (finanzen.net))",
+   "value": "1.530 $",
+   "change": "+0,07 % zum Vortag (Stand 24.12., ohne Uhrzeitangabe (MetaMask, 1.530,32 $) · am 23.12. gegen 19:15 MEZ: 1.511,77 $ (crypto.news))",
    "dir": "up"
   },
   {
    "label": "US-Leitzins (Fed)",
    "value": "4,00–4,25 %",
-   "change": "+0,25 Punkte am 9.12. (CME FedWatch: rund 85 % Wahrscheinlichkeit für eine weitere Erhöhung im Januar (Vortag 82,7 %) · US-Rendite 10 Jahre 5,03 % · EZB-Einlagensatz seit 17.12. bei 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
+   "change": "+0,25 Punkte am 9.12. (CME FedWatch: rund 85 % Wahrscheinlichkeit für eine weitere Erhöhung im Januar (Vortag 82,7 %) · US-Rendite 10 Jahre 5,02 % zum Handelsschluss am 23.12. · EZB-Einlagensatz seit 17.12. bei 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
    "dir": "warn"
   },
   {
@@ -29,9 +29,9 @@
   }
  ],
  "brief": [
-  "Welt: Kurz vor der Feuerpause, die für heute 22:01 Uhr MEZ angesetzt ist, hat Russland die Ukraine nach Angaben von Präsident Selenskyj mit 36 ballistischen Raketen, 40 Marschflugkörpern und mehr als 240 Drohnen angegriffen; AP zählte 17 Tote, Reuters mindestens 19, je sieben davon in Kiew und Saporischschja. Der Kreml erklärt, die Vereinbarung gelte weiter. Vor dem irakischen Basra wurden zwei weitere Öltanker von Drohnen getroffen, Brent fiel trotzdem um 3,5 % auf 88,13 $.",
-  "Krypto und Märkte: Der US-PCE-Preisindex stieg im November auf 3,8 % (erwartet 3,7 %), die Kernrate auf 3,4 %; CME FedWatch zeigt nun rund 85 % Wahrscheinlichkeit für eine Zinserhöhung der Fed im Januar. Bitcoin hielt sich am Abend bei rund 46.940 $ (ca. 20:20 Uhr MEZ), Ether bei gut 1.510 $. Die Wall Street drehte ins Plus: Gegen 20:30 Uhr MEZ lagen S&P 500 (+0,6 %) und Nasdaq (+0,8 %) vorn, Nvidia erholte sich um 2,8 %; die zehnjährige US-Rendite steht bei 5,03 %.",
-  "Deutschland und Berlin: Die Bundesnetzagentur will Stromerzeuger und große Batteriespeicher ab 2029 erstmals an den Netzkosten beteiligen (bis zu 2 Mrd. Euro); die Netzentgeltrabatte für industrielle Großverbraucher werden bis Ende 2031 verlängert. Der Dax schloss mit 26.305,62 Punkten (+1,41 %) zum fünften Mal in Folge im Plus. In Berlin brannten am frühen Abend am Wittenbergplatz nahe dem KaDeWe fünf Autos, verletzt wurde niemand; die Geldtransporter-Räuber von Moabit sind weiter flüchtig."
+  "Welt: Die von den USA vermittelte 48-stündige Weihnachts-Feuerpause in der Ukraine ist seit Mittwoch, 22:01 Uhr MEZ, in Kraft; Verstöße wurden bis kurz nach Mitternacht nicht gemeldet. Zuvor hatte Russland nach Angaben von Präsident Selenskyj mit 36 ballistischen Raketen, 40 Marschflugkörpern und mehr als 240 Drohnen angegriffen (AP: 17 Tote, Reuters: mindestens 19). Brent-Öl schloss trotz neuer Drohnenangriffe auf Tanker vor Basra 3,5 % tiefer bei 90,65 $.",
+  "Krypto und Märkte: Die Wall Street schloss im Plus – S&P 500 +0,8 % auf 7.378,44, Dow +0,7 % auf 50.106,46, Nasdaq +1,1 % auf 25.028,96 Punkte; die zehnjährige US-Rendite steht bei 5,02 %. Bitcoin notierte um 00:28 Uhr MEZ bei 47.056 $ (−2,6 % in 24 Stunden), Ether bei 1.530 $. Die US-PCE-Inflation von 3,8 % (Kernrate 3,4 %) stützt die Erwartung einer Fed-Zinserhöhung im Januar (CME FedWatch: rund 85 %).",
+  "Deutschland und Berlin: Die Bundesnetzagentur will Stromerzeuger und große Batteriespeicher ab 2029 erstmals an den Netzkosten beteiligen (bis zu 2 Mrd. Euro); die Netzentgeltrabatte für industrielle Großverbraucher werden bis Ende 2031 verlängert. Der Dax ging mit 26.305,62 Punkten (+1,41 %) in die Weihnachtspause. In Berlin gilt an Heiligabend bei der S-Bahn bis etwa 17 Uhr der Samstagsfahrplan; am Wittenbergplatz brannten am Mittwochabend fünf Autos, die Geldtransporter-Räuber von Moabit sind weiter flüchtig."
  ],
  "sections": [
   {
@@ -88,10 +88,10 @@
     },
     {
      "tag": "Verkehr · Heiligabend · BVG und S-Bahn",
-     "title": "Nach dem Union-Weihnachtssingen: Abreiseverkehr in Köpenick – an Heiligabend S-Bahn nach Samstagsfahrplan",
-     "text": "Das ausverkaufte Weihnachtssingen des 1. FC Union in der Alten Försterei mit rund 28.500 Besuchern sollte um 21 Uhr enden; rund um Bahnhofstraße, Spindlersfelder Straße und An der Wuhlheide war für den Abend mit Staus gerechnet worden. An Heiligabend gilt bei der S-Bahn bis etwa 17 Uhr der Samstagsfahrplan, danach ein 20-Minuten-Takt. Bei der BVG fahren bis 1. Februar keine Straßenbahnen der Linien M1 und 12 zwischen Am Kupfergraben bzw. Hackescher Markt und Naturkundemuseum (Ersatzbusse), die M4 ist zwischen Mollstraße/Otto-Braun-Straße und Spandauer Straße/Marienkirche bis auf Weiteres gesperrt.",
-     "source": "ms-aktuell (Weihnachtssingen, Ablauf), 23.12.",
-     "url": "https://ms-aktuell.de/welt/union-weihnachtssingen-rbb-23-12-2026/"
+     "title": "Heiligabend: S-Bahn bis etwa 17 Uhr nach Samstagsfahrplan – Tram-Sperrungen in Mitte bleiben",
+     "text": "An Heiligabend gilt bei der S-Bahn bis etwa 17 Uhr der Samstagsfahrplan, danach ein 20-Minuten-Takt. Bei der BVG fahren bis 1. Februar keine Straßenbahnen der Linien M1 und 12 zwischen Am Kupfergraben bzw. Hackescher Markt und Naturkundemuseum (Ersatzbusse), die M4 ist zwischen Mollstraße/Otto-Braun-Straße und Spandauer Straße/Marienkirche bis auf Weiteres gesperrt. Am Mittwochabend war in Köpenick das ausverkaufte Weihnachtssingen des 1. FC Union mit rund 28.500 Besuchern bis 21 Uhr angesetzt.",
+     "source": "t-online (Tram-Sperrungen, aktualisiert 22.12.)",
+     "url": "https://berlin.t-online.de/region/berlin/id_101586772/berlin-mehrere-tram-linien-ab-heute-unterbrochen-ausfaelle-bei-s-bahn.html"
     },
     {
      "tag": "Senat · Verkehr · Autonomes Fahren",
@@ -108,22 +108,22 @@
    "items": [
     {
      "tag": "Ukraine · Russland",
-     "title": "Ukraine: Mindestens 17 Tote bei russischem Großangriff – Feuerpause für 22:01 Uhr MEZ angesetzt",
-     "text": "Nach Angaben von Präsident Selenskyj griff Russland über Stunden mit 36 ballistischen Raketen, 40 Marschflugkörpern und mehr als 240 Drohnen an; Ziele seien Energie-, Wärme- und Wasserversorgung sowie der Damm des Kiewer Wasserkraftwerks gewesen. Die Nachrichtenagentur AP zählte 17 Tote, darunter je sieben in Kiew und Saporischschja – dort eine Mutter und ihre Töchter im Alter von 11 und 13 Jahren –, Reuters meldete mindestens 19; Dutzende wurden verletzt, in mehreren Kiewer Bezirken gab es Notabschaltungen. Russland erklärte, Energie-, Transport- und Hafenanlagen sowie zwei Rüstungsfabriken getroffen und 852 ukrainische Drohnen abgefangen zu haben, was sich nicht überprüfen lässt. Kremlsprecher Peskow sagte, die Vereinbarung gelte weiter. Die von den USA vermittelte Feuerpause soll um 22:01 Uhr MEZ beginnen und 48 Stunden dauern; UN-Generalsekretär Guterres rief beide Seiten zur Einhaltung auf.",
-     "source": "AP via PBS News (Angriffe vor Feuerpause, Update 19:11 Uhr MEZ), 23.12.",
-     "url": "https://pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine"
+     "title": "Ukraine: Weihnachts-Feuerpause seit 22:01 Uhr MEZ in Kraft – zuvor Großangriff mit mindestens 17 Toten",
+     "text": "Die von den USA vermittelte 48-stündige Feuerpause ist am Mittwoch um 22:01 Uhr MEZ (23:01 Uhr Kiewer Zeit) in Kraft getreten und gilt bis Freitagabend; Verstöße wurden in den Agenturberichten bis kurz nach Mitternacht nicht gemeldet. Präsident Selenskyj kündigte an, die Ukraine werde bei einem Bruch entsprechend reagieren, Kremlsprecher Peskow drohte für diesen Fall mit einer sofortigen, massiven Antwort. In den Stunden davor hatte Russland nach Selenskyjs Angaben mit 36 ballistischen Raketen, 40 Marschflugkörpern und mehr als 240 Drohnen angegriffen; die Opferzahlen gehen auseinander: AP zählte 17 Tote, Reuters mindestens 19, AFP mindestens 12. In Saporischschja starben eine Mutter und ihre Töchter im Alter von 11 und 13 Jahren, in Kiew wurde laut Deutscher Welle der Sitz des Roten Kreuzes beschädigt. Selenskyj sagte dem Portal Axios, er habe eine Verlängerung der Feuerpause über den 8. Januar hinaus vorgeschlagen.",
+     "source": "AFP via Yahoo Nachrichten (Waffenruhe in Kraft, 00:17 Uhr MEZ), 24.12.",
+     "url": "https://de.nachrichten.yahoo.com/zweit%C3%A4gige-weihnachts-waffenruhe-ukraine-krieg-231732979.html"
     },
     {
      "tag": "Golf · Schifffahrt · Ölpreis",
-     "title": "Zwei weitere Öltanker vor Basra von Drohnen getroffen – Brent fällt trotzdem auf gut 88 $",
-     "text": "Vor der irakischen Küste südlich des Ölterminals von Basra wurden nach Angaben der irakischen Sicherheitsbehörden binnen weniger als zwei Stunden zwei Öltanker mit Drohnen angegriffen; beim ersten Schiff gab es keine Verletzten und nur leichte Schäden, das Ausmaß beim zweiten wird geprüft. Wer dahintersteht, ist unklar; laut Aktiencheck war es die vierte Angriffswelle seit dem 15. Dezember. Zuvor hatte Irans Revolutionsgarde brennende Tanker nach Minentreffern in der Straße von Hormus gemeldet, was unabhängig nicht bestätigt ist. Brent-Öl verbilligte sich dennoch um 3,5 % auf 88,13 $ (Stand gegen 20:30 Uhr MEZ), nachdem US-Präsident Trump erklärt hatte, es gebe keinen unmittelbaren Plan für neue Angriffe auf Iran.",
+     "title": "Zwei weitere Öltanker vor Basra von Drohnen getroffen – Brent schließt trotzdem 3,5 % tiefer bei 90,65 $",
+     "text": "Vor der irakischen Küste südlich des Ölterminals von Basra wurden nach Angaben der irakischen Sicherheitsbehörden binnen weniger als zwei Stunden zwei Öltanker mit Drohnen angegriffen; beim ersten Schiff gab es keine Verletzten und nur leichte Schäden, das Ausmaß beim zweiten wird geprüft. Wer dahintersteht, ist unklar; laut Aktiencheck war es die vierte Angriffswelle seit dem 15. Dezember. Brent-Öl (Februar-Kontrakt) schloss dennoch 3,25 $ oder 3,46 % tiefer bei 90,65 $ je Barrel, US-Öl der Sorte WTI bei 81,29 $ (−3,62 %). Als Gründe werden die Aussage von US-Präsident Trump, es gebe keinen unmittelbaren Plan für neue Angriffe auf Iran, ein stärkerer Dollar und ein unerwarteter Anstieg der US-Rohöllager um 828.000 Barrel genannt.",
      "source": "ORF (Angriffe auf Öltanker vor Basra, 15:50 Uhr), 23.12.",
      "url": "https://orf.at/stories/3451889/"
     },
     {
      "tag": "USA · Exportkontrollen · KI-Chips",
      "title": "Chip-Exportkontrollen: Trump lässt Unterschrift weiter offen – China kündigt Gegenmaßnahmen an",
-     "text": "Das vom Kongress beschlossene Gesetz, das auch Verbündete wie die Niederlande und Japan zu strengeren Regeln für Chipmaschinen-Lieferungen nach China drängen soll, liegt weiter bei Präsident Trump; er sagte, eine Unterschrift könne einen Handelskrieg auslösen, und ließ seine Entscheidung offen. Unterschreibt er binnen zehn Tagen nicht, während der Kongress pausiert, verfällt das Gesetz („Pocket Veto“); der neue Kongress tritt am 3. Januar zusammen. Chinas Handelsministerium kündigte Gegenmaßnahmen an. Die Chipwerte erholten sich am Mittwoch teilweise: Nvidia lag nach −4,6 % am Dienstag zuletzt 2,8 % im Plus.",
+     "text": "Das vom Kongress beschlossene Gesetz, das auch Verbündete wie die Niederlande und Japan zu strengeren Regeln für Chipmaschinen-Lieferungen nach China drängen soll, liegt weiter bei Präsident Trump; er sagte, eine Unterschrift könne einen Handelskrieg auslösen, und ließ seine Entscheidung offen. Unterschreibt er binnen zehn Tagen nicht, während der Kongress pausiert, verfällt das Gesetz („Pocket Veto“); der neue Kongress tritt am 3. Januar zusammen. Chinas Handelsministerium kündigte Gegenmaßnahmen an. Die Chipwerte erholten sich am Mittwoch nach dem Einbruch vom Dienstag (Nvidia −4,6 %) und trugen den Nasdaq zu einem Schlussplus von 1,1 %.",
      "source": "Chip Dispatch (Frist, Reaktion Chinas), 23.12.",
      "url": "https://chipdispatch.com/articles/chip-export-bill-sits-with-trump-as-ten-day-veto-clock-runs"
     },
@@ -157,39 +157,39 @@
     },
     {
      "tag": "Markt · Kurse · ETF-Flüsse",
-     "title": "Bitcoin hält sich am Abend bei rund 46.900 $ – ETF-Abflüsse von 294 Mio. $ in zwei Tagen",
-     "text": "Bitcoin notierte am Abend bei 46.941 $ (ca. 20:20 Uhr MEZ, TradingView laut CoinTurk) und damit rund 5 % über dem Stand von 24 Stunden zuvor, aber etwa 2,3 % unter dem Vortagesschluss (18:31 Uhr MEZ: 46.853 $); das Nachthoch lag auf Binance bei 49.588 $, das Tagestief bei 46.133 $. Ether stand bei gut 1.510 $. Aus den US-Spot-Bitcoin-ETFs flossen laut Farside am Dienstag netto 77,3 Mio. $ ab, am Montag 216,6 Mio. $; seit Jahresbeginn summieren sich die Abflüsse bis 21. Dezember auf 7,67 Mrd. $. Aus den Ether-ETFs flossen am Dienstag 32,5 Mio. $ ab. Beim Kurssprung wurden Positionen über mehr als 611 Mio. $ liquidiert, rund 64 % davon Wetten auf fallende Kurse.",
-     "source": "CoinTurk (Bitcoin am Abend, 20:21 Uhr MEZ), 23.12.",
-     "url": "https://en.coin-turk.com/bitcoin-rises-5yuzde-to-46941-as-us-inflation-boosts-fed-rate-hike-expectations/",
-     "impact": "Der Anstieg vom Dienstag war vor allem eine Eindeckung von Leerverkäufen und wird von den ETF-Flüssen bisher nicht bestätigt; die Marke von 50.000 $ wurde nicht erreicht. Im dünnen Feiertagshandel und vor dem Optionsverfall am 25. Dezember können Ausschläge größer ausfallen als üblich."
+     "title": "Bitcoin pendelt um 47.000 $ – ETF-Abflüsse von 294 Mio. $ in zwei Tagen",
+     "text": "Bitcoin notierte kurz nach Mitternacht bei 47.056 $ (CoinGlass, Stand 00:28 Uhr MEZ) und damit 2,6 % unter dem Stand von 24 Stunden zuvor; die 24-Stunden-Spanne reichte von 46.104 bis 48.250 $, das Wochenhoch auf Binance lag bei 49.588 $. Ether stand bei 1.530 $ (MetaMask, 24.12.). Aus den US-Spot-Bitcoin-ETFs flossen laut Farside am Dienstag netto 77,3 Mio. $ ab, am Montag 216,6 Mio. $; seit Jahresbeginn summieren sich die Abflüsse bis 21. Dezember auf 7,67 Mrd. $. Zahlen für Mittwoch lagen noch nicht vor.",
+     "source": "CoinGlass (Bitcoin-Kurs, 00:28 Uhr MEZ), 24.12.",
+     "url": "https://www.coinglass.com/currencies/BTC",
+     "impact": "Der Kurssprung vom Dienstag wird von den ETF-Flüssen bisher nicht bestätigt; die Marke von 50.000 $ wurde nicht erreicht, seither bewegt sich der Kurs in einer engen Spanne. Im dünnen Feiertagshandel und vor dem Optionsverfall am 25. Dezember können Ausschläge größer ausfallen als üblich."
     },
     {
      "tag": "Wall Street · Tech · Renditen",
-     "title": "Wall Street dreht ins Plus: Nasdaq +0,8 %, Nvidia erholt sich – zehnjährige US-Rendite bei 5,03 %",
-     "text": "Nach verhaltenem Start lagen die US-Börsen gegen 20:30 Uhr MEZ im Plus: S&P 500 +0,6 %, Dow Jones +237 Punkte (+0,5 %), Nasdaq Composite +0,8 %; Schlusskurse lagen bei Redaktionsstand noch nicht vor. Nvidia gewann 2,8 % nach −4,6 % am Dienstag, Broadcom 1,8 %, AMD 0,6 %. Die Rendite zehnjähriger US-Staatsanleihen stieg auf 5,03 % (vor einer Woche: 4,84 %); am Markt werden laut AP inzwischen mindestens zwei Zinserhöhungen der Fed im Jahr 2027 erwartet. Der fallende Ölpreis dämpfte den Renditeanstieg, die Neubauverkäufe fielen überraschend schwach aus.",
-     "source": "AP via CP24 (US-Börsen, ca. 20:30 Uhr MEZ), 23.12.",
-     "url": "https://www.cp24.com/news/money/2026/12/23/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/",
-     "impact": "Die Erholung der Tech-Werte nimmt kurzfristig Druck von Kryptowerten, die oft mit dem Nasdaq laufen. Renditen über 5 % und die Aussicht auf mehrere Zinserhöhungen bleiben aber ein Gegenwind. Am Donnerstag schließen die US-Börsen früher, am Freitag bleiben sie geschlossen; die Liquidität nimmt weiter ab."
+     "title": "Wall Street schließt im Plus: Nasdaq +1,1 %, Dow über 50.000 Punkten – zehnjährige US-Rendite bei 5,02 %",
+     "text": "Die US-Börsen beendeten den letzten vollen Handelstag der Woche mit Gewinnen: Der S&P 500 stieg um 0,8 % auf 7.378,44 Punkte, der Dow Jones um 0,7 % auf 50.106,46 und der Nasdaq Composite um 1,1 % auf 25.028,96 Punkte. Getragen wurde das Plus von Chipwerten wie Nvidia, die sich vom Einbruch am Dienstag erholten, und von Fluggesellschaften, denen der gefallene Ölpreis half. Die Rendite zehnjähriger US-Staatsanleihen lag bei 5,02 % (+0,01 Punkte); am Markt werden laut AP inzwischen mindestens zwei Zinserhöhungen der Fed im Jahr 2027 erwartet.",
+     "source": "AP via ABC News (US-Schlusskurse), 23.12.",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854",
+     "impact": "Die Erholung der Tech-Werte nimmt kurzfristig Druck von Kryptowerten, die oft mit dem Nasdaq laufen. Renditen um 5 % und die Aussicht auf mehrere Zinserhöhungen bleiben aber ein Gegenwind. Am Donnerstag schließen die US-Börsen früher, am Freitag bleiben sie geschlossen; die Liquidität nimmt weiter ab."
     },
     {
      "tag": "Regulierung · USA · CFTC",
-     "title": "CFTC will Regeln für gehebelten Kryptohandel ohne neues Gesetz schaffen",
-     "text": "CFTC-Chef Michael Selig erklärte am Dienstag, die Behörde arbeite auf Grundlage bestehender Befugnisse an Bundesregeln für den Kryptohandel von Privatanlegern mit Hebel, Margin oder Finanzierung, weil der Kongress kein umfassendes Marktstrukturgesetz verabschiedet hat. Vorgesehen sind Vorgaben zu Registrierung, Kundenschutz und Marktaufsicht; einen Termin für einen Regelentwurf gibt es nicht. Am 18. Januar tritt in den USA der GENIUS Act für Stablecoins in Kraft.",
+     "title": "CFTC will Regeln für gehebelten Kryptohandel ohne neues Gesetz schaffen – Finanzministerium regelt Übergang für Stablecoin-Emittenten",
+     "text": "CFTC-Chef Michael Selig erklärte am Dienstag, die Behörde arbeite auf Grundlage bestehender Befugnisse an Bundesregeln für den Kryptohandel von Privatanlegern mit Hebel, Margin oder Finanzierung, weil der Kongress kein umfassendes Marktstrukturgesetz verabschiedet hat. Vorgesehen sind Vorgaben zu Registrierung, Kundenschutz und Marktaufsicht; einen Termin für einen Regelentwurf gibt es nicht. Am 18. Januar tritt in den USA der GENIUS Act für Stablecoins in Kraft. Das US-Finanzministerium hat laut einem Nachrichtenüberblick von Longbridge zudem endgültige Regeln mit einer Übergangsregelung („Safe Harbor“) für bestehende, von Bundesstaaten zugelassene Stablecoin-Emittenten erlassen; Einzelheiten nennt der Überblick nicht.",
      "source": "TechBullion (CFTC, Krypto-Regeln), 23.12.",
      "url": "https://techbullion.com/crypto-markets-today-cftc-crypto-rules-23-december-2026/",
      "impact": "Die CFTC würde damit einen Teil der Lücke füllen, die das ausgebliebene Marktstrukturgesetz hinterlässt; für US-Handelsplätze mit Hebelprodukten bedeutet das absehbar Registrierungspflichten. Bis zu einem konkreten Entwurf bleibt das ohne unmittelbare Folgen für die Kurse."
     },
     {
      "tag": "Termin",
-     "title": "Mi: Feuerpause in der Ukraine",
-     "text": "Um 22:01 Uhr MEZ soll die erste 48-stündige Feuerpause in der Ukraine beginnen; sie gilt bis 25. Dezember, 22:01 Uhr MEZ. Die US-Börsen schließen um 22 Uhr MEZ.",
+     "title": "Do 24.12.: Heiligabend, verkürzter US-Handel",
+     "text": "Die US-Börsen schließen bereits um 19 Uhr MEZ und bleiben am 25. Dezember geschlossen; in Frankfurt war Mittwoch der letzte Handelstag vor Weihnachten. Bei der Berliner S-Bahn gilt bis etwa 17 Uhr der Samstagsfahrplan, danach ein 20-Minuten-Takt. Die Feuerpause in der Ukraine gilt seit Mittwoch, 22:01 Uhr MEZ.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
-     "title": "24.–25.12.: Heiligabend, verkürzter US-Handel, Optionsverfall",
-     "text": "Am 24. Dezember schließen die US-Börsen bereits um 19 Uhr MEZ und bleiben am 25. Dezember geschlossen; in Frankfurt war Mittwoch der letzte Handelstag vor Weihnachten. Bei der Berliner S-Bahn gilt an Heiligabend bis etwa 17 Uhr der Samstagsfahrplan. Am 25. Dezember um 09:00 Uhr MEZ verfallen auf Deribit Bitcoin- und Ether-Optionen im Nominalwert von rund 10,6 Mrd. $ (finanzen.net), davon gut 9 Mrd. $ auf Bitcoin.",
+     "title": "Fr 25.12.: Optionsverfall, Ende der ersten Feuerpause",
+     "text": "Um 09:00 Uhr MEZ verfallen auf Deribit Bitcoin- und Ether-Optionen im Nominalwert von rund 10,6 Mrd. $ (finanzen.net), davon gut 9 Mrd. $ auf Bitcoin. Die erste 48-stündige Feuerpause in der Ukraine endet um 22:01 Uhr MEZ. Die US-Börsen bleiben geschlossen.",
      "source": "",
      "url": ""
     },

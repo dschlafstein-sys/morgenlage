@@ -1,18 +1,18 @@
 {
  "date": "Donnerstag, 24. Dezember 2026",
- "stand": "01:42",
+ "stand": "06:48",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "47.056 $",
-   "change": "−2,6 % in 24 h (Stand 24.12., 00:28 MEZ · CoinGlass (47.055,60 $) · 24-h-Spanne 46.104–48.250 $ · Wochenhoch 49.588 $ (Binance))",
-   "dir": "down"
+   "value": "47.392 $",
+   "change": "+0,7 % in 24 h (Stand 24.12., 06:40 MEZ · CoinGecko (47.391,74 $) · am 24.12., 00:28 MEZ: 47.056 $ (CoinGlass) · Wochenhoch 49.588 $ (Binance))",
+   "dir": "up"
   },
   {
    "label": "Ether",
-   "value": "1.530 $",
-   "change": "+0,07 % zum Vortag (Stand 24.12., ohne Uhrzeitangabe (MetaMask, 1.530,32 $) · am 23.12. gegen 19:15 MEZ: 1.511,77 $ (crypto.news))",
+   "value": "1.538 $",
+   "change": "+1,2 % in 24 h (Stand 24.12., 06:40 MEZ · CoinGecko (1.537,89 $))",
    "dir": "up"
   },
   {
@@ -29,15 +29,22 @@
   }
  ],
  "brief": [
-  "Welt: Die von den USA vermittelte 48-stündige Weihnachts-Feuerpause in der Ukraine ist seit Mittwoch, 22:01 Uhr MEZ, in Kraft; Verstöße wurden bis kurz nach Mitternacht nicht gemeldet. Zuvor hatte Russland nach Angaben von Präsident Selenskyj mit 36 ballistischen Raketen, 40 Marschflugkörpern und mehr als 240 Drohnen angegriffen (AP: 17 Tote, Reuters: mindestens 19). Brent-Öl schloss trotz neuer Drohnenangriffe auf Tanker vor Basra 3,5 % tiefer bei 90,65 $.",
-  "Krypto und Märkte: Die Wall Street schloss im Plus – S&P 500 +0,8 % auf 7.378,44, Dow +0,7 % auf 50.106,46, Nasdaq +1,1 % auf 25.028,96 Punkte; die zehnjährige US-Rendite steht bei 5,02 %. Bitcoin notierte um 00:28 Uhr MEZ bei 47.056 $ (−2,6 % in 24 Stunden), Ether bei 1.530 $. Die US-PCE-Inflation von 3,8 % (Kernrate 3,4 %) stützt die Erwartung einer Fed-Zinserhöhung im Januar (CME FedWatch: rund 85 %).",
-  "Deutschland und Berlin: Die Bundesnetzagentur will Stromerzeuger und große Batteriespeicher ab 2029 erstmals an den Netzkosten beteiligen (bis zu 2 Mrd. Euro); die Netzentgeltrabatte für industrielle Großverbraucher werden bis Ende 2031 verlängert. Der Dax ging mit 26.305,62 Punkten (+1,41 %) in die Weihnachtspause. In Berlin gilt an Heiligabend bei der S-Bahn bis etwa 17 Uhr der Samstagsfahrplan; am Wittenbergplatz brannten am Mittwochabend fünf Autos, die Geldtransporter-Räuber von Moabit sind weiter flüchtig."
+  "Welt: Die 48-stündige Weihnachts-Feuerpause in der Ukraine scheint am Donnerstagmorgen zu halten (BBC); gemeldet wurde nachts nur kurzzeitiger Luftalarm im Osten und auf der Krim. Bei den russischen Angriffen davor starben nach Behördenangaben mindestens 16 Menschen. USA und China verlängern ihre Zollpause um sechs Monate bis 10. Juli 2027; der Streit um das US-Chip-Exportgesetz bleibt offen. Brent-Öl notiert nach dem Rückgang vom Mittwoch bei rund 90,3 $.",
+  "Krypto und Märkte: Bitcoin stand um 06:40 Uhr MEZ bei 47.392 $ (+0,7 % in 24 Stunden), Ether bei 1.538 $ (+1,2 %). Asiens Börsen folgen der Wall Street ins Plus (Nikkei +0,5 %, Taiex +1,9 %); die zehnjährige US-Rendite liegt bei 5,02 %. Die US-PCE-Inflation von 3,8 % (Kernrate 3,4 %) stützt die Erwartung einer Fed-Zinserhöhung im Januar (CME FedWatch: rund 85 %). Heute verkürzter US-Handel, morgen um 09:00 Uhr MEZ großer Optionsverfall.",
+  "Deutschland und Berlin: DIHK-Präsident Adrian warnt vor einer „schleichenden Deindustrialisierung“ und Produktionsverlagerungen wegen hoher Energiekosten. Die Bundesnetzagentur will Stromerzeuger und große Speicher ab 2029 an den Netzkosten beteiligen; der Dax ging mit 26.305,62 Punkten (+1,41 %) in die Weihnachtspause. In Berlin gilt an Heiligabend bei der S-Bahn bis etwa 17 Uhr der Samstagsfahrplan; zu Silvester gibt es nur noch drei Böllerverbotszonen (Alexanderplatz, Sonnenallee, erstmals Märkisches Viertel)."
  ],
  "sections": [
   {
    "id": "deutschland",
    "title": "Deutschland",
    "items": [
+    {
+     "tag": "Wirtschaft · Energiekosten · Standort",
+     "title": "DIHK-Präsident Adrian warnt vor „schleichender Deindustrialisierung“ – Gaspreise sechsmal so hoch wie in den USA",
+     "text": "DIHK-Präsident Peter Adrian sagte der Deutschen Presse-Agentur, Unternehmen mit hohem Energiebedarf prüften wegen der Kosten eine Verlagerung der Produktion ins Ausland; die Gaspreise seien in Deutschland sechsmal so hoch wie in den USA. Nach seinen Worten gehen Monat für Monat Tausende Industriearbeitsplätze verloren, die Investitionen lägen etwa auf dem Niveau von 2016. Von der Bundesregierung verlangt er verlässliche Entscheidungen zu Rente, Arbeitsmarkt und Bürokratieabbau; als Übergangslösungen nennt er heimisches Schiefergas und die CO2-Abscheidung bei Kohlekraftwerken.",
+     "source": "dpa via Yahoo Nachrichten (DIHK-Interview, 04:30 Uhr), 24.12.",
+     "url": "https://de.nachrichten.yahoo.com/dihk-hohe-energiekosten-sorgen-f%C3%BCr-033007046.html"
+    },
     {
      "tag": "Energie · Netzentgelte · Unternehmen",
      "title": "Netzentgelt-Reform: Stromerzeuger und große Speicher sollen ab 2029 mitzahlen – Industrierabatte bis Ende 2031 verlängert",
@@ -58,13 +65,6 @@
      "text": "Wirtschafts- und Energieministerin Katherina Reiche (CDU) sagte Euronews, sie sei optimistisch, dass Deutschland bei der Kernenergie eine Umkehr schaffen könne; eine Mehrheit dafür sehe sie derzeit aber nicht. Als mögliche erste Schritte gelten laut „Berliner Zeitung“ eine Änderung von Paragraf 7 des Atomgesetzes und der Beitritt zur europäischen Nuklearallianz für kleine Reaktoren; in der SPD-Bundestagsfraktion spricht sich dem Bericht zufolge bisher niemand für Atomkraft aus. Reiche warb außerdem für heimische Gasförderung per Fracking und nannte als Ziel einen Industriestrompreis von rund 5 Cent je Kilowattstunde.",
      "source": "Berliner Zeitung (Reiche und Atomkraft, 15:48 Uhr), 23.12.",
      "url": "https://www.berliner-zeitung.de/article/atomkraft-fuer-deutschland-katherina-reiche-will-es-noch-einmal-wissen-10730282"
-    },
-    {
-     "tag": "AfD · Verbotsprüfung · Bund und Länder",
-     "title": "AfD-Verbotsprüfung: Gauck skeptisch – Bund und Länder wollen Anfang 2027 sprechen",
-     "text": "Altbundespräsident Joachim Gauck sagte der „Frankfurter Allgemeinen Zeitung“, ein langes Verbotsverfahren könne der AfD Sympathien bei unpolitischen Wählern verschaffen; zugleich bemängelte er fehlende Führung. Kanzler Merz (CDU) hatte die vom Bundesrat mit den Stimmen von 12 der 16 Länder geforderte Bund-Länder-Arbeitsgruppe abgelehnt; Kanzleramtschefin Warken kündigte Gespräche an, Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig (SPD) und Berlins Regierender Bürgermeister Wegner (CDU) erwarten eine gemeinsame Lösung Anfang 2027. Innenminister Dobrindt (CSU) schlägt stattdessen ein Gremium aus sechs Richtern vor.",
-     "source": "dpa via Handelsblatt (Gauck, 11:13 Uhr), 23.12.",
-     "url": "https://www.handelsblatt.com/politik/deutschland/altbundespraesident-gauck-afd-regierung-herausforderung-kritik-an-merz/100279958.html"
     }
    ]
   },
@@ -72,6 +72,13 @@
    "id": "berlin",
    "title": "Berlin",
    "items": [
+    {
+     "tag": "Polizei · Silvester · Böllerverbot",
+     "title": "Silvester: Nur noch drei Böller- und Waffenverbotszonen – Märkisches Viertel erstmals dabei",
+     "text": "Die Berliner Polizei richtet zum Jahreswechsel drei Verbotszonen ein: am Alexanderplatz, auf einem Abschnitt der Sonnenallee in Neukölln und erstmals im Märkischen Viertel in Reinickendorf. Sie gelten vom 31. Dezember, 18 Uhr, bis 1. Januar, 6 Uhr; Besitz und Gebrauch von Feuerwerk sowie von Waffen einschließlich Messern sind dort untersagt. Die bisherigen Zonen in Schöneberg und Kreuzberg entfallen, mehrere Bezirke schränken die Böllerzeiten zusätzlich ein.",
+     "source": "Tagesspiegel (Böllerverbotszonen, 21:45 Uhr), 23.12.",
+     "url": "https://www.tagesspiegel.de/berlin/in-mitte-neukolln-und-reinickendorf-berliner-polizei-verhangt-nur-noch-drei-bollerverbotszonen-fur-silvester--eine-ist-neu-16450872.html"
+    },
     {
      "tag": "Feuerwehr · Schöneberg · Wittenbergplatz",
      "title": "Wittenbergplatz: Fünf Autos nahe dem KaDeWe in Brand – keine Verletzten, wohl technischer Defekt",
@@ -92,13 +99,6 @@
      "text": "An Heiligabend gilt bei der S-Bahn bis etwa 17 Uhr der Samstagsfahrplan, danach ein 20-Minuten-Takt. Bei der BVG fahren bis 1. Februar keine Straßenbahnen der Linien M1 und 12 zwischen Am Kupfergraben bzw. Hackescher Markt und Naturkundemuseum (Ersatzbusse), die M4 ist zwischen Mollstraße/Otto-Braun-Straße und Spandauer Straße/Marienkirche bis auf Weiteres gesperrt. Am Mittwochabend war in Köpenick das ausverkaufte Weihnachtssingen des 1. FC Union mit rund 28.500 Besuchern bis 21 Uhr angesetzt.",
      "source": "t-online (Tram-Sperrungen, aktualisiert 22.12.)",
      "url": "https://berlin.t-online.de/region/berlin/id_101586772/berlin-mehrere-tram-linien-ab-heute-unterbrochen-ausfaelle-bei-s-bahn.html"
-    },
-    {
-     "tag": "Senat · Verkehr · Autonomes Fahren",
-     "title": "Autonome Testfahrten in Berlin ab Frühjahr 2027 geplant – Verne, Pony.ai und Uber",
-     "text": "Das Start-up Verne will mit Technik von Pony.ai ab dem Frühjahr autonome Fahrzeuge auf öffentlichen Straßen im Berliner Zentrum testen, später auch in Teilen von Charlottenburg-Wilmersdorf, Friedrichshain-Kreuzberg und Tempelhof-Schöneberg. Grundlage sind Erprobungsgenehmigungen des Kraftfahrt-Bundesamts für Level-4-Fahrzeuge; die Senatsverwaltungen unterstützen das Vorhaben. Buchbar sein sollen die Fahrten über die Apps von Verne und Uber, ein kommerzieller Dienst ohne Fahrer wird bis Ende 2027 angestrebt.",
-     "source": "dpa via ad-hoc-news (autonome Testfahrten, 10:58 Uhr), 23.12.",
-     "url": "https://ad-hoc-news.de/wissenschaft/berlin-plant-autonome-testfahrten-mit-uber-und-pony-ai-ab-fruehjahr/70696985"
     }
    ]
   },
@@ -108,24 +108,24 @@
    "items": [
     {
      "tag": "Ukraine · Russland",
-     "title": "Ukraine: Weihnachts-Feuerpause seit 22:01 Uhr MEZ in Kraft – zuvor Großangriff mit mindestens 17 Toten",
-     "text": "Die von den USA vermittelte 48-stündige Feuerpause ist am Mittwoch um 22:01 Uhr MEZ (23:01 Uhr Kiewer Zeit) in Kraft getreten und gilt bis Freitagabend; Verstöße wurden in den Agenturberichten bis kurz nach Mitternacht nicht gemeldet. Präsident Selenskyj kündigte an, die Ukraine werde bei einem Bruch entsprechend reagieren, Kremlsprecher Peskow drohte für diesen Fall mit einer sofortigen, massiven Antwort. In den Stunden davor hatte Russland nach Selenskyjs Angaben mit 36 ballistischen Raketen, 40 Marschflugkörpern und mehr als 240 Drohnen angegriffen; die Opferzahlen gehen auseinander: AP zählte 17 Tote, Reuters mindestens 19, AFP mindestens 12. In Saporischschja starben eine Mutter und ihre Töchter im Alter von 11 und 13 Jahren, in Kiew wurde laut Deutscher Welle der Sitz des Roten Kreuzes beschädigt. Selenskyj sagte dem Portal Axios, er habe eine Verlängerung der Feuerpause über den 8. Januar hinaus vorgeschlagen.",
-     "source": "AFP via Yahoo Nachrichten (Waffenruhe in Kraft, 00:17 Uhr MEZ), 24.12.",
-     "url": "https://de.nachrichten.yahoo.com/zweit%C3%A4gige-weihnachts-waffenruhe-ukraine-krieg-231732979.html"
+     "title": "Ukraine: Weihnachts-Feuerpause scheint am Donnerstagmorgen zu halten – zuvor mindestens 16 Tote bei Großangriff",
+     "text": "Die von den USA vermittelte 48-stündige Feuerpause gilt seit Mittwoch, 22 Uhr MEZ (23 Uhr Kiewer Zeit), und schien nach einem BBC-Bericht vom Donnerstagmorgen zu halten; aus Sumy und Saporischschja wurde Ruhe gemeldet. Laut dpa gab es in der Nacht nur kurzzeitig Luftalarm in den Gebieten Donezk und Luhansk sowie auf der Krim. Die Verteidigungsministerien beider Länder sagten zu, die Vereinbarung einzuhalten, kündigten aber Reaktionen auf Verstöße an; US-Präsident Trump erklärte, er erwarte die vollständige Einhaltung. Bei den russischen Angriffen vor Beginn der Pause wurden nach Behördenangaben mindestens 16 Menschen getötet (AP zuvor: 17, Reuters: mindestens 19), darunter neun in Saporischschja und sechs in Kiew. Laut BBC wird in den nächsten Tagen ein weiterer größerer Gefangenenaustausch erwartet; zwei weitere Feuerpausen sollen zu Neujahr und am 6. und 7. Januar folgen.",
+     "source": "BBC (Feuerpause scheint zu halten, Update 06:21 Uhr MEZ), 24.12.",
+     "url": "https://www.bbc.com/news/articles/c9m228j70d4go"
+    },
+    {
+     "tag": "USA · China · Handel · KI-Chips",
+     "title": "USA und China verlängern Zollpause bis 10. Juli 2027 – Streit um Chip-Exportgesetz bleibt offen",
+     "text": "Chinas Handelsministerium hat am Donnerstag bestätigt, dass die Zollpause mit den USA um sechs Monate bis zum 10. Juli 2027 verlängert wird; sie wäre am 10. Januar ausgelaufen. US-Finanzminister Bessent und der Handelsbeauftragte Greer hatten die Verlängerung am Mittwoch angekündigt, Einzelheiten wollen beide Seiten noch bekanntgeben. Belastet wird das Verhältnis durch das vom Kongress beschlossene Gesetz zu strengeren Exportregeln für KI-Chips und Chipmaschinen: Präsident Trump hat seine Unterschrift offengelassen, ohne sie verfällt das Gesetz, solange der Kongress pausiert („Pocket Veto“). Peking hat für den Fall des Inkrafttretens Gegenmaßnahmen angedroht.",
+     "source": "dpa via Berliner Morgenpost (Zollpause verlängert, 06:23 Uhr), 24.12.",
+     "url": "https://www.morgenpost.de/politik/article414030022/china-und-die-usa-verlaengern-zollpause-doch-schon-bald-droht-neuer-streit.html"
     },
     {
      "tag": "Golf · Schifffahrt · Ölpreis",
      "title": "Zwei weitere Öltanker vor Basra von Drohnen getroffen – Brent schließt trotzdem 3,5 % tiefer bei 90,65 $",
-     "text": "Vor der irakischen Küste südlich des Ölterminals von Basra wurden nach Angaben der irakischen Sicherheitsbehörden binnen weniger als zwei Stunden zwei Öltanker mit Drohnen angegriffen; beim ersten Schiff gab es keine Verletzten und nur leichte Schäden, das Ausmaß beim zweiten wird geprüft. Wer dahintersteht, ist unklar; laut Aktiencheck war es die vierte Angriffswelle seit dem 15. Dezember. Brent-Öl (Februar-Kontrakt) schloss dennoch 3,25 $ oder 3,46 % tiefer bei 90,65 $ je Barrel, US-Öl der Sorte WTI bei 81,29 $ (−3,62 %). Als Gründe werden die Aussage von US-Präsident Trump, es gebe keinen unmittelbaren Plan für neue Angriffe auf Iran, ein stärkerer Dollar und ein unerwarteter Anstieg der US-Rohöllager um 828.000 Barrel genannt.",
+     "text": "Vor der irakischen Küste südlich des Ölterminals von Basra wurden nach Angaben der irakischen Sicherheitsbehörden binnen weniger als zwei Stunden zwei Öltanker mit Drohnen angegriffen; beim ersten Schiff gab es keine Verletzten und nur leichte Schäden, das Ausmaß beim zweiten wird geprüft. Wer dahintersteht, ist unklar; laut Aktiencheck war es die vierte Angriffswelle seit dem 15. Dezember. Brent-Öl (Februar-Kontrakt) schloss dennoch 3,25 $ oder 3,46 % tiefer bei 90,65 $ je Barrel, US-Öl der Sorte WTI bei 81,29 $ (−3,62 %). Als Gründe werden die Aussage von US-Präsident Trump, es gebe keinen unmittelbaren Plan für neue Angriffe auf Iran, ein stärkerer Dollar und ein unerwarteter Anstieg der US-Rohöllager um 828.000 Barrel genannt. Im frühen asiatischen Handel am Donnerstag stabilisierte sich Brent bei rund 90,3 $, WTI blieb über 81 $.",
      "source": "ORF (Angriffe auf Öltanker vor Basra, 15:50 Uhr), 23.12.",
      "url": "https://orf.at/stories/3451889/"
-    },
-    {
-     "tag": "USA · Exportkontrollen · KI-Chips",
-     "title": "Chip-Exportkontrollen: Trump lässt Unterschrift weiter offen – China kündigt Gegenmaßnahmen an",
-     "text": "Das vom Kongress beschlossene Gesetz, das auch Verbündete wie die Niederlande und Japan zu strengeren Regeln für Chipmaschinen-Lieferungen nach China drängen soll, liegt weiter bei Präsident Trump; er sagte, eine Unterschrift könne einen Handelskrieg auslösen, und ließ seine Entscheidung offen. Unterschreibt er binnen zehn Tagen nicht, während der Kongress pausiert, verfällt das Gesetz („Pocket Veto“); der neue Kongress tritt am 3. Januar zusammen. Chinas Handelsministerium kündigte Gegenmaßnahmen an. Die Chipwerte erholten sich am Mittwoch nach dem Einbruch vom Dienstag (Nvidia −4,6 %) und trugen den Nasdaq zu einem Schlussplus von 1,1 %.",
-     "source": "Chip Dispatch (Frist, Reaktion Chinas), 23.12.",
-     "url": "https://chipdispatch.com/articles/chip-export-bill-sits-with-trump-as-ten-day-veto-clock-runs"
     },
     {
      "tag": "Israel · USA · Iran",
@@ -135,11 +135,11 @@
      "url": "https://orf.at/stories/3451819"
     },
     {
-     "tag": "Kurz gemeldet · Raumfahrt · Spanien · Bolivien",
-     "title": "Kurz gemeldet: SpaceX birgt erstmals beide Starship-Stufen – Spanien boykottiert ESC 2027 – Clint Eastwood gestorben",
-     "text": "SpaceX hat laut Euronews erstmals beide Stufen seiner Starship-Rakete geborgen. Spanien bestätigte den Boykott des Eurovision Song Contest 2027 wegen der Teilnahme Israels; in Madrid trat zugleich das neu gewählte Parlament zusammen, während über eine rechte Koalition verhandelt wird. In Bolivien sind nach Überschwemmungen 35 Bergleute in einer Goldmine in Mapiri eingeschlossen. Der Schauspieler und Regisseur Clint Eastwood ist im Alter von 96 Jahren gestorben.",
-     "source": "Euronews (Abendausgabe, Themenübersicht), 23.12.",
-     "url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-evening"
+     "tag": "Kurz gemeldet · Ungarn · Frankreich · Kenia · Polen",
+     "title": "Kurz gemeldet: Ungarn erhält eingefrorene EU-Mittel – Frankreich zieht Präsidentschaftswahl vor – Kenia erklärt Ebola-Ausbruch für beendet",
+     "text": "Ungarn erhält nach Angaben von Ministerpräsident Péter Magyar 10 Mrd. Euro an EU-Mitteln, die unter seinem Vorgänger Orbán zurückgehalten worden waren. Frankreich wählt seinen Präsidenten 2027 am 11. und 25. April und damit eine Woche früher als geplant. Kenia hat den Ebola-Ausbruch nach 42 Tagen ohne neuen Fall für beendet erklärt (neun bestätigte Fälle, zwei Tote). In Malaysia sind alle sieben Minister der Partei Umno aus der Regierung von Premier Anwar Ibrahim zurückgetreten. Polens Regierung rät nach Hackerangriffen auf Tankstellen, über die Feiertage Bargeld und Kraftstoff vorzuhalten.",
+     "source": "The Standard (Morgenüberblick), 24.12.",
+     "url": "https://www.thestandard.com.hk/news/article/352228/Morning-Recap-December-24-2026"
     }
    ]
   },
@@ -157,19 +157,19 @@
     },
     {
      "tag": "Markt · Kurse · ETF-Flüsse",
-     "title": "Bitcoin pendelt um 47.000 $ – ETF-Abflüsse von 294 Mio. $ in zwei Tagen",
-     "text": "Bitcoin notierte kurz nach Mitternacht bei 47.056 $ (CoinGlass, Stand 00:28 Uhr MEZ) und damit 2,6 % unter dem Stand von 24 Stunden zuvor; die 24-Stunden-Spanne reichte von 46.104 bis 48.250 $, das Wochenhoch auf Binance lag bei 49.588 $. Ether stand bei 1.530 $ (MetaMask, 24.12.). Aus den US-Spot-Bitcoin-ETFs flossen laut Farside am Dienstag netto 77,3 Mio. $ ab, am Montag 216,6 Mio. $; seit Jahresbeginn summieren sich die Abflüsse bis 21. Dezember auf 7,67 Mrd. $. Zahlen für Mittwoch lagen noch nicht vor.",
-     "source": "CoinGlass (Bitcoin-Kurs, 00:28 Uhr MEZ), 24.12.",
-     "url": "https://www.coinglass.com/currencies/BTC",
-     "impact": "Der Kurssprung vom Dienstag wird von den ETF-Flüssen bisher nicht bestätigt; die Marke von 50.000 $ wurde nicht erreicht, seither bewegt sich der Kurs in einer engen Spanne. Im dünnen Feiertagshandel und vor dem Optionsverfall am 25. Dezember können Ausschläge größer ausfallen als üblich."
+     "title": "Bitcoin am Morgen bei rund 47.400 $ – ETF-Abflüsse von 294 Mio. $ in zwei Tagen, Stimmung bleibt bei „extremer Angst“",
+     "text": "Bitcoin notierte um 06:40 Uhr MEZ bei 47.392 $ (CoinGecko) und damit 0,7 % über dem Stand von 24 Stunden zuvor, Ether bei 1.538 $ (+1,2 %). Nach den US-Inflationsdaten vom Mittwoch war Bitcoin laut KuCoin von über 49.000 $ in eine Spanne von 46.500 bis 47.300 $ zurückgefallen; der Fear-and-Greed-Index steht bei 13 (Vortag 10). Aus den US-Spot-Bitcoin-ETFs flossen laut Farside am Dienstag netto 77,3 Mio. $ ab, am Montag 216,6 Mio. $; seit Jahresbeginn summieren sich die Abflüsse bis 21. Dezember auf 7,67 Mrd. $. Zahlen für Mittwoch lagen noch nicht vor.",
+     "source": "CoinGecko (Bitcoin-Kurs, 06:40 Uhr MEZ), 24.12.",
+     "url": "https://www.coingecko.com/en/coins/bitcoin",
+     "impact": "Der Kurs hat sich über Nacht stabilisiert, bleibt aber unter dem Wochenhoch und unter der Marke von 50.000 $; die ETF-Flüsse bestätigen den Anstieg vom Dienstag bisher nicht. Im dünnen Feiertagshandel und vor dem Optionsverfall am 25. Dezember können Ausschläge größer ausfallen als üblich."
     },
     {
-     "tag": "Wall Street · Tech · Renditen",
-     "title": "Wall Street schließt im Plus: Nasdaq +1,1 %, Dow über 50.000 Punkten – zehnjährige US-Rendite bei 5,02 %",
-     "text": "Die US-Börsen beendeten den letzten vollen Handelstag der Woche mit Gewinnen: Der S&P 500 stieg um 0,8 % auf 7.378,44 Punkte, der Dow Jones um 0,7 % auf 50.106,46 und der Nasdaq Composite um 1,1 % auf 25.028,96 Punkte. Getragen wurde das Plus von Chipwerten wie Nvidia, die sich vom Einbruch am Dienstag erholten, und von Fluggesellschaften, denen der gefallene Ölpreis half. Die Rendite zehnjähriger US-Staatsanleihen lag bei 5,02 % (+0,01 Punkte); am Markt werden laut AP inzwischen mindestens zwei Zinserhöhungen der Fed im Jahr 2027 erwartet.",
-     "source": "AP via ABC News (US-Schlusskurse), 23.12.",
-     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854",
-     "impact": "Die Erholung der Tech-Werte nimmt kurzfristig Druck von Kryptowerten, die oft mit dem Nasdaq laufen. Renditen um 5 % und die Aussicht auf mehrere Zinserhöhungen bleiben aber ein Gegenwind. Am Donnerstag schließen die US-Börsen früher, am Freitag bleiben sie geschlossen; die Liquidität nimmt weiter ab."
+     "tag": "Wall Street · Asien · Renditen",
+     "title": "Asiens Börsen folgen der Wall Street ins Plus: Nikkei +0,5 %, Taiex +1,9 % – zehnjährige US-Rendite bei 5,02 %",
+     "text": "Nach den Gewinnen an der Wall Street vom Mittwoch (S&P 500 +0,8 % auf 7.378,44, Dow +0,7 % auf 50.106,46, Nasdaq +1,1 % auf 25.028,96 Punkte) legten am Donnerstag auch die meisten asiatischen Börsen zu: Der Nikkei stieg laut AP um 0,5 % auf 60.517,11 Punkte, der Kospi um 0,6 % auf 5.252,53, Taiwans Taiex um 1,9 %; der Hang Seng gewann 0,2 %, der Shanghai Composite gab 0,1 % nach. Gestützt wurden die Kurse von Chipwerten und der verlängerten Handelspause zwischen den USA und China, auch die US-Futures lagen im Plus. Die Rendite zehnjähriger US-Staatsanleihen schloss bei 5,02 %; am Markt werden laut AP mindestens zwei Zinserhöhungen der Fed im Jahr 2027 erwartet.",
+     "source": "AP via ClickOnDetroit (Asiens Börsen, 06:03 Uhr MEZ), 24.12.",
+     "url": "https://www.clickondetroit.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+     "impact": "Die freundliche Stimmung bei Tech-Werten und die Entspannung im Handelsstreit nehmen kurzfristig Druck von Kryptowerten, die oft mit dem Nasdaq laufen. Renditen um 5 % und die Aussicht auf mehrere Zinserhöhungen bleiben ein Gegenwind. Am Donnerstag schließen die US-Börsen früher, am Freitag bleiben sie geschlossen; die Liquidität nimmt weiter ab."
     },
     {
      "tag": "Regulierung · USA · CFTC",
@@ -182,14 +182,14 @@
     {
      "tag": "Termin",
      "title": "Do 24.12.: Heiligabend, verkürzter US-Handel",
-     "text": "Die US-Börsen schließen bereits um 19 Uhr MEZ und bleiben am 25. Dezember geschlossen; in Frankfurt war Mittwoch der letzte Handelstag vor Weihnachten. Bei der Berliner S-Bahn gilt bis etwa 17 Uhr der Samstagsfahrplan, danach ein 20-Minuten-Takt. Die Feuerpause in der Ukraine gilt seit Mittwoch, 22:01 Uhr MEZ.",
+     "text": "Die US-Börsen schließen bereits um 19 Uhr MEZ und bleiben am 25. Dezember geschlossen; in Frankfurt war Mittwoch der letzte Handelstag vor Weihnachten. Bei der Berliner S-Bahn gilt bis etwa 17 Uhr der Samstagsfahrplan, danach ein 20-Minuten-Takt. Die Feuerpause in der Ukraine gilt seit Mittwoch, 22 Uhr MEZ, und schien am Morgen zu halten.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
      "title": "Fr 25.12.: Optionsverfall, Ende der ersten Feuerpause",
-     "text": "Um 09:00 Uhr MEZ verfallen auf Deribit Bitcoin- und Ether-Optionen im Nominalwert von rund 10,6 Mrd. $ (finanzen.net), davon gut 9 Mrd. $ auf Bitcoin. Die erste 48-stündige Feuerpause in der Ukraine endet um 22:01 Uhr MEZ. Die US-Börsen bleiben geschlossen.",
+     "text": "Um 09:00 Uhr MEZ verfallen auf Deribit Bitcoin- und Ether-Optionen im Nominalwert von rund 10,6 Mrd. $ (finanzen.net), davon gut 9 Mrd. $ auf Bitcoin. Die erste 48-stündige Feuerpause in der Ukraine endet am Freitagabend um 22 Uhr MEZ. Die US-Börsen bleiben geschlossen.",
      "source": "",
      "url": ""
     },

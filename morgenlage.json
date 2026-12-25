@@ -1,19 +1,19 @@
 {
   "date": "Freitag, 25. Dezember 2026",
-  "stand": "16:49",
+  "stand": "21:47",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "49.303 $",
-      "change": "±0,0 % in 24 h (Stand 25.12., ca. 16:40 MEZ · CoinGecko (49.302,64 $) · Tageshoch 50.669 $ · am 25.12. um 11:35 MEZ: 50.469 $ · 60,9 % unter dem Rekordhoch)",
-      "dir": "warn"
+      "value": "49.335 $",
+      "change": "+2,1 % in 24 h (Stand 25.12., ca. 21:40 MEZ · CoinGecko (49.334,83 $) · Tageshoch 50.669 $ · am 25.12. um 16:40 MEZ: 49.303 $ · 60,9 % unter dem Rekordhoch)",
+      "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.569 $",
-      "change": "−1,1 % in 24 h (Stand 25.12., ca. 16:40 MEZ · CoinGecko (1.569,13 $) · am 25.12. um 11:35 MEZ: 1.617 $)",
-      "dir": "down"
+      "value": "1.574 $",
+      "change": "+2,4 % in 24 h (Stand 25.12., ca. 21:40 MEZ · CoinGecko (1.574,36 $) · am 25.12. um 16:40 MEZ: 1.569 $)",
+      "dir": "up"
     },
     {
       "label": "US-Leitzins (Fed)",
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Welt: Die Weihnachts-Feuerpause in der Ukraine endet heute Abend, eine Verlängerung ist nicht in Sicht: Der Kreml verweist auf die drei vereinbarten Pausen. Beide Seiten melden zahlreiche Verstöße, laut US-Militär hält die Waffenruhe aber weitgehend. Finnland stuft das am Mittwoch abgeschossene Flugobjekt als sehr wahrscheinlich russischen Marschflugkörper ein. Im Golf meldet Iran zwei weitere brennende Tanker, Trump droht Teheran erneut.",
-    "Krypto und Märkte: Bitcoin ist wieder unter 50.000 $ gefallen und stand gegen 16:40 Uhr MEZ bei 49.303 $ (praktisch unverändert zum Vortag), nach einem Tageshoch von 50.669 $; Ether bei 1.569 $ (−1,1 %). Der große Optionsverfall auf Deribit ist vorbei, der Feiertagshandel dünn. Die US-Börsen und die ETFs bleiben bis Montag geschlossen, der Fear-and-Greed-Index steht mit 15 auf „extreme Angst“.",
-    "Deutschland und Berlin: In Berlin erwartet SPD-Senatorin Giffey ein „sehr knappes“ Mitgliedervotum über Rot-Grün-Rot; die mögliche Regierungschefin Eralp kündigt höhere Steuern oder Gebühren und Kürzungen an. Im Bund hält die Kritik am Erscheinungsbild der Koalition an, Bayer drohen in den USA Berufungen gegen den Glyphosat-Vergleich. Bis Sonntag gilt in Berlin der Sonntagsfahrplan; heute Abend läuft Steinmeiers letzte Weihnachtsansprache."
+    "Welt: Die erste Weihnachts-Feuerpause in der Ukraine endet heute um 22:01 Uhr MEZ, eine Verlängerung ist nicht in Sicht; die nächste Pause ist für Silvester vereinbart. Beide Seiten melden zahlreiche Verstöße, laut US-Militär hielt die Waffenruhe aber weitgehend. Im Golf meldet Iran zwei weitere brennende Tanker, Kuwait macht Milizen im Irak für Drohnenangriffe verantwortlich, Trump droht Teheran erneut.",
+    "Krypto und Märkte: Bitcoin stand gegen 21:40 Uhr MEZ bei 49.335 $ (+2,1 % in 24 Stunden) und bleibt knapp unter 50.000 $, Ether bei 1.574 $ (+2,4 %). Die US-Spot-Bitcoin-ETFs nahmen an Heiligabend laut Farside 281,7 Mio. $ ein. Der Feiertagshandel ist dünn, die US-Börsen und die ETFs bleiben bis Montag geschlossen; der Fear-and-Greed-Index steht mit 15 auf „extreme Angst“.",
+    "Deutschland und Berlin: In Berlin erwartet SPD-Senatorin Giffey ein „sehr knappes“ Mitgliedervotum über Rot-Grün-Rot; die mögliche Regierungschefin Eralp kündigt höhere Steuern oder Gebühren und Kürzungen an. Im Bund hält die Kritik am Erscheinungsbild der Koalition an, CDU-Verteidigungspolitiker Röwekamp fordert Klartext zur Bedrohung durch Russland. Bis Sonntag gilt in Berlin der Sonntagsfahrplan."
   ],
   "sections": [
     {
@@ -61,8 +61,8 @@
         },
         {
           "tag": "Bundespräsident · Sicherheit · Kindergeld",
-          "title": "Steinmeiers letzte Weihnachtsansprache läuft heute Abend – Verdächtiger der Stromnetz-Sabotage bleibt in U-Haft",
-          "text": "Bundespräsident Steinmeier dankt in seiner Weihnachtsansprache Menschen, die sich für das Gemeinwohl einsetzen, und ruft dazu auf, das fortzusetzen – „ganz gleich, wer regiert“; es ist die letzte seiner zehnjährigen Amtszeit. Nach der Serie von Sabotage-Angriffen auf das deutsche Stromnetz im Sommer sitzt der im September festgenommene Verdächtige laut Bundesanwaltschaft weiter in Untersuchungshaft; ermittelt wird unter anderem wegen verfassungsfeindlicher Sabotage. Außenminister Johann Wadephul lobte Finnlands Reaktion auf den mutmaßlich russischen Marschflugkörper in seinem Luftraum und bekräftigte die Unterstützung für die Ukraine. Die geplante Erhöhung des Kindergelds ist nicht mehr vor dem Jahreswechsel beschlossen worden; die Grünen verlangen eine klare Zusage.",
+          "title": "Steinmeiers letzte Weihnachtsansprache ausgestrahlt – Röwekamp fordert Klartext zur Bedrohung durch Russland",
+          "text": "Bundespräsident Steinmeier dankt in seiner Weihnachtsansprache Menschen, die sich für das Gemeinwohl einsetzen, und ruft dazu auf, das fortzusetzen – „ganz gleich, wer regiert“; es ist die letzte seiner zehnjährigen Amtszeit. Nach der Serie von Sabotage-Angriffen auf das deutsche Stromnetz im Sommer sitzt der im September festgenommene Verdächtige laut Bundesanwaltschaft weiter in Untersuchungshaft; ermittelt wird unter anderem wegen verfassungsfeindlicher Sabotage. Außenminister Johann Wadephul lobte Finnlands Reaktion auf den mutmaßlich russischen Marschflugkörper in seinem Luftraum und bekräftigte die Unterstützung für die Ukraine. Der Vorsitzende des Verteidigungsausschusses, Thomas Röwekamp (CDU), verlangte in der „Welt am Sonntag“ eine offene Kommunikation über die von Russland ausgehende Bedrohung; nur dann könne die Bevölkerung etwa neue Prioritäten im Haushalt akzeptieren. CDU-Politiker Jens Spahn zog seinen Strafantrag wegen Verleumdung gegen den Berliner Rapper Ski Aggu zurück; laut „Bild“ haben sich beide außergerichtlich geeinigt. Die geplante Erhöhung des Kindergelds ist nicht mehr vor dem Jahreswechsel beschlossen worden; die Grünen verlangen eine klare Zusage.",
           "source": "Bundespräsidialamt (Redetext), 25.12.",
           "url": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Frank-Walter-Steinmeier/Reden/2026/12/261225-Weihnachtsansprache.html"
         }
@@ -108,22 +108,22 @@
       "items": [
         {
           "tag": "Ukraine · Russland · Finnland",
-          "title": "Ukraine: Feuerpause läuft heute Abend aus, keine Verlängerung in Sicht – beide Seiten melden zahlreiche Verstöße",
-          "text": "Die von den USA vermittelte 48-stündige Weihnachts-Feuerpause gilt seit Mittwoch, 22:01 Uhr MEZ, und endet heute Abend. Sie hat laut US-Militär weitgehend gehalten. Kiew zählte nach Angaben des Tagesspiegel-Liveblogs 101 russische Angriffsversuche und 665 Fälle von Beschuss; das russische Verteidigungsministerium meldete seit Beginn allein 3.360 ukrainische Drohnenangriffe, davon 2.620 mit kleinen FPV-Drohnen an der Front, und 189 Einsätze von Artillerie und Mörsern. Unabhängig prüfen lassen sich die Zahlen nicht. Der Kreml betont, vereinbart seien nur drei Pausen: über Weihnachten, am 31. Dezember/1. Januar und am 6./7. Januar; Selenskyj und die Europäer fordern eine durchgehende Waffenruhe. Trump telefonierte an Heiligabend mit Selenskyj und Putin und nannte die Feuerpause einen wichtigen Schritt. In Kiew fehlen nach den Angriffen vom Mittwoch noch tagelang Strom und Fernwärme. Finnlands Präsident Stubb sagte, das am Mittwoch abgeschossene Flugobjekt sei mit sehr hoher Wahrscheinlichkeit ein russischer, mit Sprengstoff bestückter Marschflugkörper gewesen; für einen gezielten Angriff auf Finnland gebe es keine Hinweise.",
+          "title": "Ukraine: Erste Feuerpause endet um 22:01 Uhr MEZ, keine Verlängerung in Sicht – nächste Pause erst an Silvester",
+          "text": "Die von den USA vermittelte 48-stündige Weihnachts-Feuerpause gilt seit Mittwoch, 22:01 Uhr MEZ, und endet heute um 22:01 Uhr MEZ; eine Verlängerung war bis zum späten Abend nicht bekannt. Sie hat laut US-Militär weitgehend gehalten. Nach ukrainischen Angaben überwacht ein vom US-Europakommando geführter Mechanismus mit Vertretern beider Geheimdienste die Pausen; Moskau bestreitet, daran beteiligt zu sein. Deutschland, Frankreich, Großbritannien, Italien, Polen und die EU haben gefordert, die Waffenruhe über Weihnachten hinaus fortzusetzen. Kiew zählte nach Angaben des Tagesspiegel-Liveblogs 101 russische Angriffsversuche und 665 Fälle von Beschuss; das russische Verteidigungsministerium meldete seit Beginn allein 3.360 ukrainische Drohnenangriffe, davon 2.620 mit kleinen FPV-Drohnen an der Front, und 189 Einsätze von Artillerie und Mörsern. Unabhängig prüfen lassen sich die Zahlen nicht. Der Kreml betont, vereinbart seien nur drei Pausen: über Weihnachten, am 31. Dezember/1. Januar und am 6./7. Januar; Selenskyj und die Europäer fordern eine durchgehende Waffenruhe. Trump telefonierte an Heiligabend mit Selenskyj und Putin und nannte die Feuerpause einen wichtigen Schritt. In Kiew fehlen nach den Angriffen vom Mittwoch noch tagelang Strom und Fernwärme. Finnlands Präsident Stubb sagte, das am Mittwoch abgeschossene Flugobjekt sei mit sehr hoher Wahrscheinlichkeit ein russischer, mit Sprengstoff bestückter Marschflugkörper gewesen; für einen gezielten Angriff auf Finnland gebe es keine Hinweise.",
           "source": "Tagesspiegel (Liveblog, Stand 16:13 Uhr), 25.12.",
           "url": "https://www.tagesspiegel.de/internationales/liveblog/waffenruhe-an-weihnachten-kyjiw-meldet-hunderte-verstosse-russlands--moskau-tausende-der-ukraine-16206302.html"
         },
         {
           "tag": "Golf · Schifffahrt · Ölpreis",
-          "title": "Straße von Hormus: Iran meldet zwei weitere brennende Tanker – Saudi-Arabien wehrt Huthi-Drohne ab",
-          "text": "Nach Angaben der iranischen Revolutionsgarden sind am frühen Freitagmorgen nördlich der Insel Ghanam erneut zwei Tanker auf Seeminen gelaufen und in Brand geraten; die Schiffe seien an illegalen Öltransfers beteiligt gewesen. Iranischen Berichten zufolge sind damit binnen weniger Tage zwölf Schiffe auf Minen gelaufen. Unabhängig bestätigt ist das nicht, die USA haben frühere Berichte dieser Art als falsch bezeichnet. Saudi-Arabiens Luftabwehr zerstörte laut der staatlichen Agentur SPA eine auf die Region Riad gerichtete Huthi-Drohne. Am Donnerstag waren vor Oman zwei Tanker angegriffen worden; auf der „Al Tarf“ werden laut Indiens Hafenminister zwei Seeleute vermisst, drei wurden verletzt. Brent schloss am Donnerstag bei 90,80 $ (+0,2 %), WTI bei 80,93 $ (−0,4 %); heute wird nicht gehandelt.",
-          "source": "ZDFheute (Newsticker: Tanker bei Ghanam, 05:58 Uhr), 25.12.",
+          "title": "Straße von Hormus: Iran meldet zwei weitere brennende Tanker – Kuwait macht Milizen im Irak für Drohnenangriffe verantwortlich",
+          "text": "Nach Angaben der iranischen Revolutionsgarden sind am frühen Freitagmorgen nördlich der Insel Ghanam erneut zwei Tanker auf Seeminen gelaufen und in Brand geraten; die Schiffe seien an illegalen Öltransfers beteiligt gewesen. Iranischen Berichten zufolge sind damit binnen weniger Tage zwölf Schiffe auf Minen gelaufen. Unabhängig bestätigt ist das nicht, die USA haben frühere Berichte dieser Art als falsch bezeichnet. Saudi-Arabiens Luftabwehr zerstörte laut der staatlichen Agentur SPA eine auf die Region Riad gerichtete Huthi-Drohne. Kuwaits Außenministerium erklärte, die am Donnerstag abgewehrten Drohnenangriffe seien von bewaffneten Milizen aus dem Irak gestartet worden; unabhängig prüfen ließ sich das zunächst nicht. Am Donnerstag waren vor Oman zwei Tanker angegriffen worden; auf der „Al Tarf“ werden laut Indiens Hafenminister zwei Seeleute vermisst, drei wurden verletzt. Brent schloss am Donnerstag bei 90,80 $ (+0,2 %), WTI bei 80,93 $ (−0,4 %); heute wird nicht gehandelt.",
+          "source": "ZDFheute (Newsticker: Tanker bei Ghanam, Kuwait 15:39 Uhr), 25.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
           "tag": "USA · Iran · Diplomatie",
           "title": "Trump droht Iran erneut: USA kontrollierten Öl und Hormus – Revolutionsgarden kündigen „vernichtende“ Antwort auf Angriffe an",
-          "text": "US-Präsident Trump sagte, die USA kontrollierten Irans Öl und die Straße von Hormus; benehme sich Iran nicht, werde es das Land „nicht mehr lange geben“. Der Kommandeur der Revolutionsgarden, Ahmad Vahidi, drohte laut der Agentur Tasnim mit einer schnellen und vernichtenden Antwort auf jede Aggression. Irans Chefunterhändler Mohammad Bagher Ghalibaf erklärte, man habe besondere Vorkehrungen getroffen, damit chinesische Schiffe die Meerenge passieren können. Iran meldete zudem den Abschuss von US-Drohnen, was Washington nicht bestätigt hat. Teheran zweifelt an Trumps früherer Aussage, ein neuer Militärschlag stehe nicht unmittelbar bevor.",
+          "text": "US-Präsident Trump sagte, die USA kontrollierten Irans Öl und die Straße von Hormus; benehme sich Iran nicht, werde es das Land „nicht mehr lange geben“. Der Kommandeur der Revolutionsgarden, Ahmad Vahidi, drohte laut der Agentur Tasnim mit einer schnellen und vernichtenden Antwort auf jede Aggression. Irans Chefunterhändler Mohammad Bagher Ghalibaf erklärte, man habe besondere Vorkehrungen getroffen, damit chinesische Schiffe die Meerenge passieren können. Iran meldete zudem den Abschuss von US-Drohnen, was Washington nicht bestätigt hat. Das iranische Außenministerium stufte am Freitag die australische Marine als „Terrororganisation“ ein – eine Reaktion darauf, dass Australien die Revolutionsgarden als staatlichen Terrorunterstützer gelistet hat. Teheran zweifelt an Trumps früherer Aussage, ein neuer Militärschlag stehe nicht unmittelbar bevor.",
           "source": "Gulf News (Liveblog: Trump, Vahidi, Ghalibaf), 25.12.",
           "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
         },
@@ -135,9 +135,9 @@
           "url": "https://www.tagesspiegel.de/wirtschaft/dpa-streit-um-ki-chips-trump-will-export-beschranken--china-droht-erneut-mit-gegenmassnahmen-16451974.html"
         },
         {
-          "tag": "Kurz gemeldet · Vatikan · Israel · Peru · China · USA · Libyen",
+          "tag": "Kurz gemeldet · Vatikan · Israel · Peru · Nigeria · Paraguay · USA · Libyen",
           "title": "Kurz gemeldet: Papst prangert Leid von Kindern in Kriegsgebieten an – Eisenkot trifft Netanjahu – 64 Tote nach Erdrutsch in Peru",
-          "text": "Papst Leo XIV. hat in seiner Weihnachtsbotschaft vor Zehntausenden auf dem Petersplatz das Leid von Kindern in der Ukraine, im Gazastreifen und im Sudan angeprangert und ein Erwachen der Gewissen gefordert; danach spendete er den Segen „Urbi et Orbi“. Israels Ministerpräsident Gadi Eisenkot traf Oppositionsführer Benjamin Netanjahu, der zu Protesten gegen die Regierung aufruft; für Samstagabend sind neue Demonstrationen geplant. Nach dem Erdrutsch in den peruanischen Anden ist die Zahl der Toten auf 64 gestiegen, 60 Menschen werden vermisst. In China ist eine Woche nach drei Mers-Fällen in Xinjiang die Ansteckungsquelle weiter unklar; laut WHO werden nun auch Tiere getestet. Ein Wintersturm führte in den USA bis zum frühen Morgen zu mehr als 740 Flugausfällen. In Tripolis ist der internationale Flughafen nach zwölf Jahren wieder geöffnet. Grünen-Chefin Franziska Brantner nannte einen möglichen Wahlsieg Marine Le Pens in Frankreich ein „Desaster“ für Europa.",
+          "text": "Papst Leo XIV. hat in seiner Weihnachtsbotschaft vor Zehntausenden auf dem Petersplatz das Leid von Kindern in der Ukraine, im Gazastreifen und im Sudan angeprangert und ein Erwachen der Gewissen gefordert; danach spendete er den Segen „Urbi et Orbi“. Israels Ministerpräsident Gadi Eisenkot traf Oppositionsführer Benjamin Netanjahu, der zu Protesten gegen die Regierung aufruft; für Samstagabend sind neue Demonstrationen geplant. Nach dem Erdrutsch in den peruanischen Anden ist die Zahl der Toten auf 64 gestiegen, 60 Menschen werden vermisst. In China ist eine Woche nach drei Mers-Fällen in Xinjiang die Ansteckungsquelle weiter unklar; laut WHO werden nun auch Tiere getestet. Ein Wintersturm führte in den USA bis zum frühen Morgen zu mehr als 740 Flugausfällen. In Tripolis ist der internationale Flughafen nach zwölf Jahren wieder geöffnet. In der südnigerianischen Stadt Calabar starben laut Polizei mindestens 19 Menschen in einem Gedränge, nachdem sich wegen einer Falschinformation über eine Reisausgabe viele Menschen versammelt hatten. In Paraguays Hauptstadt Asunción erreichte der Paraguay-Fluss mit 9,02 Metern einen Rekordpegel; bei den Überschwemmungen kamen bislang mindestens 24 Menschen ums Leben. Grünen-Chefin Franziska Brantner nannte einen möglichen Wahlsieg Marine Le Pens in Frankreich ein „Desaster“ für Europa.",
           "source": "ZDFheute (Newsticker: Papst, Israel, Peru, Mers, USA, Libyen), 25.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
@@ -149,11 +149,11 @@
       "items": [
         {
           "tag": "Markt · Kurse · Stimmung",
-          "title": "Bitcoin fällt wieder unter 50.000 $ und steht am Nachmittag bei 49.303 $ – Ether bei 1.569 $",
-          "text": "Bitcoin notierte gegen 16:40 Uhr MEZ laut CoinGecko bei 49.303 $ und damit praktisch auf dem Stand von 24 Stunden zuvor (−0,01 %). Am Vormittag hatte der Kurs die Marke von 50.000 $ überschritten und laut wallstreet-online ein Tageshoch von 50.669 $ erreicht; um 14:00 Uhr stand er noch bei 50.247 $. Ether lag bei 1.569 $ (−1,1 % in 24 Stunden). Einen einzelnen belegten Auslöser für die Bewegungen gibt es laut Cryptoticker nicht, der Feiertagshandel ist dünn. Der Fear-and-Greed-Index steht bei 15 nach 13 am Vortag („extreme Angst“); vom Rekordhoch von gut 126.000 $ aus dem Oktober 2025 ist Bitcoin rund 61 % entfernt. Die US-Spot-Bitcoin-ETFs nahmen am Mittwoch laut Farside netto 19,8 Mio. $ ein, nach Abflüssen an den Tagen zuvor.",
-          "source": "CoinGecko (Bitcoin-Kurs, ca. 16:40 Uhr MEZ), 25.12.",
+          "title": "Bitcoin am Abend bei 49.335 $ knapp unter 50.000 $ – ETFs nahmen an Heiligabend 281,7 Mio. $ ein",
+          "text": "Bitcoin notierte gegen 21:40 Uhr MEZ laut CoinGecko bei 49.335 $ und damit 2,1 % höher als 24 Stunden zuvor; gegenüber dem Nachmittag (16:40 Uhr: 49.303 $) hat sich der Kurs kaum bewegt. Am Vormittag hatte der Kurs die Marke von 50.000 $ überschritten und laut wallstreet-online ein Tageshoch von 50.669 $ erreicht; um 14:00 Uhr stand er noch bei 50.247 $. Ether lag bei 1.574 $ (+2,4 % in 24 Stunden). Einen einzelnen belegten Auslöser für die Bewegungen gibt es laut Cryptoticker nicht, der Feiertagshandel ist dünn. Der Fear-and-Greed-Index steht bei 15 nach 13 am Vortag („extreme Angst“); vom Rekordhoch von gut 126.000 $ aus dem Oktober 2025 ist Bitcoin rund 61 % entfernt. Die US-Spot-Bitcoin-ETFs nahmen am Donnerstag laut Farside-Daten netto 281,7 Mio. $ ein, fast vollständig über die Fonds von Fidelity (140,8 Mio. $) und BlackRock (135,7 Mio. $). Nach Abflüssen am Montag und Dienstag und 19,8 Mio. $ Zufluss am Mittwoch ergibt das für die verkürzte Handelswoche ein knappes Plus von 7,6 Mio. $.",
+          "source": "CoinGecko (Bitcoin-Kurs, ca. 21:40 Uhr MEZ), 25.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Sprung über 50.000 $ hat nicht gehalten; der Kurs ist im dünnen Feiertagshandel wieder unter die Marke gerutscht. Solange US-Börsen und ETFs geschlossen sind, fehlen größere Käufer und Verkäufer, Ausschläge in beide Richtungen sind wenig aussagekräftig. Neue ETF-Zahlen gibt es erst nach dem Börsenstart am Montag."
+          "impact": "Der Sprung über 50.000 $ hat nicht gehalten; der Kurs ist im dünnen Feiertagshandel wieder unter die Marke gerutscht. Solange US-Börsen und ETFs geschlossen sind, fehlen größere Käufer und Verkäufer, Ausschläge in beide Richtungen sind wenig aussagekräftig. Der Zufluss vom Donnerstag zeigt, dass vor der Feiertagspause wieder Geld in die ETFs geflossen ist; ob das anhält, zeigen erst die Zahlen nach dem Börsenstart am Montag."
         },
         {
           "tag": "Makro · Wall Street · Fed · Dollar",
@@ -182,7 +182,7 @@
         {
           "tag": "Termin",
           "title": "Fr 25.12.: Ende der ersten Feuerpause, Weihnachtsansprache",
-          "text": "Die erste 48-stündige Feuerpause in der Ukraine endet am Abend gegen 22 Uhr MEZ. Am Abend wird die Weihnachtsansprache des Bundespräsidenten ausgestrahlt; es ist Steinmeiers letzte. Börsen und Ölhandel bleiben fast weltweit geschlossen. In Berlin gilt bis 27. Dezember der Sonntagsfahrplan.",
+          "text": "Die erste 48-stündige Feuerpause in der Ukraine endet um 22:01 Uhr MEZ. Am Abend wurde die Weihnachtsansprache des Bundespräsidenten ausgestrahlt; es war Steinmeiers letzte. Börsen und Ölhandel bleiben fast weltweit geschlossen. In Berlin gilt bis 27. Dezember der Sonntagsfahrplan.",
           "source": "",
           "url": ""
         },

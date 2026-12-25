@@ -1,18 +1,18 @@
 {
   "date": "Freitag, 25. Dezember 2026",
-  "stand": "06:43",
+  "stand": "11:34",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "49.712 $",
-      "change": "+4,9 % in 24 h (Stand 25.12., ca. 06:40 MEZ · CoinGecko (49.711,97 $) · 24-h-Spanne 47.333–49.866 $ · am 25.12. um 01:40 MEZ: 49.209 $)",
+      "value": "50.469 $",
+      "change": "+4,6 % in 24 h (Stand 25.12., ca. 11:35 MEZ · CoinGecko (50.468,80 $) · 24-h-Spanne 48.077–50.526 $ · am 25.12. um 06:40 MEZ: 49.712 $)",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.574 $",
-      "change": "+2,4 % in 24 h (Stand 25.12., ca. 06:40 MEZ · CoinGecko (1.574,43 $) · 24-h-Spanne 1.529–1.599 $ · am 25.12. um 01:40 MEZ: 1.560 $)",
+      "value": "1.617 $",
+      "change": "+3,2 % in 24 h (Stand 25.12., ca. 11:35 MEZ · CoinGecko (1.616,93 $) · 24-h-Tief 1.529 $, aktuell am 24-h-Hoch · am 25.12. um 06:40 MEZ: 1.574 $)",
       "dir": "up"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Welt: Die Weihnachts-Feuerpause in der Ukraine hat auch die zweite Nacht ohne größere Angriffe überstanden und endet heute Abend; Moskau hat auf die Rufe nach einer Verlängerung bisher nicht reagiert. US-Präsident Trump sagte in Mar-a-Lago, die USA kontrollierten Irans Öl und die Straße von Hormus, und drohte mit weiteren Militärschritten; Iran meldet den Abschuss von US-Drohnen, vor Oman wurde ein weiterer Tanker angegriffen. Um 10 Uhr feiert Papst Leo XIV. die Weihnachtsmesse, danach folgt der Segen „Urbi et Orbi“.",
-    "Krypto und Märkte: Bitcoin stand gegen 06:40 Uhr MEZ bei 49.712 $ (+4,9 % in 24 Stunden) und damit knapp unter dem 24-Stunden-Hoch von 49.866 $, Ether bei 1.574 $ (+2,4 %). Um 09:00 Uhr MEZ verfallen auf Deribit Bitcoin- und Ether-Optionen über zusammen rund 10,5 Mrd. $. In Tokio lag die Kerninflation im Dezember bei 3,1 % und damit knapp unter der Erwartung; die US-Börsen und die ETFs bleiben bis Montag geschlossen.",
-    "Deutschland und Berlin: Bundespräsident Steinmeier dankt in seiner letzten Weihnachtsansprache, die heute Abend ausgestrahlt wird, den Engagierten im Land und verabschiedet sich nach zehn Jahren im Amt. Die Kindergeld-Erhöhung wurde nicht mehr vor dem Jahreswechsel beschlossen; Ex-CSU-Chef Seehofer wirft Kanzler Merz „Wortbrüche“ vor. In Berlin gilt bis Sonntag der Sonntagsfahrplan, die S-Bahn fährt in den Nächten zum 26. und 27. Dezember durch."
+    "Welt: Die Weihnachts-Feuerpause in der Ukraine hält weitgehend und endet heute Abend; Moskau lehnt eine Verlängerung ab, die Europäer fordern sie in einer gemeinsamen Erklärung. In der Nacht gab es vereinzelt Luftalarm, die Region Saporischschja meldet mehr als 500 Angriffe binnen 24 Stunden. Im Golf melden iranische Staatsmedien weitere brennende Tanker, China droht den USA im Chipstreit erneut mit Gegenmaßnahmen, und Trump erhöht den Druck auf Kuba.",
+    "Krypto und Märkte: Bitcoin hat die Marke von 50.000 $ überschritten und stand gegen 11:35 Uhr MEZ bei 50.469 $ (+4,6 % in 24 Stunden), Ether bei 1.617 $ (+3,2 %). Der große Optionsverfall auf Deribit um 09:00 Uhr ist vorbei; ausgelaufen sind Bitcoin-Kontrakte auf rund 195.000 BTC. Die US-Börsen und die ETFs bleiben bis Montag geschlossen, der Fear-and-Greed-Index steht mit 15 weiter auf „extreme Angst“.",
+    "Deutschland und Berlin: Nach Seehofers Kritik an Kanzler Merz verlangt Hessens Ministerpräsident Rhein einen anderen Umgang in der Koalition; Wirtschaftsministerin Reiche sieht den Reformdruck gestiegen. In Berlin ist bei Rot-Grün-Rot der Haushalt laut Elif Eralp noch offen, Finanzsenator Evers will die Ruhegehälter in den Bezirken reformieren. Bis Sonntag gilt der Sonntagsfahrplan; heute Abend läuft Steinmeiers letzte Weihnachtsansprache."
   ],
   "sections": [
     {
@@ -40,10 +40,10 @@
       "items": [
         {
           "tag": "Bundespolitik · Union · Kanzler",
-          "title": "Seehofer wirft Merz „Wortbrüche“ vor – Wildberger: Regierung lässt sich „permanent treiben“",
-          "text": "Der frühere CSU-Chef Horst Seehofer hat Kanzler Friedrich Merz in einem Podcast scharf kritisiert: Zusagen aus dem Wahlkampf in der Finanz- und Sozialpolitik seien nicht eingehalten worden, es werde viel angekündigt und wenig getan. Auf die Frage, ob er von Merz enttäuscht sei, antwortete er laut „Spiegel“ mit Ja. Zuvor hatte bereits Altbundespräsident Joachim Gauck der Regierung Führungsschwäche vorgehalten. Aus dem Kabinett kommt Selbstkritik: Digitalminister Karsten Wildberger (CDU) sagte dem „Kölner Stadt-Anzeiger“, die Regierung lasse sich ständig treiben, auch aus den eigenen Reihen, und müsse stärker ihrem eigenen Kurs folgen. Grünen-Chef Felix Banaszak nannte die Kompromisssuche bei der Rentenreform dilettantisch.",
-          "source": "Der Spiegel (Seehofer im Podcast, abends), 24.12.",
-          "url": "https://www.spiegel.de/politik/deutschland/horst-seehofer-ist-enttaeuscht-von-friedrich-merz-ja-das-kann-man-sagen-a-f8866134-5b9d-4fd3-97f4-862b39c40d43"
+          "title": "Kritik an der Koalition reißt nicht ab: Rhein fordert anderen Umgang, Reiche sieht gestiegenen Reformdruck – Seehofer wirft Merz „Wortbrüche“ vor",
+          "text": "Hessens Ministerpräsident Boris Rhein (CDU) verlangt von den Koalitionspartnern im Bund eine bessere Abstimmung: Der Umgang miteinander müsse sich ändern, Streitfragen gehörten erst intern geklärt und dann gemeinsam vorgestellt. Wirtschaftsministerin Katherina Reiche (CDU) räumte ein, die Koalition sei im Herbst nicht so weit gekommen wie geplant; die Erwartungen an Reformen seien weiter gestiegen, enttäuscht seien die Bürger vor allem vom öffentlichen Dauerstreit. Der frühere CSU-Chef Horst Seehofer hatte Kanzler Friedrich Merz zuvor in einem Podcast scharf kritisiert: Zusagen aus dem Wahlkampf in der Finanz- und Sozialpolitik seien nicht eingehalten worden, es werde viel angekündigt und wenig getan. Auf die Frage, ob er von Merz enttäuscht sei, antwortete er laut „Spiegel“ mit Ja. Zuvor hatte bereits Altbundespräsident Joachim Gauck der Regierung Führungsschwäche vorgehalten. Aus dem Kabinett kommt Selbstkritik: Digitalminister Karsten Wildberger (CDU) sagte dem „Kölner Stadt-Anzeiger“, die Regierung lasse sich ständig treiben, auch aus den eigenen Reihen, und müsse stärker ihrem eigenen Kurs folgen. Grünen-Chef Felix Banaszak nannte die Kompromisssuche bei der Rentenreform dilettantisch.",
+          "source": "dpa via Tagesspiegel (Rhein), 25.12.",
+          "url": "https://www.tagesspiegel.de/politik/dpa-rhein-fordert-bessere-kommunikation-von-allen-koalitionspartnern-16452526.html"
         },
         {
           "tag": "Landespolitik · Sachsen-Anhalt · Verfassungsschutz",
@@ -60,11 +60,11 @@
           "url": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Frank-Walter-Steinmeier/Reden/2026/12/261225-Weihnachtsansprache.html"
         },
         {
-          "tag": "Wirtschaft · Energiekosten · Standort",
-          "title": "DIHK-Präsident Adrian warnt vor „schleichender Deindustrialisierung“ – Gaspreise sechsmal so hoch wie in den USA",
-          "text": "DIHK-Präsident Peter Adrian sagte der Deutschen Presse-Agentur, Unternehmen mit hohem Energiebedarf prüften wegen der Kosten eine Verlagerung der Produktion ins Ausland; die Gaspreise seien in Deutschland sechsmal so hoch wie in den USA. Nach seinen Worten gehen Monat für Monat Tausende Industriearbeitsplätze verloren, die Investitionen lägen etwa auf dem Niveau von 2016. Von der Bundesregierung verlangt er verlässliche Entscheidungen zu Rente, Arbeitsmarkt und Bürokratieabbau.",
-          "source": "dpa via Yahoo Nachrichten (DIHK-Interview), 24.12.",
-          "url": "https://de.nachrichten.yahoo.com/dihk-hohe-energiekosten-sorgen-f%C3%BCr-033007046.html"
+          "tag": "Wirtschaft · Konzerne · Energiekosten",
+          "title": "EY: Top-Konzerne steigern Umsatz auf 1,57 Billionen Euro, Gewinn sinkt leicht – DIHK warnt vor „schleichender Deindustrialisierung“",
+          "text": "Deutschlands führende Börsenunternehmen haben ihren Umsatz in den ersten neun Monaten laut einer Analyse der Beratung EY um drei Prozent auf 1,57 Billionen Euro gesteigert; das Ergebnis vor Zinsen und Steuern sank um 0,4 Prozent auf 109 Milliarden Euro. Wachstum kam unter anderem aus der Rüstung, dem Strom- und Netzausbau und dem Bau von Rechenzentren. DIHK-Präsident Peter Adrian sagte der Deutschen Presse-Agentur, Unternehmen mit hohem Energiebedarf prüften wegen der Kosten eine Verlagerung der Produktion ins Ausland; die Gaspreise seien in Deutschland sechsmal so hoch wie in den USA. Nach seinen Worten gehen Monat für Monat Tausende Industriearbeitsplätze verloren, die Investitionen lägen etwa auf dem Niveau von 2016. Von der Bundesregierung verlangt er verlässliche Entscheidungen zu Rente, Arbeitsmarkt und Bürokratieabbau.",
+          "source": "ZDFheute (Newsticker: EY-Analyse, 02:32 Uhr), 25.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
     },
@@ -73,25 +73,25 @@
       "title": "Berlin",
       "items": [
         {
-          "tag": "Verkehr · Feiertage · S-Bahn, BVG und Fernverkehr",
+          "tag": "Verkehr · Feiertage · S-Bahn, BVG und VBB",
           "title": "Feiertagsverkehr: Sonntagsfahrplan bis 27. Dezember, S-Bahn fährt zwei Nächte durch – ICE-Strecke nach Hannover wieder frei",
-          "text": "Von heute bis Sonntag, 27. Dezember, gilt im Berliner Nahverkehr tagsüber der Sonntagsfahrplan. Die S-Bahn fährt in den Nächten zum 26. und zum 27. Dezember durch, im Zentrum alle 15 bis 20 Minuten, auf den Außenästen alle 30 bis 60 Minuten; die S85 fährt nachts nicht durchgehend. Auf der Schnellfahrstrecke Berlin–Hannover fahren die Züge nach dem tödlichen Zusammenstoß eines ICE mit einem Auto bei Potsdam seit Donnerstagfrüh wieder planmäßig, rund 1.000 Schwellen wurden erneuert. Die Tram-Sperrungen in Mitte (M1 und 12) dauern bis 1. Februar. Am Donnerstag räumte die Bundespolizei am Bahnhof Südkreuz wegen eines herrenlosen Gepäckstücks die Bahnsteige der Ringbahn, die Züge hielten dort zeitweise nicht; das Gepäck erwies sich als harmlos.",
-          "source": "netz-trends (S-Bahn-Nachtverkehr, VIZ-Angaben), 24.12.",
-          "url": "https://www.netz-trends.de/s-bahn-berlin-weihnachten-nachtverkehr-2026/"
+          "text": "Von heute bis Sonntag, 27. Dezember, gilt im Berliner Nahverkehr tagsüber der Sonntagsfahrplan. Die S-Bahn fährt in den Nächten zum 26. und zum 27. Dezember durch, im Zentrum alle 15 bis 20 Minuten, auf den Außenästen alle 30 bis 60 Minuten; die S85 fährt nachts nicht durchgehend. Auf der Schnellfahrstrecke Berlin–Hannover fahren die Züge nach dem tödlichen Zusammenstoß eines ICE mit einem Auto bei Potsdam seit Donnerstagfrüh wieder planmäßig, rund 1.000 Schwellen wurden erneuert. Die Tram-Sperrungen in Mitte (M1 und 12) dauern bis 1. Februar. Am Donnerstag räumte die Bundespolizei am Bahnhof Südkreuz wegen eines herrenlosen Gepäckstücks die Bahnsteige der Ringbahn, die Züge hielten dort zeitweise nicht; das Gepäck erwies sich als harmlos. VBB-Chef Christoph Heuing nannte Papierfahrscheine und Bargeldautomaten im dpa-Interview nicht mehr zeitgemäß und kündigte einen schrittweisen Umstieg auf digitale Tickets an; bei der BVG soll ab 2029 der kontaktlose Kauf mit Bankkarte oder Smartphone in Bus, Tram und U-Bahnhöfen möglich sein, Bargeld bleibt vorerst.",
+          "source": "dpa via Tagesspiegel (VBB-Chef zum Papierticket, 09:24 Uhr), 25.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-vbb-chef-will-sich-vom-papierticket-verabschieden-16451948.html"
         },
         {
           "tag": "Landespolitik · Friedrichshain · Rigaer Straße",
-          "title": "Rigaer 94: Sicherheitsdienst kontrolliert bis zu 18 der 31 Wohnungen – Proteste und Festnahmen im Kiez",
-          "text": "Nach der polizeilichen Räumung einiger Wohnungen im Haus Rigaer Straße 94 hat die Eigentümerfirma Lafone Limited laut Tagesspiegel weitere Wohnungen in Besitz genommen: 18 von 31 Wohnungen sind demnach unter ihrer Kontrolle, 17 davon bewacht ein Sicherheitsdienst. Bewohner legten Mietverträge eines Nachbarschaftsvereins vor, die die Eigentümerin nicht anerkennt. Bei Protesten gab es mehrere Festnahmen; die Polizei lässt offen, wie lange der Bereich abgesperrt bleibt. Unterstützer der Bewohner hatten zuvor das Wahlkreisbüro der Linken-Politikerin Elif Eralp besetzt.",
-          "source": "Tagesspiegel (Rigaer 94, Sicherheitsdienst), 24.12.",
-          "url": "https://www.tagesspiegel.de/berlin/rigaer-strasse-94-in-friedrichshain-sicherheitsdienst-kontrolliert-bis-zu-18-wohnungen-im-haus-16443819.html"
+          "title": "Rigaer 94: Nach Angriff auf Wachmann Hausverbot für Vereinsvorstand – Staatsschutz ermittelt",
+          "text": "Die Eigentümerfirma des Hauses Rigaer Straße 94 hat einem Vorstandsmitglied des Vereins „Freunde der Kadterschmiede“ laut Tagesspiegel ein Haus- und Zutrittsverbot erteilt: Ein Wachmann, der am Dienstagabend in der Eldenaer Straße von fünf bis sechs Vermummten mit Reizstoff besprüht, geschlagen und getreten wurde, will den Mann als einen der Angreifer erkannt haben. Der Betroffene bestreitet das; der Staatsschutz ermittelt wegen eines mutmaßlich politischen Motivs. Nach der polizeilichen Räumung einiger Wohnungen im Haus hat die Eigentümerfirma Lafone Limited laut Tagesspiegel weitere Wohnungen in Besitz genommen: 18 von 31 Wohnungen sind demnach unter ihrer Kontrolle, 17 davon bewacht ein Sicherheitsdienst. Bewohner legten Mietverträge eines Nachbarschaftsvereins vor, die die Eigentümerin nicht anerkennt. Bei Protesten gab es mehrere Festnahmen; die Polizei lässt offen, wie lange der Bereich abgesperrt bleibt. Unterstützer der Bewohner hatten zuvor das Wahlkreisbüro der Linken-Politikerin Elif Eralp besetzt.",
+          "source": "Tagesspiegel (Angriff auf Wachmann, Hausverbot, 10:09 Uhr), 25.12.",
+          "url": "https://www.tagesspiegel.de/berlin/kampf-um-rigaer-94-in-berlin-vermummte-attackierten-wachmann--hausverbot-fur-vereinsvorstand-16448562.html"
         },
         {
-          "tag": "Senat · Unterbringung · Pankow und Treptow-Köpenick",
-          "title": "Pilotprojekt: Geflüchtete und Wohnungslose teilen sich künftig Unterkünfte in zwei Bezirken",
-          "text": "In Pankow und Treptow-Köpenick sollen Geflüchtete und wohnungslose Menschen künftig gemeinsam in zwei Unterkünften mit jeweils 50 Plätzen leben. Hintergrund ist eine Reform, nach der das Landesamt für Flüchtlingsangelegenheiten und Unterbringung (LFU) auch für Wohnungslose zuständig wird; Ziel sind einheitliche Standards, etwa bei Sozialberatung, Kita- und Schulanbindung. In Berlin haben nach Schätzungen 40.000 bis 50.000 Menschen keine reguläre Bleibe, dazu kommen rund 34.000 untergebrachte Geflüchtete.",
-          "source": "dpa via Tagesspiegel (Pilotprojekt), 24.12.",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-gefluchtete-und-wohnungslose-wohnen-kunftig-zusammen-16450985.html"
+          "tag": "Landespolitik · Regierungsbildung · Finanzen",
+          "title": "Rot-Grün-Rot: Eralp sieht beim Haushalt noch keine Einigung – Evers will Ruhegehälter in den Bezirken reformieren",
+          "text": "In der Schlussphase der Koalitionsverhandlungen von Linke, SPD und Grünen ist der Haushalt nach Angaben der möglichen künftigen Regierungschefin Elif Eralp (Linke) noch ungeklärt; sie sprach gegenüber dpa von einer großen Herausforderung wegen eines Milliardendefizits, zeigte sich aber optimistisch. Der Koalitionsvertrag soll am 4. Januar vorgestellt werden. Der scheidende Finanzsenator Stefan Evers (CDU) fordert, die Pensionsregeln für Bezirksbürgermeister und Stadträte zu ändern: Statt einer sofortigen Pension nach acht Amtsjahren solle es ein Übergangsgeld geben. Anlass sind zwei frühere Bezirksbürgermeister Anfang 40 mit Ansprüchen von jeweils mehr als 4.000 Euro im Monat. In Pankow und Treptow-Köpenick sollen Geflüchtete und Wohnungslose in einem Pilotprojekt künftig gemeinsam untergebracht werden.",
+          "source": "dpa via Tagesspiegel (Eralp zum Haushalt), 25.12.",
+          "url": "https://www.tagesspiegel.de/politik/dpa-regierungsbildung-eralp-zu-rot-grun-rot-noch-keine-einigung-beim-haushalt-16452046.html"
         },
         {
           "tag": "Polizei · Silvester · Böllerverbot",
@@ -108,15 +108,15 @@
       "items": [
         {
           "tag": "Ukraine · Russland · Europa",
-          "title": "Ukraine: Feuerpause übersteht auch die zweite Nacht ohne größere Angriffe und endet heute Abend – Moskau reagiert nicht auf Rufe nach Verlängerung",
-          "text": "Die von den USA vermittelte 48-stündige Weihnachts-Feuerpause gilt seit Mittwoch, 22:01 Uhr MEZ, und läuft heute Abend aus. Auch in der zweiten Nacht wurden bis zum frühen Freitagmorgen keine größeren Angriffe gemeldet; Selenskyj sprach von einer ruhigen Lage an den meisten Frontabschnitten. Auf die Forderungen nach einer Verlängerung hat Moskau laut AFP bislang nicht reagiert. Die ukrainische Armee zählte am Donnerstag mehr als 100 russische Verstöße und Angriffe, überwiegend an der Front. In Kiew sind nach den Angriffen vom Mittwoch mehr als 2.000 Wohnhäuser ohne Heizung, die Reparatur dauert nach Behördenangaben mindestens fünf Tage. Beide Seiten sprechen von einzelnen Verstößen, aber nicht von einem Bruch: Selenskyj meldete keine Raketen-, Gleitbomben- oder massiven Drohnenangriffe, in frontnahen Orten aber Beschuss mit zivilen Toten; Moskau zählte 346 ukrainische Verstöße, was sich nicht unabhängig prüfen lässt. Die ukrainische Beobachtergruppe DeepState berichtet von vereinzeltem Drohnen- und Artilleriefeuer ohne größere Angriffe. Putin sagte im Staatsfernsehen, Russland habe keinen Vorschlag für eine Verlängerung erhalten, und bekräftigte das Ziel, den gesamten Donbass einzunehmen; ein Friedensabkommen müsse in der Ukraine per Volksabstimmung bestätigt werden. Selenskyj und die Europäer, darunter Kanzler Merz, fordern eine durchgehende Waffenruhe bis 8. Januar. Zum US-Überwachungsmechanismus, an dem laut Kiew die Militärgeheimdienste beider Länder beteiligt sind, sagte Kremlsprecher Peskow, davon sei Russland nichts bekannt. Bei den Angriffen am Mittwoch vor Beginn der Feuerpause starben laut ORF mindestens 20 Menschen; Kramatorsk ist ohne Strom, Wasser und Gas. Unterhändler bereiten einen Austausch von je 700 Gefangenen vor; 251 Gefallene wurden an die Ukraine übergeben, 22 an Russland.",
-          "source": "AFP via Yahoo News (zweite Nacht, 05:18 Uhr MEZ), 25.12.",
-          "url": "https://sg.news.yahoo.com/ukraine-russia-christmas-truce-holds-041815726.html"
+          "title": "Ukraine: Feuerpause hält weitgehend und endet heute Abend – Moskau lehnt Verlängerung ab, vereinzelt Luftalarm in der Nacht",
+          "text": "Die von den USA vermittelte 48-stündige Weihnachts-Feuerpause gilt seit Mittwoch, 22:01 Uhr MEZ, und läuft heute Abend aus. Auch in der zweiten Nacht wurden bis zum frühen Freitagmorgen keine größeren Angriffe gemeldet; Selenskyj sprach von einer ruhigen Lage an den meisten Frontabschnitten. In der Nacht gab es in mehreren Regionen im Süden und Osten Luftalarm der Stufe Gelb, die meist Drohnen ankündigt. Der Gouverneur von Saporischschja meldete mehr als 500 Angriffe auf 47 Ortschaften binnen 24 Stunden und vier Verletzte; unabhängig prüfen lässt sich das nicht. Eine Verlängerung der Feuerpause lehnt Moskau laut tagesschau.de bisher ab; mehrere europäische Staats- und Regierungschefs sowie die EU-Spitzen fordern sie in einer gemeinsamen Erklärung. Die USA überwachen die Waffenruhe nach ukrainischen Angaben über ein System des US-Europakommandos. Russland meldet, der Autoverkehr über die Krim-Brücke laufe eingeschränkt wieder. Die ukrainische Armee zählte am Donnerstag mehr als 100 russische Verstöße und Angriffe, überwiegend an der Front. In Kiew sind nach den Angriffen vom Mittwoch mehr als 2.000 Wohnhäuser ohne Heizung, die Reparatur dauert nach Behördenangaben mindestens fünf Tage. Beide Seiten sprechen von einzelnen Verstößen, aber nicht von einem Bruch: Selenskyj meldete keine Raketen-, Gleitbomben- oder massiven Drohnenangriffe, in frontnahen Orten aber Beschuss mit zivilen Toten; Moskau zählte 346 ukrainische Verstöße, was sich nicht unabhängig prüfen lässt. Die ukrainische Beobachtergruppe DeepState berichtet von vereinzeltem Drohnen- und Artilleriefeuer ohne größere Angriffe. Putin sagte im Staatsfernsehen, Russland habe keinen Vorschlag für eine Verlängerung erhalten, und bekräftigte das Ziel, den gesamten Donbass einzunehmen; ein Friedensabkommen müsse in der Ukraine per Volksabstimmung bestätigt werden. Selenskyj und die Europäer, darunter Kanzler Merz, fordern eine durchgehende Waffenruhe bis 8. Januar. Zum US-Überwachungsmechanismus, an dem laut Kiew die Militärgeheimdienste beider Länder beteiligt sind, sagte Kremlsprecher Peskow, davon sei Russland nichts bekannt. Bei den Angriffen am Mittwoch vor Beginn der Feuerpause starben laut ORF mindestens 20 Menschen; Kramatorsk ist ohne Strom, Wasser und Gas. Unterhändler bereiten einen Austausch von je 700 Gefangenen vor; 251 Gefallene wurden an die Ukraine übergeben, 22 an Russland.",
+          "source": "tagesschau.de (Luftalarm, Saporischschja, Verlängerung, 07:40 Uhr), 25.12.",
+          "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
         },
         {
           "tag": "Golf · Schifffahrt · Ölpreis",
           "title": "Golf von Oman: Tanker „Al Tarf“ getroffen, zwei Seeleute vermisst – weiterer Tanker bei Khasab angegriffen",
-          "text": "Vor der Küste Omans sind nach Angaben der britischen Seefahrtsbehörde UKMTO am Donnerstag zwei Tanker angegriffen worden; bei einem der Angriffe gab es mehrere Opfer. Der unter der Flagge Nicaraguas fahrende Tanker „Al Tarf“ wurde rund 22 Seemeilen nördlich von Sohar von einem Geschoss getroffen; laut Indiens Hafenminister werden zwei indische Besatzungsmitglieder vermisst, drei wurden verletzt. Am Donnerstag um 17:34 Uhr MEZ meldete ein weiterer Tanker bei der Ausfahrt aus der Straße von Hormus, 19 Seemeilen nordöstlich von Khasab, einen Angriff; die Besatzung blieb laut UKMTO unverletzt. Irans Revolutionsgarden erklärten, drei von US-Flugzeugen eskortierte Tanker seien auf Seeminen gelaufen; Schiffsnamen oder Belege nannten sie nicht. Irans Armee hatte zuvor gemeldet, vier weitere Öltanker seien in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten, elf Schiffe in zwei Tagen; unabhängig bestätigt ist das nicht. Die mit Iran verbündeten Huthi erklärten, sie hätten den Hafen Dschasan, die Gasanlage Uthmaniyah und Aramco-Einrichtungen in Riad angegriffen; Kuwaits Armee meldete Drohnenabwehr. Der Ölpreis reagierte kaum: Brent schloss bei 90,80 $ (+0,2 %), WTI bei 80,93 $ (−0,4 %). Händler verweisen auf Trumps Aussage, ein Militärschlag gegen Iran stehe nicht unmittelbar bevor; heute wird nicht gehandelt. Auf Jahressicht liegt Brent rund 48 % im Plus.",
+          "text": "Vor der Küste Omans sind nach Angaben der britischen Seefahrtsbehörde UKMTO am Donnerstag zwei Tanker angegriffen worden; bei einem der Angriffe gab es mehrere Opfer. Der unter der Flagge Nicaraguas fahrende Tanker „Al Tarf“ wurde rund 22 Seemeilen nördlich von Sohar von einem Geschoss getroffen; laut Indiens Hafenminister werden zwei indische Besatzungsmitglieder vermisst, drei wurden verletzt. Am Donnerstag um 17:34 Uhr MEZ meldete ein weiterer Tanker bei der Ausfahrt aus der Straße von Hormus, 19 Seemeilen nordöstlich von Khasab, einen Angriff; die Besatzung blieb laut UKMTO unverletzt. Irans Revolutionsgarden erklärten, drei von US-Flugzeugen eskortierte Tanker seien auf Seeminen gelaufen; Schiffsnamen oder Belege nannten sie nicht. Irans Armee hatte zuvor gemeldet, vier weitere Öltanker seien in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten, elf Schiffe in zwei Tagen; unabhängig bestätigt ist das nicht. Die iranische Agentur Tasnim meldete am Freitag zwei weitere brennende Tanker; die USA haben die iranischen Berichte über Minentreffer als falsch bezeichnet. Laut UKMTO passierten vom 10. bis 16. Dezember mindestens 174 Schiffe die Straße von Hormus, rund 80 % weniger als vor dem Krieg. Die mit Iran verbündeten Huthi erklärten, sie hätten den Hafen Dschasan, die Gasanlage Uthmaniyah und Aramco-Einrichtungen in Riad angegriffen; Kuwaits Armee meldete Drohnenabwehr. Der Ölpreis reagierte kaum: Brent schloss bei 90,80 $ (+0,2 %), WTI bei 80,93 $ (−0,4 %). Händler verweisen auf Trumps Aussage, ein Militärschlag gegen Iran stehe nicht unmittelbar bevor; heute wird nicht gehandelt. Auf Jahressicht liegt Brent rund 48 % im Plus.",
           "source": "Reuters (Ölmarkt, UKMTO, Huthi, abends), 24.12.",
           "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/"
         },
@@ -129,15 +129,15 @@
         },
         {
           "tag": "USA · China · Handel",
-          "title": "Zollpause mit China bis 10. Juli 2027 verlängert – Trump kündigt Unterschrift unter Chip-Exportgesetz an",
-          "text": "Chinas Handelsministerium hat bestätigt, dass die Zollpause mit den USA um sechs Monate bis zum 10. Juli 2027 verlängert wird. Offen ist das vom Kongress ohne Gegenstimme beschlossene Gesetz für strengere Exportregeln bei KI-Chips: Trump hatte am Mittwoch gewarnt, es könne einen großen Handelskrieg auslösen. Dem Sender NBC News sagte er nun, er wolle das Paket trotz Vorbehalten unterzeichnen; es soll unter anderem verhindern, dass Nvidia und andere Entwickler neue Chip-Generationen nach China liefern. Kritik kommt auch aus Europa, wo Zulieferer betroffen sein könnten. Laut Reuters erwägt Peking Vergeltung. Trumps Frist für Unterschrift oder Veto endet am 1. Januar.",
-          "source": "dpa via Berliner Morgenpost (Zollpause verlängert), 24.12.",
-          "url": "https://www.morgenpost.de/politik/article414030022/china-und-die-usa-verlaengern-zollpause-doch-schon-bald-droht-neuer-streit.html"
+          "title": "Chipstreit: China droht nach Trumps Ankündigung erneut mit Gegenmaßnahmen – Zollpause bis 10. Juli 2027 verlängert",
+          "text": "Chinas Handelsministerium hat bestätigt, dass die Zollpause mit den USA um sechs Monate bis zum 10. Juli 2027 verlängert wird. Offen ist das vom Kongress ohne Gegenstimme beschlossene Gesetz für strengere Exportregeln bei KI-Chips: Trump hatte am Mittwoch gewarnt, es könne einen großen Handelskrieg auslösen. Dem Sender NBC News sagte er nun, er wolle das Paket trotz Vorbehalten unterzeichnen; es soll unter anderem verhindern, dass Nvidia und andere Entwickler neue Chip-Generationen nach China liefern. Kritik kommt auch aus Europa, wo Zulieferer betroffen sein könnten. Chinas Botschaft in Washington verbreitete in der Nacht erneut eine Erklärung des Außenministeriums: Stoppten die USA das Verfahren nicht, werde China mit entschlossenen Gegenmaßnahmen reagieren. Trumps Frist für Unterschrift oder Veto endet am 1. Januar.",
+          "source": "tagesschau.de (China droht mit Gegenmaßnahmen), 25.12.",
+          "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
         },
         {
-          "tag": "Kurz gemeldet · Vatikan · Kongo · Südamerika · Bangladesch · Niederlande · Zypern",
-          "title": "Kurz gemeldet: Papst ruft in der Christmette zum Frieden auf – mindestens 115 Tote in Kinshasa – Gericht verbietet Meta-Brillen",
-          "text": "Papst Leo XIV. hat in der Christmette im Petersdom zu Frieden und Mitmenschlichkeit aufgerufen; der Friede von Weihnachten solle sich in der ganzen Welt ausbreiten. Heute um 10 Uhr feiert er die Weihnachtsmesse und spendet danach den Segen „Urbi et Orbi“. In Kongos Hauptstadt Kinshasa sind nach tagelangem Regen und Erdrutschen mindestens 115 Menschen gestorben, zwölf werden vermisst; die Behörden warnen vor Cholera. In Südamerika hält die Flutlage an: In Paraguay sind rund 200.000 Menschen betroffen, in Ecuador kamen mindestens 85 Menschen ums Leben. Bangladeschs frühere Regierungschefin Sheikh Hasina will am Wochenende trotz eines Todesurteils aus Indien zurückkehren. Ein Gericht in Amsterdam hat den Verkauf der Kamerabrillen von Meta in den Niederlanden zum Schutz der Privatsphäre untersagt. Auf dem britischen Stützpunkt Akrotiri auf Zypern gab es wegen eines unbekannten Flugobjekts Luftalarm, inzwischen ist Entwarnung gegeben. UN-Menschenrechtskommissar Türk kritisiert die geplante Ausweisung von mehr als 4.400 Somaliern aus den USA.",
+          "tag": "Kurz gemeldet · Vatikan · Kuba · Kongo · Südamerika · Bangladesch · Niederlande · ISS",
+          "title": "Kurz gemeldet: Papst ruft zum Frieden auf – Trump erhöht Druck auf Kuba – mindestens 115 Tote in Kinshasa",
+          "text": "Papst Leo XIV. hat in der Christmette im Petersdom zu Frieden und Mitmenschlichkeit aufgerufen; der Friede von Weihnachten solle sich in der ganzen Welt ausbreiten. Auf die Weihnachtsmesse am Vormittag folgt der Segen „Urbi et Orbi“. US-Präsident Trump schloss ein militärisches Eingreifen in Kuba nicht ausdrücklich aus; auf die Frage nach einem Sturz der Regierung sagte er, man werde sehen, was passiere, Außenminister Rubio führe Gespräche. Grünen-Chefin Franziska Brantner warnte, ein Wahlsieg Marine Le Pens bei der französischen Präsidentschaftswahl im April wäre ein „Desaster“ für Europa. An der Internationalen Raumstation mussten Astronauten an Heiligabend wegen eines Defekts ungeplant aussteigen, das Problem ist noch nicht behoben. In Kongos Hauptstadt Kinshasa sind nach tagelangem Regen und Erdrutschen mindestens 115 Menschen gestorben, zwölf werden vermisst; die Behörden warnen vor Cholera. In Südamerika hält die Flutlage an: In Paraguay sind rund 200.000 Menschen betroffen, in Ecuador kamen mindestens 85 Menschen ums Leben. Bangladeschs frühere Regierungschefin Sheikh Hasina will am Wochenende trotz eines Todesurteils aus Indien zurückkehren. Ein Gericht in Amsterdam hat den Verkauf der Kamerabrillen von Meta in den Niederlanden zum Schutz der Privatsphäre untersagt. UN-Menschenrechtskommissar Türk kritisiert die geplante Ausweisung von mehr als 4.400 Somaliern aus den USA.",
           "source": "dpa via Radio Rur (Christmette, 23:03 Uhr), 24.12.",
           "url": "https://www.radiorur.de/dpa/papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten-2840773"
         }
@@ -148,12 +148,12 @@
       "title": "Krypto & Finanzen",
       "items": [
         {
-          "tag": "Markt · Kurse · Liquidationen",
-          "title": "Bitcoin am Morgen bei 49.712 $ – knapp unter dem 24-Stunden-Hoch von 49.866 $, Ether bei 1.574 $",
-          "text": "Bitcoin notierte gegen 06:40 Uhr MEZ laut CoinGecko bei 49.712 $ und damit 4,9 % über dem Stand von 24 Stunden zuvor (24-Stunden-Spanne 47.333–49.866 $, 7-Tage-Spanne 43.849–49.866 $); gegen 01:40 Uhr hatte er bei 49.209 $ gelegen. Ether stand bei 1.574 $ (+2,4 %, Spanne 1.529–1.599 $). Im Anstieg am Donnerstag wurden laut CoinGlass gehebelte Positionen im Wert von rund 300 Mio. $ zwangsweise aufgelöst. Die US-Spot-Bitcoin-ETFs nahmen am Mittwoch laut Farside netto 19,8 Mio. $ ein (IBIT +58,7 Mio. $, GBTC −39,2 Mio. $), nach Abflüssen von 216,6 Mio. $ am Montag und 77,3 Mio. $ am Dienstag; für die ersten drei Handelstage der Woche bleibt ein Minus von 274,1 Mio. $. Aus den Ether-ETFs flossen am Mittwoch 13,7 Mio. $ ab. Der Fear-and-Greed-Index stand am Donnerstagabend bei 13 („extreme Angst“).",
-          "source": "CoinGecko (Bitcoin-Kurs, ca. 06:40 Uhr MEZ), 25.12.",
+          "tag": "Markt · Kurse · Stimmung",
+          "title": "Bitcoin überschreitet 50.000 $ und steht am Vormittag bei 50.469 $ – Ether bei 1.617 $",
+          "text": "Bitcoin notierte gegen 11:35 Uhr MEZ laut CoinGecko bei 50.469 $ und damit 4,6 % über dem Stand von 24 Stunden zuvor (24-Stunden-Spanne 48.077–50.526 $, 7-Tage-Spanne 43.849–50.526 $); gegen 06:40 Uhr hatte er bei 49.712 $ gelegen. Ether stand bei 1.617 $ (+3,2 %, 7-Tage-Spanne 1.420–1.616 $). Einen einzelnen belegten Auslöser für den Sprung über 50.000 $ gibt es laut Cryptoticker nicht, der Feiertagshandel ist dünn. Der Fear-and-Greed-Index steht bei 15 nach 13 am Vortag („extreme Angst“); vom Rekordhoch von gut 126.000 $ aus dem Oktober 2025 ist der Kurs rund 60 % entfernt. Die US-Spot-Bitcoin-ETFs nahmen am Mittwoch laut Farside netto 19,8 Mio. $ ein, nach Abflüssen von 216,6 Mio. $ am Montag und 77,3 Mio. $ am Dienstag; für die ersten drei Handelstage der Woche bleibt ein Minus von 274,1 Mio. $. Im Anstieg am Donnerstag wurden laut CoinGlass gehebelte Positionen im Wert von rund 300 Mio. $ zwangsweise aufgelöst.",
+          "source": "CoinGecko (Bitcoin-Kurs, ca. 11:35 Uhr MEZ), 25.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Kurs nähert sich erneut der runden Marke von 50.000 $, an der er am Donnerstag gescheitert ist; er liegt rund 12 % über dem Schlussstand vom 16. Dezember (43.989 $ laut crypto.news). Die ETF-Bilanz der Woche ist negativ, neue Zahlen gibt es erst nach dem Börsenstart am Montag, und im dünnen Feiertagshandel fallen Ausschläge in beide Richtungen größer aus."
+          "impact": "Der Kurs hat die runde Marke von 50.000 $ zurückerobert, an der er am Donnerstag gescheitert war. Der Anstieg fällt in einen dünnen Feiertagsmarkt bei weiter sehr schwacher Stimmung; ob er trägt, zeigt sich erst, wenn sich der Kurs mehrere Tage über der Marke hält. Neue ETF-Zahlen gibt es erst nach dem Börsenstart am Montag."
         },
         {
           "tag": "Makro · Wall Street · Fed · Dollar",
@@ -165,24 +165,24 @@
         },
         {
           "tag": "Derivate · Optionsverfall · Saisonmuster",
-          "title": "Optionsverfall heute um 09:00 Uhr: rund 9,3 Mrd. $ in Bitcoin und 1,3 Mrd. $ in Ether auf Deribit",
-          "text": "Heute um 09:00 Uhr MEZ verfallen auf Deribit laut einem CoinDesk-Bericht Bitcoin-Optionen über etwa 9,26 Mrd. $ und Ether-Optionen über 1,26 Mrd. $. QCP Capital bezifferte den Bitcoin-Anteil auf rund 10 Mrd. $ oder etwa 44 % der offenen Positionen der Börse, mit Schwerpunkten bei 45.000 und 50.000 $. CoinGlass zeigt laut crypto.news Häufungen von Liquidationsschwellen bei 48.700 und 49.200 $ sowie darunter bei 44.300–44.500 $. Laut CoinGlass-Daten schloss Bitcoin zwischen dem 24. und dem 31. Dezember in jedem der vergangenen fünf Jahre tiefer, zuletzt 2025 allerdings nur um 0,1 %. Die US-ETFs handeln erst am 28. Dezember wieder.",
-          "source": "Economic Times (Optionsverfall, Saisonmuster, 21:15 Uhr MEZ), 24.12.",
-          "url": "https://m.economictimes.com/world/business/bitcoin-btc-usd-has-fallen-between-christmas-eve-and-new-years-eve-every-year-since-2021-what-that-streak-means-and-doesnt-mean-for-this-christmas/articleshow/137026051.cms",
-          "impact": "Rund um große Verfallstermine nehmen Schwankungen häufig zu, vor allem bei dünnem Handel und wenn der Kurs nahe an stark besetzten Marken liegt. Eine Richtung lässt sich weder daraus noch aus dem Saisonmuster ableiten; nach dem Verfall entfällt ein Teil der Absicherungsgeschäfte."
+          "title": "Optionsverfall auf Deribit vorbei: Kontrakte auf rund 195.000 BTC ausgelaufen – Kurs danach über 50.000 $",
+          "text": "Um 09:00 Uhr MEZ sind auf Deribit die Quartals- und Jahresoptionen ausgelaufen. Nach einer Auszählung von Cryptoticker vom frühen Morgen waren Bitcoin-Kontrakte auf rund 195.000 BTC offen, beim damaligen Kurs etwa 9,6 Mrd. $ und knapp 40 % aller offenen Positionen der Börse; rund 123.500 BTC entfielen auf Kauf-, knapp 71.400 BTC auf Verkaufsoptionen (Put-Call-Verhältnis 0,58). Der rechnerische Max-Pain-Punkt lag bei 60.000 $ und damit klar über dem Markt. CoinDesk hatte den Bitcoin-Anteil vorab auf 9,26 Mrd. $ und den Ether-Anteil auf 1,26 Mrd. $ beziffert. Laut CoinGlass-Daten schloss Bitcoin zwischen dem 24. und dem 31. Dezember in jedem der vergangenen fünf Jahre tiefer, zuletzt 2025 allerdings nur um 0,1 %.",
+          "source": "Cryptoticker (Auszählung Deribit, 10:55 Uhr), 25.12.",
+          "url": "https://cryptoticker.io/de/kryptomarkt-25-dezember-2026/",
+          "impact": "Mit dem Verfall entfällt ein Teil der Absicherungsgeschäfte; deren Auflösung kann den Kurs im Tagesverlauf kurz in beide Richtungen bewegen. Eine Richtung lässt sich weder daraus noch aus dem Saisonmuster ableiten, im dünnen Feiertagshandel fallen Ausschläge größer aus."
         },
         {
-          "tag": "Regulierung · Politik · Sanktionen",
-          "title": "US-Demokraten nehmen Trumps Krypto-Firma ins Visier – Israel ordnet Beschlagnahme von 53 Wallets an",
-          "text": "Investoren aus den Vereinigten Arabischen Emiraten ziehen sich nach Angaben der dortigen Regierung aus World Liberty Financial zurück, dem Krypto-Unternehmen der Familie Trump. Der künftige Vorsitzende des Ständigen Untersuchungsausschusses im US-Senat, Richard Blumenthal, verlangt von der Firma bis 4. Januar Unterlagen zu dem Millionengeschäft. Israels Verteidigungsminister Liberman hat die Beschlagnahme von 53 Krypto-Wallets im Wert von rund 5,6 Mio. Euro angeordnet, die mit Irans Revolutionsgarden, der Hisbollah und der Hamas verbunden sein sollen; wie der Zugriff erfolgen soll, ist offen. Im Gesamtjahr flossen bis Mitte Dezember netto 7,55 Mrd. $ aus den US-Bitcoin-ETFs ab.",
+          "tag": "Regulierung · Politik · Sicherheit",
+          "title": "US-Demokraten nehmen Trumps Krypto-Firma ins Visier – Hack bei Butter Network kostet Nutzer rund 3 Mio. $",
+          "text": "Investoren aus den Vereinigten Arabischen Emiraten ziehen sich nach Angaben der dortigen Regierung aus World Liberty Financial zurück, dem Krypto-Unternehmen der Familie Trump. Der künftige Vorsitzende des Ständigen Untersuchungsausschusses im US-Senat, Richard Blumenthal, verlangt von der Firma bis 4. Januar Unterlagen zu dem Millionengeschäft. Israels Verteidigungsminister Liberman hat die Beschlagnahme von 53 Krypto-Wallets im Wert von rund 5,6 Mio. Euro angeordnet, die mit Irans Revolutionsgarden, der Hisbollah und der Hamas verbunden sein sollen; wie der Zugriff erfolgen soll, ist offen. Beim Swap-Dienst Butter Network flossen an Heiligabend über einen älteren Router-Vertrag zwischen 3,05 und knapp 3,2 Mio. $ aus rund 2.500 Wallets ab; der Angreifer nutzte früher erteilte Token-Freigaben, das Projekt ruft dazu auf, sie zu widerrufen.",
           "source": "ZDFheute (Newsticker: World Liberty, Wallets), 24.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-          "impact": "Mit der demokratischen Mehrheit im Kongress ab 3. Januar dürfte die Aufsicht über politisch verbundene Krypto-Firmen schärfer werden; das betrifft zunächst einzelne Projekte, nicht den Gesamtmarkt. Beschlagnahmen bei Sanktionsverstößen erhöhen den Druck auf Börsen und Stablecoin-Emittenten, Adressen zu prüfen."
+          "impact": "Mit der demokratischen Mehrheit im Kongress ab 3. Januar dürfte die Aufsicht über politisch verbundene Krypto-Firmen schärfer werden; das betrifft zunächst einzelne Projekte, nicht den Gesamtmarkt. Beschlagnahmen bei Sanktionsverstößen erhöhen den Druck auf Börsen und Stablecoin-Emittenten, Adressen zu prüfen. Der Butter-Network-Fall ist für den Gesamtmarkt klein, zeigt aber das Risiko alter, nie widerrufener Freigaben in Wallets."
         },
         {
           "tag": "Termin",
-          "title": "Fr 25.12.: Optionsverfall, „Urbi et Orbi“, Ende der ersten Feuerpause",
-          "text": "Um 09:00 Uhr MEZ verfallen auf Deribit Bitcoin- und Ether-Optionen über zusammen rund 10,5 Mrd. $. Um 10 Uhr feiert Papst Leo XIV. die Weihnachtsmesse im Petersdom und spendet danach den Segen „Urbi et Orbi“. Die erste 48-stündige Feuerpause in der Ukraine endet am Abend. Börsen und Ölhandel bleiben fast weltweit geschlossen; am Abend wird Steinmeiers Weihnachtsansprache ausgestrahlt. In Berlin gilt bis 27. Dezember der Sonntagsfahrplan.",
+          "title": "Fr 25.12.: „Urbi et Orbi“, Ende der ersten Feuerpause, Weihnachtsansprache",
+          "text": "Der Optionsverfall auf Deribit um 09:00 Uhr MEZ ist vorbei. Auf die Weihnachtsmesse von Papst Leo XIV. im Petersdom folgt der Segen „Urbi et Orbi“. Die erste 48-stündige Feuerpause in der Ukraine endet am Abend. Börsen und Ölhandel bleiben fast weltweit geschlossen; am Abend wird Steinmeiers Weihnachtsansprache ausgestrahlt. In Berlin gilt bis 27. Dezember der Sonntagsfahrplan.",
           "source": "",
           "url": ""
         },

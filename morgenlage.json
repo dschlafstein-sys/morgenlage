@@ -1,18 +1,18 @@
 {
   "date": "Samstag, 26. Dezember 2026",
-  "stand": "16:48",
+  "stand": "21:43",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "49.309 $",
-      "change": "+0,02 % in 24 h (Stand 26.12., 16:39 MEZ · CoinGecko · um 11:39 MEZ: 48.989 $ · Tagestief 48.705 $ gegen 5 Uhr MEZ (Coinbase) · Freitagmittag bis 50.681 $)",
+      "value": "49.404 $",
+      "change": "+0,2 % in 24 h (Stand 26.12., ca. 21:40 MEZ · CoinGecko (49.403,57 $) · 24-h-Spanne 48.698–50.169 $ · um 16:39 MEZ: 49.309 $ · Freitag bis 50.681 $ (Coinbase))",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.573 $",
-      "change": "+0,2 % in 24 h (Stand 26.12., 16:39 MEZ · CoinGecko (1.572,63 $) · um 11:39 MEZ: 1.565 $ · um 06:40 MEZ: 1.559 $)",
+      "value": "1.579 $",
+      "change": "+0,3 % in 24 h (Stand 26.12., ca. 21:40 MEZ · CoinGecko (1.579,15 $) · 24-h-Spanne 1.553–1.601 $ · um 16:39 MEZ: 1.573 $)",
       "dir": "up"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Welt: Im Irak hat die pro-iranische Miliz Kataib Hisbollah dazu aufgerufen, das Gebiet um die US-Botschaft in Bagdad ab 16 Uhr MEZ zu meiden; die Regierung nahm Mitglieder der Miliz fest und versetzte die Armee in höchste Alarmbereitschaft. In der Ukraine wurden seit dem Ende der Weihnachts-Feuerpause landesweit mindestens vier Menschen getötet und 25 verletzt. In der Region Riad starben zwei Frauen durch Trümmer eines abgefangenen Huthi-Marschflugkörpers.",
-    "Krypto und Märkte: Bitcoin stand um 16:39 Uhr MEZ bei 49.309 $ und damit praktisch unverändert zum Vortag, Ether bei 1.573 $ (+0,2 %); vom Tagestief bei 48.705 $ hat sich der Kurs leicht erholt. Nach dem Diebstahl bei Coinbase soll die Börse Bybit laut Berichten rund 604.000 USDC eingefroren haben. Die US-Börsen und die ETFs bleiben bis Montag geschlossen, am Mittwoch folgt das Fed-Protokoll.",
-    "Deutschland und Berlin: Der Industrieverband BDI erwartet für 2026 das fünfte Produktionsminus in Folge (−1,5 %), die DIHK warnt vor einer Vergesellschaftung großer Wohnungsbestände; Elektroautos sind laut einer Marktstudie binnen eines Jahres deutlich teurer geworden. In Berlin hat der Eigentümer der Rigaer Straße 94 in 24 von 30 Wohnungen den Strom abstellen lassen, und in Rudow beschädigte ein 14-Jähriger mit dem Auto seines Vaters acht Fahrzeuge."
+    "Welt: Im Irak gilt nach der Warnung der Miliz Kataib Hisbollah für das Gebiet um die US-Botschaft die höchste Alarmstufe, Sicherheitskräfte sichern die Grüne Zone in Bagdad. Israel meldet einen Luftangriff auf ein ranghohes Hisbollah-Mitglied südlich von Beirut; Lufthansa, Swiss und Qatar Airways strichen Flüge dorthin. Selenskyj rechnet noch vor Neujahr mit einem russischen Großangriff.",
+    "Krypto und Märkte: Bitcoin stand gegen 21:40 Uhr MEZ bei 49.404 $ (+0,2 % in 24 Stunden), Ether bei 1.579 $ (+0,3 %); die Spanne der letzten 24 Stunden reicht bei Bitcoin von 48.698 bis 50.169 $. Der Fear-and-Greed-Index bleibt bei 15, die US-Börsen und die ETFs öffnen erst am Montag wieder, am Mittwoch folgt das Fed-Protokoll.",
+    "Deutschland und Berlin: Das Bundesinnenministerium hat die Zurückweisung einer syrischen Mutter und ihrer vierjährigen Tochter vom Münchner Flughafen bestätigt; der Spritpreisdeckel wird erst am 6. Januar verbindlich, fünf Tage nach dem Ende des Tankrabatts. In Berlin-Britz explodierte am frühen Morgen eine mutmaßliche Granate in einem leerstehenden Büro, verletzt wurde niemand."
   ],
   "sections": [
     {
@@ -39,31 +39,31 @@
       "title": "Deutschland",
       "items": [
         {
+          "tag": "Bundespolitik · Migration · Koalition",
+          "title": "Innenministerium bestätigt: Syrische Mutter und Tochter vom Münchner Flughafen nach Syrien zurückgewiesen",
+          "text": "Das Bundesinnenministerium hat am Abend offiziell bestätigt, dass eine Syrerin und ihre vierjährige Tochter aus dem Transitbereich des Münchner Flughafens nach Syrien zurückgewiesen wurden. Die beiden wollten zum in Deutschland lebenden Ehemann und Vater und saßen seit dem 14. November im Transit; Hintergrund ist der ausgesetzte Familiennachzug für subsidiär Schutzberechtigte, das Verwaltungsgericht München hatte die Entscheidungen bestätigt. Abgeordnete von SPD, Grünen und Linken kritisierten das Vorgehen; der SPD-Innenpolitiker Hakan Demir nannte es rechtlich möglicherweise korrekt, moralisch aber falsch. Niedersachsens Ministerpräsident Olaf Lies (SPD) gab CSU-Chef Markus Söder beim Ausgleich der kalten Progression im Grundsatz recht, verlangt aber eine Antwort auf die Finanzierung.",
+          "source": "ZDFheute (Newsticker: Innenministerium 18:42, Demir 14:53 Uhr), 26.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        },
+        {
           "tag": "Wirtschaft · Industrie · Wohnungsmarkt",
           "title": "BDI erwartet fünftes Produktionsminus in Folge – DIHK warnt vor Vergesellschaftung großer Wohnungsbestände",
-          "text": "Die deutsche Industrieproduktion dürfte 2026 nach Einschätzung des Bundesverbands der Deutschen Industrie um 1,5 Prozent sinken – der fünfte Rückgang in Folge. Hauptgeschäftsführerin Tanja Gönner sagte, in vielen Betrieben laufe die Produktion nur gedrosselt, und forderte von der Bundesregierung bessere Standortbedingungen. Die Deutsche Industrie- und Handelskammer warnt in einem Positionspapier ihres Präsidiums, über das die Funke Mediengruppe berichtet, eine Vergesellschaftung großer Wohnungsbestände würde private Investitionen bremsen und das Vertrauen in den Standort beschädigen; sie unterstützt das Vorhaben der Bundesregierung, die Hürden dafür per Bundesgesetz deutlich zu erhöhen. DGB-Chefin Yasmin Fahimi verlangt mehr Schutz vor chinesischen Dumpingimporten und lehnt den Sparkurs Berlins beim EU-Haushalt ab.",
+          "text": "Die deutsche Industrieproduktion dürfte 2026 nach Einschätzung des Bundesverbands der Deutschen Industrie um 1,5 Prozent sinken – der fünfte Rückgang in Folge. Hauptgeschäftsführerin Tanja Gönner sagte, in vielen Betrieben laufe die Produktion nur gedrosselt, und forderte von der Bundesregierung bessere Standortbedingungen. Die Deutsche Industrie- und Handelskammer warnt in einem Positionspapier, eine Vergesellschaftung großer Wohnungsbestände würde private Investitionen bremsen; sie unterstützt das Vorhaben der Bundesregierung, die Hürden dafür per Bundesgesetz zu erhöhen. DGB-Chefin Yasmin Fahimi verlangt mehr Schutz vor chinesischen Dumpingimporten.",
           "source": "ZDFheute (Newsticker: DIHK 12:27, BDI 10:51 Uhr), 26.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "Bundespolitik · Koalition · Migration",
-          "title": "Lies gibt Söder bei der kalten Progression im Grundsatz recht – SPD-Abgeordneter kritisiert Zurückweisung von syrischer Mutter und Kind",
-          "text": "Niedersachsens Ministerpräsident Olaf Lies (SPD) hält den von CSU-Chef Markus Söder geforderten Ausgleich der kalten Progression für grundsätzlich richtig, verlangt aber eine Antwort auf die Finanzierung. Bundesjustizministerin Stefanie Hubig (SPD) verteidigte den Gesetzentwurf, nach dem Gerichte bei mindestens einem Jahr Freiheitsstrafe wegen Volksverhetzung für bis zu fünf Jahre das passive Wahlrecht entziehen können; die AfD lehnt das ab. Eine syrische Mutter und ihre vierjährige Tochter, die seit dem 14. November im Transitbereich des Münchner Flughafens festsaßen, haben Deutschland nach Einschätzung von Pro Asyl wieder verlassen; eine offizielle Bestätigung gibt es nicht. Der SPD-Innenpolitiker Hakan Demir nannte die Zurückweisung rechtlich möglicherweise korrekt, moralisch aber falsch.",
-          "source": "ZDFheute (Newsticker: Demir 14:53, Pro Asyl 13:41, Lies 11:55 Uhr), 26.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "tag": "Verbraucher · Spritpreise · Auto",
+          "title": "Spritpreisdeckel wird erst am 6. Januar verbindlich – fünf Tage Lücke nach dem Ende des Tankrabatts",
+          "text": "Der Tankrabatt von rund 17 Cent je Liter läuft an Silvester aus, der erste staatliche Höchstpreis für Super E5, Super E10 und Diesel wird aber erst am 5. Januar veröffentlicht und am 6. Januar verbindlich; vom 1. bis 5. Januar gilt damit weder Rabatt noch Deckel. Die Markttransparenzstelle beim Bundeskartellamt berechnet den Höchstpreis danach werktäglich aus Großhandelspreisen, einer Margenpauschale (15,3 Cent bei E5, 12,2 Cent bei E10, 16,1 Cent bei Diesel) sowie Steuern und Abgaben; die Regel, Preise nur einmal täglich um 12 Uhr zu erhöhen, entfällt. Elektroautos sind laut Center Automotive Research gegenüber Verbrennern binnen eines Jahres 6,5 Prozent teurer geworden, der mittlere Preisabstand stieg im Dezember auf 3.327 Euro. Das Deutschlandticket kostet ab 1. Januar 66,80 statt 63 Euro im Monat.",
+          "source": "Futurezone (Spritpreisdeckel, 18:45 Uhr), 26.12.",
+          "url": "https://www.futurezone.de/digital-life/verbraucher/article766599/spritpreisdeckel-drei-aenderungen-erwarten-autofahrer-zum-jahreswechsel-preis.html"
         },
         {
-          "tag": "Verbraucher · Preise · Auto und Energie",
-          "title": "E-Autos binnen eines Jahres deutlich teurer als Verbrenner – Verbraucherzentralen erwarten auch 2027 hohe Preise",
-          "text": "Der mittlere Preisabstand zwischen Elektroautos und Verbrennern ist laut Center Automotive Research im Dezember auf 3.327 Euro gestiegen, nach 1.328 Euro ein Jahr zuvor; Grund sei die hohe Nachfrage, E-Autos seien gegenüber Verbrennern damit binnen eines Jahres 6,5 Prozent teurer geworden. Die Chefin des Verbraucherzentrale Bundesverbands, Ramona Pop, erwartet auch 2027 hohe Belastungen: Gas- und Heizölpreise zögen an, und das Deutschlandticket verteuert sich zum 1. Januar von 63 auf 66,80 Euro im Monat. Die Wirtschaftsweise Monika Schnitzer rechnet nach Silvester mit kräftig steigenden Spritpreisen, weil der Tankrabatt von rund 17 Cent je Liter ausläuft; ab Januar legt die Markttransparenzstelle werktäglich einen bundesweiten Höchstpreis für Super und Diesel fest.",
-          "source": "ZDFheute (Newsticker: E-Auto-Preise, 15:09 Uhr), 26.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-        },
-        {
-          "tag": "Kurz gemeldet · Arbeitsmarkt · Wetter · Flugverkehr",
-          "title": "Kurz gemeldet: Wildberger rät wegen KI zu Handwerksberufen – Sturm zum Wochenstart – Gepäckstörung in Düsseldorf behoben",
-          "text": "Digitalminister Karsten Wildberger (CDU) empfiehlt jungen Menschen angesichts der KI-Entwicklung handwerkliche Berufe; auch Pflege- und Kreativberufe blieben langfristig stabil, sagte er dem „Kölner Stadt-Anzeiger“. Der Deutsche Wetterdienst erwartet für Montag neue Regengebiete und im Norden und Osten stürmische Böen, an der See und in höheren Lagen Sturmböen; auf dem Brocken ist Windstärke 11 möglich. Am Flughafen Düsseldorf bremste am Vormittag eine technische Störung der Gepäckförderanlage die Reisenden aus; gegen 11 Uhr war sie behoben, alle Flüge fanden statt, teils mit Verspätung. 25 Jahre nach Einführung des Euro-Bargelds halten laut einer Umfrage des Bankenverbands 82 Prozent der Menschen in Deutschland die Währung für bewährt. Der frühere ukrainische Botschafter Andrij Melnyk wirft der AfD vor, Interessen Wladimir Putins zu vertreten; Belege für die von ihm vermutete Finanzierung aus Moskau habe er nicht.",
-          "source": "ZDFheute (Newsticker: Wildberger 15:54, Wetter 14:17, Düsseldorf 14:01, Melnyk 11:08 Uhr), 26.12.",
+          "tag": "Kurz gemeldet · Finanzen · Arbeitsmarkt · Wetter",
+          "title": "Kurz gemeldet: Weniger Spenden zur Schuldentilgung – Wildberger rät wegen KI zu Handwerksberufen – Sturm zum Wochenstart",
+          "text": "Auf das Schuldentilgungskonto des Bundes bei der Bundesbank sind bis zum 21. Dezember rund 59.000 Euro an freiwilligen Spenden geflossen, nach gut 123.000 Euro im Vorjahr; die Bundesschulden liegen bei knapp zwei Billionen Euro. Digitalminister Karsten Wildberger (CDU) empfiehlt jungen Menschen angesichts der KI-Entwicklung handwerkliche Berufe; auch Pflege- und Kreativberufe blieben langfristig stabil. Der Deutsche Wetterdienst erwartet für Montag neue Regengebiete und im Norden und Osten stürmische Böen, auf dem Brocken ist Windstärke 11 möglich. Am Flughafen Düsseldorf wurde eine Störung der Gepäckförderanlage gegen 11 Uhr behoben; alle Flüge fanden statt, teils verspätet.",
+          "source": "ZDFheute (Newsticker: Schuldentilgung 18:26, Wildberger 15:54, Wetter 14:17, Düsseldorf 14:01 Uhr), 26.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -73,25 +73,25 @@
       "title": "Berlin",
       "items": [
         {
-          "tag": "Friedrichshain · Rigaer Straße · Polizei",
+          "tag": "Polizei · Neukölln · Sicherheit",
+          "title": "Britz: Mutmaßliche Granate explodiert in leerstehendem Büro – 14-Jähriger beschädigt in Rudow acht Autos",
+          "text": "Unbekannte haben am Samstag gegen 4:20 Uhr am Britzer Damm zwei mutmaßliche Granaten durch ein Schaufenster in ein nicht mehr genutztes Büro geworfen. Eine explodierte und beschädigte den Raum, die zweite sollte von Kriminaltechnikern kontrolliert gesprengt werden; verletzt wurde laut Polizei niemand, ein Fachkommissariat für Sprengstoffdelikte ermittelt. In Rudow verlor ein 14-Jähriger in der Nacht zu Heiligabend mit dem Audi seines Vaters mehrfach die Kontrolle und beschädigte acht geparkte Autos. Ein 23-jähriger islamistischer Gefährder ist aus dem Unterbindungsgewahrsam entlassen und wird per Fußfessel überwacht. In einer Therme in Bad Saarow wurde am ersten Feiertag ein 25-jähriger Berliner angeschossen und schwer verletzt; die Mordkommission ermittelt.",
+          "source": "dpa via Tagesspiegel (Granate in Britz, 16:24 Uhr), 26.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-granate-explodiert-in-buro-16453323.html"
+        },
+        {
+          "tag": "Friedrichshain · Rigaer Straße",
           "title": "Rigaer 94: Eigentümer lässt in 24 von 30 Wohnungen den Strom abstellen – Pfarrerin kritisiert die Zustände",
-          "text": "Im teilbesetzten Haus Rigaer Straße 94 ist seit dem Morgen des ersten Weihnachtstags in 24 von 30 Wohnungen der Strom abgestellt. Für diese Wohnungen gebe es keine regulären Mietverträge, sagte der Anwalt der britischen Eigentümergesellschaft, Markus Bernau, der dpa; die Bewohner seien vor Weihnachten angeschrieben worden, für einen pflegebedürftigen Bewohner gelte eine Ausnahme. Die evangelische Pfarrerin Jasmin El-Manhy besuchte das Haus und nannte die Zustände unhaltbar. Mitte Dezember waren dort nach einem Gerichtsbeschluss Wohnungen geräumt worden; die Polizei zählte 17 verletzte Einsatzkräfte und 129 Strafanzeigen. Nach dem Angriff Vermummter auf einen Wachmann am Dienstag ermittelt der Staatsschutz; die Eigentümerin erteilte laut Tagesspiegel einem Vorstandsmitglied des Vereins „Freunde der Kadterschmiede“ Hausverbot, der Mann bestreitet eine Beteiligung.",
-          "source": "Berliner Zeitung (Strom abgestellt, 13:05 Uhr), 26.12.",
+          "text": "Im teilbesetzten Haus Rigaer Straße 94 ist seit dem Morgen des ersten Weihnachtstags in 24 von 30 Wohnungen der Strom abgestellt. Für diese Wohnungen gebe es keine regulären Mietverträge, sagte der Anwalt der britischen Eigentümergesellschaft der dpa; die Bewohner seien vorher angeschrieben worden, für einen pflegebedürftigen Bewohner gelte eine Ausnahme. Die evangelische Pfarrerin Jasmin El-Manhy besuchte das Haus und nannte die Zustände unhaltbar. Mitte Dezember waren dort nach einem Gerichtsbeschluss Wohnungen geräumt worden; nach dem Angriff Vermummter auf einen Wachmann am Dienstag ermittelt der Staatsschutz.",
+          "source": "Berliner Zeitung (Strom abgestellt), 26.12.",
           "url": "https://www.berliner-zeitung.de/article/rigaer-strasse-94-in-berlin-eigentuemer-laesst-an-weihnachten-strom-in-24-wohnungen-abstellen-10735650"
         },
         {
-          "tag": "Polizei · Sicherheit · Brandenburg",
-          "title": "14-Jähriger beschädigt in Rudow acht Autos – zwei islamistische Gefährder wieder frei – Schüsse in Therme in Bad Saarow",
-          "text": "In Rudow hat ein 14-Jähriger in der Nacht zu Heiligabend mit dem Audi seines Vaters bei zwei Wendemanövern die Kontrolle verloren und insgesamt acht geparkte Autos beschädigt, wie die Polizei am Samstag mitteilte; verletzt wurde niemand, er und sein 15-jähriger Beifahrer wurden den Eltern übergeben. Ein 23-jähriger islamistischer Gefährder, der seit dem 19. Dezember wegen eines Verstoßes gegen sein Weihnachtsmarkt-Betretungsverbot in Unterbindungsgewahrsam saß, ist laut Polizei wieder frei und wird per Fußfessel überwacht; auch die am Freitag nahe dem Weihnachtsmarkt am Potsdamer Platz festgenommene Gefährderin ist laut Tagesspiegel wieder auf freiem Fuß. In einer Therme in Bad Saarow wurde am Abend des ersten Feiertags ein 25-jähriger Berliner angeschossen und schwer verletzt; die Tatverdächtigen sollen in Bademänteln geflüchtet sein, die Mordkommission ermittelt. In Lankwitz rückte an Heiligabend ein Spezialeinsatzkommando an, nachdem Anwohner einen Mann mit einer Langwaffe gemeldet hatten.",
-          "source": "Tagesspiegel (14-Jähriger in Rudow, 14:50 Uhr), 26.12.",
-          "url": "https://www.tagesspiegel.de/berlin/acht-autos-beschadigt-14-jahriger-fahrt-mit-dem-auto-seines-vaters-durch-neukolln-und-verursacht-mehrere-unfalle-16453534.html"
-        },
-        {
           "tag": "Landespolitik · Regierungsbildung · Finanzen",
-          "title": "Rot-Grün-Rot: Giffey erwartet „sehr knappes“ SPD-Votum – Eralp kündigt höhere Steuern oder Gebühren und Kürzungen an",
-          "text": "Die geschäftsführende Wirtschaftssenatorin Franziska Giffey (SPD) rechnet beim Mitgliedervotum ihrer Partei über eine Koalition mit Linken und Grünen im Januar mit einem sehr knappen Ergebnis. Die mögliche künftige Regierende Bürgermeisterin Elif Eralp (Linke) sagte der dpa, wegen des Milliardendefizits müsse man über höhere Steuern oder Gebühren nachdenken und auch bei den Ausgaben ansetzen; an der Sicherheit werde nicht gespart. Der Koalitionsvertrag soll am 4. Januar vorgestellt werden, die Wahl der Regierungschefin ist für den 21. Januar vorgesehen.",
-          "source": "dpa via Tagesspiegel (Giffey), 25.12.",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-franziska-giffey-geht-von-sehr-knappem-ergebnis-bei-spd-mitgliedervotum-aus-16452624.html"
+          "title": "Rot-Grün-Rot: Sarrazin fordert Haushaltssperre – Rechnungshof sieht Defizit von mehr als zwei Milliarden Euro im Jahr",
+          "text": "Der frühere Finanzsenator Thilo Sarrazin hat in der „Bild“ für Berlin eine Haushaltssperre, einen Einstellungsstopp mit Ausnahme von Lehrkräften und Polizei sowie den Verzicht auf die Vergesellschaftungspläne gefordert. Rechnungshof-Präsidentin Karin Klingen sagte dem Tagesspiegel, die von Linken, Grünen und SPD geplanten Mehreinnahmen von mindestens 400 Millionen Euro glichen das strukturelle Defizit von deutlich mehr als zwei Milliarden Euro pro Jahr nicht aus; die Schulden steigen 2027 auf mehr als 77 Milliarden Euro. Die mögliche künftige Regierende Bürgermeisterin Elif Eralp (Linke) hatte höhere Steuern oder Gebühren und Kürzungen angekündigt, Franziska Giffey (SPD) erwartet ein sehr knappes Mitgliedervotum ihrer Partei. Der Koalitionsvertrag soll am 4. Januar vorgestellt werden.",
+          "source": "dpa via Tagesspiegel (Sarrazin, Rechnungshof, 15:45 Uhr), 26.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-berlins-ex-finanzsenator-fordert-drastisches-sparprogramm-16453590.html"
         },
         {
           "tag": "Verkehr · Radwege · S-Bahn und BVG",
@@ -108,37 +108,37 @@
       "items": [
         {
           "tag": "Irak · Iran · USA",
-          "title": "Bagdad: Miliz Kataib Hisbollah ruft zur Räumung des Gebiets um die US-Botschaft auf – Armee in höchster Alarmbereitschaft",
-          "text": "Die pro-iranische Miliz Kataib Hisbollah hat alle Menschen aufgefordert, sich ab 18 Uhr Ortszeit (16 Uhr MEZ) mindestens 250 Meter von der US-Botschaft in Bagdad fernzuhalten. Vorausgegangen waren ein mutmaßlicher US-Angriff auf die Miliz und nach Angaben aus irakischen Sicherheitskreisen eine Verhaftungswelle gegen ihre Mitglieder am Samstag. Ministerpräsident Ali al-Zaidi versetzte die Streitkräfte laut staatlicher Nachrichtenagentur in höchste Alarmbereitschaft, der Innenminister ließ Sicherheitskräfte in der Hauptstadt aufziehen, und die Anti-Terror-Einheit kündigte an, gegen jede Bedrohung der Staatsgewalt „mit eiserner Faust“ vorzugehen. Irans Außenminister Abbas Araghtschi rief in einem Telefonat mit seinem irakischen Kollegen Fuad Hussein alle Seiten zur Zurückhaltung auf und bot Vermittlung an. Die Miliz hatte sich zuvor zu den Drohnenangriffen auf Kuwait vom Donnerstag bekannt. Ernsthafte Gespräche mit den USA über eine Waffenruhe gibt es laut Araghtschi derzeit nicht.",
-          "source": "Al Jazeera (Liveblog, Stand 16:30 Uhr MEZ), 26.12.",
+          "title": "Bagdad: Höchste Alarmstufe nach Warnung der Kataib Hisbollah – Miliz ruft zum Abzug von Bankguthaben auf",
+          "text": "Nach der Aufforderung der pro-iranischen Miliz Kataib Hisbollah, sich ab 18 Uhr Ortszeit (16 Uhr MEZ) mindestens 250 Meter von der US-Botschaft in Bagdad fernzuhalten, hat die irakische Regierung die höchste Alarmstufe ausgerufen und Einheiten rund um die Grüne Zone postiert. Die Miliz rief die Iraker laut Al Jazeera zudem auf, binnen drei Tagen ihr Geld von einer großen Bank mit Verbindungen zum Ministerpräsidenten abzuziehen. Auslöser sind Festnahmen von Milizmitgliedern, mit denen die Regierung bewaffnete Gruppen unter staatliche Kontrolle bringen will, und ein mutmaßlicher US-Angriff auf die Miliz. Irans Außenministerium forderte alle Seiten zu Zurückhaltung und Dialog auf, eine irakische Delegation führt Gespräche in Teheran. Der US-Gesandte Tom Barrack erklärte, „andere“ versuchten, den Irak zu destabilisieren.",
+          "source": "Al Jazeera (Liveblog, Stand 21:30 Uhr MEZ), 26.12.",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
         },
         {
-          "tag": "Ukraine · Russland · Finnland",
-          "title": "Nach Ende der Feuerpause: Mindestens vier Tote und 25 Verletzte in der Ukraine – Stromnetz in Kiew schwer getroffen",
-          "text": "Seit dem Auslaufen der 48-stündigen Weihnachts-Feuerpause in der Nacht zum Samstag sind in der Ukraine nach Behördenangaben mindestens vier Menschen getötet und 25 verletzt worden. In Kiew starb bei einem Angriff mit ballistischen Raketen ein Mensch, 13 wurden verletzt; in der Region Saporischschja gab es zwei Tote und sieben Verletzte, in der Region Donezk einen Toten, in Cherson fünf Verletzte. Die Luftwaffe meldet 73 Drohnen, von denen 56 abgefangen worden seien, und keine abgefangene Rakete. Das Energieministerium spricht von schweren Schäden am Energiesystem und großen Problemen bei der Stromversorgung in Kiew sowie in den Regionen Wolyn, Schytomyr und Saporischschja; der Versorger DTEK arbeitet vor allem am linken Dnipro-Ufer an der Wiederherstellung. Weitere Feuerpausen sind für den 31. Dezember/1. Januar und den 6./7. Januar vereinbart. Finnlands Grenzschutz ermittelt, ob ein russisches Transportflugzeug vom Typ An-124 am Freitagabend rund zwei Minuten lang den finnischen Luftraum verletzt hat.",
-          "source": "Kyiv Independent (Bilanz, 12:57 Uhr MEZ), 26.12.",
-          "url": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-4-injure-25-as-moscow-targets-energy-infrastructure-in-kyiv/"
-        },
-        {
-          "tag": "Golf · Jemen · Saudi-Arabien · Schifffahrt",
-          "title": "Zwei Tote in der Region Riad durch Trümmer eines Huthi-Marschflugkörpers – Koalition greift vier Schiffe vor Ras Isa an",
-          "text": "In der Region Riad sind nach Angaben des saudischen Zivilschutzes zwei Frauen durch herabfallende Trümmer eines abgefangenen Marschflugkörpers der Huthi getötet und 24 Menschen verletzt worden. Die Huthi meldeten Angriffe auf zwei Kraftwerke in Riad und eine Radarstation in Chamis Muschait. Die von Saudi-Arabien geführte Koalition erklärte, sie sei gegen vier Schiffe vorgegangen, die Nachschub für die Huthi in den Hafen Ras Isa gebracht hätten; Huthi-nahe Medien berichten von Luftangriffen auf Sanaa mit mindestens einem Toten und 16 Verletzten. Im jemenitischen Taiz wurden laut der Regierungsarmee sieben Menschen bei einem Huthi-Drohnenangriff auf eine Schule mit Vertriebenen getötet und 60 verletzt. Die iranischen Revolutionsgarden meldeten zwei weitere Tanker, die westlich der Straße von Hormus auf Minen gelaufen und in Brand geraten seien – insgesamt vier binnen 24 Stunden; unabhängig bestätigt ist das nicht, die USA hatten frühere Minen-Angaben Irans bestritten. Katar protestierte wegen des Angriffs auf den Flüssiggastanker „Al Shamal“ beim UN-Generalsekretär und beim Sicherheitsrat. Brent schloss am Donnerstag bei 90,80 $; gehandelt wird wieder am Montag.",
-          "source": "Al Jazeera (Liveblog: Riad, Ras Isa, Taiz, Sanaa, Hormus), 26.12.",
+          "tag": "Libanon · Israel · Gaza",
+          "title": "Israel meldet Luftangriff auf ranghohes Hisbollah-Mitglied bei Beirut – Fluggesellschaften streichen Flüge",
+          "text": "Die israelische Armee hat nach eigenen Angaben ein ranghohes Mitglied des militärischen Flügels der Hisbollah angegriffen, um eine „unmittelbare Bedrohung“ zu beseitigen; getroffen wurde laut Al Jazeera eine Wohnung in Dawhat El Hoss, rund fünf Kilometer vom Flughafen Beirut entfernt. Der israelische Sender Channel 14 berichtet, Ziel sei der Stabschef der Miliz gewesen; eine Bestätigung gibt es nicht. In Beirut blockieren Hisbollah-Anhänger nach zweitägiger Weihnachtspause wieder die Zufahrt zum Flughafen; Lufthansa, Swiss und Qatar Airways strichen Flüge dorthin. In Tel Aviv demonstrierten zum dritten Mal in Folge Tausende gegen die Regierung von Gadi Eisenkot, die Polizei verdoppelte ihre Kräfte laut Berichten auf 2.000. Im Gazastreifen wurden nach Angaben der palästinensischen Agentur Wafa seit dem Morgen zehn Menschen bei israelischen Angriffen getötet.",
+          "source": "Al Jazeera (Liveblog: Angriff bei Beirut 20:55/21:00, Flüge 19:45, Gaza 20:45 Uhr MEZ), 26.12.",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
         },
         {
-          "tag": "USA · China · Handel",
-          "title": "Chipstreit: China droht nach Trumps Ankündigung erneut mit Gegenmaßnahmen – Zollpause bis 10. Juli 2027 verlängert",
-          "text": "Chinas Handelsministerium hat bestätigt, dass die Zollpause mit den USA um sechs Monate bis zum 10. Juli 2027 verlängert wird. Offen ist das vom Kongress beschlossene Gesetz für strengere Exportregeln bei KI-Chips: Trump sagte dem Sender NBC News, er wolle es trotz Vorbehalten unterzeichnen. Peking kündigte für diesen Fall entschlossene Gegenmaßnahmen an; Trumps Frist für Unterschrift oder Veto endet am 1. Januar.",
-          "source": "dpa via Tagesspiegel (China droht mit Gegenmaßnahmen), 25.12.",
-          "url": "https://www.tagesspiegel.de/wirtschaft/dpa-streit-um-ki-chips-trump-will-export-beschranken--china-droht-erneut-mit-gegenmassnahmen-16451974.html"
+          "tag": "Ukraine · Russland",
+          "title": "Selenskyj erwartet russischen Großangriff vor Neujahr – vier Tote seit dem Ende der Feuerpause",
+          "text": "Präsident Wolodymyr Selenskyj rechnet nach Erkenntnissen des Militärgeheimdienstes HUR mit einem neuen russischen Großangriff mit Raketen, Marschflugkörpern und Drohnen, möglicherweise wenige Tage vor Neujahr; Putin habe eine längere Feuerpause abgelehnt. Seit dem Auslaufen der 48-stündigen Weihnachts-Feuerpause in der Nacht zum Samstag wurden in der Ukraine nach Behördenangaben mindestens vier Menschen getötet und 25 verletzt, das Energiesystem in Kiew und mehreren Regionen ist schwer beschädigt. Moskau meldete einen Drohnenangriff auf ein Rüstungsunternehmen in Tscherkassy, die Ukraine einen Angriff auf einen russischen Drohnen-Kommandoposten in der Region Cherson. Weitere Feuerpausen sind für den 31. Dezember/1. Januar und den 6./7. Januar vereinbart.",
+          "source": "ZDFheute (Newsticker: Selenskyj 19:09, gegenseitige Angriffe 17:20 Uhr), 26.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "Kurz gemeldet · Bangladesch · Südkorea · Kongo · Kaschmir · Libanon · Tschad",
-          "title": "Kurz gemeldet: Proteste vor Hasinas geplanter Rückkehr nach Bangladesch – Südkorea baut Atom-U-Boote – mehr als 7.000 Ebola-Tote im Kongo",
-          "text": "Zwei Tage vor der geplanten Rückkehr der in Bangladesch zum Tode verurteilten Ex-Regierungschefin Sheikh Hasina aus dem indischen Exil haben tausende ihrer Anhänger demonstriert; in Faridpur flogen laut Polizei Molotowcocktails. Südkoreas Präsident Lee Jae Myung gab den Baubeginn atomgetriebener U-Boote mit eigener Technologie bekannt. In der Demokratischen Republik Kongo sind seit Mitte Mai 7.021 Ebola-Tote erfasst, es ist der zweitgrößte bekannte Ausbruch überhaupt. Im indisch verwalteten Teil Kaschmirs starben mindestens sieben Menschen durch eine Lawine und einen Felssturz; in Japan fielen wegen Schneefalls mehr als hundert Flüge aus. In Beirut blockierten Hisbollah-Anhänger nach dem Ende einer zweitägigen Weihnachtspause die Straße zum Flughafen. Im Tschad wurden bei einem Angriff von Boko Haram nach Armeeangaben 56 Soldaten getötet. Pakistan ließ das Büro von Al Jazeera in Islamabad schließen.",
-          "source": "ZDFheute (Newsticker: Bangladesch 16:33, Südkorea 16:16, Kaschmir 15:24, Ebola 12:45 Uhr), 26.12.",
+          "tag": "Golf · Jemen · Saudi-Arabien",
+          "title": "Zwei Tote in Riad durch Trümmer eines Huthi-Marschflugkörpers – Katar, Kuwait und Golfrat verurteilen den Angriff",
+          "text": "In Riad sind nach saudischen Angaben zwei Frauen – eine Ägypterin und eine Syrerin – durch Trümmer eines abgefangenen Marschflugkörpers der Huthi getötet und 24 Menschen verletzt worden. Katar, Kuwait und der Golf-Kooperationsrat verurteilten den Angriff als Verletzung der saudischen Souveränität. Im jemenitischen Taiz wurden laut Regierungsarmee sieben Zivilisten bei einem Huthi-Drohnenangriff getötet und 60 verletzt; die Regierungstruppen meldeten am Abend Artillerie- und Drohnenangriffe auf Huthi-Stellungen in al-Dschauf und Marib. In der Straße von Hormus werden laut Al Jazeera fast täglich Explosionen an Schiffen gemeldet, die auf iranische Seeminen laufen. Brent schloss am Donnerstag bei 90,80 $; gehandelt wird wieder am Montag.",
+          "source": "ZDFheute (Newsticker: Huthi-Angriff auf Riad, 17:44 Uhr), 26.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+        },
+        {
+          "tag": "Kurz gemeldet · Südsudan · Brasilien · Nigeria · Bangladesch · USA/China",
+          "title": "Kurz gemeldet: 15 Tote bei Hubschrauberabsturz im Südsudan – 14 Tote bei Brand in brasilianischem Altenheim – Massengedränge in Nigeria",
+          "text": "Im Südsudan sind beim Absturz eines Militärhubschraubers, der Verwundete nach Juba bringen sollte, 15 Menschen ums Leben gekommen; laut Armee explodierte die Maschine nach einer Notlandung und teilweisen Reparatur in der Luft. In Porto Belo im Süden Brasiliens starben bei einem Brand in einem Altenheim mindestens 14 Menschen. Im nigerianischen Bundesstaat Bauchi wurden bei einem Massengedränge rund 20 Frauen getötet, tags zuvor waren im Südosten des Landes 19 Menschen gestorben. In Bangladesch demonstrierten vor der für Montag erwarteten Rückkehr von Ex-Regierungschefin Sheikh Hasina tausende ihrer Anhänger. Im Chipstreit zwischen den USA und China endet am 1. Januar Trumps Frist für Unterschrift oder Veto zum Exportgesetz; die Zollpause wurde bis 10. Juli 2027 verlängert.",
+          "source": "ZDFheute (Newsticker: Südsudan 21:01, Brasilien 20:02, Nigeria 19:35, Bangladesch 16:33 Uhr), 26.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -149,16 +149,16 @@
       "items": [
         {
           "tag": "Markt · Kurse · Stimmung",
-          "title": "Bitcoin am Nachmittag bei 49.300 $ – nach dem nächtlichen Rücksetzer praktisch unverändert zum Vortag",
-          "text": "Bitcoin notierte um 16:39 Uhr MEZ laut CoinGecko bei 49.309 $ (+0,02 % in 24 Stunden), Ether bei 1.573 $ (+0,2 %). Am Vormittag hatte Bitcoin noch bei 48.989 $ gelegen, das Tagestief lag gegen 5 Uhr MEZ bei 48.705 $ (Coinbase); am Freitagmittag war der Kurs laut FinanceFeeds bis 50.681 $ gestiegen. Einen belegten Auslöser für die Bewegungen gibt es nicht, der Handel ist feiertagsbedingt dünn. Der Fear-and-Greed-Index steht unverändert bei 15 („extreme Angst“). Die US-Spot-Bitcoin-ETFs nahmen am Donnerstag im verkürzten Handel netto 281,7 Mio. $ ein; neue Zahlen gibt es erst nach dem Börsenstart am Montag.",
-          "source": "CoinGecko (Bitcoin-Kurs, 16:39 Uhr MEZ), 26.12.",
+          "title": "Bitcoin am Abend bei 49.400 $ – Sprung über 50.000 $ vom Freitag hat nicht gehalten",
+          "text": "Bitcoin notierte gegen 21:40 Uhr MEZ laut CoinGecko bei 49.404 $ (+0,2 % in 24 Stunden), Ether bei 1.579 $ (+0,3 %); am Nachmittag waren es 49.309 $ und 1.573 $. Das Tagestief lag gegen 5 Uhr MEZ bei 48.705 $ (Coinbase), am Freitag war der Kurs bis 50.681 $ gestiegen. Einen einzelnen Auslöser gibt es laut BBN Times nicht: Der Feiertagshandel ist dünn, und das offene Volumen der Bitcoin-Futures sank mit dem Rücksetzer um etwa 7 %. Auf Wochensicht liegt Bitcoin 4,7 % im Plus, im Dezember rund 17 % im Minus. Der Fear-and-Greed-Index steht bei 15 („extreme Angst“). Aus den US-Spot-Bitcoin-ETFs flossen im Dezember bisher rund 1,7 Mrd. $ ab, nach einem Rekordabfluss von 6,2 Mrd. $ im November.",
+          "source": "CoinGecko (Bitcoin-Kurs, ca. 21:40 Uhr MEZ), 26.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Kurs pendelt seit Tagen um 49.000 bis 50.000 $, der Sprung über 50.000 $ vom Freitag hat nicht gehalten. Solange US-Börsen und ETFs geschlossen sind, fehlen größere Käufer und Verkäufer; Ausschläge im Feiertagshandel sind wenig aussagekräftig."
+          "impact": "Der Kurs pendelt seit Tagen um 49.000 bis 50.000 $. Solange US-Börsen und ETFs geschlossen sind, fehlen größere Käufer und Verkäufer; Ausschläge im Feiertagshandel sind wenig aussagekräftig. Neue ETF-Flussdaten gibt es erst nach dem Börsenstart am Montag."
         },
         {
           "tag": "Sicherheit · Börsen · Regulierung",
           "title": "Coinbase-Diebstahl: Bybit soll rund 604.000 USDC eingefroren haben – Bericht über nordkoreanische Hacker bei Binance",
-          "text": "Nach dem bestätigten Diebstahl von Firmengeldern bei Coinbase am ersten Weihnachtstag soll die Börse Bybit laut Berichten 604.095 USDC eingefroren haben, die dem mutmaßlichen Angreifer zugeordnet werden; ein On-Chain-Ermittler hatte die Summe zuvor über 17 Transaktionen zu Einzahlungsadressen zentraler Börsen verfolgt. Coinbase spricht von einem kleinen Betrag und nennt keine Summe, die Analysefirma Lookonchain schätzt den Schaden auf rund 85,6 Mio. $; die Lücke in der Verarbeitung von Einzahlungen ist laut Coinbase geschlossen, Kundengelder seien nicht betroffen. Das Wall Street Journal berichtet, nordkoreanische Hacker hätten Rechner von mindestens fünf Binance-Beschäftigten kompromittiert; Binance erklärt, es gebe keine damit verbundenen Verluste. US-Senator Richard Blumenthal verlangt von World Liberty Financial, dem Krypto-Unternehmen der Familie Trump, bis 4. Januar Unterlagen.",
+          "text": "Nach dem bestätigten Diebstahl von Firmengeldern bei Coinbase am ersten Weihnachtstag soll die Börse Bybit laut Berichten 604.095 USDC eingefroren haben, die dem mutmaßlichen Angreifer zugeordnet werden; ein On-Chain-Ermittler hatte die Summe zuvor zu Einzahlungsadressen zentraler Börsen verfolgt. Coinbase spricht von einem kleinen Betrag und nennt keine Summe, die Analysefirma Lookonchain schätzt den Schaden auf rund 85,6 Mio. $; die Lücke ist laut Coinbase geschlossen, Kundengelder seien nicht betroffen. Das Wall Street Journal berichtet, nordkoreanische Hacker hätten Rechner von mindestens fünf Binance-Beschäftigten kompromittiert; Binance erklärt, es gebe keine damit verbundenen Verluste. US-Senator Richard Blumenthal verlangt von World Liberty Financial, dem Krypto-Unternehmen der Familie Trump, bis 4. Januar Unterlagen.",
           "source": "Kriptofoni (Bybit friert USDC ein), 26.12.",
           "url": "https://www.kriptofoni.com/en/coinbase-exploit-bybit-usdc-freeze/",
           "impact": "Betroffen sind bei Coinbase nach Unternehmensangaben Firmen- und keine Kundengelder; die eingefrorene Summe ist gemessen am geschätzten Schaden klein. Für den Gesamtmarkt sind die Beträge gering, die Häufung der Vorfälle dürfte aber die Debatte über Sicherheit und Aufsicht großer Börsen beleben. Die Coinbase-Aktie wird erst am Montag wieder gehandelt."
@@ -172,17 +172,17 @@
           "impact": "Freundliche Aktienmärkte stützen Risikoanlagen kurzfristig. Die Inflation liegt aber klar über dem Fed-Ziel von 2 %, und die erwartete Zinserhöhung im Januar bleibt eine Belastung; bis Montag fehlen Impulse von den US-Börsen und den ETFs."
         },
         {
-          "tag": "Derivate · Optionsverfall · Angebot",
-          "title": "Nach dem Optionsverfall auf Deribit: 79 % der Bitcoin-Optionen wertlos verfallen – am 1. Januar wird eine Milliarde XRP frei",
-          "text": "Am Freitag um 09:00 Uhr MEZ sind auf Deribit die Quartals- und Jahresoptionen ausgelaufen; nach einer Auszählung von Cryptoticker waren Bitcoin-Kontrakte auf rund 195.000 BTC offen, etwa 9,6 Mrd. $. Abgerechnet wurde laut The Crypto Basic bei 49.697 $ (Bitcoin) und 1.572 $ (Ether), rund 79 % der auslaufenden Bitcoin-Optionen verfielen wertlos. Laut CoinGlass-Daten schloss Bitcoin zwischen dem 24. und dem 31. Dezember in jedem der vergangenen fünf Jahre tiefer. Am 1. Januar wird rund eine Milliarde XRP aus dem Treuhandbestand von Ripple frei; 2026 legte Ripple laut Cryptoticker etwa 70 % der freigegebenen Menge wieder fest.",
+          "tag": "Derivate · Stablecoins · Angebot",
+          "title": "Nach dem Optionsverfall auf Deribit: 79 % der Bitcoin-Optionen wertlos verfallen – Yen-Stablecoin JPYSC kommt am 6. Januar auf Ethereum",
+          "text": "Am Freitag um 09:00 Uhr MEZ sind auf Deribit die Quartals- und Jahresoptionen ausgelaufen; nach einer Auszählung von Cryptoticker waren Bitcoin-Kontrakte auf rund 195.000 BTC offen, etwa 9,6 Mrd. $. Abgerechnet wurde laut The Crypto Basic bei 49.697 $ (Bitcoin) und 1.572 $ (Ether), rund 79 % der auslaufenden Bitcoin-Optionen verfielen wertlos. Der japanische Finanzkonzern SBI gibt seinen Yen-Stablecoin JPYSC laut Kriptofoni am 6. Januar auf Ethereum frei. Am 1. Januar wird rund eine Milliarde XRP aus dem Treuhandbestand von Ripple frei; 2026 legte Ripple laut Cryptoticker etwa 70 % der freigegebenen Menge wieder fest.",
           "source": "The Crypto Basic (Abrechnungspreise), 25.12.",
           "url": "https://thecryptobasic.com/2026/12/25/tcb-daily-edition-what-happened-in-crypto-on-december-25-2026/",
-          "impact": "Mit dem Verfall entfällt ein Teil der Absicherungsgeschäfte, was den Kurs kurzzeitig in beide Richtungen bewegen kann. Eine Richtung lässt sich weder daraus noch aus dem Saisonmuster ableiten; die monatliche XRP-Freigabe ist ein bekannter, wiederkehrender Vorgang."
+          "impact": "Mit dem Verfall entfällt ein Teil der Absicherungsgeschäfte, was den Kurs kurzzeitig in beide Richtungen bewegen kann; eine Richtung lässt sich daraus nicht ableiten. Die monatliche XRP-Freigabe ist ein bekannter, wiederkehrender Vorgang, der Start von JPYSC betrifft zunächst vor allem das Ethereum-Netzwerk."
         },
         {
           "tag": "Termin",
-          "title": "Sa 26.12.: Bagdad, Proteste in Israel und Beirut, S-Bahn-Nachtverkehr",
-          "text": "Seit 16 Uhr MEZ gilt die Warnung der Miliz Kataib Hisbollah für das Gebiet um die US-Botschaft in Bagdad. In Israel sind für den Abend neue Demonstrationen gegen die Regierung Eisenkot angekündigt, in Beirut blockieren Hisbollah-Anhänger Straßen. In Berlin gilt bis Sonntag der Sonntagsfahrplan, die S-Bahn fährt auch in der Nacht zum 27. Dezember durch. Krypto wird durchgehend gehandelt, die US-Börsen und die ETFs bleiben bis Montag geschlossen.",
+          "title": "So 27.12.: ISS-Außeneinsatz, Sonntagsfahrplan in Berlin",
+          "text": "Zwei Astronauten sollen ab 13:30 Uhr MEZ bei einem Außeneinsatz das defekte Kühlsystem der Internationalen Raumstation reparieren. In Berlin gilt tagsüber noch der Sonntagsfahrplan. Krypto wird durchgehend gehandelt, die US-Börsen und die ETFs bleiben bis Montag geschlossen.",
           "source": "",
           "url": ""
         },
@@ -203,7 +203,7 @@
         {
           "tag": "Termin",
           "title": "ab 31.12.: Weitere Feuerpausen, Chip-Gesetz, Spritpreisdeckel, Deutschlandticket, US-Arbeitsmarkt, Berliner Koalitionsvertrag, Notenbanken",
-          "text": "Zwei weitere 48-stündige Feuerpausen in der Ukraine sind für den 31. Dezember/1. Januar und den 6./7. Januar vereinbart. Am 1. Januar läuft Trumps Frist für das Chip-Exportgesetz ab, in Deutschland endet der Tankrabatt, der Spritpreisdeckel startet, das Deutschlandticket kostet 66,80 Euro, und rund eine Milliarde XRP wird aus Ripples Treuhandbestand frei. Am 3. Januar tritt der neue US-Kongress zusammen, am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden. Am 6. Januar wird der Yen-Stablecoin JPYSC auf Ethereum freigegeben, am 8. Januar kommt der US-Arbeitsmarktbericht, am 18. Januar tritt in den USA der GENIUS Act in Kraft. Am 21. Januar ist die Wahl der Regierenden Bürgermeisterin vorgesehen, am 21. und 22. Januar berät ein EU-Gipfel über den mehrjährigen Finanzrahmen. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar.",
+          "text": "Zwei weitere 48-stündige Feuerpausen in der Ukraine sind für den 31. Dezember/1. Januar und den 6./7. Januar vereinbart. Am 1. Januar läuft Trumps Frist für das Chip-Exportgesetz ab, in Deutschland endet der Tankrabatt, das Deutschlandticket kostet 66,80 Euro, und rund eine Milliarde XRP wird aus Ripples Treuhandbestand frei. Am 3. Januar tritt der neue US-Kongress zusammen, am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden. Am 6. Januar wird der Spritpreisdeckel verbindlich und der Yen-Stablecoin JPYSC auf Ethereum freigegeben, am 8. Januar kommt der US-Arbeitsmarktbericht, am 18. Januar tritt in den USA der GENIUS Act in Kraft. Am 21. Januar ist die Wahl der Regierenden Bürgermeisterin vorgesehen, am 21. und 22. Januar berät ein EU-Gipfel über den mehrjährigen Finanzrahmen. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar.",
           "source": "",
           "url": ""
         }

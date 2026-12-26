@@ -1,24 +1,24 @@
 {
   "date": "Samstag, 26. Dezember 2026",
-  "stand": "06:44",
+  "stand": "11:48",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "48.967 $",
-      "change": "−1,5 % in 24 h (Stand 26.12., ca. 06:40 MEZ · CoinGecko (48.967 $) · 24-h-Spanne 48.749–50.633 $ · am 26.12. um 01:40 MEZ: 49.898 $ · 61,2 % unter dem Rekordhoch)",
+      "value": "48.989 $",
+      "change": "−3,2 % in 24 h (Stand 26.12., 11:39 MEZ · CoinGecko · Vergleichswert liegt im Zwischenhoch vom Freitagmittag (bis 50.681 $) · Tagestief 48.705 $ gegen 5 Uhr MEZ (Coinbase) · um 06:40 MEZ: 48.967 $ · 61,2 % unter dem Rekordhoch)",
       "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.559 $",
-      "change": "−0,9 % in 24 h (Stand 26.12., ca. 06:40 MEZ · CoinGecko (1.558,93 $) · 24-h-Spanne 1.553–1.623 $ · am 26.12. um 01:40 MEZ: 1.587 $)",
+      "value": "1.565 $",
+      "change": "−3,5 % in 24 h (Stand 26.12., 11:39 MEZ · CoinGecko (1.565,49 $) · um 06:40 MEZ: 1.559 $ · um 01:40 MEZ: 1.587 $)",
       "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "4,00–4,25 %",
-      "change": "+0,25 Punkte am 9.12. (Weitere Erhöhung im Januar laut CME FedWatch weitgehend eingepreist · US-Rendite 10 Jahre 5,02 % zum Handelsschluss am 23.12. · EZB-Einlagensatz seit 17.12. bei 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
+      "change": "+0,25 Punkte am 9.12. (Weitere Erhöhung im Januar laut CME FedWatch weitgehend eingepreist · Sitzungsprotokoll am 30.12., 20:00 MEZ · US-Rendite 10 Jahre 5,02 % zum Handelsschluss am 23.12. · EZB-Einlagensatz seit 17.12. bei 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Welt: Beim russischen Raketenangriff auf Kiew kurz nach dem Ende der Weihnachts-Feuerpause wurden mindestens elf Menschen verletzt; ein Wohnhaus wurde beschädigt, in Teilen der Stadt fiel die Wasserversorgung aus. Finnland meldet zwei Tage nach dem Abschuss eines Marschflugkörpers eine neue Luftraumverletzung durch ein russisches Militärflugzeug. Irans Außenminister Araghtschi sagt, es gebe keine ernsthaften Gespräche mit den USA über eine Waffenruhe; die Revolutionsgarden bekräftigen vier brennende Tanker binnen 24 Stunden.",
-    "Krypto und Märkte: Bitcoin ist am Morgen unter 49.000 $ gefallen und stand gegen 06:40 Uhr MEZ bei 48.967 $ (−1,5 % in 24 Stunden), Ether bei 1.559 $ (−0,9 %). Nach dem Diebstahl bei Coinbase berichtet das Wall Street Journal über nordkoreanische Hacker auf Rechnern von Binance-Mitarbeitern; Binance meldet keine Verluste. Die US-Börsen und die ETFs bleiben bis Montag geschlossen.",
-    "Deutschland und Berlin: Der Industrieverband BDI erwartet für 2026 das fünfte Produktionsminus in Folge (−1,5 %) und warnt vor Betriebsschließungen; die Verbraucherzentralen rechnen auch 2027 mit hohen Preisen, das Deutschlandticket kostet ab Januar 66,80 Euro. In Berlin bleibt die Festnahme einer islamistischen Gefährderin nahe dem Weihnachtsmarkt am Potsdamer Platz das Hauptthema; SPD-Senatorin Giffey erwartet ein „sehr knappes“ Mitgliedervotum über Rot-Grün-Rot."
+    "Welt: Nach dem Ende der Weihnachts-Feuerpause hat Russland Kiew mit Raketen angegriffen: Ein Mensch wurde getötet, mindestens 13 wurden verletzt, das Energieministerium meldet schwere Schäden am Stromnetz in Kiew und drei weiteren Regionen. Irans Außenminister Araghtschi sieht keine ernsthaften Gespräche mit den USA; in Teheran ist eine irakische Delegation zu Sicherheitsgesprächen eingetroffen. Im Tschad starben 56 Soldaten bei einem Angriff von Boko Haram.",
+    "Krypto und Märkte: Bitcoin stand um 11:39 Uhr MEZ bei 48.989 $ (−3,2 % in 24 Stunden), Ether bei 1.565 $ (−3,5 %); die Gewinne vom Freitag, als Bitcoin kurz über 50.000 $ lag, sind wieder abgegeben. Nach dem Diebstahl bei Coinbase wurden laut einem Bericht rund 604.000 USDC bei Börsen zur Sperrung gemeldet. Die US-Börsen und die ETFs bleiben bis Montag geschlossen, am Mittwoch folgt das Fed-Protokoll.",
+    "Deutschland und Berlin: Der Industrieverband BDI erwartet für 2026 das fünfte Produktionsminus in Folge (−1,5 %), die Verbraucherzentralen rechnen auch 2027 mit hohen Preisen; Digitalminister Wildberger erwartet durch KI deutliche Veränderungen am Arbeitsmarkt. In Berlin ist die am Potsdamer Platz festgenommene islamistische Gefährderin wieder frei, in einer Therme in Bad Saarow wurde ein 25-jähriger Berliner angeschossen, und der Radwegebau fiel 2026 mit 15,95 Kilometern auf den niedrigsten Stand seit 2022."
   ],
   "sections": [
     {
@@ -60,11 +60,11 @@
           "url": "https://www.handelsblatt.com/politik/deutschland/hohe-kosten-verbraucherzentralen-auch-2027-ein-teures-jahr/100280270.html"
         },
         {
-          "tag": "Bundespräsident · Sicherheit · Kurz gemeldet",
-          "title": "Steinmeiers letzte Weihnachtsansprache ausgestrahlt – Röwekamp fordert Klartext zur Bedrohung durch Russland",
-          "text": "Bundespräsident Steinmeier dankt in seiner Weihnachtsansprache Menschen, die sich für das Gemeinwohl einsetzen, und ruft dazu auf, das fortzusetzen – „ganz gleich, wer regiert“; es ist die letzte seiner zehnjährigen Amtszeit. Nach der Serie von Sabotage-Angriffen auf das deutsche Stromnetz im Sommer sitzt der im September festgenommene Verdächtige laut Bundesanwaltschaft weiter in Untersuchungshaft; ermittelt wird unter anderem wegen verfassungsfeindlicher Sabotage. Außenminister Johann Wadephul lobte Finnlands Reaktion auf den mutmaßlich russischen Marschflugkörper in seinem Luftraum und bekräftigte die Unterstützung für die Ukraine. Der Vorsitzende des Verteidigungsausschusses, Thomas Röwekamp (CDU), verlangte in der „Welt am Sonntag“ eine offene Kommunikation über die von Russland ausgehende Bedrohung; nur dann könne die Bevölkerung etwa neue Prioritäten im Haushalt akzeptieren. CDU-Politiker Jens Spahn zog seinen Strafantrag wegen Verleumdung gegen den Berliner Rapper Ski Aggu zurück; laut „Bild“ haben sich beide außergerichtlich geeinigt. Die geplante Erhöhung des Kindergelds ist nicht mehr vor dem Jahreswechsel beschlossen worden; die Grünen verlangen eine klare Zusage. In Jülich westlich von Köln gilt nach der Explosion eines Einfamilienhauses an Heiligabend die Rettung des vermissten Sohnes der Bewohner als unwahrscheinlich; die Ursache ist weiter unklar. In Laatzen bei Hannover wurde an Heiligabend ein Mann auf offener Straße erschossen, der Täter ist auf der Flucht.",
-          "source": "Bundespräsidialamt (Redetext), 25.12.",
-          "url": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Frank-Walter-Steinmeier/Reden/2026/12/261225-Weihnachtsansprache.html"
+          "tag": "Kurz gemeldet · Digitalisierung · Euro · Parteien",
+          "title": "Kurz gemeldet: Wildberger erwartet Umbruch am Arbeitsmarkt durch KI – 82 Prozent halten den Euro für bewährt – Melnyk greift die AfD an",
+          "text": "Digitalminister Karsten Wildberger (CDU) rechnet damit, dass Künstliche Intelligenz den Arbeitsmarkt deutlich verändert, zugleich aber Wachstum schaffen kann; an Schulen müsse KI schneller eingesetzt werden, bei der Berufswahl rät er zum Handwerk, sagte er dem „Kölner Stadt-Anzeiger“. 25 Jahre nach Einführung des Euro-Bargelds halten 82 Prozent der Menschen in Deutschland die Gemeinschaftswährung laut einer Umfrage des Bankenverbands für bewährt; Bundesbank-Vizepräsidentin Sabine Mauderer nennt Deutschland den größten Profiteur des Euro. Der frühere ukrainische Botschafter Andrij Melnyk wirft der AfD im RND vor, in Deutschland die Interessen Wladimir Putins zu vertreten, und vermutet Geld aus Moskau; Belege dafür habe er nach eigenen Worten nicht. Bundespräsident Steinmeier dankte in seiner letzten Weihnachtsansprache Menschen, die sich für das Gemeinwohl einsetzen. In Laatzen bei Hannover ist der Täter, der an Heiligabend einen 30-Jährigen auf offener Straße erschoss, weiter auf der Flucht; in Jülich gilt nach der Explosion eines Einfamilienhauses der vermisste Sohn der Bewohner als wahrscheinlich tot.",
+          "source": "ZDFheute (Newsticker: Wildberger 09:19, Euro-Umfrage 08:44, Melnyk 11:08 Uhr), 26.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
     },
@@ -80,18 +80,18 @@
           "url": "https://www.tagesspiegel.de/berlin/dpa-franziska-giffey-geht-von-sehr-knappem-ergebnis-bei-spd-mitgliedervotum-aus-16452624.html"
         },
         {
-          "tag": "Polizei · Sicherheit · Stromnetz",
-          "title": "Potsdamer Platz: Islamistische Gefährderin nahe Weihnachtsmarkt festgenommen – Stromausfall in Wilmersdorf behoben",
-          "text": "Die Berliner Polizei hat am Freitag eine als islamistische Gefährderin eingestufte Frau in unmittelbarer Nähe des Weihnachtsmarkts am Potsdamer Platz festgenommen, nachdem ihre elektronische Fußfessel wegen des Betretens einer Verbotszone Alarm ausgelöst hatte. Laut Tagesspiegel prüfen die Ermittler, ob sie eine Straftat plante; nach Berliner Recht ist ein Gewahrsam von bis zu sieben Tagen möglich. In Wilmersdorf waren am Freitag ab etwa 17 Uhr rund 2.000 Haushalte ohne Strom, unter anderem in der Duisburger, Emser, Konstanzer und Pfalzburger Straße; Ursache war ein Defekt an einem 10.000-Volt-Kabel, um 18:40 Uhr waren alle Haushalte wieder versorgt. Zu Silvester gelten in Berlin drei Böller- und Waffenverbotszonen: am Alexanderplatz, auf einem Abschnitt der Sonnenallee und erstmals im Märkischen Viertel, jeweils vom 31. Dezember, 18 Uhr, bis 1. Januar, 6 Uhr.",
-          "source": "Tagesspiegel (Festnahme am Potsdamer Platz), 25.12.",
-          "url": "https://www.tagesspiegel.de/berlin/ihre-fussfessel-loste-ausislamistische-gefahrderin-in-unmittelbarer-nahe-von-berliner-weihnachtsmarkt-festgenommen-16452785.html"
+          "tag": "Polizei · Sicherheit · Brandenburg",
+          "title": "Potsdamer Platz: Islamistische Gefährderin wieder frei – Schüsse auf 25-jährigen Berliner in Therme in Bad Saarow",
+          "text": "Die Frau, die am Freitag nahe dem Weihnachtsmarkt am Potsdamer Platz festgenommen wurde, nachdem ihre elektronische Fußfessel Alarm ausgelöst hatte, ist laut Tagesspiegel nach einer Ermahnung wieder auf freiem Fuß und wird weiter per Fußfessel überwacht. Die Ermittler sahen demnach keine unmittelbare Gefahr; sie ist eine von drei Personen, für die ein Betretungsverbot für Weihnachtsmärkte gilt. In einer Therme in Bad Saarow (Brandenburg) wurde am späten Abend des ersten Feiertags auf einen 25-jährigen Berliner geschossen; er wurde schwer verletzt und notoperiert. Mehrere Unbekannte sollen in Bademänteln geflüchtet sein, die Fahndung blieb bisher ohne Erfolg, die Mordkommission ermittelt wegen eines versuchten Tötungsdelikts. Der Stromausfall in Wilmersdorf vom Freitag (rund 2.000 Haushalte) ist seit dem frühen Abend behoben. Zu Silvester gelten drei Böller- und Waffenverbotszonen: Alexanderplatz, ein Abschnitt der Sonnenallee und erstmals das Märkische Viertel.",
+          "source": "Tagesspiegel (Gefährderin freigelassen, 09:57 Uhr), 26.12.",
+          "url": "https://www.tagesspiegel.de/berlin/fussfessel-loste-nahe-eines-weihnachtsmarkts-aus-islamistische-gefahrderin-in-berlin-wieder-freigelassen-16452785.html"
         },
         {
-          "tag": "Verkehr · Feiertage · S-Bahn, BVG und VBB",
-          "title": "Feiertagsverkehr: Sonntagsfahrplan bis 27. Dezember, S-Bahn fährt zwei Nächte durch – VBB-Chef will weg vom Papierticket",
-          "text": "Bis Sonntag, 27. Dezember, gilt im Berliner Nahverkehr tagsüber der Sonntagsfahrplan. Die S-Bahn fährt in den Nächten zum 26. und zum 27. Dezember durch, im Zentrum alle 15 bis 20 Minuten, auf den Außenästen alle 30 bis 60 Minuten; die S85 fährt nachts nicht durchgehend. Die Tram-Sperrungen in Mitte (M1 und 12) dauern bis 1. Februar. VBB-Chef Christoph Heuing nannte Papierfahrscheine und Bargeldautomaten im dpa-Interview nicht mehr zeitgemäß und kündigte einen schrittweisen Umstieg auf digitale Tickets an; bei der BVG soll ab 2029 der kontaktlose Kauf mit Bankkarte oder Smartphone in Bus, Tram und U-Bahnhöfen möglich sein, Bargeld bleibt vorerst.",
-          "source": "dpa via Tagesspiegel (VBB-Chef zum Papierticket), 25.12.",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-vbb-chef-will-sich-vom-papierticket-verabschieden-16451948.html"
+          "tag": "Verkehr · Radwege · S-Bahn, BVG und VBB",
+          "title": "Radwege-Bilanz 2026: Nur 15,95 Kilometer neu gebaut, Reinickendorf ohne einen Meter – Feiertagsfahrplan gilt bis Sonntag",
+          "text": "In Berlin sind 2026 laut Tagesspiegel 15,95 Kilometer neue Radwege entstanden, nach 20,5 Kilometern im Vorjahr; das ist der niedrigste Wert seit 2022. Die Bezirke bauten davon 11,1 Kilometer, der Rest geht auf die Autobahn GmbH zurück. Vorn liegt Treptow-Köpenick mit 3,7 Kilometern, in Reinickendorf kam kein neuer Radweg hinzu. Der scheidende Regierende Bürgermeister Kai Wegner (CDU) hatte angekündigt, den Vorgängersenat beim Radwegebau zu übertreffen. Im Nahverkehr gilt bis Sonntag, 27. Dezember, tagsüber der Sonntagsfahrplan; die S-Bahn fährt auch in der Nacht zum Sonntag durch, die S85 nachts nicht durchgehend. Die Tram-Sperrungen in Mitte (M1 und 12) dauern bis 1. Februar. VBB-Chef Christoph Heuing will schrittweise von Papierfahrscheinen auf digitale Tickets umstellen.",
+          "source": "Tagesspiegel (Radwege-Bilanz, 09:32 Uhr), 26.12.",
+          "url": "https://www.tagesspiegel.de/berlin/magere-radwege-bilanz-fur-2026-in-berlin-zum-abschied-von-schwarz-rot-geht-es-noch-mal-bergab-16432264.html"
         },
         {
           "tag": "Polizei · Friedrichshain · Rigaer Straße",
@@ -108,10 +108,10 @@
       "items": [
         {
           "tag": "Ukraine · Russland · Finnland",
-          "title": "Kiew: Elf Verletzte bei Raketenangriff nach Ende der Feuerpause, Wasserversorgung gestört – Finnland meldet neue Luftraumverletzung",
-          "text": "Rund eine Stunde nach dem Auslaufen der von den USA vermittelten 48-stündigen Weihnachts-Feuerpause (Freitag, 22:01 Uhr MEZ) hat Russland Kiew mit ballistischen Raketen angegriffen. Nach Angaben der Militärverwaltung wurden mindestens elf Menschen verletzt; ein fünfstöckiges Wohnhaus im Bezirk Desnjanskyj wurde beschädigt. Ein Treffer auf eine Infrastruktureinrichtung unterbrach laut Bürgermeister Vitali Klitschko die Wasserversorgung am linken Dnipro-Ufer und in Teilen des rechten Ufers; der Kyiv Independent berichtet auch von Stromausfällen und einer zweiten Angriffswelle gut zwei Stunden nach der ersten. In weiten Teilen der Ukraine galt über Nacht Luftalarm. Während der Pause blieb das Hinterland weitgehend ruhig, an der Front zählte der ukrainische Generalstab an beiden Tagen rund 140 russische Angriffsversuche und knapp 7.000 Drohnenangriffe; an der Südfront starben mindestens vier Menschen. Moskau wirft Kiew 3.556 Verstöße vor; unabhängig prüfen lässt sich das nicht. Kremlsprecher Dmitri Peskow sagte, für eine Verlängerung lägen keine konkreten Vorschläge vor, das Schwarze Meer bleibe von den Absprachen ausgenommen. Weitere Pausen sind für den 31. Dezember/1. Januar und den 6./7. Januar vereinbart. Finnland meldete zwei Tage nach dem Abschuss eines russischen Marschflugkörpers eine weitere Luftraumverletzung: Ein russisches Militärflugzeug soll am Freitagabend vor Porvoo im Finnischen Meerbusen in den finnischen Luftraum eingedrungen sein; Verteidigungsminister Antti Häkkänen kündigte eine Untersuchung an.",
-          "source": "Kyiv Independent (elf Verletzte, Stand 03:39 Uhr MEZ), 26.12.",
-          "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+          "title": "Nach Ende der Feuerpause: Ein Toter und 13 Verletzte in Kiew, schwere Schäden am Stromnetz – Finnland prüft neue Luftraumverletzung",
+          "text": "Rund eine Stunde nach dem Auslaufen der von den USA vermittelten 48-stündigen Weihnachts-Feuerpause hat Russland Kiew mit ballistischen Raketen angegriffen. Dabei wurde nach Angaben des Zivilschutzes ein Mensch getötet, mindestens 13 wurden verletzt; getroffen wurden eine Infrastrukturanlage und ein fünfstöckiges Wohnhaus im Bezirk Desnjanskyj. Das ukrainische Energieministerium meldet erneut schwere Schäden am Energiesystem und große Probleme bei der Stromversorgung in Kiew sowie in den Regionen Wolyn, Schytomyr und Saporischschja; in Kiew fiel laut Bürgermeister Vitali Klitschko auch die Wasserversorgung am linken Dnipro-Ufer und in Teilen des rechten Ufers aus. Russlands Verteidigungsministerium spricht von einem Schlag gegen das Heizkraftwerk Darnyzja (TEZ-4). In Saporischschja starb laut Meduza ein Bewohner bei einem Drohnen- und Bombenangriff, zwei wurden verletzt; auch die Regionen Odessa, Dnipro und Winnyzja wurden mit Drohnen angegriffen. Der ukrainische Generalstab zählt für die beiden Tage der Feuerpause 7.383 russische Verstöße, Moskau wirft Kiew 3.556 vor und meldet 87 in der Nacht abgefangene ukrainische Drohnen; unabhängig prüfen lässt sich das nicht. Kiew hatte eine durchgehende Feuerpause bis 8. Januar vorgeschlagen, Moskau will keinen solchen Vorschlag erhalten haben. Weitere Pausen sind für den 31. Dezember/1. Januar und den 6./7. Januar vereinbart. Finnland untersucht zwei Tage nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers eine mögliche Luftraumverletzung durch ein russisches Militärflugzeug am Freitagabend im Finnischen Meerbusen.",
+          "source": "ZDFheute (Newsticker: Energiesystem, ein Toter, 11:39 Uhr), 26.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
           "tag": "Golf · Schifffahrt · Ölpreis",
@@ -121,11 +121,11 @@
           "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says"
         },
         {
-          "tag": "USA · Iran · Diplomatie",
-          "title": "Araghtschi: Keine ernsthaften Gespräche mit den USA über eine Waffenruhe – Trump droht Iran erneut",
-          "text": "Irans Außenminister Abbas Araghtschi sagte der russischen Staatsagentur TASS, zwischen Teheran und Washington gebe es derzeit keine ernsthaften Verhandlungen über eine Waffenruhe; die USA setzten nach dem Scheitern ihrer Militäroperationen wieder auf Sanktionen. Bei einem Besuch in Usbekistan erklärte er, eine Öffnung der Straße von Hormus hänge vom Ende des Krieges ab. US-Präsident Trump hatte zuvor gesagt, die USA kontrollierten Irans Öl und die Meerenge; benehme sich Iran nicht, werde es das Land „nicht mehr lange geben“. Der Kommandeur der Revolutionsgarden, Ahmad Vahidi, drohte mit einer schnellen und vernichtenden Antwort auf jede Aggression. Irans Chefunterhändler Mohammad Bagher Ghalibaf sagte, man habe chinesischen Schiffen die Passage ermöglicht. Katar kauft laut New York Times wegen der gestörten eigenen Exporte jährlich sieben Millionen Tonnen US-Flüssiggas zum Weiterverkauf ein, geliefert wird allerdings erst ab 2030; Katars Ausfuhren liegen demnach bei etwa der Hälfte des Vorkriegsniveaus. In Beirut kam es am Freitagabend nahe dem Regierungssitz zu Zusammenstößen zwischen Hisbollah-Anhängern und Sicherheitskräften.",
-          "source": "Iran International (Liveblog: Araghtschi, Katar-LNG, Beirut), 26.12.",
-          "url": "https://www.iranintl.com/en/liveblog/202612223424"
+          "tag": "USA · Iran · Irak · Diplomatie",
+          "title": "Araghtschi: Keine ernsthaften Gespräche mit den USA – irakische Delegation zu Sicherheitsgesprächen in Teheran",
+          "text": "Irans Außenminister Abbas Araghtschi sagte der russischen Staatsagentur TASS, zwischen Teheran und Washington gebe es derzeit keine ernsthaften Verhandlungen über eine Waffenruhe; die USA setzten wieder auf Sanktionen und wirtschaftlichen Druck. Laut Al Jazeera ist am Samstag eine hochrangige irakische Delegation in Teheran eingetroffen; Iraks Botschafter kündigte offizielle Gespräche über politische und Sicherheitsfragen an. Nach einem von Iran International zitierten Bericht geht es um die Angriffe auf Tanker und die Entwaffnung von Milizen; Bagdad beziffert den eigenen Schaden durch die Angriffe auf 700 Millionen Dollar. Zu den Drohnenangriffen auf Kuwait vom Donnerstag hat sich die irakische Miliz Kataib Hisbollah bekannt; nach Saudi-Arabien, Bahrain, Ägypten und Jordanien verurteilten auch die Emirate die Angriffe. Ein Vertreter der Revolutionsgarden, Rasul Sanaei-Rad, drohte für den Fall neuer Angriffe mit Antworten „ohne geografische Beschränkung“. US-Präsident Trump hatte gesagt, die USA kontrollierten Irans Öl und die Straße von Hormus. Katars Flüssiggas-Ausfuhren liegen laut New York Times bei etwa der Hälfte des Vorkriegsniveaus. In Beirut kam es am Freitagabend nahe dem Regierungssitz zu Zusammenstößen zwischen Hisbollah-Anhängern und Sicherheitskräften.",
+          "source": "Al Jazeera (Liveblog: irakische Delegation in Teheran), 26.12.",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
         },
         {
           "tag": "USA · China · Handel",
@@ -135,10 +135,10 @@
           "url": "https://www.tagesspiegel.de/wirtschaft/dpa-streit-um-ki-chips-trump-will-export-beschranken--china-droht-erneut-mit-gegenmassnahmen-16451974.html"
         },
         {
-          "tag": "Kurz gemeldet · Vatikan · Israel · Peru · Nigeria · Paraguay · USA · Libyen · Österreich · Zypern",
-          "title": "Kurz gemeldet: Papst prangert Leid von Kindern in Kriegsgebieten an – Eisenkot trifft Netanjahu – 64 Tote nach Erdrutsch in Peru",
-          "text": "Papst Leo XIV. hat in seiner Weihnachtsbotschaft vor Zehntausenden auf dem Petersplatz das Leid von Kindern in der Ukraine, im Gazastreifen und im Sudan angeprangert und ein Erwachen der Gewissen gefordert; danach spendete er den Segen „Urbi et Orbi“. Israels Ministerpräsident Gadi Eisenkot traf Oppositionsführer Benjamin Netanjahu, der zu Protesten gegen die Regierung aufruft; für Samstagabend sind neue Demonstrationen geplant. Nach dem Erdrutsch in den peruanischen Anden ist die Zahl der Toten auf 64 gestiegen, 60 Menschen werden vermisst. In China ist eine Woche nach drei Mers-Fällen in Xinjiang die Ansteckungsquelle weiter unklar; laut WHO werden nun auch Tiere getestet. Ein Wintersturm führte in den USA bis zum frühen Morgen zu mehr als 740 Flugausfällen. In Tripolis ist der internationale Flughafen nach zwölf Jahren wieder geöffnet. In der südnigerianischen Stadt Calabar starben laut Polizei mindestens 19 Menschen in einem Gedränge, nachdem sich wegen einer Falschinformation über eine Reisausgabe viele Menschen versammelt hatten. In Paraguays Hauptstadt Asunción erreichte der Paraguay-Fluss mit 9,02 Metern einen Rekordpegel; bei den Überschwemmungen kamen bislang mindestens 24 Menschen ums Leben. Grünen-Chefin Franziska Brantner nannte einen möglichen Wahlsieg Marine Le Pens in Frankreich ein „Desaster“ für Europa. In Österreich gilt nach starken Schneefällen mit regional bis zu einem Meter Neuschnee Lawinenwarnstufe vier von fünf; in Tirol und Osttirol wurden Straßen zeitweise gesperrt. In Nordzypern haben sich die Parteien, die eine Wiedervereinigung der Insel anstreben, auf eine Regierung unter Sila Usar Incirli (CTP) geeinigt.",
-          "source": "ZDFheute (Newsticker: Papst, Israel, Peru, Mers, USA, Libyen, Österreich, Nordzypern), 25.12.",
+          "tag": "Kurz gemeldet · Tschad · Kuba · Ecuador · Israel · USA · Nordkorea · Peru",
+          "title": "Kurz gemeldet: 56 Soldaten bei Boko-Haram-Angriff im Tschad getötet – US-Kriegsschiff vor Kuba gesichtet – 17 Tote nach Erdrutschen in Ecuador",
+          "text": "Bei einem Angriff der Islamistenmiliz Boko Haram in der Tschadsee-Region sind nach Angaben der tschadischen Armee 56 Soldaten getötet und 145 verletzt worden; die Armee spricht von 200 getöteten Angreifern. Vor der Küste Kubas wurde das US-Kriegsschiff „Hershel ‚Woody‘ Williams“ rund zwölf Kilometer vom Land entfernt gefilmt, wie ein von Reuters geprüftes Video zeigt; Trump will nach eigenen Worten in den kommenden Wochen über einen Militäreinsatz entscheiden. In der ecuadorianischen Provinz Esmeraldas starben nach heftigem Regen mindestens 17 Menschen bei Erdrutschen; in Peru war die Zahl der Toten nach einem Erdrutsch zuvor auf 64 gestiegen. Israel verzeichnete mit 30 Grad in Tel Aviv laut Wetterdienst einen 100-Jahres-Rekord für die Jahreszeit. Ministerpräsident Gadi Eisenkot will Oppositionsführer Benjamin Netanjahu künftig regelmäßig unterrichten; für Samstagabend sind neue Proteste angekündigt. In den USA waren nach den Unwettern an Heiligabend noch mehr als 115.000 Kunden ohne Strom, über die Hälfte davon in Maine. Nordkoreas Machthaber Kim Jong Un zeigte sich bei der Eröffnung eines Ski-Resorts erneut mit seiner Tochter. Papst Leo XIV. hatte am Freitag in seiner Weihnachtsbotschaft das Leid von Kindern in Kriegsgebieten angeprangert.",
+          "source": "ZDFheute (Newsticker: Tschad 10:21, Kuba 09:02, Ecuador 09:49, Israel 11:23 Uhr), 26.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -149,11 +149,11 @@
       "items": [
         {
           "tag": "Markt · Kurse · Stimmung",
-          "title": "Bitcoin fällt am Morgen unter 49.000 $ – ETFs nahmen an Heiligabend 281,7 Mio. $ ein",
-          "text": "Bitcoin notierte gegen 06:40 Uhr MEZ laut CoinGecko bei 48.967 $ und damit 1,5 % tiefer als 24 Stunden zuvor; in der Nacht (01:40 Uhr) hatte der Kurs noch bei 49.898 $ gelegen. Die Spanne der vergangenen 24 Stunden reicht von 48.749 bis 50.633 $: Am Freitag hatte Bitcoin erstmals seit dem 10. Dezember die Marke von 50.000 $ überschritten, den Tag laut The Crypto Basic aber bei 49.865 $ (+1,4 %) darunter beendet. Ether lag bei 1.559 $ (−0,9 % in 24 Stunden). Einen einzelnen belegten Auslöser für den Rückgang gibt es nicht; The Crypto Basic verweist auf technische Marken und geringe Umsätze im Feiertagshandel. Der Fear-and-Greed-Index stand am Freitag bei 15 („extreme Angst“); vom Rekordhoch von gut 126.000 $ aus dem Oktober 2025 ist Bitcoin rund 61 % entfernt. Die US-Spot-Bitcoin-ETFs nahmen am Donnerstag netto 281,7 Mio. $ ein, was für die verkürzte Handelswoche ein knappes Plus von gut 7 Mio. $ ergibt; die Ether-ETFs verbuchten am Donnerstag laut SoSoValue 36,4 Mio. $ Zuflüsse und in der Woche netto 16,8 Mio. $.",
-          "source": "CoinGecko (Bitcoin-Kurs, ca. 06:40 Uhr MEZ), 26.12.",
+          "title": "Bitcoin hält sich am Vormittag knapp unter 49.000 $ – Gewinne vom ersten Feiertag sind wieder abgegeben",
+          "text": "Bitcoin notierte um 11:39 Uhr MEZ laut CoinGecko bei 48.989 $, Ether bei 1.565 $. Gegenüber dem Vortag sind das −3,2 % und −3,5 %; der Vergleichswert fällt in die Zeit des Zwischenhochs vom Freitagmittag, als Bitcoin laut FinanceFeeds bis 50.681 $ stieg und erstmals seit dem 10. Dezember über 50.000 $ lag. In der Nacht rutschte der Kurs binnen zwei Stunden von gut 50.100 $ auf ein Tief von 48.705 $ (Coinbase, gegen 5 Uhr MEZ); seitdem bewegt er sich kaum. Einen belegten Auslöser gibt es nicht, der Rückgang fiel in den dünnen Feiertagshandel. Auf Wochensicht liegt Bitcoin laut FinanceFeeds rund 3,9 % im Plus, seit Jahresbeginn rund 44 % im Minus und etwa 61 % unter dem Rekordhoch vom Oktober 2025. Der Fear-and-Greed-Index steht bei 15 („extreme Angst“). Die US-Spot-Bitcoin-ETFs nahmen am Donnerstag netto 281,7 Mio. $ ein, die Ether-ETFs 36,4 Mio. $ (SoSoValue); neue Zahlen gibt es erst nach dem Börsenstart am Montag.",
+          "source": "CoinGecko (Bitcoin-Kurs, 11:39 Uhr MEZ), 26.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Bitcoin pendelt im dünnen Feiertagshandel um 49.000 $; der Sprung über 50.000 $ vom Freitag hat nicht gehalten. Solange US-Börsen und ETFs geschlossen sind, fehlen größere Käufer und Verkäufer, Ausschläge in beide Richtungen sind wenig aussagekräftig. Ob der ETF-Zufluss vom Donnerstag anhält, zeigen erst die Zahlen nach dem Börsenstart am Montag."
+          "impact": "Der Sprung über 50.000 $ hat nicht gehalten, der Kurs liegt wieder im Bereich der Vortage. Solange US-Börsen und ETFs geschlossen sind, fehlen größere Käufer und Verkäufer; Ausschläge im Feiertagshandel sind wenig aussagekräftig. Ob der ETF-Zufluss vom Donnerstag anhält, zeigt sich erst am Montag."
         },
         {
           "tag": "Makro · Wall Street · Fed · Dollar",
@@ -173,16 +173,16 @@
         },
         {
           "tag": "Sicherheit · Börsen · Regulierung",
-          "title": "Nach Coinbase-Diebstahl: Bericht über nordkoreanische Hacker auf Rechnern von Binance-Mitarbeitern – Lido zieht 1.164 Validatoren ab",
-          "text": "Coinbase hat bestätigt, dass Angreifer am ersten Weihnachtstag über eine Schwachstelle in der Verarbeitung von Einzahlungen Firmengelder entwendet haben. Sicherheitschef Jeff Lunglhofer spricht von einem kleinen Betrag, die Analysefirma Lookonchain schätzt den Schaden auf rund 85,6 Mio. $; laut Coinbase ist die Lücke geschlossen, Kundenkonten und Kundengelder seien nicht betroffen. Das Wall Street Journal berichtet zudem, nordkoreanische Hacker hätten die Rechner von mindestens fünf Binance-Beschäftigten kompromittiert, darunter zwei Führungskräfte; Binance erklärt, die Zugriffe seien behoben und es gebe keine damit verbundenen Verluste. Beim Staking-Dienst Lido sind nach einem Sicherheitsvorfall beim Betreiber Launchnodes 1.164 Validatoren mit 185.305 ETH seit dem 23. Dezember vorsorglich offline und werden abgezogen; Hinweise auf kompromittierte Schlüssel gibt es laut Lido nicht, die Umschichtung kann rund 20 Tage dauern. In Japan geben SBI und Startale den Yen-Stablecoin JPYSC ab 6. Januar für Überweisungen auf Ethereum frei. US-Senator Richard Blumenthal verlangt von World Liberty Financial, dem Krypto-Unternehmen der Familie Trump, bis 4. Januar Unterlagen.",
-          "source": "Coingabbar (Überblick: Coinbase, Binance/WSJ, Lido), 26.12.",
-          "url": "https://coingabbar.com/en/crypto-news-dec-26-hidden-signals-traders-are-watching-now",
-          "impact": "Betroffen sind bei Coinbase nach Unternehmensangaben Firmen- und keine Kundengelder, bei Binance sind keine Verluste belegt. Für den Gesamtmarkt sind die Summen klein; die Häufung der Vorfälle dürfte aber die Debatte über die Sicherheit großer Börsen und deren Aufsicht neu beleben. Die Coinbase-Aktie wird erst am Montag wieder gehandelt."
+          "title": "Coinbase-Diebstahl: Rund 604.000 USDC bei Börsen zur Sperrung gemeldet – Bericht über nordkoreanische Hacker bei Binance",
+          "text": "Nach dem bestätigten Diebstahl von Firmengeldern bei Coinbase am ersten Weihnachtstag hat ein On-Chain-Ermittler laut einem Bericht von Zhitong rund 604.000 USDC des mutmaßlichen Angreifers verfolgt, die in 17 Transaktionen an sechs Einzahlungsadressen zentraler Börsen gingen; für diesen Betrag sei die Sperrung koordiniert worden. Die Vorbereitung des Angriffs könnte demnach mehr als zwei Monate zurückreichen. Coinbase spricht von einem kleinen Betrag und nennt keine Summe, die Analysefirma Lookonchain schätzt den Schaden auf rund 85,6 Mio. $; die Lücke in der Verarbeitung von Einzahlungen ist laut Coinbase geschlossen, Kundengelder seien nicht betroffen. Das Wall Street Journal berichtet, nordkoreanische Hacker hätten die Rechner von mindestens fünf Binance-Beschäftigten kompromittiert, darunter zwei Führungskräfte; Binance erklärt, die Zugriffe seien behoben und es gebe keine damit verbundenen Verluste. Beim Staking-Dienst Lido werden nach einem Sicherheitsvorfall beim Betreiber Launchnodes 1.164 Validatoren mit 185.305 ETH abgezogen; Hinweise auf kompromittierte Schlüssel gibt es laut Lido nicht, die Umschichtung kann rund 20 Tage dauern. US-Senator Richard Blumenthal verlangt von World Liberty Financial, dem Krypto-Unternehmen der Familie Trump, bis 4. Januar Unterlagen.",
+          "source": "Zhitong via Longbridge (USDC-Sperrung, 06:50 Uhr), 26.12.",
+          "url": "https://longbridge.com/en/news/309776778",
+          "impact": "Betroffen sind bei Coinbase nach Unternehmensangaben Firmen- und keine Kundengelder; die zur Sperrung gemeldete Summe ist gemessen am geschätzten Schaden klein. Für den Gesamtmarkt sind die Beträge gering, die Häufung der Vorfälle dürfte aber die Debatte über die Sicherheit großer Börsen und deren Aufsicht neu beleben. Die Coinbase-Aktie wird erst am Montag wieder gehandelt."
         },
         {
           "tag": "Termin",
           "title": "Sa 26.12.: Zweiter Feiertag, Proteste in Israel und Beirut, S-Bahn-Nachtverkehr",
-          "text": "In Israel sind für Samstagabend neue Demonstrationen gegen die Regierung Eisenkot angekündigt; in Beirut will die Hisbollah laut der Zeitung An-Nahar am Samstag wichtige Straßen blockieren. In Berlin gilt bis Sonntag der Sonntagsfahrplan, die S-Bahn fährt auch in der Nacht zum 27. Dezember durch. Krypto wird durchgehend gehandelt, die US-Börsen und die ETFs bleiben bis Montag geschlossen.",
+          "text": "In Israel sind für Samstagabend neue Demonstrationen gegen die Regierung Eisenkot angekündigt; in Beirut wollte die Hisbollah am Samstag wichtige Straßen blockieren. In Teheran führt eine irakische Delegation Gespräche über Sicherheitsfragen. In Berlin gilt bis Sonntag der Sonntagsfahrplan, die S-Bahn fährt auch in der Nacht zum 27. Dezember durch. Krypto wird durchgehend gehandelt, die US-Börsen und die ETFs bleiben bis Montag geschlossen.",
           "source": "",
           "url": ""
         },
@@ -190,6 +190,13 @@
           "tag": "Termin",
           "title": "Mo 28.12.: Börsenstart nach der Feiertagspause",
           "text": "Die US-Börsen und die Spot-ETFs öffnen wieder; dann gibt es die ersten ETF-Flussdaten seit Heiligabend, und die Coinbase-Aktie wird erstmals nach dem bestätigten Diebstahl gehandelt.",
+          "source": "",
+          "url": ""
+        },
+        {
+          "tag": "Termin",
+          "title": "Mi 30.12.: Fed-Protokoll",
+          "text": "Die US-Notenbank veröffentlicht um 20:00 Uhr MEZ das Protokoll der Sitzung vom 8./9. Dezember, in der sie den Leitzins auf 4,00–4,25 % angehoben hat.",
           "source": "",
           "url": ""
         },

@@ -1,18 +1,18 @@
 {
   "date": "Sonntag, 27. Dezember 2026",
-  "stand": "16:44",
+  "stand": "21:45",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "49.877 $",
-      "change": "+1,1 % in 24 h (Stand 27.12., ca. 16:37 MEZ · CoinGecko (49.877,35 $) · 24-h-Spanne 49.011–50.063 $ · am 27.12. um 11:41 MEZ: 49.755 $ · 7-Tage-Spanne 44.547–50.633 $)",
+      "value": "50.154 $",
+      "change": "+1,2 % in 24 h (Stand 27.12., ca. 21:41 MEZ · CoinGecko (50.153,65 $) · 24-h-Spanne 49.011–50.285 $ · am 27.12. um 16:37 MEZ: 49.877 $ · 7-Tage-Spanne 44.547–50.633 $)",
       "dir": "up"
     },
     {
       "label": "Ether",
-      "value": "1.595 $",
-      "change": "+1,4 % in 24 h (Stand 27.12., ca. 16:37 MEZ · CoinGecko (1.595,48 $) · 24-h-Spanne 1.567–1.601 $ · am 27.12. um 11:41 MEZ: 1.593 $)",
+      "value": "1.605 $",
+      "change": "+1,6 % in 24 h (Stand 27.12., ca. 21:41 MEZ · CoinGecko (1.605,33 $) · 24-h-Spanne 1.567–1.611 $ · am 27.12. um 16:37 MEZ: 1.595 $)",
       "dir": "up"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Welt: Nach der Tötung des Hisbollah-Stabschefs Abu Issa kündigt Israels Premier Eisenkot weiteres militärisches Vorgehen an; bei der Beisetzung in Beirut warnte die Hisbollah vor „gefährlichen Konsequenzen“. In der Straße von Hormus sind nach iranischen Angaben inzwischen vier Tanker auf Minen gelaufen, die Huthi trafen eine Stromanlage im saudischen Dschidda. Im ukrainischen Krementschuk starb bei Drohnenangriffen ein Mensch, 26 wurden verletzt. Serbien wählt bis 20 Uhr einen neuen Präsidenten.",
-    "Krypto und Märkte: Bitcoin stand gegen 16:37 Uhr MEZ bei 49.877 $ (+1,1 % in 24 Stunden), Ether bei 1.595 $ (+1,4 %); Bitcoin lag im Tagesverlauf kurz über 50.000 $. Die US-Spot-ETFs schlossen die verkürzte Weihnachtswoche mit netto 7,6 Mio. $ Zuflüssen. Die US-Börsen und die ETFs öffnen am Montag wieder, am Mittwoch folgt das Fed-Protokoll.",
-    "Deutschland und Berlin: Mehr als jeder vierte Industriebetrieb will laut DIHK-Umfrage in den nächsten zwölf Monaten Stellen streichen; wegen der verschobenen Steuerreform müssen laut „Bild am Sonntag“ 46 Millionen Lohnabrechnungen neu erstellt werden. In Berlin lehnt Vonovia-Chef Mucic weitere Gespräche mit der Linken ab, die Koalitionsgespräche gehen in die Schlussphase. In Zehlendorf wurde nachts auf eine Wohnungstür geschossen, in Wilmersdorf stürzte ein zwölf Meter hoher Baum auf geparkte Autos."
+    "Welt: Irans Militär meldet den Abschuss einer US-Drohne nahe der Insel Qeschm; US-Präsident Trump stellte Teherans Aussage infrage, das Atomprogramm laufe „stärker als zuvor“. Die Huthi reklamieren Angriffe auf Riad, Dschidda und Dschisan, Huthi-Medien melden Luftangriffe der saudisch geführten Koalition auf Sanaa. In Serbien liegt der von der Studentenbewegung unterstützte Radomir Saičić laut erster Auszählung der Wahlbeobachter von CRTA bei 83,7 Prozent. In der Ukraine starben bei russischen Angriffen mindestens zwölf Menschen, einer davon in Kiew.",
+    "Krypto und Märkte: Bitcoin stand gegen 21:41 Uhr MEZ bei 50.154 $ (+1,2 % in 24 Stunden) und damit wieder knapp über 50.000 $, Ether bei 1.605 $ (+1,6 %). Die US-Spot-Bitcoin-ETFs schlossen laut The Block erstmals seit ihrem Start eine Weihnachtswoche mit Nettozuflüssen ab (+7,4 Mio. $). Am Montag öffnen US-Börsen, Ölhandel und ETFs wieder, am Mittwoch folgt das Fed-Protokoll.",
+    "Deutschland und Berlin: Mehr als jeder vierte Industriebetrieb will laut DIHK-Umfrage Stellen streichen; Vodafone meldet einen Cyberangriff mit Zugriff auf Kundendaten, der Dachdeckerverband fordert das Ende der abschlagsfreien Rente nach 45 Beitragsjahren. In Berlin rettete die Feuerwehr zwei Menschen aus der Spree, die Zahl der Keuchhusten-Fälle hat sich mehr als verdreifacht. Vonovia-Chef Mucic lehnt weitere Gespräche mit der Linken ab."
   ],
   "sections": [
     {
@@ -41,28 +41,28 @@
         {
           "tag": "Wirtschaft · Industrie · Arbeitsmarkt",
           "title": "DIHK-Umfrage: Mehr als jeder vierte Industriebetrieb will Stellen abbauen",
-          "text": "In der aktuellen Konjunkturumfrage der Deutschen Industrie- und Handelskammer kündigt mehr als jedes vierte Industrieunternehmen an, in den kommenden zwölf Monaten Stellen zu streichen; nur etwa jedes achte will Personal aufbauen. Hauptgeschäftsführerin Helena Melnikov sagte der Nachrichtenagentur Reuters, im verarbeitenden Gewerbe seien in sieben Jahren mehr als 600.000 Arbeitsplätze verloren gegangen, eine Trendwende sei nicht in Sicht. Rund 60 Prozent der großen Industrieunternehmen hätten wegen der Energiekosten Produktion ins Ausland verlagert oder erwögen das. Laut dem Industrieverband BDI schrumpft die Produktion 2026 um 1,5 Prozent, zum fünften Mal in Folge. Chancen sieht die DIHK bei industrieller KI; der Großhandelsverband BGA beklagt zu wenige Gründungen und fehlende Nachfolger im Mittelstand.",
+          "text": "In der aktuellen Konjunkturumfrage der Deutschen Industrie- und Handelskammer kündigt mehr als jedes vierte Industrieunternehmen an, in den kommenden zwölf Monaten Stellen zu streichen; nur etwa jedes achte will Personal aufbauen. Hauptgeschäftsführerin Helena Melnikov sagte der Nachrichtenagentur Reuters, im verarbeitenden Gewerbe seien in sieben Jahren mehr als 600.000 Arbeitsplätze verloren gegangen, eine Trendwende sei nicht in Sicht. Rund 60 Prozent der großen Industrieunternehmen hätten wegen der Energiekosten Produktion ins Ausland verlagert oder erwögen das. Laut dem Industrieverband BDI schrumpft die Produktion 2026 um 1,5 Prozent, zum fünften Mal in Folge. Chancen sieht die DIHK bei industrieller KI.",
           "source": "tagesschau.de (DIHK-Umfrage, 14:59 Uhr), 27.12.",
           "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html"
         },
         {
-          "tag": "Steuern · Lohnabrechnung · Unternehmen",
-          "title": "Verschobene Steuerreform: 46 Millionen Lohnsteuerabrechnungen müssen laut Bericht neu erstellt werden",
-          "text": "Weil die schwarz-rote Koalition die Reform der Einkommensteuer vor Weihnachten auf 2027 verschoben hat, müssen nach einem Bericht der „Bild am Sonntag“ wohl 46 Millionen Lohnsteuerabrechnungen nachträglich neu erstellt werden. Der Vorsitzende der Deutschen Steuer-Gewerkschaft, Florian Köbler, sprach von einem riesigen Bürokratieaufwand. Die zum Jahreswechsel geplanten Steuersenkungen entfallen vorerst.",
-          "source": "ZDFheute (Newsticker: Steuerreform), 27.12.",
+          "tag": "Unternehmen · Cyberangriff · Steuern",
+          "title": "Vodafone meldet Cyberangriff auf Kundendaten – 46 Millionen Lohnabrechnungen müssen laut Bericht neu erstellt werden",
+          "text": "Der britische Telekommunikationskonzern Vodafone ist nach eigenen Angaben am 22. Dezember angegriffen worden; ein Angreifer habe Zugang zu bestimmten Informationen über einige Kunden erlangt. Die Betroffenen seien informiert, die betroffenen Systeme vom Netz genommen worden, die Kommunikationsdienste liefen ungestört. Weil die schwarz-rote Koalition die Einkommensteuerreform auf 2027 verschoben hat, müssen laut „Bild am Sonntag“ wohl 46 Millionen Lohnsteuerabrechnungen nachträglich neu erstellt werden; die Deutsche Steuer-Gewerkschaft spricht von einem riesigen Bürokratieaufwand. Der Handelskonzern Würth rechnet für 2026 mit einem Umsatzrekord von fast 22 Milliarden Euro.",
+          "source": "ZDFheute (Newsticker: Vodafone 13:18 Uhr, Steuerreform, Würth), 27.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "Bundespolitik · Koalition · Wehrpflicht",
-          "title": "Kretschmer nennt Koalitionsbruch „Harakiri“ – CDU-Politiker Röwekamp erwartet neue Wehrpflicht-Debatte",
-          "text": "Sachsens Ministerpräsident und CDU-Vize Michael Kretschmer sieht einen erheblichen Vertrauensverlust in die Bundesregierung; ein Bruch der Koalition aus Union und SPD wäre angesichts der Umfragen aber „Harakiri“, sagte er dem „Kölner Stadt-Anzeiger“. Der CDU-Verteidigungspolitiker Thomas Röwekamp rechnet nicht damit, dass die freiwillige Personalgewinnung für die Bundeswehr ausreicht, und erwartet eine neue Debatte über die Wehrpflicht; Verteidigungsminister Boris Pistorius (SPD) hatte dafür zuletzt keinen Anlass gesehen. SPD-Generalsekretär Tim Klüssendorf forderte die CDU in Sachsen-Anhalt auf, die AfD-Minderheitsregierung auch in Sachfragen nicht zu unterstützen.",
-          "source": "ZDFheute (Newsticker: Kretschmer, Röwekamp, Klüssendorf), 27.12.",
+          "tag": "Bundespolitik · Rente · Koalition · Wehrpflicht",
+          "title": "Dachdecker-Präsident für Ende der abschlagsfreien Rente nach 45 Jahren – Kretschmer nennt Koalitionsbruch „Harakiri“",
+          "text": "Der Präsident des Dachdeckerverbands ZVDH, Dirk Bollwerk, spricht sich in der „Süddeutschen Zeitung“ dafür aus, die abschlagsfreie Rente nach 45 Beitragsjahren abzuschaffen und die Vorschläge der Rentenkommission umzusetzen; in der SPD gibt es dagegen Widerstand. Er schlägt eine gestufte Altersteilzeit mit weniger Arbeitstagen vor. Sachsens Ministerpräsident Michael Kretschmer (CDU) sieht einen erheblichen Vertrauensverlust in die Bundesregierung, ein Bruch der Koalition wäre angesichts der Umfragen aber „Harakiri“. Der CDU-Verteidigungspolitiker Thomas Röwekamp erwartet eine neue Debatte über die Wehrpflicht. SPD-Generalsekretär Tim Klüssendorf kündigte für den Parteitag im Januar neue Positionen in der Außen- und Sicherheitspolitik an.",
+          "source": "ZDFheute (Newsticker: Rente 12:50 Uhr, Kretschmer, Röwekamp), 27.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
           "tag": "Verbraucher · Spritpreise · Gesundheit · Silvester",
           "title": "Tanken zum Jahreswechsel: Fünf Tage ohne Rabatt und ohne Deckel – Kassen kritisieren Facharzt-Garantie",
-          "text": "Der Tankrabatt von knapp 17 Cent je Liter und die 12-Uhr-Regel laufen an Silvester aus, der neue Spritpreisdeckel wird aber erst am 6. Januar verbindlich; vom 1. bis 5. Januar gilt weder das eine noch das andere. Saarlands Ministerpräsidentin Anke Rehlinger (SPD) bezweifelt, dass der Deckel Autofahrer spürbar entlastet. Der Spitzenverband der gesetzlichen Krankenkassen hält die von Gesundheitsminister Carsten Linnemann (CDU) geplante Sieben-Tage-Garantie für dringende Facharzttermine für unzureichend, weil rund 95 Prozent der Fälle nicht erfasst würden. Das Deutschlandticket kostet ab 1. Januar 66,80 statt 63 Euro. Bundesärztekammer-Präsident Klaus Reinhardt fordert, den Ländern eigene Böllerverbote zu ermöglichen; der Wetterdienst erwartet bis Silvester mildes, nasses Wetter mit 5 bis 11 Grad am Montag.",
+          "text": "Der Tankrabatt von knapp 17 Cent je Liter und die 12-Uhr-Regel laufen an Silvester aus, der neue Spritpreisdeckel wird aber erst am 6. Januar verbindlich; vom 1. bis 5. Januar gilt weder das eine noch das andere. Der Spitzenverband der gesetzlichen Krankenkassen hält die von Gesundheitsminister Carsten Linnemann (CDU) geplante Sieben-Tage-Garantie für dringende Facharzttermine für unzureichend. Das Deutschlandticket kostet ab 1. Januar 66,80 statt 63 Euro. Bundesärztekammer-Präsident Klaus Reinhardt fordert, den Ländern eigene Böllerverbote zu ermöglichen. In Jülich bei Aachen fanden Ermittler in der Ruine eines an Heiligabend explodierten Einfamilienhauses eine selbst hergestellte zündfähige Substanz; ein 18-Jähriger wird weiter vermisst.",
           "source": "tagesschau.de (Tanken zum Jahreswechsel), 27.12.",
           "url": "https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html"
         }
@@ -73,9 +73,16 @@
       "title": "Berlin",
       "items": [
         {
-          "tag": "Polizei · Zehlendorf · Lichtenberg · Prenzlauer Berg",
-          "title": "Schuss auf Wohnungstür in Zehlendorf – schwerer Raub in Lichtenberg, homophober Angriff in Prenzlauer Berg",
-          "text": "In Zehlendorf hörte eine Bewohnerin in der Nacht zu Sonntag gegen 2:40 Uhr einen lauten Knall in einem Mehrfamilienhaus; nach Polizeiangaben war auf eine Wohnungstür geschossen worden, die Bewohner blieben unverletzt. In Lichtenberg griff am Samstagabend eine Gruppe zwei Männer mit Reizstoff an, ein 30-Jähriger wurde mit einem Messer verletzt und musste stationär behandelt werden, ein Handy wurde geraubt; laut Tagesspiegel geschah das am Dong-Xuan-Center. In einer Bar in Prenzlauer Berg wurde ein Mann in der Nacht homophob beleidigt und mit Reizstoff besprüht, der Staatsschutz ermittelt. In Mitte wurde am zweiten Weihnachtstag ein Ehepaar beim Spaziergang mit dem Enkel rassistisch beleidigt und mit einem Elektroschocker bedroht. Nach der Explosion eines mutmaßlichen Feuerwerkskörpers in einem Hausflur in Gropiusstadt ermittelt das Landeskriminalamt.",
+          "tag": "Feuerwehr · Friedrichshain · Gesundheit",
+          "title": "Feuerwehr rettet zwei Menschen aus der Spree – Keuchhusten-Fälle in Berlin mehr als verdreifacht",
+          "text": "An der Schillingbrücke in Friedrichshain hat die Feuerwehr am Sonntag zwei Menschen aus der Spree gerettet, die das Ufer nicht aus eigener Kraft erreichten; sie kamen ins Krankenhaus. Laut Tagesspiegel waren 36 Einsatzkräfte vor Ort, wie die beiden ins Wasser gerieten, ist unklar. Bis zum 16. Dezember wurden in Berlin 378 Keuchhusten-Fälle gemeldet, mehr als dreimal so viele wie im Schnitt der vergangenen fünf Jahre (115); das mittlere Alter der Erkrankten liegt mit sechs Jahren so niedrig wie nie seit Beginn der Meldepflicht 2013.",
+          "source": "rbb24 (Rettung aus der Spree, 17:14 Uhr), 27.12.",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-friedrichshain-spree-schillingbruecke-rettung-feuerwehr.html"
+        },
+        {
+          "tag": "Polizei · Zehlendorf · Lichtenberg · Zoll",
+          "title": "Schuss auf Wohnungstür in Zehlendorf, schwerer Raub in Lichtenberg – Zoll warnt vor Pyrotechnik aus dem Ausland",
+          "text": "In Zehlendorf wurde in der Nacht zu Sonntag gegen 2:40 Uhr auf eine Wohnungstür in einem Mehrfamilienhaus geschossen, die Bewohner blieben unverletzt. In Lichtenberg griff am Samstagabend eine Gruppe zwei Männer mit Reizstoff an, ein 30-Jähriger wurde mit einem Messer verletzt, ein Handy geraubt; laut Tagesspiegel geschah das am Dong-Xuan-Center. In Prenzlauer Berg wurde ein Mann homophob beleidigt und mit Reizstoff besprüht, in Mitte ein Ehepaar rassistisch beleidigt und mit einem Elektroschocker bedroht. Seit 13 Uhr hat die Polizei keine neuen Meldungen veröffentlicht. Das Hauptzollamt Berlin warnt vor Feuerwerk ohne CE-Zeichen aus dem Ausland und aus Online-Shops; bundesweit stellte der Zoll im vergangenen Jahr mehr als zwölf Tonnen Pyrotechnik sicher. Nach den Schüssen in der Therme Bad Saarow, bei denen ein 25-jähriger Berliner schwer verletzt wurde, sind die Täter weiter flüchtig.",
           "source": "Polizei Berlin (Schuss auf Wohnungstür, 12:20 Uhr), 27.12.",
           "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1756301.php"
         },
@@ -83,22 +90,15 @@
           "tag": "Landespolitik · Wohnen · Regierungsbildung",
           "title": "Vonovia-Chef will nicht mehr mit der Berliner Linken sprechen – Koalitionsgespräche in der Schlussphase",
           "text": "Vonovia-Chef Luka Mucic sieht nach dem im Oktober geplatzten Treffen keinen Sinn in weiteren Gesprächen mit der Berliner Linken über die Wohnungspolitik; für eine „politische Inszenierung“ stehe er nicht zur Verfügung. Statt der von der Linken verfolgten Vergesellschaftung großer Wohnungsunternehmen brauche Berlin neue, bezahlbare Wohnungen und verlässliche Regeln für Investitionen. Linke, Grüne und SPD wollen ihre Koalitionsverhandlungen bis Anfang Januar abschließen und den Vertrag am 4. Januar vorstellen; offen sind vor allem Haushaltsfragen. Gesetzt ist bisher nur Elif Eralp (Linke) als Regierende Bürgermeisterin.",
-          "source": "dpa via Tagesspiegel (Vonovia, 15:15 Uhr), 27.12.",
+          "source": "dpa via Tagesspiegel (Vonovia), 27.12.",
           "url": "https://www.tagesspiegel.de/berlin/dpa-vonovia-chef-will-nicht-mehr-mit-berliner-linke-sprechen-16454744.html"
         },
         {
-          "tag": "Wilmersdorf · Unglück",
-          "title": "Zwölf Meter hoher Baum stürzt in Wilmersdorf auf die Straße – vier Autos und ein Café beschädigt",
-          "text": "In der Nassauischen Straße ist am späten Samstagabend gegen 23:30 Uhr ein rund zwölf Meter hoher Baum samt Wurzel umgestürzt. Vier geparkte Autos wurden beschädigt, drei davon schwer, an einem Café gingen Scheiben und die Markise zu Bruch; von Verletzten berichtet der Tagesspiegel nicht. Die Ursache ist unklar, Anwohner schließen einen Sturm aus und vermuten Bauarbeiten im Untergrund oder schwache Wurzeln. Der Baum lag am Sonntag noch auf der Straße.",
-          "source": "Tagesspiegel (Baum in Wilmersdorf, Update 16:06 Uhr), 27.12.",
-          "url": "https://www.tagesspiegel.de/berlin/kein-mensch-hatte-sowas-uberleben-konnen-12-meter-baum-sturzt-in-berlin-auf-die-strasse-und-demoliert-autos-16454370.html"
-        },
-        {
-          "tag": "Verkehr · BVG und S-Bahn · Wetter · Senat",
-          "title": "VBB-Tickets werden im Schnitt 3,72 Prozent teurer – heute Sonntagsfahrplan, Schauer und Wind am Montag",
-          "text": "Der Verkehrsverbund Berlin-Brandenburg erhöht die Fahrpreise im kommenden Jahr im Schnitt um 3,72 Prozent. Heute gilt noch der Sonntagsfahrplan; die Tram-Sperrungen in Mitte (M1 und 12) dauern bis 1. Februar. Für Montag erwartet der Deutsche Wetterdienst Schauer und teils frischen Wind bei 7 bis 9 Grad. Der Regierende Bürgermeister Kai Wegner (CDU) sieht die kritische Infrastruktur ein Jahr nach dem Anschlag auf das Stromnetz im Südwesten besser geschützt. Im teilbesetzten Haus Rigaer Straße 94 ist in etlichen Wohnungen der Strom abgestellt.",
-          "source": "dpa via Tagesspiegel (Wetter), 27.12.",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-truber-wochenstart-in-berlin-und-brandenburg-16453961.html"
+          "tag": "Verkehr · BVG und S-Bahn · Wilmersdorf · Wetter",
+          "title": "VBB-Tickets werden im Schnitt 3,72 Prozent teurer – rund 50.000 Fundsachen bei der BVG, Baum stürzt in Wilmersdorf auf Autos",
+          "text": "Der Verkehrsverbund Berlin-Brandenburg erhöht die Fahrpreise im kommenden Jahr im Schnitt um 3,72 Prozent; die Tram-Sperrungen in Mitte (M1 und 12) dauern bis 1. Februar. In den Fundbüros blieben 2026 rund 50.000 Gegenstände bei der BVG, etwa 10.000 bei der S-Bahn und 15.000 am Flughafen BER liegen; nur 20 bis 40 Prozent werden abgeholt, die nächste BVG-Versteigerung ist am 21. Januar. In der Nassauischen Straße in Wilmersdorf stürzte am späten Samstagabend ein rund zwölf Meter hoher Baum um und beschädigte vier geparkte Autos und ein Café; die Ursache ist unklar. Für Montag erwartet der Deutsche Wetterdienst Schauer und teils frischen Wind bei 7 bis 9 Grad.",
+          "source": "rbb24 (Fundbüros, 15:46 Uhr), 27.12.",
+          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-fundbueros-viele-gegenstaende-ber-bvg.html"
         }
       ]
     },
@@ -107,39 +107,39 @@
       "title": "Welt",
       "items": [
         {
-          "tag": "Libanon · Israel · Gaza",
-          "title": "Eisenkot kündigt weiteres Vorgehen an – Hisbollah warnt bei Beisetzung ihres Stabschefs vor „gefährlichen Konsequenzen“",
-          "text": "Israels Premier Gadi Eisenkot sagte zu Beginn einer Kabinettssitzung, Israel werde auch in der kommenden Zeit entschlossen gegen seine Feinde vorgehen. In den südlichen Vororten Beiruts wurde am Nachmittag der am Samstag getötete Hisbollah-Stabschef Abu Issa beigesetzt; der Chef des Exekutivrats, Ali Damoush, sprach von einer neuen Phase der Eskalation und kündigte an, die Proteste gegen die libanesische Regierung fortzusetzen. Israel flog laut Al Jazeera rund ein Dutzend Luftangriffe in der Bekaa-Ebene und mindestens vier bei Nabatieh; die Armee nennt als Ziele eine frühere Raketenproduktionsstätte und ein Munitionslager der Hisbollah. Ministerpräsident Nawaf Salam rief zur Einheit auf und hält an der Diplomatie fest; er und Präsident Aoun verurteilten die Blockade der Zufahrten zum Flughafen Beirut durch Hisbollah-Anhänger. Im Gazastreifen wurden nach Angaben des dortigen Gesundheitsministeriums seit Samstag zehn Menschen getötet.",
-          "source": "Al Jazeera (Liveblog: Eisenkot 16:15, Beisetzung 15:15–16:00, Salam 15:00 Uhr MEZ), 27.12.",
+          "tag": "Golf · Iran · USA · Saudi-Arabien · Jemen",
+          "title": "Iran meldet Abschuss einer US-Drohne nahe Qeschm – Trump stellt Teherans Atom-Aussage infrage, Huthi reklamieren Angriffe auf Riad und Dschidda",
+          "text": "Irans Armee hat nach eigenen Angaben südlich der Insel Qeschm westlich der Straße von Hormus eine US-Drohne vom Typ MQM-170 mit elektronischer Kampfführung unter Kontrolle gebracht und zum Absturz gebracht; eine Bestätigung aus den USA lag nicht vor. US-Präsident Trump fragte auf Truth Social, was es mit Irans Aussage auf sich habe, die Atomaktivitäten seien „stärker als zuvor“; Atomchef Mohammad Eslami hatte zudem Gespräche über eine Verlagerung des Uranbestands ins Ausland ausgeschlossen. Die Huthi reklamieren vier Operationen gegen Saudi-Arabien, darunter ein Kraftwerk in Riad, den Hafen von Dschidda und ein Brigadehauptquartier in Dschisan; bestätigt hat die saudisch geführte Koalition nur den Treffer auf eine Umspannstation in Dschidda. Huthi-nahe Medien melden Luftangriffe der Koalition auf Sanaa. Nach iranischen Angaben waren zuvor vier Tanker in einer Sperrzone der Straße von Hormus auf Minen gelaufen; eine Beteiligung an Angriffen auf Tanker im irakischen Basra weist Teheran laut einem irakischen Regierungsvertreter zurück.",
+          "source": "Al Jazeera (Liveblog: Drohne 21:40, Sanaa 21:15, Huthi 20:50, Trump 20:00 Uhr MEZ), 27.12.",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
         },
         {
-          "tag": "Golf · Straße von Hormus · Iran · Saudi-Arabien",
-          "title": "Iran meldet vier brennende Tanker in der Straße von Hormus – Huthi treffen Stromanlage in Dschidda",
-          "text": "Nach iranischen Angaben sind inzwischen vier Öltanker in einer Sperrzone der Straße von Hormus auf Seeminen gelaufen und in Brand geraten; am Morgen war von zwei die Rede. Zuvor war laut der britischen Seefahrtsbehörde UKMTO ein Tanker nordöstlich des saudischen Hafens Jubail von einem Geschoss getroffen worden. Die Huthi aus dem Jemen trafen einen Transformator einer Umspannstation in Dschidda, der zweitgrößten Stadt Saudi-Arabiens; die saudisch geführte Koalition kündigte eine entschlossene Antwort an und meldete zwei abgefangene Raketen. Irans Präsident Peseschkian legte dem Parlament einen Haushalt vor, der 12,9 Prozent für Verteidigung vorsieht; die Verbraucherpreise lagen im November nach offiziellen Daten 91 Prozent über dem Vorjahr. Teheran nannte die Tötung Abu Issas einen „terroristischen Akt“. Öl wird erst am Montag wieder gehandelt; Brent schloss am Donnerstag bei 90,80 $.",
-          "source": "Al Jazeera (Liveblog: Tanker, Dschidda 15:30, Haushalt 14:00 und 16:30 Uhr MEZ), 27.12.",
+          "tag": "Libanon · Israel",
+          "title": "Beirut: Hisbollah-Anhänger blockieren Straßen, acht Polizisten durch Sprengsatz verletzt – Eisenkot und Herzog verurteilen Gewalt in Tel Aviv",
+          "text": "Nach der Beisetzung des am Samstag von Israel getöteten Hisbollah-Stabschefs Abu Issa blockierten Anhänger der Miliz mehrere Hauptstraßen in Beirut; die Armee räumte die Zufahrt zum Flughafen wieder frei. Nach Angaben der libanesischen Sicherheitskräfte wurden acht Bereitschaftspolizisten verletzt, als Demonstranten einen Sprengsatz warfen. Israels Premier Gadi Eisenkot kündigte an, weiter entschlossen gegen die Feinde des Landes vorzugehen. In Israel verurteilten Eisenkot und Präsident Isaac Herzog die Ausschreitungen bei den Protesten gegen die neue Regierung, zu denen Ex-Premier Netanjahu aufgerufen hatte; in Tel Aviv wurden laut Polizei 31 Beamte verletzt und 29 Menschen festgenommen, die tagesschau spricht von insgesamt mehr als 100 Verletzten. Der Nationale Sicherheitsrat berät über Maßnahmen.",
+          "source": "Al Jazeera (Liveblog: Polizisten 21:30, Flughafenstraße 19:05, Blockaden 18:40 Uhr MEZ), 27.12.",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
         },
         {
           "tag": "Ukraine · Russland",
-          "title": "Krementschuk: Ein Toter und 26 Verletzte bei Drohnenangriffen – Kiew meldet Raketenschlag auf Rüstungsbetrieb in Brjansk",
-          "text": "Bei russischen Drohnenangriffen auf Wohnhäuser in Krementschuk wurden nach Angaben des Gouverneurs ein Mensch getötet und 26 verletzt; ein fünfstöckiges Wohnhaus wurde schwer beschädigt. Binnen eines Tages zählten die Behörden landesweit mindestens zehn Tote und 36 Verletzte, in der Nacht setzte Russland 229 Drohnen ein. Präsident Selenskyj meldete, die Ukraine habe das Elektronikwerk Elektrodetal im russischen Gebiet Brjansk erstmals ausschließlich mit Raketen aus eigener Produktion getroffen, darunter die ballistische FP-7; unabhängig überprüfbar ist das nicht, eine russische Bestätigung lag nicht vor. In Moldau stürzte laut Kyiv Independent nahe der ukrainischen Grenze eine mutmaßlich russische Drohne ab. Selenskyj rechnet vor der Feuerpause zum Jahreswechsel mit einem Großangriff.",
-          "source": "Kyiv Independent (Krementschuk, 16:04 Uhr MEZ), 27.12.",
-          "url": "https://kyivindependent.com/russian-drone-attacks-on-residential-buildings-in-kremenchuk-kill-1-injure-26/"
+          "title": "Mindestens zwölf Tote bei russischen Angriffen – ein Toter und sechs Verletzte bei Drohnenangriffen am Tag auf Kiew",
+          "text": "Bei russischen Angriffen sind in der Ukraine nach Behördenangaben mindestens zwölf Menschen getötet worden, darunter je vier in den Regionen Donezk und Charkiw sowie eine Schwangere in Mykolajiw. In Kiew traf am Nachmittag eine Drohne ein fünfstöckiges Wohnhaus; Bürgermeister Klitschko meldete einen Toten und mindestens sechs Verletzte, darunter ein 13-jähriges Kind. Laut Präsident Selenskyj wurden Energieanlagen in acht Regionen beschädigt; Russland habe in dieser Woche mehr als 1.750 Drohnen, rund 1.000 Gleitbomben und 87 Raketen eingesetzt. Die Ukraine traf nach Selenskyjs Angaben mit der selbst entwickelten ballistischen Rakete FP-7 eine Rüstungsfabrik im russischen Gebiet Brjansk; der dortige Gouverneur meldete vier Verletzte und beschädigte Wohnhäuser, überprüfbar sind die Angaben beider Seiten nicht. Kiew rechnet vor der nächsten Feuerpause mit einem Großangriff; die tagesschau nennt als Termine den 31. Dezember und 1. Januar, der Kyiv Independent den 30. Dezember als Beginn.",
+          "source": "tagesschau.de (Angriffe, Stand 20:19 Uhr), 27.12.",
+          "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
         },
         {
-          "tag": "USA · Kuba",
-          "title": "USA verlegen mindestens 16 Tankflugzeuge nach Florida – Kuba schließt Kapitulation aus",
-          "text": "In der Nacht zum Samstag sind laut Flugdaten mindestens acht KC-135 nach Tampa und mindestens acht KC-46A in die Nähe von Jacksonville verlegt worden; das zuständige US-Regionalkommando Southcom äußerte sich nicht zum Zweck. „New York Times“ und CNN berichten, ein Angriff auf Kubas Drohnenflotte werde erwogen. Präsident Miguel Díaz-Canel sagte, Kuba sei vorbereitet und werde sich nicht ergeben; US-Demokraten warnten Präsident Trump.",
-          "source": "tagesschau.de (Kuba), 27.12.",
-          "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
+          "tag": "Serbien · Präsidentenwahl",
+          "title": "Serbien: Chemieprofessor Saičić liegt laut erster Auszählung der Wahlbeobachter bei 83,7 Prozent",
+          "text": "Bei der Präsidentenwahl in Serbien kommt der von der Studentenbewegung aufgestellte Radomir Saičić nach einer ersten Auszählung der unabhängigen Beobachterorganisation CRTA auf 83,7 Prozent; der geschäftsführende Innenminister Ivica Dačić folgt mit 9,2 Prozent, der Unternehmer Bogoljub Karić mit 4,1 Prozent. Die Zahlen beruhen auf einer repräsentativen Stichprobe von Wahllokalen, ein amtliches Ergebnis der Wahlkommission lag am Abend noch nicht vor. Die Wahlbeteiligung betrug laut CRTA 33,2 Prozent; die Partei SNS von Ex-Präsident Vučić hatte die Wahl boykottiert. Der Wahltag verlief nach Angaben der Beobachter ruhig.",
+          "source": "JBizNews (CRTA-Auszählung, 21:35 Uhr MEZ), 27.12.",
+          "url": "https://jbiznews.com/serbia-president-election-radomir-saicic-student-list-first-count/"
         },
         {
-          "tag": "Kurz gemeldet · Serbien · Kamerun · Paraguay · Bangladesch · Nepal",
-          "title": "Kurz gemeldet: Geringe Beteiligung bei Serbiens Präsidentenwahl – 21 Tote bei Gedränge in Kamerun – Notstand in Paraguay",
-          "text": "In Serbien lag die Wahlbeteiligung bis 10 Uhr bei 5,7 Prozent, bei der Parlamentswahl im Oktober waren es zur selben Zeit fast 20 Prozent; die Partei SNS von Ex-Präsident Vučić boykottiert die Wahl. Favorit ist der Chemieprofessor Radomir Saičić von der Studentischen Liste, die Wahllokale schließen um 20 Uhr. In Kameruns Hauptstadt Jaunde starben bei einem Gedränge am Eingang eines Rapkonzerts mindestens 21 Menschen. Paraguay hat nach schweren Überschwemmungen den Notstand ausgerufen, in Asunción kamen bei einem Sturm zwölf Menschen ums Leben. In Nepal starben vier Menschen beim Absturz eines Hubschraubers. Bangladeschs Ex-Regierungschefin Sheikh Hasina, die am Montag aus dem Exil zurückkehren will, muss laut Staatsanwaltschaft mit sofortiger Festnahme rechnen.",
-          "source": "APA via Südtirol News (Serbien, 13:09 Uhr), 27.12.",
-          "url": "https://www.suedtirolnews.it/politik/geringe-wahlbeteiligung-bei-praesidentenwahl-in-serbien"
+          "tag": "Kurz gemeldet · USA · Kuba · Kamerun · Zypern · Dänemark",
+          "title": "Kurz gemeldet: Caricom will zwischen USA und Kuba vermitteln – Bank of Cyprus schaltet nach möglichem Cyberangriff Dienste ab",
+          "text": "Der karibische Staatenbund Caricom bietet sich als Vermittler zwischen den USA und Kuba an, um eine militärische Konfrontation zu verhindern; Guyana sowie Trinidad und Tobago tragen die Erklärung nicht mit. Die USA hatten zuvor mindestens 16 Tankflugzeuge nach Florida verlegt. Die Bank of Cyprus hat nach einem möglichen Cyberangriff mehrere digitale Dienste vorsorglich abgeschaltet, Hinweise auf Datenverlust oder unbefugte Transaktionen gibt es laut Bank nicht. US-Präsident Trump kündigte ein Dekret an, das Geldsendungen nach Somalia verbieten soll. In Kameruns Hauptstadt Jaunde starben bei einem Gedränge vor einem Konzert mehr als 20 Menschen. In Dänemark evakuierte die Polizei nahe Aarhus wegen einer Bedrohungslage einen Zug und nahm eine Person fest. Astronauten der ISS begannen einen weiteren Außeneinsatz, um ein defektes Kühlsystem zu reparieren.",
+          "source": "ZDFheute (Newsticker: Caricom 14:14, Bank of Cyprus 15:17, Somalia 14:43, Dänemark 12:22 Uhr), 27.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
     },
@@ -148,62 +148,62 @@
       "title": "Krypto & Finanzen",
       "items": [
         {
-          "tag": "Markt · Kurse · ETF-Flüsse",
-          "title": "Bitcoin am Nachmittag bei 49.877 $ – kurz über 50.000 $, ETF-Woche endet mit kleinem Plus",
-          "text": "Bitcoin notierte gegen 16:37 Uhr MEZ laut CoinGecko bei 49.877 $ (+1,1 % in 24 Stunden), Ether bei 1.595 $ (+1,4 %); am Mittag waren es 49.755 $ und 1.593 $. Die 24-Stunden-Spanne von Bitcoin reicht von 49.011 bis 50.063 $, der Kurs lag also zeitweise über 50.000 $. Die Marktkapitalisierung beträgt rund 1,0 Billionen $, das 24-Stunden-Volumen 14,3 Mrd. $. Die US-Spot-Bitcoin-ETFs verbuchten in der verkürzten Weihnachtswoche laut Farside netto 7,6 Mio. $ Zuflüsse: Abflüssen von 293,9 Mio. $ am Montag und Dienstag standen 19,8 Mio. $ am Mittwoch und 281,7 Mio. $ an Heiligabend gegenüber. Im Dezember summieren sich die Abflüsse laut SoSoValue bisher auf 1,7 Mrd. $, nach einem Rekord von 6,2 Mrd. $ im November. Bitcoin liegt rund 43 % unter dem Schlusskurs von 2025.",
-          "source": "CoinGecko (Bitcoin-Kurs, ca. 16:37 Uhr MEZ), 27.12.",
+          "tag": "Markt · Kurse · Stimmung",
+          "title": "Bitcoin am Abend bei 50.154 $ – wieder knapp über 50.000 $, Ether bei 1.605 $",
+          "text": "Bitcoin notierte gegen 21:41 Uhr MEZ laut CoinGecko bei 50.154 $ (+1,2 % in 24 Stunden, +7,1 % in sieben Tagen), Ether bei 1.605 $ (+1,6 %); am Nachmittag waren es 49.877 $ und 1.595 $. Die 24-Stunden-Spanne von Bitcoin reicht von 49.011 bis 50.285 $, die Marktkapitalisierung beträgt rund 1,01 Billionen $, das 24-Stunden-Volumen 15,5 Mrd. $. Laut Investing.com steuert Bitcoin im Dezember auf ein Minus von 17 % und im Gesamtjahr von 44 % zu; der Fear-and-Greed-Index stand am Samstag bei 15 („extreme Angst“). Die Mining-Schwierigkeit ist am Sonntagmorgen um 5,94 % gesunken, die zweite Senkung in Folge.",
+          "source": "CoinGecko (Bitcoin-Kurs, ca. 21:41 Uhr MEZ), 27.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Kurs pendelt weiter um die Marke von 50.000 $, ohne sich klar darüber zu halten. Bei dünnem Feiertagshandel und geschlossenen US-Börsen sind Ausschläge wenig aussagekräftig; neue ETF-Flussdaten gibt es erst nach dem Börsenstart am Montag."
+          "impact": "Der Kurs liegt erneut knapp über der Marke von 50.000 $, hat sich dort in den vergangenen Tagen aber nicht gehalten. Bei dünnem Feiertagshandel und geschlossenen US-Börsen sind Ausschläge wenig aussagekräftig; die Stimmungsindikatoren bleiben schwach."
         },
         {
-          "tag": "Mining · Netzwerk · On-Chain",
-          "title": "Mining-Schwierigkeit sinkt um 5,94 % – zweite Senkung in Folge, Hashrate unter 1 ZH/s",
-          "text": "Die Schwierigkeit des Bitcoin-Minings ist am Sonntag um 06:08 Uhr MEZ bei Block 981.792 von 134,68 auf 126,67 Billionen gefallen. Zusammen mit der Senkung um 7,18 % am 12. Dezember liegt sie laut NewsBTC 12,7 % unter dem Stand von Ende November. Die Hashrate ist unter 1 Zettahash pro Sekunde gefallen und liegt mehr als 14 % unter ihrem Hoch; Miner schalten nach Analystenangaben Maschinen ab. China schlägt laut TradingView vor, die Mining-Beschränkungen auf Hardware, Pools und Software auszuweiten; Stellungnahmen sind bis 21. Januar möglich. Ein Großanleger hat laut einer CoinGecko-Zusammenfassung von Lookonchain-Daten Bitcoin im Wert von rund 300 Mio. $ in Ether getauscht und 83 % davon ins Staking gegeben.",
-          "source": "NewsBTC (Mining-Schwierigkeit), 27.12.",
-          "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost/",
-          "impact": "Eine sinkende Schwierigkeit erhöht den Ertrag der verbliebenen Miner, zeigt aber, dass Rechenleistung vom Netz gegangen ist. Wirtschaftlicher Druck auf Miner kann zu zusätzlichen Bitcoin-Verkäufen führen; ein unmittelbares Kurssignal ist die Anpassung nicht."
+          "tag": "ETF-Flüsse · Bitcoin · Ether · Zcash",
+          "title": "Bitcoin-ETFs erstmals mit Zuflüssen in einer Weihnachtswoche – Jahresbilanz bleibt bei rund −7,5 Mrd. $",
+          "text": "Die US-Spot-Bitcoin-ETFs verbuchten in der viertägigen Handelswoche laut The Block (Daten von SoSoValue) netto 7,4 Mio. $ Zuflüsse, nach Abflüssen von 902,3 Mio. $ in der Vorwoche; es ist die erste Weihnachtswoche mit Nettozuflüssen seit dem Start im Januar 2024. An Heiligabend flossen 281,7 Mio. $ zu, vor allem in FBTC (140,8 Mio. $) und IBIT (135,7 Mio. $). Im Gesamtjahr summieren sich die Abflüsse auf rund 7,54 Mrd. $, davon 6,2 Mrd. $ im November und 1,7 Mrd. $ bisher im Dezember; das verwaltete Vermögen liegt bei 55,7 Mrd. $. Ether-ETFs kamen auf +16,8 Mio. $, alle Spot-Krypto-ETFs zusammen auf +54,7 Mio. $; den größten Wochenzufluss hatte der Zcash-Fonds von Grayscale mit 20,5 Mio. $.",
+          "source": "The Block (ETF-Wochenbilanz, 19:59 Uhr MEZ), 27.12.",
+          "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+          "impact": "Der kleine Wochenzufluss beendet die Abflussserie vorerst, ändert an der klar negativen Jahresbilanz der Fonds aber nichts. Aussagekräftiger werden die Flussdaten ab Montag, wenn der Handel nach der Feiertagspause wieder mit normalem Volumen läuft."
         },
         {
           "tag": "Sicherheit · Börsen · Stablecoins · Regulierung",
-          "title": "Coinbase-Diebstahl: Schaden laut The Block rund 86 Mio. $ – US-Finanzministerium legt Regeln für Stablecoin-Aufsicht der Bundesstaaten fest",
-          "text": "Angreifer nutzten am Weihnachtsmorgen laut Coinbase einen Fehler bei der Verarbeitung von Einzahlungen und stahlen Firmengelder; Kundengelder seien nicht betroffen. Nach einer On-Chain-Auswertung von The Block flossen rund 81,4 Mio. $ in USDC und etwa 5 Mio. $ in cbBTC ab, mehr als das operative Ergebnis von 61,7 Mio. $ im Vorquartal. Das Wall Street Journal berichtet, nordkoreanische Hacker hätten die Rechner von mindestens fünf Binance-Beschäftigten kompromittiert; Binance sieht keine Hinweise auf Verluste. Das US-Finanzministerium hat die Standards für die Aufsicht der Bundesstaaten über Zahlungs-Stablecoins fertiggestellt; der GENIUS Act tritt am 18. Januar in Kraft. Eine vom emiratischen Sicherheitsberater Scheich Tahnoon bin Zayed unterstützte Firma hat ihren 49-%-Anteil an World Liberty Financial laut Wall Street Journal einer US-Stiftung übertragen.",
+          "title": "Coinbase-Diebstahl: Schaden laut The Block rund 86 Mio. $ – GENIUS Act tritt am 18. Januar in Kraft",
+          "text": "Angreifer nutzten am Weihnachtsmorgen laut Coinbase einen Fehler bei der Verarbeitung von Einzahlungen und stahlen Firmengelder; Kundengelder seien nicht betroffen, die Lücke ist nach Unternehmensangaben geschlossen. Nach einer On-Chain-Auswertung von The Block flossen rund 81,4 Mio. $ in USDC und etwa 5 Mio. $ in cbBTC ab, mehr als das operative Ergebnis von 61,7 Mio. $ im Vorquartal. Das Wall Street Journal berichtet, nordkoreanische Hacker hätten Rechner von Binance-Führungskräften kompromittiert; Binance sieht keine Hinweise auf Verluste. Das US-Finanzministerium hat die Standards für die Aufsicht der Bundesstaaten über Zahlungs-Stablecoins fertiggestellt; der GENIUS Act tritt am 18. Januar in Kraft. China schlägt laut TradingView vor, die Mining-Beschränkungen auf Hardware, Pools und Software auszuweiten.",
           "source": "The Block (Coinbase, On-Chain-Auswertung), 26.12.",
           "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
           "impact": "Betroffen sind bei Coinbase nach Unternehmensangaben Firmen- und keine Kundengelder; für den Gesamtmarkt ist der Betrag klein. Die fertigen Aufsichtsstandards schaffen vor dem Start des GENIUS Act mehr Klarheit für Stablecoin-Emittenten. Die Coinbase-Aktie wird erst am Montag wieder gehandelt."
         },
         {
           "tag": "Makro · Wall Street · Fed · Öl",
-          "title": "Wall Street vor dem Wiederbeginn: Zinserhöhung im Januar bleibt eingepreist – Golf-Eskalation vor dem Ölhandelsstart",
-          "text": "Im verkürzten Handel am Donnerstag schloss der Dow Jones bei 50.539,15 Punkten (+0,86 %), der S&P 500 bei 7.430,92 (+0,71 %) und der Nasdaq Composite bei 25.187,15 (+0,63 %). Laut CME FedWatch ist eine Zinserhöhung um 0,25 Punkte am 27. Januar weitgehend eingepreist, nachdem die PCE-Inflation am Mittwoch mit 3,8 % über den Erwartungen lag. Der Euro kostete am Donnerstagabend 1,0711 $, Gold 3.635 $ je Feinunze, Brent schloss bei 90,80 $. Am Sonntag meldete Iran vier brennende Tanker in der Straße von Hormus, die Huthi trafen eine Stromanlage in Dschidda; der Ölhandel startet erst am Montag wieder. Der nächste große Konjunkturtermin ist der US-Arbeitsmarktbericht am 8. Januar.",
+          "title": "Vor dem Handelsstart am Montag: Zinserhöhung im Januar bleibt eingepreist – weitere Eskalation am Golf",
+          "text": "Im verkürzten Handel am Donnerstag schloss der Dow Jones bei 50.539,15 Punkten (+0,86 %), der S&P 500 bei 7.430,92 (+0,71 %) und der Nasdaq Composite bei 25.187,15 (+0,63 %). Laut CME FedWatch ist eine Zinserhöhung um 0,25 Punkte am 27. Januar weitgehend eingepreist, nachdem die PCE-Inflation mit 3,8 % über den Erwartungen lag; Anleger rechnen laut Investing.com 2027 mit zwei bis drei weiteren Schritten. Brent schloss am Donnerstag bei 90,80 $. Am Sonntagabend meldete Iran den Abschuss einer US-Drohne nahe der Straße von Hormus, die Huthi reklamierten Angriffe auf Riad und den Hafen von Dschidda; der Ölhandel startet erst am Montag wieder. Der nächste große Konjunkturtermin ist der US-Arbeitsmarktbericht am 8. Januar.",
           "source": "Reuters via Spokesman-Review (US-Börsenschluss), 24.12.",
           "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
-          "impact": "Die Inflation liegt klar über dem Fed-Ziel von 2 %, die erwartete Zinserhöhung im Januar bleibt eine Belastung für Risikoanlagen. Ein höherer Ölpreis nach den Vorfällen im Golf würde den Inflationsdruck verstärken; ob es dazu kommt, zeigt sich erst zum Handelsstart am Montag."
-        },
-        {
-          "tag": "Termin",
-          "title": "So 27.12.: Wahl in Serbien",
-          "text": "In Serbien schließen die Wahllokale um 20 Uhr, erste Prognosen und Teilergebnisse werden am späteren Abend erwartet. Krypto wird durchgehend gehandelt, die US-Börsen und die ETFs bleiben bis Montag geschlossen.",
-          "source": "",
-          "url": ""
+          "impact": "Die Inflation liegt klar über dem Fed-Ziel von 2 %, die erwartete Zinserhöhung im Januar bleibt eine Belastung für Risikoanlagen. Ein höherer Ölpreis nach den Vorfällen am Golf würde den Inflationsdruck verstärken; ob es dazu kommt, zeigt sich erst zum Handelsstart am Montag."
         },
         {
           "tag": "Termin",
           "title": "Mo 28.12.: Börsenstart nach der Feiertagspause",
-          "text": "Die US-Börsen, der Ölhandel und die Spot-ETFs öffnen wieder; dann gibt es die ersten ETF-Flussdaten seit Heiligabend, und die Coinbase-Aktie wird erstmals nach dem bestätigten Diebstahl gehandelt. In Bangladesch wird die Rückkehr von Ex-Regierungschefin Hasina erwartet. In Berlin und Brandenburg rechnet der Wetterdienst mit Schauern und teils frischem Wind.",
+          "text": "Die US-Börsen, der Ölhandel und die Spot-ETFs öffnen wieder; dann gibt es die ersten ETF-Flussdaten seit Heiligabend, und die Coinbase-Aktie wird erstmals nach dem bestätigten Diebstahl gehandelt. In Serbien wird das amtliche Ergebnis der Präsidentenwahl erwartet, in Bangladesch die Rückkehr von Ex-Regierungschefin Hasina. In Berlin und Brandenburg rechnet der Wetterdienst mit Schauern und teils frischem Wind.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "Mi 30.12.: Fed-Protokoll, Feuerpause in der Ukraine",
-          "text": "Die US-Notenbank veröffentlicht um 20:00 Uhr MEZ das Protokoll der Sitzung vom 8./9. Dezember, in der sie den Leitzins auf 4,00–4,25 % angehoben hat. In der Ukraine soll laut Kyiv Independent die zweite von drei vereinbarten Feuerpausen beginnen (30. Dezember bis 1. Januar).",
+          "title": "Mi 30.12.: Fed-Protokoll",
+          "text": "Die US-Notenbank veröffentlicht um 20:00 Uhr MEZ das Protokoll der Sitzung vom 8./9. Dezember, in der sie den Leitzins auf 4,00–4,25 % angehoben hat.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "ab 1.1.: Spritpreisdeckel, Deutschlandticket, Berliner Koalitionsvertrag, US-Arbeitsmarkt, Notenbanken",
-          "text": "Am 1. Januar endet in Deutschland der Tankrabatt, das Deutschlandticket kostet 66,80 Euro. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden; SPD und Linke stimmen bis 19. Januar ab, die Grünen entscheiden am 16. Januar. Vom 5. bis 7. Januar ist die dritte Feuerpause in der Ukraine vorgesehen. Am 6. Januar wird der Spritpreisdeckel verbindlich, am 8. Januar kommt der US-Arbeitsmarktbericht, am 18. Januar tritt in den USA der GENIUS Act in Kraft. Bis 21. Januar läuft in China die Konsultation zu schärferen Mining-Regeln. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar.",
+          "title": "Do 31.12.: Silvester, Feuerpause in der Ukraine",
+          "text": "Tankrabatt und 12-Uhr-Regel laufen aus. In der Ukraine ist laut tagesschau für den 31. Dezember und 1. Januar eine Feuerpause geplant; der Kyiv Independent nennt den 30. Dezember als Beginn.",
+          "source": "",
+          "url": ""
+        },
+        {
+          "tag": "Termin",
+          "title": "ab 1.1.: Deutschlandticket, Berliner Koalitionsvertrag, Spritpreisdeckel, US-Arbeitsmarkt, Notenbanken",
+          "text": "Ab 1. Januar kostet das Deutschlandticket 66,80 Euro. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden; die Grünen entscheiden am 16. Januar, SPD und Linke stimmen bis 19. Januar ab. Am 6. Januar wird der Spritpreisdeckel verbindlich, zum orthodoxen Weihnachtsfest am 6. und 7. Januar ist eine weitere Feuerpause in der Ukraine geplant. Am 8. Januar kommt der US-Arbeitsmarktbericht, am 18. Januar tritt in den USA der GENIUS Act in Kraft, am 21. Januar versteigert die BVG Fundsachen. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar.",
           "source": "",
           "url": ""
         }

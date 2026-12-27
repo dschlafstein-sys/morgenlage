@@ -1,19 +1,19 @@
 {
-  "date": "Samstag, 26. Dezember 2026",
-  "stand": "21:43",
+  "date": "Sonntag, 27. Dezember 2026",
+  "stand": "01:48",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "49.404 $",
-      "change": "+0,2 % in 24 h (Stand 26.12., ca. 21:40 MEZ · CoinGecko (49.403,57 $) · 24-h-Spanne 48.698–50.169 $ · um 16:39 MEZ: 49.309 $ · Freitag bis 50.681 $ (Coinbase))",
-      "dir": "up"
+      "value": "49.358 $",
+      "change": "−1,0 % in 24 h (Stand 27.12., ca. 01:40 MEZ · CoinGecko (49.358,24 $) · 24-h-Spanne 48.698–50.078 $ · am 26.12. um 21:40 MEZ: 49.404 $ · Freitag bis 50.681 $ (Coinbase))",
+      "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.579 $",
-      "change": "+0,3 % in 24 h (Stand 26.12., ca. 21:40 MEZ · CoinGecko (1.579,15 $) · 24-h-Spanne 1.553–1.601 $ · um 16:39 MEZ: 1.573 $)",
-      "dir": "up"
+      "value": "1.580 $",
+      "change": "−0,5 % in 24 h (Stand 27.12., ca. 01:40 MEZ · CoinGecko (1.579,89 $) · am 26.12. um 21:40 MEZ: 1.579 $)",
+      "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Welt: Im Irak gilt nach der Warnung der Miliz Kataib Hisbollah für das Gebiet um die US-Botschaft die höchste Alarmstufe, Sicherheitskräfte sichern die Grüne Zone in Bagdad. Israel meldet einen Luftangriff auf ein ranghohes Hisbollah-Mitglied südlich von Beirut; Lufthansa, Swiss und Qatar Airways strichen Flüge dorthin. Selenskyj rechnet noch vor Neujahr mit einem russischen Großangriff.",
-    "Krypto und Märkte: Bitcoin stand gegen 21:40 Uhr MEZ bei 49.404 $ (+0,2 % in 24 Stunden), Ether bei 1.579 $ (+0,3 %); die Spanne der letzten 24 Stunden reicht bei Bitcoin von 48.698 bis 50.169 $. Der Fear-and-Greed-Index bleibt bei 15, die US-Börsen und die ETFs öffnen erst am Montag wieder, am Mittwoch folgt das Fed-Protokoll.",
-    "Deutschland und Berlin: Das Bundesinnenministerium hat die Zurückweisung einer syrischen Mutter und ihrer vierjährigen Tochter vom Münchner Flughafen bestätigt; der Spritpreisdeckel wird erst am 6. Januar verbindlich, fünf Tage nach dem Ende des Tankrabatts. In Berlin-Britz explodierte am frühen Morgen eine mutmaßliche Granate in einem leerstehenden Büro, verletzt wurde niemand."
+    "Welt: Israel meldet die Tötung des Hisbollah-Stabschefs Bilal Abu Issa bei einem Luftangriff südlich von Beirut, die Miliz hat das bisher nicht bestätigt. Im Irak wies die Kataib Hisbollah ihre Kämpfer in der Nacht an, vorerst nichts zu unternehmen; Armee und Sicherheitskräfte sind in höchster Alarmbereitschaft. Der Huthi-Sender Al Masirah meldet Luftangriffe der saudisch geführten Koalition auf Sanaa.",
+    "Krypto und Märkte: Bitcoin stand gegen 01:40 Uhr MEZ bei 49.358 $ (−1,0 % in 24 Stunden), Ether bei 1.580 $ (−0,5 %); den Freitag hatte Bitcoin auf Binance 93 $ unter 50.000 $ beendet. Den Coinbase-Diebstahl beziffert The Block auf rund 86 Mio. $, mehr als das operative Ergebnis des Vorquartals. Die US-Börsen und die ETFs öffnen am Montag wieder, am Mittwoch folgt das Fed-Protokoll.",
+    "Deutschland und Berlin: In Dresden wurde am zweiten Weihnachtstag bei einem Streit vor einem Imbiss ein 38-Jähriger erschossen, ein Tatverdächtiger ist festgenommen. Der Spritpreisdeckel wird erst am 6. Januar verbindlich, fünf Tage nach dem Ende des Tankrabatts. In Berlin gilt heute tagsüber noch der Sonntagsfahrplan; nach der Explosion einer mutmaßlichen Granate in Britz ermittelt ein Fachkommissariat."
   ],
   "sections": [
     {
@@ -41,7 +41,7 @@
         {
           "tag": "Bundespolitik · Migration · Koalition",
           "title": "Innenministerium bestätigt: Syrische Mutter und Tochter vom Münchner Flughafen nach Syrien zurückgewiesen",
-          "text": "Das Bundesinnenministerium hat am Abend offiziell bestätigt, dass eine Syrerin und ihre vierjährige Tochter aus dem Transitbereich des Münchner Flughafens nach Syrien zurückgewiesen wurden. Die beiden wollten zum in Deutschland lebenden Ehemann und Vater und saßen seit dem 14. November im Transit; Hintergrund ist der ausgesetzte Familiennachzug für subsidiär Schutzberechtigte, das Verwaltungsgericht München hatte die Entscheidungen bestätigt. Abgeordnete von SPD, Grünen und Linken kritisierten das Vorgehen; der SPD-Innenpolitiker Hakan Demir nannte es rechtlich möglicherweise korrekt, moralisch aber falsch. Niedersachsens Ministerpräsident Olaf Lies (SPD) gab CSU-Chef Markus Söder beim Ausgleich der kalten Progression im Grundsatz recht, verlangt aber eine Antwort auf die Finanzierung.",
+          "text": "Das Bundesinnenministerium hat am Samstag offiziell bestätigt, dass eine Syrerin und ihre vierjährige Tochter aus dem Transitbereich des Münchner Flughafens nach Syrien zurückgewiesen wurden. Die beiden wollten zum in Deutschland lebenden Ehemann und Vater und saßen seit dem 14. November im Transit; Hintergrund ist der ausgesetzte Familiennachzug für subsidiär Schutzberechtigte, das Verwaltungsgericht München hatte die Entscheidungen bestätigt. Abgeordnete von SPD, Grünen und Linken kritisierten das Vorgehen; der SPD-Innenpolitiker Hakan Demir nannte es rechtlich möglicherweise korrekt, moralisch aber falsch. Niedersachsens Ministerpräsident Olaf Lies (SPD) gab CSU-Chef Markus Söder beim Ausgleich der kalten Progression im Grundsatz recht, verlangt aber eine Antwort auf die Finanzierung.",
           "source": "ZDFheute (Newsticker: Innenministerium 18:42, Demir 14:53 Uhr), 26.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
@@ -60,10 +60,10 @@
           "url": "https://www.futurezone.de/digital-life/verbraucher/article766599/spritpreisdeckel-drei-aenderungen-erwarten-autofahrer-zum-jahreswechsel-preis.html"
         },
         {
-          "tag": "Kurz gemeldet · Finanzen · Arbeitsmarkt · Wetter",
-          "title": "Kurz gemeldet: Weniger Spenden zur Schuldentilgung – Wildberger rät wegen KI zu Handwerksberufen – Sturm zum Wochenstart",
-          "text": "Auf das Schuldentilgungskonto des Bundes bei der Bundesbank sind bis zum 21. Dezember rund 59.000 Euro an freiwilligen Spenden geflossen, nach gut 123.000 Euro im Vorjahr; die Bundesschulden liegen bei knapp zwei Billionen Euro. Digitalminister Karsten Wildberger (CDU) empfiehlt jungen Menschen angesichts der KI-Entwicklung handwerkliche Berufe; auch Pflege- und Kreativberufe blieben langfristig stabil. Der Deutsche Wetterdienst erwartet für Montag neue Regengebiete und im Norden und Osten stürmische Böen, auf dem Brocken ist Windstärke 11 möglich. Am Flughafen Düsseldorf wurde eine Störung der Gepäckförderanlage gegen 11 Uhr behoben; alle Flüge fanden statt, teils verspätet.",
-          "source": "ZDFheute (Newsticker: Schuldentilgung 18:26, Wildberger 15:54, Wetter 14:17, Düsseldorf 14:01 Uhr), 26.12.",
+          "tag": "Kurz gemeldet · Dresden · Finanzen · Arbeitsmarkt · Wetter",
+          "title": "Kurz gemeldet: Tödliche Schüsse vor Imbiss in Dresden – weniger Spenden zur Schuldentilgung – Sturm zum Wochenstart",
+          "text": "In Dresden ist am zweiten Weihnachtstag bei einem Streit zwischen mehreren Personen vor einem Imbiss am Bönischplatz in der Johannstadt ein 38-Jähriger erschossen worden, ein weiterer Mann wurde schwer verletzt; ein 35-jähriger Tatverdächtiger wurde am Tatort festgenommen, die mutmaßliche Tatwaffe sichergestellt. Auf das Schuldentilgungskonto des Bundes bei der Bundesbank sind bis zum 21. Dezember rund 59.000 Euro an freiwilligen Spenden geflossen, nach gut 123.000 Euro im Vorjahr; die Bundesschulden liegen bei knapp zwei Billionen Euro. Digitalminister Karsten Wildberger (CDU) empfiehlt jungen Menschen angesichts der KI-Entwicklung handwerkliche Berufe. Der Deutsche Wetterdienst erwartet für Montag neue Regengebiete und im Norden und Osten stürmische Böen, auf dem Brocken ist Windstärke 11 möglich.",
+          "source": "ZDFheute (Newsticker: Dresden 22:51, Schuldentilgung 18:26, Wildberger 15:54, Wetter 14:17 Uhr), 26.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -95,8 +95,8 @@
         },
         {
           "tag": "Verkehr · Radwege · S-Bahn und BVG",
-          "title": "Radwege-Bilanz 2026: Nur 15,95 Kilometer neu gebaut, Reinickendorf ohne einen Meter – Feiertagsfahrplan gilt bis Sonntag",
-          "text": "In Berlin sind 2026 laut Tagesspiegel 15,95 Kilometer neue Radwege entstanden, nach 20,5 Kilometern im Vorjahr; das ist der niedrigste Wert seit 2022. Vorn liegt Treptow-Köpenick mit 3,7 Kilometern, in Reinickendorf kam kein neuer Radweg hinzu. Im Nahverkehr gilt bis Sonntag, 27. Dezember, tagsüber der Sonntagsfahrplan; die S-Bahn fährt auch in der Nacht zum Sonntag durch. Die Tram-Sperrungen in Mitte (M1 und 12) dauern bis 1. Februar. Für Montag erwartet der Deutsche Wetterdienst im Osten stürmische Böen.",
+          "title": "Radwege-Bilanz 2026: Nur 15,95 Kilometer neu gebaut, Reinickendorf ohne einen Meter – heute gilt noch der Sonntagsfahrplan",
+          "text": "In Berlin sind 2026 laut Tagesspiegel 15,95 Kilometer neue Radwege entstanden, nach 20,5 Kilometern im Vorjahr; das ist der niedrigste Wert seit 2022. Vorn liegt Treptow-Köpenick mit 3,7 Kilometern, in Reinickendorf kam kein neuer Radweg hinzu. Im Nahverkehr gilt heute, Sonntag, 27. Dezember, tagsüber noch der Sonntagsfahrplan; die S-Bahn fährt in der Nacht zum Sonntag durch. Die Tram-Sperrungen in Mitte (M1 und 12) dauern bis 1. Februar. Für Montag erwartet der Deutsche Wetterdienst im Osten stürmische Böen.",
           "source": "Tagesspiegel (Radwege-Bilanz), 26.12.",
           "url": "https://www.tagesspiegel.de/berlin/magere-radwege-bilanz-fur-2026-in-berlin-zum-abschied-von-schwarz-rot-geht-es-noch-mal-bergab-16432264.html"
         }
@@ -108,37 +108,37 @@
       "items": [
         {
           "tag": "Irak · Iran · USA",
-          "title": "Bagdad: Höchste Alarmstufe nach Warnung der Kataib Hisbollah – Miliz ruft zum Abzug von Bankguthaben auf",
-          "text": "Nach der Aufforderung der pro-iranischen Miliz Kataib Hisbollah, sich ab 18 Uhr Ortszeit (16 Uhr MEZ) mindestens 250 Meter von der US-Botschaft in Bagdad fernzuhalten, hat die irakische Regierung die höchste Alarmstufe ausgerufen und Einheiten rund um die Grüne Zone postiert. Die Miliz rief die Iraker laut Al Jazeera zudem auf, binnen drei Tagen ihr Geld von einer großen Bank mit Verbindungen zum Ministerpräsidenten abzuziehen. Auslöser sind Festnahmen von Milizmitgliedern, mit denen die Regierung bewaffnete Gruppen unter staatliche Kontrolle bringen will, und ein mutmaßlicher US-Angriff auf die Miliz. Irans Außenministerium forderte alle Seiten zu Zurückhaltung und Dialog auf, eine irakische Delegation führt Gespräche in Teheran. Der US-Gesandte Tom Barrack erklärte, „andere“ versuchten, den Irak zu destabilisieren.",
-          "source": "Al Jazeera (Liveblog, Stand 21:30 Uhr MEZ), 26.12.",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+          "title": "Bagdad: Kataib Hisbollah weist ihre Kämpfer an, vorerst nichts zu unternehmen – Irak in höchster Alarmbereitschaft",
+          "text": "Die pro-iranische Miliz Kataib Hisbollah hat ihre Kämpfer in der Nacht über Telegram angewiesen, bis zu weiteren Befehlen ihres Generalsekretärs Ahmad al-Hamidawi nichts zu unternehmen, aber volle Bereitschaft zu halten. Zuvor hatte sie Anwohner aufgefordert, sich von der US-Botschaft in Bagdad fernzuhalten; die irakische Regierung versetzte Armee und Sicherheitskräfte daraufhin in die höchste Alarmstufe. Die Miliz verlangte laut Al Jazeera außerdem, binnen drei Tagen Geld von einer Bank mit Verbindungen zu Ministerpräsident Ali al-Zaidi abzuziehen, und rief Beschäftigte von Firmen aus seinem Umfeld zur Kündigung auf. Al-Zaidi drängt die bewaffneten Gruppen, ihre Waffen an den Staat abzugeben. Irans Außenminister Abbas Araghtschi erklärte, Teheran bleibe dem Atomwaffensperrvertrag verpflichtet und nutze Kernenergie weiter ausschließlich friedlich.",
+          "source": "Al Jazeera (Liveblog: Anweisung an Kämpfer 01:15, Überblick 01:03 Uhr MEZ), 27.12.",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
         },
         {
           "tag": "Libanon · Israel · Gaza",
-          "title": "Israel meldet Luftangriff auf ranghohes Hisbollah-Mitglied bei Beirut – Fluggesellschaften streichen Flüge",
-          "text": "Die israelische Armee hat nach eigenen Angaben ein ranghohes Mitglied des militärischen Flügels der Hisbollah angegriffen, um eine „unmittelbare Bedrohung“ zu beseitigen; getroffen wurde laut Al Jazeera eine Wohnung in Dawhat El Hoss, rund fünf Kilometer vom Flughafen Beirut entfernt. Der israelische Sender Channel 14 berichtet, Ziel sei der Stabschef der Miliz gewesen; eine Bestätigung gibt es nicht. In Beirut blockieren Hisbollah-Anhänger nach zweitägiger Weihnachtspause wieder die Zufahrt zum Flughafen; Lufthansa, Swiss und Qatar Airways strichen Flüge dorthin. In Tel Aviv demonstrierten zum dritten Mal in Folge Tausende gegen die Regierung von Gadi Eisenkot, die Polizei verdoppelte ihre Kräfte laut Berichten auf 2.000. Im Gazastreifen wurden nach Angaben der palästinensischen Agentur Wafa seit dem Morgen zehn Menschen bei israelischen Angriffen getötet.",
-          "source": "Al Jazeera (Liveblog: Angriff bei Beirut 20:55/21:00, Flüge 19:45, Gaza 20:45 Uhr MEZ), 26.12.",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+          "title": "Israel meldet Tötung des Hisbollah-Stabschefs Bilal Abu Issa bei Beirut – Miliz bestätigt das bisher nicht",
+          "text": "Die israelische Armee hat nach eigenen Angaben den Stabschef der Hisbollah, Bilal Abu Issa, bei einem Luftangriff südlich von Beirut getötet; getroffen wurde ein Wohnhaus in Dawhat El Hoss. Die Hisbollah hat das bisher nicht bestätigt, am Samstagabend hatte ein israelischer Militärvertreter den Tod noch als unklar bezeichnet. Israel hatte bereits zwei Vorgänger getötet; beide Seiten werfen sich vor, die seit Juni geltende Waffenruhe zu brechen. In Beirut blockieren Hisbollah-Anhänger wieder die Zufahrt zum Flughafen, weil die Regierung einen Fall von Waffenschmuggel an das höchste Strafgericht verwiesen hat; Lufthansa, Swiss und Qatar Airways strichen Flüge. In Tel Aviv demonstrierten zum dritten Mal in Folge Tausende gegen die Regierung von Gadi Eisenkot. Im Gazastreifen wurden am Samstag laut Al Jazeera mindestens zehn Palästinenser bei israelischen Angriffen getötet, darunter ein zwölfjähriger Junge.",
+          "source": "Al Jazeera (Liveblog: Überblick, 01:03 Uhr MEZ), 27.12.",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
         },
         {
           "tag": "Ukraine · Russland",
-          "title": "Selenskyj erwartet russischen Großangriff vor Neujahr – vier Tote seit dem Ende der Feuerpause",
-          "text": "Präsident Wolodymyr Selenskyj rechnet nach Erkenntnissen des Militärgeheimdienstes HUR mit einem neuen russischen Großangriff mit Raketen, Marschflugkörpern und Drohnen, möglicherweise wenige Tage vor Neujahr; Putin habe eine längere Feuerpause abgelehnt. Seit dem Auslaufen der 48-stündigen Weihnachts-Feuerpause in der Nacht zum Samstag wurden in der Ukraine nach Behördenangaben mindestens vier Menschen getötet und 25 verletzt, das Energiesystem in Kiew und mehreren Regionen ist schwer beschädigt. Moskau meldete einen Drohnenangriff auf ein Rüstungsunternehmen in Tscherkassy, die Ukraine einen Angriff auf einen russischen Drohnen-Kommandoposten in der Region Cherson. Weitere Feuerpausen sind für den 31. Dezember/1. Januar und den 6./7. Januar vereinbart.",
-          "source": "ZDFheute (Newsticker: Selenskyj 19:09, gegenseitige Angriffe 17:20 Uhr), 26.12.",
+          "title": "Selenskyj erwartet russischen Großangriff vor Neujahr – russische Drohne stürzt in Ostpolen ab",
+          "text": "Präsident Wolodymyr Selenskyj rechnet nach Erkenntnissen des Militärgeheimdienstes HUR mit einem neuen russischen Großangriff mit Raketen, Marschflugkörpern und Drohnen, möglicherweise wenige Tage vor Neujahr; Putin habe eine längere Feuerpause abgelehnt. Seit dem Auslaufen der 48-stündigen Weihnachts-Feuerpause in der Nacht zum Samstag wurden in der Ukraine nach Behördenangaben mindestens vier Menschen getötet und 25 verletzt, das Energiesystem in Kiew und mehreren Regionen ist schwer beschädigt. In Polen ist nach Armeeangaben eine russische Drohne in den Luftraum eingedrungen, vermutlich unabsichtlich und abgelenkt durch ukrainische Störsender; die Trümmer wurden 13 Kilometer südlich von Hrubieszów gefunden, zuvor galt für Lublin Luftalarm. Weitere Feuerpausen sind für den 31. Dezember/1. Januar und den 6./7. Januar vereinbart.",
+          "source": "ZDFheute (Newsticker: Drohne in Polen 23:14, Selenskyj 19:09 Uhr), 26.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
           "tag": "Golf · Jemen · Saudi-Arabien",
-          "title": "Zwei Tote in Riad durch Trümmer eines Huthi-Marschflugkörpers – Katar, Kuwait und Golfrat verurteilen den Angriff",
-          "text": "In Riad sind nach saudischen Angaben zwei Frauen – eine Ägypterin und eine Syrerin – durch Trümmer eines abgefangenen Marschflugkörpers der Huthi getötet und 24 Menschen verletzt worden. Katar, Kuwait und der Golf-Kooperationsrat verurteilten den Angriff als Verletzung der saudischen Souveränität. Im jemenitischen Taiz wurden laut Regierungsarmee sieben Zivilisten bei einem Huthi-Drohnenangriff getötet und 60 verletzt; die Regierungstruppen meldeten am Abend Artillerie- und Drohnenangriffe auf Huthi-Stellungen in al-Dschauf und Marib. In der Straße von Hormus werden laut Al Jazeera fast täglich Explosionen an Schiffen gemeldet, die auf iranische Seeminen laufen. Brent schloss am Donnerstag bei 90,80 $; gehandelt wird wieder am Montag.",
-          "source": "ZDFheute (Newsticker: Huthi-Angriff auf Riad, 17:44 Uhr), 26.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "title": "Huthi-Medien melden Luftangriffe auf Sanaa – zwei Tote in Riad durch Trümmer eines Huthi-Marschflugkörpers",
+          "text": "In Riad sind nach saudischen Angaben zwei Frauen – eine Ägypterin und eine Syrerin – durch Trümmer eines abgefangenen Marschflugkörpers der Huthi getötet und 24 Menschen verletzt worden. Katar, Kuwait und der Golf-Kooperationsrat verurteilten den Angriff als Verletzung der saudischen Souveränität. Im jemenitischen Taiz wurden laut Regierungsarmee sieben Zivilisten bei einem Huthi-Drohnenangriff getötet und 60 verletzt. In der Nacht meldete der Huthi-Sender Al Masirah Luftangriffe der saudisch geführten Koalition auf den Präsidentenpalast und weitere Ziele in Sanaa; im Norden der Hauptstadt seien mindestens sieben Menschen verletzt worden, darunter drei Rettungskräfte. Eine unabhängige Bestätigung gibt es nicht. In der Straße von Hormus werden laut Al Jazeera fast täglich Explosionen an Schiffen gemeldet, die auf iranische Seeminen laufen. Brent schloss am Donnerstag bei 90,80 $; gehandelt wird wieder am Montag.",
+          "source": "Al Jazeera (Liveblog: Luftangriffe auf Sanaa, 01:30 Uhr MEZ), 27.12.",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
         },
         {
-          "tag": "Kurz gemeldet · Südsudan · Brasilien · Nigeria · Bangladesch · USA/China",
-          "title": "Kurz gemeldet: 15 Tote bei Hubschrauberabsturz im Südsudan – 14 Tote bei Brand in brasilianischem Altenheim – Massengedränge in Nigeria",
-          "text": "Im Südsudan sind beim Absturz eines Militärhubschraubers, der Verwundete nach Juba bringen sollte, 15 Menschen ums Leben gekommen; laut Armee explodierte die Maschine nach einer Notlandung und teilweisen Reparatur in der Luft. In Porto Belo im Süden Brasiliens starben bei einem Brand in einem Altenheim mindestens 14 Menschen. Im nigerianischen Bundesstaat Bauchi wurden bei einem Massengedränge rund 20 Frauen getötet, tags zuvor waren im Südosten des Landes 19 Menschen gestorben. In Bangladesch demonstrierten vor der für Montag erwarteten Rückkehr von Ex-Regierungschefin Sheikh Hasina tausende ihrer Anhänger. Im Chipstreit zwischen den USA und China endet am 1. Januar Trumps Frist für Unterschrift oder Veto zum Exportgesetz; die Zollpause wurde bis 10. Juli 2027 verlängert.",
-          "source": "ZDFheute (Newsticker: Südsudan 21:01, Brasilien 20:02, Nigeria 19:35, Bangladesch 16:33 Uhr), 26.12.",
+          "tag": "Kurz gemeldet · OSZE · Paraguay · Südsudan · Brasilien · Nigeria · Bangladesch · USA/China",
+          "title": "Kurz gemeldet: OSZE einigt sich auf Vorsitzstaaten bis 2030 – Tausende in Paraguay evakuiert – 15 Tote bei Hubschrauberabsturz im Südsudan",
+          "text": "Norwegen, Aserbaidschan, Österreich und Armenien sollen die OSZE von 2027 bis 2030 nacheinander führen; der Beschluss gilt laut dem Schweizer Vorsitz als angenommen, wenn binnen fünf Tagen kein Teilnehmerstaat widerspricht. In Paraguay werden wegen des steigenden Pegels des Río Paraguay die rund 7.500 Einwohner der Stadt Alberdi vorsorglich in Sicherheit gebracht. Im Südsudan kamen beim Absturz eines Militärhubschraubers, der Verwundete nach Juba bringen sollte, 15 Menschen ums Leben. In Porto Belo im Süden Brasiliens starben bei einem Brand in einem Altenheim mindestens 14 Menschen, im nigerianischen Bundesstaat Bauchi wurden bei einem Massengedränge rund 20 Frauen getötet. In Bangladesch wird für Montag die Rückkehr von Ex-Regierungschefin Sheikh Hasina erwartet. Im Chipstreit zwischen den USA und China endet am 1. Januar Trumps Frist für Unterschrift oder Veto zum Exportgesetz.",
+          "source": "ZDFheute (Newsticker: OSZE 23:39, Paraguay 22:33, Südsudan 21:01, Brasilien 20:02, Nigeria 19:35 Uhr), 26.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -149,19 +149,19 @@
       "items": [
         {
           "tag": "Markt · Kurse · Stimmung",
-          "title": "Bitcoin am Abend bei 49.400 $ – Sprung über 50.000 $ vom Freitag hat nicht gehalten",
-          "text": "Bitcoin notierte gegen 21:40 Uhr MEZ laut CoinGecko bei 49.404 $ (+0,2 % in 24 Stunden), Ether bei 1.579 $ (+0,3 %); am Nachmittag waren es 49.309 $ und 1.573 $. Das Tagestief lag gegen 5 Uhr MEZ bei 48.705 $ (Coinbase), am Freitag war der Kurs bis 50.681 $ gestiegen. Einen einzelnen Auslöser gibt es laut BBN Times nicht: Der Feiertagshandel ist dünn, und das offene Volumen der Bitcoin-Futures sank mit dem Rücksetzer um etwa 7 %. Auf Wochensicht liegt Bitcoin 4,7 % im Plus, im Dezember rund 17 % im Minus. Der Fear-and-Greed-Index steht bei 15 („extreme Angst“). Aus den US-Spot-Bitcoin-ETFs flossen im Dezember bisher rund 1,7 Mrd. $ ab, nach einem Rekordabfluss von 6,2 Mrd. $ im November.",
-          "source": "CoinGecko (Bitcoin-Kurs, ca. 21:40 Uhr MEZ), 26.12.",
+          "title": "Bitcoin in der Nacht bei 49.360 $ – Weihnachts-Tagesschluss lag 93 $ unter der Marke von 50.000 $",
+          "text": "Bitcoin notierte gegen 01:40 Uhr MEZ laut CoinGecko bei 49.358 $ (−1,0 % in 24 Stunden), Ether bei 1.580 $ (−0,5 %); am Samstagabend waren es 49.404 $ und 1.579 $. Den Freitag beendete Bitcoin auf Binance laut NewsBTC bei 49.907 $ und damit zum 16. Mal in Folge unter 50.000 $; am frühen Samstag fiel der Kurs binnen rund zwei Stunden von 50.106 auf 48.705 $, ohne dass es einen erkennbaren Auslöser gab. Die Käufe zum Briefkurs auf Binance lagen in den ersten 15 Stunden des Samstags 48 % unter dem Vortag. Auf Wochensicht liegt Bitcoin laut CoinGecko 4,3 % im Plus, seit Jahresbeginn nach einer Rechnung von FinanceFeeds 43,4 % im Minus (Ether −46,6 %, XRP −56,2 %, Solana −51,6 %). Der Fear-and-Greed-Index stand am Samstag bei 15 („extreme Angst“). Die US-Spot-Bitcoin-ETFs verbuchten an Heiligabend laut Farside 281,7 Mio. $ Zuflüsse, über die vier Handelstage der Woche netto 7,6 Mio. $.",
+          "source": "CoinGecko (Bitcoin-Kurs, ca. 01:40 Uhr MEZ), 27.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Kurs pendelt seit Tagen um 49.000 bis 50.000 $. Solange US-Börsen und ETFs geschlossen sind, fehlen größere Käufer und Verkäufer; Ausschläge im Feiertagshandel sind wenig aussagekräftig. Neue ETF-Flussdaten gibt es erst nach dem Börsenstart am Montag."
+          "impact": "Der Kurs pendelt weiter knapp unter 50.000 $, bei dünnem Feiertagshandel und nachlassenden Käufen. Solange US-Börsen und ETFs geschlossen sind, sind Ausschläge wenig aussagekräftig; neue ETF-Flussdaten gibt es erst nach dem Börsenstart am Montag."
         },
         {
           "tag": "Sicherheit · Börsen · Regulierung",
-          "title": "Coinbase-Diebstahl: Bybit soll rund 604.000 USDC eingefroren haben – Bericht über nordkoreanische Hacker bei Binance",
-          "text": "Nach dem bestätigten Diebstahl von Firmengeldern bei Coinbase am ersten Weihnachtstag soll die Börse Bybit laut Berichten 604.095 USDC eingefroren haben, die dem mutmaßlichen Angreifer zugeordnet werden; ein On-Chain-Ermittler hatte die Summe zuvor zu Einzahlungsadressen zentraler Börsen verfolgt. Coinbase spricht von einem kleinen Betrag und nennt keine Summe, die Analysefirma Lookonchain schätzt den Schaden auf rund 85,6 Mio. $; die Lücke ist laut Coinbase geschlossen, Kundengelder seien nicht betroffen. Das Wall Street Journal berichtet, nordkoreanische Hacker hätten Rechner von mindestens fünf Binance-Beschäftigten kompromittiert; Binance erklärt, es gebe keine damit verbundenen Verluste. US-Senator Richard Blumenthal verlangt von World Liberty Financial, dem Krypto-Unternehmen der Familie Trump, bis 4. Januar Unterlagen.",
-          "source": "Kriptofoni (Bybit friert USDC ein), 26.12.",
-          "url": "https://www.kriptofoni.com/en/coinbase-exploit-bybit-usdc-freeze/",
-          "impact": "Betroffen sind bei Coinbase nach Unternehmensangaben Firmen- und keine Kundengelder; die eingefrorene Summe ist gemessen am geschätzten Schaden klein. Für den Gesamtmarkt sind die Beträge gering, die Häufung der Vorfälle dürfte aber die Debatte über Sicherheit und Aufsicht großer Börsen beleben. Die Coinbase-Aktie wird erst am Montag wieder gehandelt."
+          "title": "Coinbase-Diebstahl: The Block beziffert den Schaden auf rund 86 Mio. $ – mehr als das operative Ergebnis des Vorquartals",
+          "text": "Coinbase-Sicherheitschef Jeff Lunglhofer zufolge nutzten Angreifer am Weihnachtsmorgen einen Fehler bei der Verarbeitung von Einzahlungen, um einen „kleinen Betrag“ an Firmengeldern zu stehlen; Kundengelder seien nicht betroffen, die Lücke sei geschlossen. Eine Summe nennt Coinbase nicht. Nach einer On-Chain-Auswertung von The Block zogen 43 Wallets rund 81,4 Mio. $ in USDC und etwa 5 Mio. $ in cbBTC ab, zusammen mehr als das operative Ergebnis von 61,7 Mio. $ im Vorquartal; der Großteil wurde in Ether und DAI getauscht und seither nicht bewegt. Die Sicherheitsfirma Salus gibt an, zusammen mit Bybit rund 604.000 USDC eingefroren zu haben, Bybit hat das nicht öffentlich bestätigt. Zwei der Wallets hatten laut einem On-Chain-Ermittler schon am 20. und 23. Dezember rund 150.000 und 400.000 $ abgezogen, möglicherweise als Probelauf. Das Wall Street Journal berichtet, nordkoreanische Hacker hätten Rechner von mindestens fünf Binance-Beschäftigten kompromittiert; Binance erklärt, es gebe keine damit verbundenen Verluste.",
+          "source": "The Block (On-Chain-Auswertung, 19:12 Uhr MEZ), 26.12.",
+          "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+          "impact": "Betroffen sind nach Unternehmensangaben Firmen- und keine Kundengelder; für den Gesamtmarkt ist der Betrag klein, für Coinbase gemessen am operativen Ergebnis aber spürbar. Die Häufung der Vorfälle dürfte die Debatte über Sicherheit und Aufsicht großer Börsen beleben. Die Coinbase-Aktie wird erst am Montag wieder gehandelt."
         },
         {
           "tag": "Makro · Wall Street · Fed · Dollar",

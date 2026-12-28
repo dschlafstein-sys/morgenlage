@@ -1,24 +1,24 @@
 {
   "date": "Montag, 28. Dezember 2026",
-  "stand": "06:50",
+  "stand": "11:44",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "48.270 $",
-      "change": "−1,9 % in 24 h (Stand 28.12., ca. 06:39 MEZ · CoinGecko (48.270,00 $) · 24-h-Spanne 48.217–50.285 $ · am 28.12. um 01:41 MEZ: 49.127 $ · 7-Tage-Spanne 44.547–50.633 $)",
+      "value": "48.299 $",
+      "change": "−2,9 % in 24 h (Stand 28.12., abgerufen ca. 11:40 MEZ · CoinGecko (48.299,35 $) · 24-h-Spanne 47.720–50.285 $ · Tief nach dem US-Angriff auf Kuba · am 28.12. um 06:39 MEZ: 48.270 $ · 7-Tage-Spanne 44.547–50.633 $)",
       "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.555 $",
-      "change": "−1,5 % in 24 h (Stand 28.12., ca. 06:39 MEZ · CoinGecko (1.554,74 $) · 24-h-Spanne 1.552–1.611 $ · am 28.12. um 01:41 MEZ: 1.574 $ · 7-Tage-Spanne 1.448–1.623 $)",
+      "value": "1.533 $",
+      "change": "−4,0 % in 24 h (Stand 28.12., ca. 10:09 MEZ · CoinGecko (1.532,79 $) · 24-h-Spanne 1.524–1.611 $ · am 28.12. um 06:39 MEZ: 1.555 $ · 7-Tage-Spanne 1.448–1.623 $)",
       "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "4,00–4,25 %",
-      "change": "+0,25 Punkte am 9.12. (Weitere Erhöhung im Januar laut CME FedWatch weitgehend eingepreist · Sitzungsprotokoll am 30.12., 20:00 MEZ · US-Rendite 10 Jahre 5,02 % zum Handelsschluss am 23.12. · EZB-Einlagensatz seit 17.12. bei 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
+      "change": "+0,25 Punkte am 9.12. (Weitere Erhöhung im Januar laut Marktpreisen zu 85 % erwartet · Sitzungsprotokoll am 30.12., 20:00 MEZ · US-Rendite 10 Jahre 5,02 % am 28.12. morgens · EZB-Einlagensatz seit 17.12. bei 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Deutschland und Berlin: In Leverkusen ist in der Nacht ein vierstöckiges Mehrfamilienhaus teilweise eingestürzt; die Stadt geht von elf Vermissten aus, eine Person wurde gerettet. Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Mrd. Euro genehmigt, ein Rekord. Laut IW-Umfrage erwarten 24 von 50 Verbänden 2027 mehr Produktion, aber nur fünf mehr Jobs. In Berlin halten laut Civey-Umfrage nur 17 Prozent privates Böllern für wichtig; die S-Bahn fährt bis Mittwoch nach Ferienfahrplan.",
-    "Welt: Irans Marine meldet drei brennende Tanker nach Minentreffern östlich der Straße von Hormus. Die nächtlichen Explosionen in Beirut gingen laut Hisbollah und libanesischen Sicherheitskreisen auf einen Brand in einer Schuhfabrik zurück, nicht auf einen Angriff. In Serbien hat Radomir Saičić die Präsidentenwahl gewonnen; Bangladeschs zum Tode verurteilte Ex-Regierungschefin Hasina wird heute im Land zurückerwartet.",
-    "Krypto und Märkte: Bitcoin fiel bis 6:39 Uhr MEZ auf 48.270 $ (−1,9 % in 24 Stunden), Ether auf 1.555 $ (−1,5 %). Asiens Börsen und die US-Futures geben nach, nachdem Trump das Gesetz für schärfere Chip-Exportkontrollen gegen China passieren lässt; Brent notiert kaum verändert bei 90,67 $. Die US-Börsen öffnen um 15:30 Uhr MEZ, am Mittwoch folgt das Fed-Protokoll."
+    "Deutschland und Berlin: Nach dem Hauseinsturz in Leverkusen ist ein Mensch tot geborgen worden; laut NRW-Innenminister Reul wurden vier Menschen gerettet, die Suche läuft weiter. Der US-Angriff auf Kuba löst in Berlin Kritik von SPD, Grünen, Linken und BSW aus, eine Stellungnahme der Bundesregierung lag am Vormittag nicht vor. Die Rüstungsexportgenehmigungen erreichen mit 20,71 Mrd. Euro einen Rekord. In Berlin gelten an Silvester drei Böllerverbotszonen: Alexanderplatz, Sonnenallee und Märkisches Viertel.",
+    "Welt: Die USA haben nach Angaben von Präsident Trump gegen 8 Uhr MEZ eine Militäreinrichtung und eine Marinewerft im Hafen von Havanna angegriffen; Trump plant nach eigenen Worten vorerst keine weiteren Schläge, droht Kuba aber für den Fall einer Reaktion. Angaben zu Opfern gibt es bisher nicht. Bangladeschs Ex-Regierungschefin Hasina wurde nach eigenen Worten an der Grenze abgewiesen. Russland meldet ukrainische Drohnenangriffe auf mehrere Regionen.",
+    "Krypto und Märkte: Bitcoin fiel nach dem Angriff auf Kuba bis auf rund 47.720 $ und stand zuletzt bei 48.299 $ (−2,9 % in 24 Stunden), Ether bei 1.533 $ (−4,0 %). Die Futures auf S&P 500 und Nasdaq 100 lagen am Morgen 0,6 und 1,2 Prozent im Minus, Gold gab rund 1 Prozent nach, der Dax hielt sich leicht im Plus. Die US-Börsen öffnen um 15:30 Uhr MEZ, am Mittwoch folgt das Fed-Protokoll."
   ],
   "sections": [
     {
@@ -40,31 +40,31 @@
       "items": [
         {
           "tag": "Nordrhein-Westfalen · Unglück",
-          "title": "Mehrfamilienhaus in Leverkusen teilweise eingestürzt – Stadt geht von elf Vermissten aus",
-          "text": "Im Leverkusener Stadtteil Alkenrath ist in der Nacht ein vierstöckiges Mehrfamilienhaus in der Maria-Terwiel-Straße teilweise eingestürzt; der Polizei wurde der Einsturz um 3:33 Uhr gemeldet, zuvor waren Explosionsgeräusche gehört worden. Nach Angaben der Stadt gelten elf Menschen als vermisst, eine Person wurde gerettet (Stand 6:13 Uhr). Zwei Nachbargebäude wurden geräumt, ein Feuer an der Unglücksstelle behinderte zunächst die Suche. Die Ursache ist noch nicht ermittelt.",
-          "source": "tagesschau.de/WDR (Hauseinsturz Leverkusen, Stand 6:15 Uhr), 28.12.",
-          "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+          "title": "Hauseinsturz in Leverkusen: Ein Todesopfer geborgen, vier Menschen laut Reul gerettet – Suche geht weiter",
+          "text": "Nach dem Teileinsturz eines vierstöckigen Mehrfamilienhauses im Leverkusener Stadtteil Alkenrath haben Einsatzkräfte am Vormittag einen Menschen tot aus den Trümmern geborgen; das bestätigte NRW-Innenminister Herbert Reul (CDU) vor Ort. Reul sprach von vier Geretteten, die Feuerwehr hatte am Morgen eine gerettete Person und elf Vermisste gemeldet. Wie viele Menschen im Haus waren, ist unklar: Die Stadt nannte 15 gemeldete Bewohner, von denen drei nicht vor Ort waren, Reul nannte zwölf Gemeldete. Der Notruf ging um 3:33 Uhr ein; die Ursache ist offen, ein Nachbar berichtete t-online von Gasgeruch um Weihnachten. Feuerwehr und THW suchen mit Bagger, Autokran, Spürhund und per Hand, zwei Nachbarhäuser sind geräumt.",
+          "source": "nordbayern.de/dpa (Hauseinsturz, Stand 10:10 Uhr), 28.12.",
+          "url": "https://www.nordbayern.de/schlagzeilen/wohnhaus-in-leverkusen-sturzt-ein-feuerwehr-findet-toten-und-sucht-nach-mindestens-elf-vermissten-polizei-1.15407843"
         },
         {
-          "tag": "Wirtschaft · Konjunktur · Arbeitsmarkt",
-          "title": "IW-Umfrage: 24 von 50 Verbänden erwarten 2027 mehr Produktion – aber nur fünf mehr Jobs",
-          "text": "In der Jahresend-Umfrage des Instituts der deutschen Wirtschaft rechnen 24 von 50 Branchenverbänden für 2027 mit höherer Produktion, neun mit einem Rückgang. Zusätzliche Stellen erwarten nur fünf Verbände, darunter Bauindustrie und Energiewirtschaft; die Zahl derer, die Stellenabbau erwarten, stieg von 22 auf 28, etwa in Autoindustrie, Chemie, Handel und Handwerk. Bei den Investitionen rechnen 7 von 48 Verbänden mit einem Plus, 16 mit einem Minus. IW-Direktor Michael Hüther sieht den Aufschwung auf wackligen Beinen, weil er oft an staatlichen Impulsen hänge. Am Sonntag hatte die DIHK gemeldet, dass mehr als jeder vierte Industriebetrieb Stellen streichen will.",
-          "source": "dpa via ZDFheute (IW-Verbandsumfrage, 1:39 Uhr), 28.12.",
-          "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html"
+          "tag": "Bundespolitik · Außenpolitik · Kuba",
+          "title": "US-Angriff auf Kuba: SPD, Grüne, Linke und BSW sprechen von Völkerrechtsbruch – CDU-Politiker Hardt hofft auf begrenzten Schlag",
+          "text": "Der außenpolitische Sprecher der SPD-Fraktion, Adis Ahmetović, nannte den US-Angriff auf Kuba einen eklatanten Bruch des Völkerrechts und forderte Bundesregierung und EU zu einer klaren Verurteilung auf. Auch die Grünen-Politikerinnen Katharina Dröge, Franziska Brantner und Sara Nanni sehen das Völkerrecht verletzt; Linken-Fraktionschef Sören Pellmann verlangte von Kanzler Friedrich Merz, mit den europäischen Partnern eine Eskalation zu verhindern, das BSW will den US-Geschäftsträger ins Auswärtige Amt einbestellen lassen. Der CDU-Außenpolitiker Jürgen Hardt nannte die Sorgen der USA ernst zu nehmen und äußerte die Hoffnung, dass der Schlag begrenzt bleibt. Eine offizielle Stellungnahme der Bundesregierung war in den ausgewerteten Liveblogs bis 11:14 Uhr nicht verzeichnet.",
+          "source": "taz (Liveblog Kuba, Stand 11:14 Uhr), 28.12.",
+          "url": "https://taz.de/-US-Angriff-auf-Kuba-/!6241155/"
         },
         {
-          "tag": "Bundespolitik · Rüstung · Außenpolitik",
-          "title": "Rüstungsexporte auf Rekordwert: Genehmigungen über 20,71 Milliarden Euro",
-          "text": "Die Bundesregierung hat 2026 bis zum 3. Dezember Rüstungsexporte im Wert von 20,71 Mrd. Euro genehmigt, rund 55 Prozent mehr als der bisherige Rekord von 13,4 Mrd. Euro aus dem Jahr 2024. Wichtigstes Empfängerland ist die Ukraine mit 6,23 Mrd. Euro, es folgen die USA (1,60 Mrd.), die Niederlande, Tschechien und Litauen; Israel liegt mit 976 Mio. Euro auf Platz sechs. Die vorläufigen Zahlen stammen aus einer Antwort des Wirtschaftsministeriums auf eine Anfrage des Linken-Abgeordneten Ulrich Thoden, der ein Ende aller Rüstungsexporte fordert. Außenminister Johann Wadephul (CDU) nennt den Anstieg folgerichtig.",
+          "tag": "Bundespolitik · Rüstung",
+          "title": "Rüstungsexporte auf Rekordwert von 20,71 Milliarden Euro – Wadephul verteidigt Lieferungen an Israel",
+          "text": "Die Bundesregierung hat 2026 bis zum 3. Dezember Rüstungsexporte im Wert von 20,71 Mrd. Euro genehmigt, rund 55 Prozent mehr als der bisherige Rekord von 13,4 Mrd. Euro aus dem Jahr 2024. Wichtigstes Empfängerland ist die Ukraine mit 6,23 Mrd. Euro vor den USA (1,60 Mrd.); Israel liegt mit 976 Mio. Euro auf Platz sechs. Außenminister Johann Wadephul (CDU) verteidigte am Vormittag die gestiegenen Exporte nach Israel und verwies auf den Nutzen israelischer Lieferungen an Deutschland, etwa bei der Luftverteidigung. Die Zahlen stammen aus einer Antwort des Wirtschaftsministeriums auf eine Anfrage des Linken-Abgeordneten Ulrich Thoden, der ein Ende aller Rüstungsexporte fordert.",
           "source": "dpa via Tagesspiegel (Rüstungsexporte, 5:02 Uhr), 28.12.",
           "url": "https://www.tagesspiegel.de/politik/dpa-waffenlieferungen-20-milliarden-deutsche-rustungsexporte-erreichen-rekordwert-16455421.html"
         },
         {
-          "tag": "Verbraucher · Energie · Spritpreise",
-          "title": "Grundversorgung zum Jahreswechsel: Strom knapp 2 Prozent günstiger, Gas knapp 9 Prozent teurer",
-          "text": "Laut einer Verivox-Auswertung für dpa sinkt der Strompreis in der Grundversorgung im Bundesschnitt um knapp 2 Prozent (bei 4.000 kWh von 1.597 auf 1.563 Euro), weil die Stromsteuersenkung die angekündigten Erhöhungen mehr als ausgleicht. Gas wird um knapp 9 Prozent teurer (bei 20.000 kWh von 2.699 auf 2.929 Euro); knapp zwei Drittel der Grundversorger heben die Preise an, unter anderem wegen höherer Beschaffungskosten infolge des Iran-Kriegs. Beim Tanken gilt vom 1. bis 5. Januar weder der auslaufende Tankrabatt noch der Spritpreisdeckel, der erst am 6. Januar verbindlich wird. Das Deutschlandticket kostet ab 1. Januar 66,80 statt 63 Euro.",
-          "source": "dpa via Tagesspiegel (Strom und Gas, 4:31 Uhr), 28.12.",
-          "url": "https://www.tagesspiegel.de/wirtschaft/dpa-grundversorgungs-tarife-strom-wird-gunstiger-gas-teurer-16455427.html"
+          "tag": "Wirtschaft · Konjunktur · Arbeitsmarkt",
+          "title": "IW-Umfrage: 24 von 50 Verbänden erwarten 2027 mehr Produktion, nur fünf mehr Jobs – Nahles fordert Bundeszuschuss",
+          "text": "In der Jahresend-Umfrage des Instituts der deutschen Wirtschaft rechnen 24 von 50 Branchenverbänden für 2027 mit höherer Produktion, neun mit einem Rückgang. Zusätzliche Stellen erwarten nur fünf Verbände, 28 rechnen mit Stellenabbau, etwa in Autoindustrie, Chemie, Handel und Handwerk; das IW hält den Standort weiter für zu teuer. Die Chefin der Bundesagentur für Arbeit, Andrea Nahles, meldet laut ZDFheute sinkende Ausgaben für die Grundsicherung, fordert aber einen Bundeszuschuss für die Arbeitslosenversicherung. Zum Jahreswechsel sinkt der Strompreis in der Grundversorgung laut Verivox im Schnitt um knapp 2 Prozent, Gas wird knapp 9 Prozent teurer.",
+          "source": "dpa via ZDFheute (IW-Verbandsumfrage), 28.12.",
+          "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html"
         }
       ]
     },
@@ -73,32 +73,32 @@
       "title": "Berlin",
       "items": [
         {
-          "tag": "Landespolitik · Silvester · Umfrage",
-          "title": "Umfrage: Nur 17 Prozent der Berliner ist privates Böllern wichtig – Zweifel an der Durchsetzbarkeit eines Verbots",
-          "text": "In einer Civey-Umfrage im Auftrag des Tagesspiegels nennen mehr als drei Viertel der Befragten die Tradition, an Silvester privat zu böllern, eher oder sehr unwichtig; wichtig ist sie 17 Prozent. 51 Prozent glauben allerdings nicht, dass sich die Mehrheit an ein Berliner Verbot halten würde, 38 Prozent sind zuversichtlich. Innensenatorin Iris Spranger (SPD) fordert eine Öffnungsklausel für die Länder, die Innenministerkonferenz hat das Thema Anfang Dezember erneut vertagt; der noch amtierende Regierende Bürgermeister Kai Wegner (CDU) ist für ein bundesweites Verkaufsverbot. Befragt wurden Anfang Dezember 1.000 Berlinerinnen und Berliner.",
-          "source": "Tagesspiegel (Civey-Umfrage, 5:00 Uhr), 28.12.",
-          "url": "https://www.tagesspiegel.de/berlin/debatte-um-verbot-von-privatem-feuerwerk-deutliche-mehrheit-der-berliner-legt-keinen-wert-aufs-bollern-16427642.html"
+          "tag": "Silvester · Polizei · Umfrage",
+          "title": "Drei Böllerverbotszonen an Silvester: Alexanderplatz, Sonnenallee und erstmals Märkisches Viertel",
+          "text": "Die Polizei richtet zum Jahreswechsel drei Verbotszonen ein, eine weniger als im Vorjahr: am Alexanderplatz in Mitte, in Teilen der Sonnenallee samt Nebenstraßen in Neukölln und neu in Teilen des Märkischen Viertels in Reinickendorf. Sie gelten vom 31. Dezember, 18 Uhr, bis 1. Januar, 6 Uhr; verboten sind dort Pyrotechnik, Waffen und Messer. Steinmetzkiez und Admiralbrücke sind nicht mehr dabei. In einer Civey-Umfrage für den Tagesspiegel nennen 77 Prozent der Berliner privates Böllern unwichtig, 17 Prozent wichtig; 51 Prozent bezweifeln aber, dass ein stadtweites Verbot befolgt würde. Innensenatorin Iris Spranger (SPD) fordert dafür eine Öffnungsklausel im Bundesrecht.",
+          "source": "t-online (Böllerverbotszonen, 5:56 Uhr), 28.12.",
+          "url": "https://berlin.t-online.de/region/berlin/id_101591594/silvester-2026-berlin-das-sind-die-boellerverbotszonen-.html"
         },
         {
           "tag": "Verkehr · BVG und S-Bahn · Wetter",
-          "title": "S-Bahn fährt heute bis Mittwoch nach Ferienfahrplan – VBB-Tickets werden im Schnitt 3,72 Prozent teurer",
+          "title": "S-Bahn fährt bis Mittwoch nach Ferienfahrplan – VBB-Tickets werden im Schnitt 3,72 Prozent teurer",
           "text": "Die S-Bahn fährt laut Verkehrsinformationszentrale vom 28. bis 30. Dezember nach Ferienfahrplan; an Silvester gilt bis etwa 21 Uhr der Samstagsfahrplan, danach fahren die meisten Linien die Nacht durch im 20-Minuten-Takt, die Ringbahn alle zehn Minuten. Der Verkehrsverbund Berlin-Brandenburg erhöht die Fahrpreise im kommenden Jahr im Schnitt um 3,72 Prozent; die Tram-Sperrungen in Mitte (M1 und 12) dauern bis 1. Februar. Für den heutigen Montag erwartet der Deutsche Wetterdienst Schauer und teils frischen Wind bei 7 bis 9 Grad.",
           "source": "VIZ Berlin (Fahrplan S-Bahn und BVG zum Jahreswechsel), abgerufen 28.12.",
           "url": "https://viz.berlin.de/aktuelle-meldungen/fahrplan-weihnachten/"
         },
         {
-          "tag": "Landespolitik · Wohnen · Regierungsbildung",
-          "title": "Vonovia-Chef will nicht mehr mit der Berliner Linken sprechen – Koalitionsgespräche in der Schlussphase",
-          "text": "Vonovia-Chef Luka Mucic sieht nach dem im Oktober geplatzten Treffen keinen Sinn in weiteren Gesprächen mit der Berliner Linken über die Wohnungspolitik; für eine „politische Inszenierung“ stehe er nicht zur Verfügung. Statt der von der Linken verfolgten Vergesellschaftung großer Wohnungsunternehmen brauche Berlin neue, bezahlbare Wohnungen und verlässliche Regeln für Investitionen. Linke, Grüne und SPD wollen ihre Koalitionsverhandlungen bis Anfang Januar abschließen und den Vertrag am 4. Januar vorstellen; offen sind vor allem Haushaltsfragen. Gesetzt ist bisher nur Elif Eralp (Linke) als Regierende Bürgermeisterin.",
-          "source": "dpa via Tagesspiegel (Vonovia), 27.12.",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-vonovia-chef-will-nicht-mehr-mit-berliner-linke-sprechen-16454744.html"
+          "tag": "Landespolitik · Regierungsbildung · Wohnen",
+          "title": "Rot-Grün-Rot in der Schlussphase: Haushalt bleibt größte Hürde – Eralp stellt höhere Steuern oder Gebühren in Aussicht",
+          "text": "Linke, Grüne und SPD wollen ihre Koalitionsverhandlungen nach den Feiertagen abschließen und den Vertrag am 4. Januar vorstellen; beim Haushalt steht eine Einigung noch aus. Die designierte Regierende Bürgermeisterin Elif Eralp (Linke) kündigte an, dass Steuern oder Gebühren steigen müssten, ohne eine konkrete Abgabe zu nennen, und will auch bei den Ausgaben ansetzen, nicht aber bei der Sicherheit. Nach den Mitgliederbefragungen der drei Parteien soll das Abgeordnetenhaus voraussichtlich am 21. Januar wählen. Vonovia-Chef Luka Mucic lehnt weitere Gespräche mit der Berliner Linken über die Wohnungspolitik ab.",
+          "source": "dpa via Tagesspiegel (Eralp, Haushalt), 25.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-elif-eralp-kundigt-steuererhohungen-in-berlin-an-16452046.html"
         },
         {
           "tag": "Polizei · Feuerwehr · Gesundheit",
-          "title": "Feuerwehr rettet zwei Menschen aus der Spree, Schuss auf Wohnungstür in Zehlendorf – Keuchhusten-Fälle mehr als verdreifacht",
-          "text": "An der Schillingbrücke in Friedrichshain rettete die Feuerwehr am Sonntag zwei Menschen aus der Spree, beide kamen ins Krankenhaus; wie sie ins Wasser gerieten, ist unklar. In Zehlendorf wurde in der Nacht zu Sonntag auf eine Wohnungstür geschossen, die Bewohner blieben unverletzt; in Lichtenberg griff am Samstagabend eine Gruppe zwei Männer mit Reizstoff an, ein 30-Jähriger wurde mit einem Messer verletzt. Seit Sonntag, 13 Uhr, hat die Polizei keine neuen Meldungen veröffentlicht. Bis zum 16. Dezember wurden in Berlin 378 Keuchhusten-Fälle gemeldet, mehr als dreimal so viele wie im Schnitt der vergangenen fünf Jahre (115).",
-          "source": "rbb24 (Rettung aus der Spree), 27.12.",
-          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-friedrichshain-spree-schillingbruecke-rettung-feuerwehr.html"
+          "title": "Explosion in Hausflur in Gropiusstadt, Rettung aus der Spree, Schuss auf Wohnungstür in Zehlendorf",
+          "text": "In einem Wohnhaus an der Johannisthaler Chaussee in Gropiusstadt explodierte am Samstagabend gegen 20:20 Uhr mutmaßlich ein Feuerwerkskörper im Hausflur; zwei Fensterscheiben gingen zu Bruch, verletzt wurde niemand, das Landeskriminalamt ermittelt wegen eines Verstoßes gegen das Sprengstoffgesetz. An der Schillingbrücke in Friedrichshain rettete die Feuerwehr am Sonntag zwei Menschen aus der Spree. In Zehlendorf wurde in der Nacht zu Sonntag auf eine Wohnungstür geschossen, die Bewohner blieben unverletzt. Neue Berliner Polizeimeldungen vom Montag wurden bei der Recherche bis zum späten Vormittag nicht gefunden. Bis zum 16. Dezember wurden in Berlin 378 Keuchhusten-Fälle gemeldet, mehr als dreimal so viele wie im Fünfjahresschnitt (115).",
+          "source": "t-online (Explosion Gropiusstadt), 27.12.",
+          "url": "https://berlin.t-online.de/region/berlin/id_101593664/berlin-gropiusstadt-explosion-zerstoert-fensterscheiben-polizei-ermittelt.html"
         }
       ]
     },
@@ -107,39 +107,39 @@
       "title": "Welt",
       "items": [
         {
-          "tag": "Golf · Iran · USA · Jemen · Öl",
-          "title": "Irans Marine meldet drei brennende Tanker nach Minentreffern bei Hormus – Ölpreis kaum verändert",
-          "text": "Irans Marine erklärte am Morgen über Staatsmedien, drei Tanker seien trotz Warnungen mit abgeschalteten Ortungssystemen in ein Sperrgebiet östlich der Straße von Hormus eingefahren, auf Seeminen gelaufen und in Brand geraten. Am späten Sonntagabend hatte die britische Behörde UKMTO einen Geschosstreffer auf einen Tanker nordöstlich von Khasab (Oman) gemeldet, Iran den Abschuss einer US-Drohne; US-Präsident Trump warnte laut Fox News, Teheran überreize sein Blatt. Der Ölpreis reagierte am Morgen kaum: Brent lag laut Al Jazeera bei 90,67 $ (−0,14 %), WTI bei 81,05 $ (+0,15 %), gestützt von Berichten über US-Bemühungen um direkte Gespräche. Die saudisch geführte Koalition bestreitet, den Präsidentenpalast in Sanaa bombardiert zu haben; die Huthi melden mindestens sieben Verletzte bei Angriffen auf ein Kraftwerk und ein Lager.",
-          "source": "Al Jazeera (Liveblog 28.12.: Tanker 5:45, Ölpreis 6:30, Koalition 2:00 Uhr MEZ), 28.12.",
+          "tag": "USA · Kuba · Militärschlag",
+          "title": "USA greifen Kuba an: Trump meldet Zerstörung von Militäranlage und Marinewerft im Hafen von Havanna",
+          "text": "US-Präsident Trump hat am Morgen einen „Präzisionsschlag“ auf Kuba bekannt gegeben: Im Hafen von Havanna seien eine Militäreinrichtung und eine Marinewerft zerstört worden, in denen Angriffsdrohnen gebaut und getestet worden seien. Laut CBS News begann der Angriff gegen 8 Uhr MEZ (2 Uhr Ortszeit); Verteidigungsminister Hegseth zufolge flogen ihn F-35-Kampfjets, Bodentruppen waren laut Trump nicht beteiligt. Trump sagte dem Wall Street Journal, weitere Angriffe seien vorerst nicht geplant, drohte aber mit einem deutlich stärkeren Schlag, falls Kuba reagiert. Kubas Kommunikationsministerium sprach von einem Verstoß gegen das Völkerrecht; eine ausführliche Stellungnahme von Präsident Díaz-Canel lag zunächst nicht vor. Angaben zu Opfern gibt es nicht, die Schäden sind nicht unabhängig bestätigt; Havanna war laut einem Guardian-Korrespondenten weitgehend ruhig. Russland sprach von „unverhohlener Aggression“, Iran und Spaniens Gesundheitsministerin verurteilten den Angriff; die US-Luftfahrtbehörde sperrte den kubanischen Luftraum für US-Airlines bis Montagnachmittag Ortszeit.",
+          "source": "taz (Liveblog, Stand 11:14 Uhr), 28.12.",
+          "url": "https://taz.de/-US-Angriff-auf-Kuba-/!6241155/"
+        },
+        {
+          "tag": "Golf · Iran · Öl",
+          "title": "Irans Marine meldet drei brennende Tanker nach Minentreffern bei Hormus – Teheran plant knapp 13 Prozent des Haushalts für Verteidigung",
+          "text": "Irans Marine erklärte am Morgen über Staatsmedien, drei Tanker seien trotz Warnungen mit abgeschalteten Ortungssystemen in ein Sperrgebiet östlich der Straße von Hormus eingefahren, auf Seeminen gelaufen und in Brand geraten. Am späten Sonntagabend hatte die britische Behörde UKMTO einen Geschosstreffer auf einen Tanker nordöstlich von Khasab (Oman) gemeldet, Iran den Abschuss einer US-Drohne. Teheran legte laut Al Jazeera einen Haushalt von rund 38 Mrd. $ vor, von dem knapp 13 Prozent in die Verteidigung fließen sollen. Brent notierte am Morgen laut Bloomberg bei 91,11 $ (+0,3 %); andere Quellen nannten zeitweise Kurse zwischen 88 und 89 $.",
+          "source": "Al Jazeera (Liveblog Iran-Krieg), 28.12.",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
         },
         {
-          "tag": "Libanon · Israel · Gaza",
-          "title": "Explosionen in Beirut: Brand in Schuhfabrik statt Angriff – keine Toten gemeldet",
-          "text": "Die drei Explosionen in der Nacht im Viertel Madi in Beiruts südlichen Vororten gingen nach Angaben des Hisbollah-Abgeordneten Ibrahim al-Mussawi auf ein Feuer in einer Schuhfabrik zurück, bei dem Chemikalien reagierten. Israels Armee erklärte, sie habe Beirut in der Nacht nicht angegriffen; libanesische Sicherheitskreise fanden laut Al Jazeera keine Spuren von Raketen oder Sprengstoff. Tote gab es demnach nicht, mehrere Menschen wurden wegen Rauchs behandelt, Autos und Wohnhäuser wurden beschädigt; viele Bewohner hatten das Gebiet zunächst verlassen. Bei Protesten von Hisbollah-Anhängern wurden am Sonntagabend acht Polizisten verletzt. Im Gazastreifen wurden am Sonntag laut Al Jazeera mindestens fünf Palästinenser durch israelischen Beschuss getötet, darunter Kinder.",
-          "source": "APA/AFP/dpa via Salzburger Nachrichten (Beirut, 3:56 Uhr), 28.12.",
-          "url": "https://www.sn.at/politik/weltpolitik/explosionen-in-beirut-offenbar-durch-feuer-in-fabrik-art-691334"
-        },
-        {
-          "tag": "Serbien · Präsidentenwahl",
-          "title": "Serbien: Saičić gewinnt Präsidentenwahl klar – Vučić stellt Legitimität wegen niedriger Beteiligung infrage",
-          "text": "Der von der Studentenliste nominierte Chemieprofessor Radomir Saičić hat die Präsidentenwahl in der ersten Runde gewonnen; nach Auszählung von 56 Prozent der Wahllokale lag er laut Wahlkommission bei 82,87 Prozent. Gegen ihn traten Noch-Innenminister Ivica Dačić und der Unternehmer Bogoljub Karić an, die Partei SNS von Ex-Präsident Aleksandar Vučić hatte keinen Kandidaten aufgestellt. Die Wahlbeteiligung lag bei gut einem Drittel nach mehr als 69 Prozent bei der Parlamentswahl im Oktober; Vučić nannte die Wahl rechtmäßig, über ihre Legitimität solle sich aber jeder selbst ein Urteil bilden. Das Präsidentenamt ist in Serbien eher protokollarisch.",
-          "source": "tagesschau.de (Wahlsieg Saičić, 3:05 Uhr), 28.12.",
-          "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html"
-        },
-        {
           "tag": "Ukraine · Russland",
-          "title": "Mindestens zwölf Tote bei russischen Angriffen am Sonntag – Kiew rechnet vor der Feuerpause mit Großangriff",
-          "text": "Bei russischen Angriffen sind in der Ukraine am Sonntag nach Behördenangaben mindestens zwölf Menschen getötet worden, darunter je vier in den Regionen Donezk und Charkiw. In Kiew trafen Drohnen am Nachmittag Wohnhäuser und eine Tankstelle; Bürgermeister Klitschko meldete einen Toten und sechs Verletzte. Die Ukraine traf nach Angaben von Präsident Selenskyj mit der selbst entwickelten ballistischen Rakete FP-7 eine Rüstungsfabrik im russischen Gebiet Brjansk; überprüfbar sind die Angaben beider Seiten nicht. Neue Meldungen aus der Nacht lagen bis zum Morgen nicht vor. Die tagesschau nennt den 31. Dezember und 1. Januar als Termine der nächsten Feuerpause, der Kyiv Independent den 30. Dezember als Beginn.",
-          "source": "tagesschau.de (Angriffe, Stand 20:19 Uhr), 27.12.",
-          "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
+          "title": "Russland meldet ukrainische Drohnenangriffe auf mehrere Regionen – nächste Feuerpause für 31. Dezember geplant",
+          "text": "Russische Behörden meldeten am Morgen Schäden nach ukrainischen Drohnenangriffen: In Smolensk wurde ein Industrieobjekt beschädigt, in Rostow am Don gab es laut Gouverneur mehrere Brände und mindestens sechs Verletzte, in Newinnomyssk im Gebiet Stawropol drei Verletzte. Unabhängig überprüfbar ist das nicht. Auf Kiew gab es Berichten zufolge am Montag erneut Drohnenangriffe, der Netzbetreiber ordnete Notabschaltungen an; Tote oder Verletzte wurden zunächst nicht gemeldet. Am Sonntag waren bei russischen Angriffen nach ukrainischen Angaben mindestens zwölf Menschen getötet worden. Moskau wirft Kiew Verstöße gegen die Weihnachtswaffenruhe vor, will die nächste Feuerpause am 31. Dezember und 1. Januar aber einhalten; Außenminister Lawrow lehnt einen dauerhaften Waffenstillstand ab.",
+          "source": "dpa-AFX via ariva.de (russische Angaben, 7:33 Uhr), 28.12.",
+          "url": "https://www.ariva.de/news/russland-meldet-zahlreiche-ukrainische-angriffe-12252398"
         },
         {
-          "tag": "Kurz gemeldet · Bangladesch · USA · China · Kuba · Griechenland",
-          "title": "Kurz gemeldet: Ausschreitungen vor Hasinas Rückkehr nach Bangladesch – Trump lässt Chip-Gesetz gegen China passieren",
-          "text": "Bangladeschs frühere Regierungschefin Sheikh Hasina (79) ist laut Nachrichtenagenturen auf dem Weg aus dem indischen Exil in ihre Heimat, wo sie in Abwesenheit zum Tode verurteilt wurde und laut Staatsanwaltschaft mit sofortiger Festnahme rechnen muss; bei Demonstrationen ihrer Anhänger wurde laut AFP ein Polizist getötet. US-Präsident Trump will das Gesetz für schärfere Exportkontrollen bei KI-Chips gegen China nicht unterzeichnen, aber auch kein Veto einlegen, sodass es ohne seine Unterschrift in Kraft treten kann. Demokraten und einige Republikaner im Kongress halten ein militärisches Vorgehen gegen Kuba ohne Zustimmung des Parlaments für illegal, der Staatenbund Caricom bietet Vermittlung an. Trump kündigte zudem ein Verbot von Geldsendungen nach Somalia an. Südlich von Kreta starben bei einem Bootsunglück drei Menschen, 45 wurden gerettet.",
-          "source": "tagesschau.de (Hasina, 5:54 Uhr), 28.12.",
-          "url": "https://www.tagesschau.de/ausland/bangladesch-hasina-rueckkehr-102.html"
+          "tag": "Bangladesch · Indien",
+          "title": "Bangladesch: Ex-Regierungschefin Hasina nach eigenen Angaben an der Grenze abgewiesen",
+          "text": "Die in Abwesenheit zum Tode verurteilte frühere Regierungschefin Sheikh Hasina sagte am Montag am indisch-bangladeschischen Grenzübergang Petrapole vor Journalisten, ihr sei die Einreise verweigert worden; die Behörden hätten den Übergang verriegelt und mit Lastwagen und Containern blockiert. Es war ihr erster öffentlicher Auftritt seit mehr als zwei Jahren. Hasina fordert die Aufhebung des Verbots ihrer Awami-Liga und die Freilassung politischer Gefangener; die Regierung in Dhaka hatte angekündigt, sie bei einer Rückkehr sofort festzunehmen. Bei Protesten ihrer Anhänger war zuvor laut Agenturberichten ein Polizist getötet worden.",
+          "source": "APA via Salzburger Nachrichten (Petrapole, 9:42 Uhr), 28.12.",
+          "url": "https://www.sn.at/politik/weltpolitik/ex-ministerpraesidentin-will-nach-bangladesch-zurueckkehren-art-691320"
+        },
+        {
+          "tag": "Kurz gemeldet · Libanon · Serbien · Japan · Israel · USA",
+          "title": "Kurz gemeldet: Fabrikbrand statt Angriff in Beirut – Saičić gewinnt in Serbien – Japan vollstreckt zwei Todesurteile",
+          "text": "Die nächtlichen Explosionen in Beirut gingen laut einem Hisbollah-Abgeordneten auf einen Fabrikbrand und chemische Reaktionen zurück; verletzt wurde demnach niemand. In Serbien hat der von der Studentenliste nominierte Radomir Saičić die Präsidentenwahl in der ersten Runde klar gewonnen. In Japan wurden zwei Todesurteile vollstreckt, darunter gegen den Täter des Amoklaufs in einem Behindertenheim vor zehn Jahren. Israels Ministerpräsident Eisenkot lässt eine Arbeitsgruppe zu den Ausschreitungen bei Protesten in Tel Aviv einsetzen. US-Präsident Trump lässt das Gesetz für schärfere Exportkontrollen bei KI-Chips gegen China ohne Unterschrift in Kraft treten; Kanada rät von nicht notwendigen Reisen nach Kuba ab.",
+          "source": "ZDFheute (Newsticker: Beirut 10:11, Japan 8:31, Israel 10:43, Kanada 7:22 Uhr), 28.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
     },
@@ -148,41 +148,41 @@
       "title": "Krypto & Finanzen",
       "items": [
         {
-          "tag": "Markt · Kurse · Stimmung",
-          "title": "Bitcoin rutscht auf 48.270 $ – rund 4 Prozent unter dem Weihnachtshoch, Ether bei 1.555 $",
-          "text": "Bitcoin notierte gegen 6:39 Uhr MEZ laut CoinGecko bei 48.270 $ (−1,9 % in 24 Stunden) und damit nahe dem Tagestief von 48.217 $; Ether stand bei 1.555 $ (−1,5 %). Um 1:41 Uhr waren es noch 49.127 $ und 1.574 $. Laut Cointelegraph liegt Bitcoin rund 4 Prozent unter dem Hoch vom ersten Weihnachtstag (50.681 $ auf Coinbase) und unter dem sogenannten Realized Price von etwa 49.490 $; in sieben der vergangenen zehn Jahre fiel der Kurs zwischen Weihnachten und Silvester, im Median um 2 Prozent. Der Fear-and-Greed-Index sank laut KuCoin von 15 auf 13 („extreme Angst“), die Handelsvolumina von Bitcoin und Ether gingen am Sonntag um etwa 40 Prozent zurück.",
-          "source": "CoinGecko (Bitcoin-Kurs, ca. 6:39 Uhr MEZ), 28.12.",
+          "tag": "Markt · Kurse · Geopolitik",
+          "title": "Bitcoin fällt nach US-Angriff auf Kuba zeitweise unter 48.000 $ – Ether verliert 4 Prozent",
+          "text": "Nach Trumps Bestätigung des Angriffs auf Kuba rutschte Bitcoin binnen Minuten von rund 48.450 $ auf etwa 47.800 $; CoinDesk nannte um 8:46 Uhr MEZ 47.720 $, 3 Prozent weniger als um Mitternacht UTC. Zuletzt zeigte CoinGecko 48.299 $ (−2,9 % in 24 Stunden, Tagesspanne 47.720–50.285 $), Ether stand bei 1.533 $ (−4,0 %). Am Sonntag hatte Bitcoin noch über 50.000 $ notiert. Coinglass zählte am Morgen Liquidationen von rund 104 Mio. $ in 24 Stunden, überwiegend Long-Positionen. Gold gab ebenfalls nach, um rund 1 Prozent auf etwa 3.598 $ je Unze.",
+          "source": "CoinGecko (Bitcoin-Kurs, abgerufen ca. 11:40 Uhr MEZ), 28.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Rückgang setzt das Muster der vergangenen Tage fort: Anläufe über 50.000 $ hielten nicht. Bei dünnem Feiertagshandel sind Ausschläge wenig aussagekräftig; mehr Orientierung gibt der Handelsstart an den US-Börsen heute um 15:30 Uhr MEZ."
+          "impact": "Bitcoin reagierte auf die Eskalation wie eine Risikoanlage und nicht wie ein sicherer Hafen, erholte sich aber rasch über 48.000 $. Bei dünnem Feiertagshandel fallen solche Ausschläge stärker aus; mehr Orientierung gibt der US-Handelsstart um 15:30 Uhr MEZ."
         },
         {
-          "tag": "Makro · Tech · Asien · Öl",
-          "title": "Chip-Exportkontrollen belasten Tech-Werte: Asiens Börsen und US-Futures im Minus",
-          "text": "Nachdem US-Präsident Trump angekündigt hat, das Gesetz für schärfere Chip-Exportkontrollen gegen China ohne Unterschrift in Kraft treten zu lassen, gab der MSCI-Index für Asien-Pazifik laut CoinDesk um 0,5 Prozent nach, Südkoreas Kospi um 1 Prozent. Die Futures auf den S&P 500 lagen 0,3 Prozent, die auf den Nasdaq 100 0,6 Prozent im Minus, US-Staatsanleihen waren gefragt. Laut KuCoin könnte das Gesetz am 2. Januar automatisch wirksam werden. Brent notierte am Morgen trotz neuer Vorfälle bei Hormus kaum verändert bei 90,67 $. Laut CME FedWatch ist eine Zinserhöhung der Fed am 27. Januar weiterhin weitgehend eingepreist. Heute stehen in den USA die Großhandelslagerbestände (14:30 Uhr MEZ) und der Dallas-Fed-Index (16:30 Uhr) an; die Börsen in London und Sydney bleiben wegen eines Feiertags geschlossen.",
-          "source": "CoinDesk via cryptonews.net (Chip-Gesetz, Asien, Futures, 5:23 Uhr MEZ), 28.12.",
-          "url": "https://cryptonews.net/news/bitcoin/33953971",
-          "impact": "Bitcoin fällt derzeit gemeinsam mit Chip- und Tech-Werten, die Bewegung ist also Teil einer breiteren Zurückhaltung bei Risikoanlagen. Ob sie sich fortsetzt, entscheidet sich am Nasdaq-Handelsstart; der stabile Ölpreis nimmt vorerst etwas Druck von der Inflationsseite."
+          "tag": "Makro · Börsen · Öl · Dollar",
+          "title": "US-Futures im Minus, Dollar fester, Dax leicht im Plus – Zinserhöhung der Fed im Januar zu 85 Prozent eingepreist",
+          "text": "Nach dem Angriff lagen die Futures auf den S&P 500 laut Bloomberg gegen 8:20 Uhr MEZ 0,6 Prozent, die auf den Nasdaq 100 1,2 Prozent im Minus; der Dollar-Index stieg um bis zu 0,3 Prozent, der Euro fiel auf 1,0680 $, die Rendite zehnjähriger US-Anleihen lag bei 5,02 Prozent. Brent verteuerte sich leicht auf 91,11 $. Der Dax notierte am Vormittag rund 0,3 Prozent höher bei etwa 26.380 Punkten, Rüstungswerte wie Rheinmetall legten knapp 3 Prozent zu; London bleibt wegen eines Feiertags geschlossen. Zusätzlich belastet das Chip-Exportgesetz gegen China Tech-Werte. Eine Zinserhöhung der Fed im Januar ist laut dem Analysten Phyrex Ni zu 85 Prozent eingepreist.",
+          "source": "Bloomberg via compound.ie (Futures, Dollar, Öl, Gold), 28.12.",
+          "url": "https://compound.ie/news/us-strike-cuba-markets-oil-dollar-gold/",
+          "impact": "Fallende Nasdaq-Futures und ein festerer Dollar sind kurzfristig Gegenwind für Bitcoin und Ether. Dass der Ölpreis nur leicht steigt, begrenzt vorerst den Druck von der Inflationsseite; entscheidend wird, ob es bei dem einen Schlag bleibt und wie die Wall Street eröffnet."
         },
         {
           "tag": "ETF-Flüsse · Liquidität",
-          "title": "Bitcoin-ETFs: 7,4 Mio. $ Wochenzufluss nach 902 Mio. $ Abfluss – Markttiefe im Dezember um 29 Prozent gesunken",
-          "text": "Die US-Spot-Bitcoin-ETFs verbuchten in der verkürzten Weihnachtswoche netto 7,4 Mio. $ Zuflüsse nach Abflüssen von 902,3 Mio. $ in der Vorwoche; im Dezember summieren sich die Abflüsse bisher auf 1,7 Mrd. $, im Gesamtjahr laut The Block auf rund 7,54 Mrd. $. Der Zcash-Fonds von Grayscale kam auf 20,5 Mio. $ Zufluss. Laut KuCoin ist der Coinbase-Premium-Index seit 95 Tagen negativ, und die Orderbuchtiefe von Bitcoin innerhalb von 1 Prozent um den Kurs ist im Dezember nach Kaiko-Daten um etwa 29 Prozent gesunken. Neue Flussdaten gibt es erst nach dem heutigen US-Handel.",
+          "title": "Bitcoin-ETFs: 281,7 Mio. $ Zufluss an Heiligabend, Wochenbilanz nur 7,4 Mio. $ – neue Daten nach US-Handelsschluss",
+          "text": "Die US-Spot-Bitcoin-ETFs verbuchten am 24. Dezember Zuflüsse von rund 281,7 Mio. $; über die verkürzte Weihnachtswoche blieb netto nur ein Plus von 7,4 Mio. $ nach Abflüssen von 902,3 Mio. $ in der Vorwoche. Im Dezember summieren sich die Abflüsse auf 1,7 Mrd. $, im Gesamtjahr laut The Block auf rund 7,54 Mrd. $. Laut KuCoin ist der Coinbase-Premium-Index seit 95 Tagen negativ, und die Orderbuchtiefe von Bitcoin ist im Dezember nach Kaiko-Daten um etwa 29 Prozent gesunken. Die ersten Flussdaten seit Heiligabend gibt es nach dem heutigen US-Handel.",
           "source": "The Block (ETF-Wochenbilanz), 27.12.",
           "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-          "impact": "Der kleine Wochenzufluss ändert an der klar negativen Jahresbilanz der Fonds nichts. Die geringe Markttiefe bedeutet, dass schon mittelgroße Orders den Kurs stärker bewegen als üblich; die ersten ETF-Daten nach der Feiertagspause zeigen, ob institutionelle Käufer zurückkehren."
+          "impact": "Die heutigen ETF-Daten zeigen erstmals, wie institutionelle Anleger auf den Kuba-Angriff und den Kursrutsch reagieren. Die geringe Markttiefe bedeutet, dass schon mittelgroße Orders den Kurs stärker bewegen als üblich."
         },
         {
-          "tag": "Sicherheit · Regulierung · Mining",
-          "title": "Coinbase-Diebstahl: rund 86 Mio. $ Schaden, 604.000 USDC eingefroren – SEC und Kongress mit neuen Krypto-Vorhaben",
-          "text": "Beim Angriff auf Coinbase am Weihnachtsmorgen flossen laut On-Chain-Auswertung rund 81,4 Mio. $ in USDC und etwa 5 Mio. $ in cbBTC über 43 Wallets ab; Salus und Bybit haben laut KuCoin etwa 604.000 USDC eingefroren. Coinbase zufolge ist die Lücke geschlossen, Kundengelder seien nicht betroffen. Die US-Börsenaufsicht SEC treibt laut KuCoin drei Reformen voran, die Aktien- und Blockchain-Märkte verbinden sollen; der Abgeordnete Tom Emmer will ein Gesetz neu einbringen, das Anbieter ohne Verwahrung von Kundengeldern von den Regeln für Geldübermittler ausnimmt. Der GENIUS Act für Stablecoins tritt am 18. Januar in Kraft. Die Mining-Schwierigkeit sank am Sonntag um 5,94 Prozent und liegt 14,6 Prozent unter dem Jahresanfang; laut Cointelegraph wäre es der erste Jahresrückgang überhaupt.",
-          "source": "KuCoin (Tagesbericht: Coinbase, SEC, Emmer), 28.12.",
-          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026",
-          "impact": "Für den Gesamtmarkt ist der Coinbase-Schaden klein; die Coinbase-Aktie wird heute erstmals seit dem Vorfall wieder regulär gehandelt. Die Vorhaben von SEC und Kongress sind Ankündigungen ohne Zeitplan, sie deuten aber auf mehr Rechtsklarheit in den USA. Die sinkende Mining-Schwierigkeit zeigt, dass beim aktuellen Kurs Rechenleistung vom Netz geht."
+          "tag": "Sicherheit · On-Chain · Mining",
+          "title": "Coinbase-Diebstahl von rund 86 Mio. $ per Skript – Lido meldet Validatoren-Ausfall, Quanten-Risiko bei Bitcoin sinkt",
+          "text": "Beim Angriff auf Coinbase am Weihnachtsmorgen flossen laut On-Chain-Auswertung rund 86 Mio. $ ab; Ermittlern zufolge zog der Angreifer mit automatisierten Skripten wiederholt 99 Prozent von Kontoguthaben ab, etwa 604.000 USDC wurden eingefroren. Beim Staking-Dienst Lido stehen 1.144 Validatoren mit 259.596 ETH zum Ausstieg an, davon sind 182.897 ETH offline; Lido sieht keine Hinweise auf einen Zugriff auf die Schlüssel. Laut Glassnode sank die Menge an Bitcoin mit öffentlich sichtbaren Schlüsseln in 30 Tagen um etwa 1,77 Mio. auf rund 5,45 Mio. BTC (27,1 Prozent des Angebots). Die Mining-Schwierigkeit fiel am Sonntag um 5,94 Prozent und liegt damit erstmals zum Jahresende unter dem Stand vom Jahresanfang.",
+          "source": "Gate (Tagesbericht: Coinbase, Lido), 28.12.",
+          "url": "https://www.gate.com/news/detail/BTC/gate-crypto-daily-market-report-dec-28-2026-26531009",
+          "impact": "Für den Gesamtmarkt sind die Vorfälle bei Coinbase und Lido klein, sie treffen aber auf ohnehin schwache Stimmung; die Coinbase-Aktie wird heute erstmals seit dem Vorfall wieder regulär gehandelt. Die sinkende Mining-Schwierigkeit zeigt, dass beim aktuellen Kurs Rechenleistung vom Netz geht."
         },
         {
           "tag": "Termin",
-          "title": "Mo 28.12.: Heute: Börsenstart nach der Feiertagspause",
-          "text": "Die US-Börsen (ab 15:30 Uhr MEZ) und die Spot-ETFs öffnen wieder; dann gibt es die ersten ETF-Flussdaten seit Heiligabend, und die Coinbase-Aktie wird erstmals nach dem bestätigten Diebstahl gehandelt. US-Daten: Großhandelslagerbestände um 14:30 Uhr, Dallas-Fed-Index um 16:30 Uhr MEZ; die Börsen in London und Sydney sind geschlossen. In Bangladesch wird die Rückkehr von Ex-Regierungschefin Hasina erwartet. Die Berliner S-Bahn fährt bis 30. Dezember nach Ferienfahrplan; in Berlin und Brandenburg rechnet der Wetterdienst mit Schauern und teils frischem Wind.",
+          "title": "Mo 28.12.: Heute: US-Börsenstart nach dem Angriff auf Kuba",
+          "text": "Die US-Börsen öffnen um 15:30 Uhr MEZ, danach kommen die ersten ETF-Flussdaten seit Heiligabend; die Coinbase-Aktie wird erstmals nach dem Diebstahl gehandelt. US-Daten: Großhandelslagerbestände um 14:30 Uhr, Dallas-Fed-Index um 16:30 Uhr MEZ; die Börse in London ist geschlossen. Der kubanische Luftraum ist für US-Airlines bis Montagnachmittag Ortszeit gesperrt. Die Berliner S-Bahn fährt bis 30. Dezember nach Ferienfahrplan.",
           "source": "",
           "url": ""
         },
@@ -196,14 +196,14 @@
         {
           "tag": "Termin",
           "title": "Do 31.12.: Silvester, Feuerpause in der Ukraine",
-          "text": "Tankrabatt und 12-Uhr-Regel laufen aus. In der Ukraine ist laut tagesschau für den 31. Dezember und 1. Januar eine Feuerpause geplant; der Kyiv Independent nennt den 30. Dezember als Beginn. In den USA kommen die wöchentlichen Erstanträge auf Arbeitslosenhilfe.",
+          "text": "In Berlin gelten von 18 Uhr bis 6 Uhr am Neujahrsmorgen drei Böllerverbotszonen. Tankrabatt und 12-Uhr-Regel laufen aus. In der Ukraine ist für den 31. Dezember und 1. Januar eine 48-stündige Feuerpause geplant. In den USA kommen die wöchentlichen Erstanträge auf Arbeitslosenhilfe.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "ab 1.1.: Deutschlandticket, Energiepreise, Chip-Gesetz, Berliner Koalitionsvertrag, US-Arbeitsmarkt, Notenbanken",
-          "text": "Ab 1. Januar kostet das Deutschlandticket 66,80 Euro, Gas in der Grundversorgung wird im Schnitt knapp 9 Prozent teurer; die US-Börsen bleiben an Neujahr geschlossen. Am 2. Januar könnte das US-Gesetz zu Chip-Exportkontrollen automatisch wirksam werden. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden; die Grünen entscheiden am 16. Januar, SPD und Linke stimmen bis 19. Januar ab. Am 6. Januar wird der Spritpreisdeckel verbindlich, zum orthodoxen Weihnachtsfest am 6. und 7. Januar ist eine weitere Feuerpause in der Ukraine geplant. Am 8. Januar kommt der US-Arbeitsmarktbericht, am 18. Januar tritt in den USA der GENIUS Act in Kraft. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar.",
+          "text": "Ab 1. Januar kostet das Deutschlandticket 66,80 Euro, Gas in der Grundversorgung wird im Schnitt knapp 9 Prozent teurer; die US-Börsen bleiben an Neujahr geschlossen. Am 2. Januar könnte das US-Gesetz zu Chip-Exportkontrollen automatisch wirksam werden. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, die Wahl der Regierenden Bürgermeisterin ist voraussichtlich am 21. Januar. Am 6. Januar wird der Spritpreisdeckel verbindlich, am 6. und 7. Januar ist eine weitere Feuerpause in der Ukraine geplant. Am 8. Januar kommt der US-Arbeitsmarktbericht, am 18. Januar tritt in den USA der GENIUS Act in Kraft. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar.",
           "source": "",
           "url": ""
         }

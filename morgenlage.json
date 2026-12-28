@@ -1,19 +1,19 @@
 {
-  "date": "Sonntag, 27. Dezember 2026",
-  "stand": "21:45",
+  "date": "Montag, 28. Dezember 2026",
+  "stand": "01:48",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "50.154 $",
-      "change": "+1,2 % in 24 h (Stand 27.12., ca. 21:41 MEZ · CoinGecko (50.153,65 $) · 24-h-Spanne 49.011–50.285 $ · am 27.12. um 16:37 MEZ: 49.877 $ · 7-Tage-Spanne 44.547–50.633 $)",
-      "dir": "up"
+      "value": "49.127 $",
+      "change": "−0,5 % in 24 h (Stand 28.12., ca. 01:41 MEZ · CoinGecko (49.127,35 $) · 24-h-Spanne 48.968–50.285 $ · am 27.12. um 21:41 MEZ: 50.154 $ · 7-Tage-Spanne 44.547–50.633 $)",
+      "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.605 $",
-      "change": "+1,6 % in 24 h (Stand 27.12., ca. 21:41 MEZ · CoinGecko (1.605,33 $) · 24-h-Spanne 1.567–1.611 $ · am 27.12. um 16:37 MEZ: 1.595 $)",
-      "dir": "up"
+      "value": "1.574 $",
+      "change": "−0,4 % in 24 h (Stand 28.12., ca. 01:41 MEZ · CoinGecko (1.574,26 $) · 24-h-Spanne 1.569–1.611 $ · am 27.12. um 21:41 MEZ: 1.605 $)",
+      "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Welt: Irans Militär meldet den Abschuss einer US-Drohne nahe der Insel Qeschm; US-Präsident Trump stellte Teherans Aussage infrage, das Atomprogramm laufe „stärker als zuvor“. Die Huthi reklamieren Angriffe auf Riad, Dschidda und Dschisan, Huthi-Medien melden Luftangriffe der saudisch geführten Koalition auf Sanaa. In Serbien liegt der von der Studentenbewegung unterstützte Radomir Saičić laut erster Auszählung der Wahlbeobachter von CRTA bei 83,7 Prozent. In der Ukraine starben bei russischen Angriffen mindestens zwölf Menschen, einer davon in Kiew.",
-    "Krypto und Märkte: Bitcoin stand gegen 21:41 Uhr MEZ bei 50.154 $ (+1,2 % in 24 Stunden) und damit wieder knapp über 50.000 $, Ether bei 1.605 $ (+1,6 %). Die US-Spot-Bitcoin-ETFs schlossen laut The Block erstmals seit ihrem Start eine Weihnachtswoche mit Nettozuflüssen ab (+7,4 Mio. $). Am Montag öffnen US-Börsen, Ölhandel und ETFs wieder, am Mittwoch folgt das Fed-Protokoll.",
-    "Deutschland und Berlin: Mehr als jeder vierte Industriebetrieb will laut DIHK-Umfrage Stellen streichen; Vodafone meldet einen Cyberangriff mit Zugriff auf Kundendaten, der Dachdeckerverband fordert das Ende der abschlagsfreien Rente nach 45 Beitragsjahren. In Berlin rettete die Feuerwehr zwei Menschen aus der Spree, die Zahl der Keuchhusten-Fälle hat sich mehr als verdreifacht. Vonovia-Chef Mucic lehnt weitere Gespräche mit der Linken ab."
+    "Welt: In der Straße von Hormus wurde laut der britischen Behörde UKMTO ein Tanker von einem Geschoss getroffen, Iran meldet den Abschuss einer US-Drohne; Trump warnte Teheran laut Fox News, es überreize sein Blatt. In Beiruts südlichen Vororten gab es in der Nacht drei Explosionen, die Ursache ist unklar, Israels Armee will laut israelischen Medien nicht angegriffen haben. In Serbien gewinnt Radomir Saičić die Präsidentenwahl laut Teilergebnis der Wahlkommission mit 82,87 Prozent. In der Ukraine starben am Sonntag bei russischen Angriffen mindestens zwölf Menschen.",
+    "Krypto und Märkte: Bitcoin fiel bis 1:41 Uhr MEZ auf 49.127 $ (−0,5 % in 24 Stunden) und damit wieder unter 50.000 $, Ether stand bei 1.574 $ (−0,4 %). Heute öffnen US-Börsen, Ölhandel und ETFs nach der Feiertagspause wieder; Trump lässt das Gesetz für schärfere Chip-Exportkontrollen gegen China ohne Unterschrift in Kraft treten. Am Mittwoch folgt das Fed-Protokoll.",
+    "Deutschland und Berlin: Mehr als jeder vierte Industriebetrieb will laut DIHK-Umfrage Stellen streichen; Vodafone meldet einen Cyberangriff mit Zugriff auf Kundendaten, der Dachdeckerverband fordert das Ende der abschlagsfreien Rente nach 45 Beitragsjahren. In Berlin fährt die S-Bahn bis Mittwoch nach Ferienfahrplan, die Feuerwehr rettete am Sonntag zwei Menschen aus der Spree, die Zahl der Keuchhusten-Fälle hat sich mehr als verdreifacht. Vonovia-Chef Mucic lehnt weitere Gespräche mit der Linken ab."
   ],
   "sections": [
     {
@@ -82,7 +82,7 @@
         {
           "tag": "Polizei · Zehlendorf · Lichtenberg · Zoll",
           "title": "Schuss auf Wohnungstür in Zehlendorf, schwerer Raub in Lichtenberg – Zoll warnt vor Pyrotechnik aus dem Ausland",
-          "text": "In Zehlendorf wurde in der Nacht zu Sonntag gegen 2:40 Uhr auf eine Wohnungstür in einem Mehrfamilienhaus geschossen, die Bewohner blieben unverletzt. In Lichtenberg griff am Samstagabend eine Gruppe zwei Männer mit Reizstoff an, ein 30-Jähriger wurde mit einem Messer verletzt, ein Handy geraubt; laut Tagesspiegel geschah das am Dong-Xuan-Center. In Prenzlauer Berg wurde ein Mann homophob beleidigt und mit Reizstoff besprüht, in Mitte ein Ehepaar rassistisch beleidigt und mit einem Elektroschocker bedroht. Seit 13 Uhr hat die Polizei keine neuen Meldungen veröffentlicht. Das Hauptzollamt Berlin warnt vor Feuerwerk ohne CE-Zeichen aus dem Ausland und aus Online-Shops; bundesweit stellte der Zoll im vergangenen Jahr mehr als zwölf Tonnen Pyrotechnik sicher. Nach den Schüssen in der Therme Bad Saarow, bei denen ein 25-jähriger Berliner schwer verletzt wurde, sind die Täter weiter flüchtig.",
+          "text": "In Zehlendorf wurde in der Nacht zu Sonntag gegen 2:40 Uhr auf eine Wohnungstür in einem Mehrfamilienhaus geschossen, die Bewohner blieben unverletzt. In Lichtenberg griff am Samstagabend eine Gruppe zwei Männer mit Reizstoff an, ein 30-Jähriger wurde mit einem Messer verletzt, ein Handy geraubt; laut Tagesspiegel geschah das am Dong-Xuan-Center. In Prenzlauer Berg wurde ein Mann homophob beleidigt und mit Reizstoff besprüht, in Mitte ein Ehepaar rassistisch beleidigt und mit einem Elektroschocker bedroht. Seit Sonntag, 13 Uhr, hat die Polizei keine neuen Meldungen veröffentlicht. Das Hauptzollamt Berlin warnt vor Feuerwerk ohne CE-Zeichen aus dem Ausland und aus Online-Shops; bundesweit stellte der Zoll im vergangenen Jahr mehr als zwölf Tonnen Pyrotechnik sicher. Nach den Schüssen in der Therme Bad Saarow, bei denen ein 25-jähriger Berliner schwer verletzt wurde, sind die Täter weiter flüchtig.",
           "source": "Polizei Berlin (Schuss auf Wohnungstür, 12:20 Uhr), 27.12.",
           "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1756301.php"
         },
@@ -96,7 +96,7 @@
         {
           "tag": "Verkehr · BVG und S-Bahn · Wilmersdorf · Wetter",
           "title": "VBB-Tickets werden im Schnitt 3,72 Prozent teurer – rund 50.000 Fundsachen bei der BVG, Baum stürzt in Wilmersdorf auf Autos",
-          "text": "Der Verkehrsverbund Berlin-Brandenburg erhöht die Fahrpreise im kommenden Jahr im Schnitt um 3,72 Prozent; die Tram-Sperrungen in Mitte (M1 und 12) dauern bis 1. Februar. In den Fundbüros blieben 2026 rund 50.000 Gegenstände bei der BVG, etwa 10.000 bei der S-Bahn und 15.000 am Flughafen BER liegen; nur 20 bis 40 Prozent werden abgeholt, die nächste BVG-Versteigerung ist am 21. Januar. In der Nassauischen Straße in Wilmersdorf stürzte am späten Samstagabend ein rund zwölf Meter hoher Baum um und beschädigte vier geparkte Autos und ein Café; die Ursache ist unklar. Für Montag erwartet der Deutsche Wetterdienst Schauer und teils frischen Wind bei 7 bis 9 Grad.",
+          "text": "Der Verkehrsverbund Berlin-Brandenburg erhöht die Fahrpreise im kommenden Jahr im Schnitt um 3,72 Prozent; die Tram-Sperrungen in Mitte (M1 und 12) dauern bis 1. Februar. In den Fundbüros blieben 2026 rund 50.000 Gegenstände bei der BVG, etwa 10.000 bei der S-Bahn und 15.000 am Flughafen BER liegen; nur 20 bis 40 Prozent werden abgeholt, die nächste BVG-Versteigerung ist am 21. Januar. In der Nassauischen Straße in Wilmersdorf stürzte am späten Samstagabend ein rund zwölf Meter hoher Baum um und beschädigte vier geparkte Autos und ein Café; die Ursache ist unklar. Die S-Bahn fährt laut Verkehrsinformationszentrale vom 28. bis 30. Dezember nach Ferienfahrplan; an Silvester gilt bis etwa 21 Uhr der Samstagsfahrplan, danach fahren die meisten Linien die Nacht durch im 20-Minuten-Takt, die Ringbahn alle zehn Minuten. Für den heutigen Montag erwartet der Deutsche Wetterdienst Schauer und teils frischen Wind bei 7 bis 9 Grad.",
           "source": "rbb24 (Fundbüros, 15:46 Uhr), 27.12.",
           "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-fundbueros-viele-gegenstaende-ber-bvg.html"
         }
@@ -108,17 +108,17 @@
       "items": [
         {
           "tag": "Golf · Iran · USA · Saudi-Arabien · Jemen",
-          "title": "Iran meldet Abschuss einer US-Drohne nahe Qeschm – Trump stellt Teherans Atom-Aussage infrage, Huthi reklamieren Angriffe auf Riad und Dschidda",
-          "text": "Irans Armee hat nach eigenen Angaben südlich der Insel Qeschm westlich der Straße von Hormus eine US-Drohne vom Typ MQM-170 mit elektronischer Kampfführung unter Kontrolle gebracht und zum Absturz gebracht; eine Bestätigung aus den USA lag nicht vor. US-Präsident Trump fragte auf Truth Social, was es mit Irans Aussage auf sich habe, die Atomaktivitäten seien „stärker als zuvor“; Atomchef Mohammad Eslami hatte zudem Gespräche über eine Verlagerung des Uranbestands ins Ausland ausgeschlossen. Die Huthi reklamieren vier Operationen gegen Saudi-Arabien, darunter ein Kraftwerk in Riad, den Hafen von Dschidda und ein Brigadehauptquartier in Dschisan; bestätigt hat die saudisch geführte Koalition nur den Treffer auf eine Umspannstation in Dschidda. Huthi-nahe Medien melden Luftangriffe der Koalition auf Sanaa. Nach iranischen Angaben waren zuvor vier Tanker in einer Sperrzone der Straße von Hormus auf Minen gelaufen; eine Beteiligung an Angriffen auf Tanker im irakischen Basra weist Teheran laut einem irakischen Regierungsvertreter zurück.",
-          "source": "Al Jazeera (Liveblog: Drohne 21:40, Sanaa 21:15, Huthi 20:50, Trump 20:00 Uhr MEZ), 27.12.",
+          "title": "Tanker in der Straße von Hormus von Geschoss getroffen – Trump warnt Iran, Teheran meldet Abschuss einer US-Drohne",
+          "text": "Die britische Seefahrtsbehörde UKMTO meldet, ein Tanker sei bei der Durchfahrt durch die Straße von Hormus 18 Seemeilen nordöstlich von Khasab (Oman) von einem unbekannten Geschoss getroffen worden; die Besatzung sei wohlauf, Umweltschäden seien nicht gemeldet. Laut dem Lagezentrum JMIC gab es seit dem 1. März 251 bestätigte Vorfälle in der Region, seit dem 1. Dezember wurden 16 Schiffe in der Meerenge getroffen; Irans Angaben zu Minentreffern hat demnach keine offizielle Stelle bestätigt. Irans Armee hat nach eigenen Angaben südlich der Insel Qeschm eine US-Drohne zum Absturz gebracht; eine Bestätigung aus den USA lag nicht vor. US-Präsident Trump sagte laut einem Fox-News-Journalisten, Iran bewege sich auf sehr gefährlichem Terrain und überreize sein Blatt; indirekte Gespräche liefen weiter, Teheran sei aber unzuverlässig. Irans Regierung legte einen Haushalt von umgerechnet rund 38 Mrd. $ vor, von dem knapp 13 Prozent in die Verteidigung fließen sollen. Die saudisch geführte Koalition fing nach eigenen Angaben drei Huthi-Drohnen ab, eine davon mit Ziel Riad; zuvor hatten die Huthi Angriffe auf Riad, Dschidda und Dschisan reklamiert, Huthi-nahe Medien meldeten Luftangriffe der Koalition auf Sanaa.",
+          "source": "Al Jazeera (Liveblog 27.12.: Drohne 21:40, Tanker 22:46, Trump 23:10, Huthi-Drohnen 23:45 Uhr MEZ), 27.12.",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
         },
         {
           "tag": "Libanon · Israel",
-          "title": "Beirut: Hisbollah-Anhänger blockieren Straßen, acht Polizisten durch Sprengsatz verletzt – Eisenkot und Herzog verurteilen Gewalt in Tel Aviv",
-          "text": "Nach der Beisetzung des am Samstag von Israel getöteten Hisbollah-Stabschefs Abu Issa blockierten Anhänger der Miliz mehrere Hauptstraßen in Beirut; die Armee räumte die Zufahrt zum Flughafen wieder frei. Nach Angaben der libanesischen Sicherheitskräfte wurden acht Bereitschaftspolizisten verletzt, als Demonstranten einen Sprengsatz warfen. Israels Premier Gadi Eisenkot kündigte an, weiter entschlossen gegen die Feinde des Landes vorzugehen. In Israel verurteilten Eisenkot und Präsident Isaac Herzog die Ausschreitungen bei den Protesten gegen die neue Regierung, zu denen Ex-Premier Netanjahu aufgerufen hatte; in Tel Aviv wurden laut Polizei 31 Beamte verletzt und 29 Menschen festgenommen, die tagesschau spricht von insgesamt mehr als 100 Verletzten. Der Nationale Sicherheitsrat berät über Maßnahmen.",
-          "source": "Al Jazeera (Liveblog: Polizisten 21:30, Flughafenstraße 19:05, Blockaden 18:40 Uhr MEZ), 27.12.",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+          "title": "Drei Explosionen in Beiruts südlichen Vororten, Ursache unklar – Trump billigte laut Fox News die Tötung des Hisbollah-Kommandeurs",
+          "text": "In den südlichen Vororten Beiruts gab es in der Nacht gegen 1:10 Uhr MEZ mindestens drei Explosionen im Viertel Hay Madi, auf Videos ist ein brennendes Gebäude zu sehen. Libanesische Medien sprechen von Luftangriffen; israelische Medien zitieren Militärquellen, wonach die Armee Beirut in der Nacht nicht angegriffen habe. Wer oder was dahintersteckt, ist laut Al Jazeera offen, Angaben zu Opfern lagen zunächst nicht vor; viele Menschen verlassen Berichten zufolge das Gebiet. US-Präsident Trump sagte laut einem Fox-News-Journalisten, er sei über den israelischen Angriff auf Hisbollah-Stabschef Mohammad Ali Sharaf (Abu Issa) vom Samstag vorab informiert gewesen und habe ihn gebilligt. Nach dessen Beisetzung blockierten Anhänger der Miliz Straßen in Beirut, acht Bereitschaftspolizisten wurden laut Sicherheitskräften durch einen Sprengsatz verletzt. In Israel verurteilten Premier Gadi Eisenkot und Präsident Isaac Herzog die Ausschreitungen bei den Protesten gegen die neue Regierung; in Tel Aviv wurden laut Polizei 31 Beamte verletzt und 29 Menschen festgenommen.",
+          "source": "Al Jazeera (Liveblog 28.12.: Explosionen 1:10, israelische Medien 1:20, Lage 1:30 Uhr MEZ), 28.12.",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone"
         },
         {
           "tag": "Ukraine · Russland",
@@ -129,16 +129,16 @@
         },
         {
           "tag": "Serbien · Präsidentenwahl",
-          "title": "Serbien: Chemieprofessor Saičić liegt laut erster Auszählung der Wahlbeobachter bei 83,7 Prozent",
-          "text": "Bei der Präsidentenwahl in Serbien kommt der von der Studentenbewegung aufgestellte Radomir Saičić nach einer ersten Auszählung der unabhängigen Beobachterorganisation CRTA auf 83,7 Prozent; der geschäftsführende Innenminister Ivica Dačić folgt mit 9,2 Prozent, der Unternehmer Bogoljub Karić mit 4,1 Prozent. Die Zahlen beruhen auf einer repräsentativen Stichprobe von Wahllokalen, ein amtliches Ergebnis der Wahlkommission lag am Abend noch nicht vor. Die Wahlbeteiligung betrug laut CRTA 33,2 Prozent; die Partei SNS von Ex-Präsident Vučić hatte die Wahl boykottiert. Der Wahltag verlief nach Angaben der Beobachter ruhig.",
-          "source": "JBizNews (CRTA-Auszählung, 21:35 Uhr MEZ), 27.12.",
-          "url": "https://jbiznews.com/serbia-president-election-radomir-saicic-student-list-first-count/"
+          "title": "Serbien: Saičić gewinnt Präsidentenwahl laut Teilergebnis der Wahlkommission mit 82,87 Prozent",
+          "text": "Nach Auszählung von 56 Prozent der Wahllokale kommt der von der Studentenliste nominierte Chemieprofessor Radomir Saičić (65) laut staatlicher Wahlkommission auf 82,87 Prozent und gewinnt damit in der ersten Runde; ein amtliches vorläufiges Ergebnis steht noch aus. Er hatte sich zuvor zum Sieger erklärt, nachdem eine Prognose ihn bei 83,7 Prozent gesehen hatte. Die Wahlbeteiligung lag laut der Organisation CRTA bei 33,2 Prozent nach 69 Prozent bei der Parlamentswahl im Oktober; die Partei SNS von Ex-Präsident Vučić hatte die Wahl boykottiert. EU-Kommissionspräsidentin Ursula von der Leyen gratulierte am Abend. Saičić will Reformen für einen EU-Beitritt angehen, lehnt Sanktionen gegen Russland aber ab; das Präsidentenamt ist in Serbien eher protokollarisch.",
+          "source": "tagesschau.de (Teilergebnis, Stand 0:36 Uhr), 28.12.",
+          "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html"
         },
         {
-          "tag": "Kurz gemeldet · USA · Kuba · Kamerun · Zypern · Dänemark",
-          "title": "Kurz gemeldet: Caricom will zwischen USA und Kuba vermitteln – Bank of Cyprus schaltet nach möglichem Cyberangriff Dienste ab",
-          "text": "Der karibische Staatenbund Caricom bietet sich als Vermittler zwischen den USA und Kuba an, um eine militärische Konfrontation zu verhindern; Guyana sowie Trinidad und Tobago tragen die Erklärung nicht mit. Die USA hatten zuvor mindestens 16 Tankflugzeuge nach Florida verlegt. Die Bank of Cyprus hat nach einem möglichen Cyberangriff mehrere digitale Dienste vorsorglich abgeschaltet, Hinweise auf Datenverlust oder unbefugte Transaktionen gibt es laut Bank nicht. US-Präsident Trump kündigte ein Dekret an, das Geldsendungen nach Somalia verbieten soll. In Kameruns Hauptstadt Jaunde starben bei einem Gedränge vor einem Konzert mehr als 20 Menschen. In Dänemark evakuierte die Polizei nahe Aarhus wegen einer Bedrohungslage einen Zug und nahm eine Person fest. Astronauten der ISS begannen einen weiteren Außeneinsatz, um ein defektes Kühlsystem zu reparieren.",
-          "source": "ZDFheute (Newsticker: Caricom 14:14, Bank of Cyprus 15:17, Somalia 14:43, Dänemark 12:22 Uhr), 27.12.",
+          "tag": "Kurz gemeldet · USA · China · Kuba · Griechenland · Zypern · Kamerun",
+          "title": "Kurz gemeldet: Trump lässt Exportkontroll-Gesetz gegen China ohne Unterschrift passieren – Kongressmitglieder warnen vor Angriff auf Kuba",
+          "text": "US-Präsident Trump will das vom Kongress beschlossene Paket für schärfere Exportkontrollen gegen China anders als angekündigt nicht unterzeichnen, aber auch kein Veto einlegen; es kann damit ohne seine Unterschrift in Kraft treten und soll neue Lieferungen leistungsfähiger KI-Chips nach China verhindern. Demokraten und einige Republikaner im Kongress halten ein militärisches Vorgehen gegen Kuba ohne Zustimmung des Parlaments für illegal; der Staatenbund Caricom bietet sich als Vermittler an, die USA hatten zuvor mindestens 16 Tankflugzeuge nach Florida verlegt. Südlich von Kreta starben bei einem Bootsunglück eine Frau, ihr Neugeborenes und ein weiteres Kind, 45 Menschen wurden gerettet. Die Bank of Cyprus hat nach einem möglichen Cyberangriff mehrere digitale Dienste vorsorglich abgeschaltet. In Kameruns Hauptstadt Jaunde starben bei einem Gedränge vor einem Konzert mehr als 20 Menschen.",
+          "source": "ZDFheute (Newsticker: Exportkontrollen, Kuba-Warnung, Kreta, Bank of Cyprus), 27.12.",
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         }
       ]
@@ -149,11 +149,11 @@
       "items": [
         {
           "tag": "Markt · Kurse · Stimmung",
-          "title": "Bitcoin am Abend bei 50.154 $ – wieder knapp über 50.000 $, Ether bei 1.605 $",
-          "text": "Bitcoin notierte gegen 21:41 Uhr MEZ laut CoinGecko bei 50.154 $ (+1,2 % in 24 Stunden, +7,1 % in sieben Tagen), Ether bei 1.605 $ (+1,6 %); am Nachmittag waren es 49.877 $ und 1.595 $. Die 24-Stunden-Spanne von Bitcoin reicht von 49.011 bis 50.285 $, die Marktkapitalisierung beträgt rund 1,01 Billionen $, das 24-Stunden-Volumen 15,5 Mrd. $. Laut Investing.com steuert Bitcoin im Dezember auf ein Minus von 17 % und im Gesamtjahr von 44 % zu; der Fear-and-Greed-Index stand am Samstag bei 15 („extreme Angst“). Die Mining-Schwierigkeit ist am Sonntagmorgen um 5,94 % gesunken, die zweite Senkung in Folge.",
-          "source": "CoinGecko (Bitcoin-Kurs, ca. 21:41 Uhr MEZ), 27.12.",
+          "title": "Bitcoin fällt in der Nacht auf 49.127 $ zurück – Marke von 50.000 $ erneut nicht gehalten, Ether bei 1.574 $",
+          "text": "Bitcoin notierte gegen 1:41 Uhr MEZ laut CoinGecko bei 49.127 $ (−0,5 % in 24 Stunden), Ether bei 1.574 $ (−0,4 %); am Sonntagabend um 21:41 Uhr waren es noch 50.154 $ und 1.605 $. Die 24-Stunden-Spanne von Bitcoin reicht von 48.968 bis 50.285 $, die Marktkapitalisierung beträgt rund 989 Mrd. $, das 24-Stunden-Volumen 17,8 Mrd. $. Laut Investing.com steuert Bitcoin im Dezember auf ein Minus von 17 % und im Gesamtjahr von 44 % zu; der Fear-and-Greed-Index stand am Samstag bei 15 („extreme Angst“). Die Mining-Schwierigkeit ist am Sonntagmorgen um 5,94 % gesunken, die zweite Senkung in Folge.",
+          "source": "CoinGecko (Bitcoin-Kurs, ca. 1:41 Uhr MEZ), 28.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Kurs liegt erneut knapp über der Marke von 50.000 $, hat sich dort in den vergangenen Tagen aber nicht gehalten. Bei dünnem Feiertagshandel und geschlossenen US-Börsen sind Ausschläge wenig aussagekräftig; die Stimmungsindikatoren bleiben schwach."
+          "impact": "Der Kurs ist wieder unter 50.000 $ gefallen; die Marke hat in den vergangenen Tagen mehrfach nicht gehalten. Bei dünnem Feiertagshandel sind Ausschläge wenig aussagekräftig; mehr Orientierung gibt der Handelsstart an den US-Börsen heute um 15:30 Uhr MEZ."
         },
         {
           "tag": "ETF-Flüsse · Bitcoin · Ether · Zcash",
@@ -161,7 +161,7 @@
           "text": "Die US-Spot-Bitcoin-ETFs verbuchten in der viertägigen Handelswoche laut The Block (Daten von SoSoValue) netto 7,4 Mio. $ Zuflüsse, nach Abflüssen von 902,3 Mio. $ in der Vorwoche; es ist die erste Weihnachtswoche mit Nettozuflüssen seit dem Start im Januar 2024. An Heiligabend flossen 281,7 Mio. $ zu, vor allem in FBTC (140,8 Mio. $) und IBIT (135,7 Mio. $). Im Gesamtjahr summieren sich die Abflüsse auf rund 7,54 Mrd. $, davon 6,2 Mrd. $ im November und 1,7 Mrd. $ bisher im Dezember; das verwaltete Vermögen liegt bei 55,7 Mrd. $. Ether-ETFs kamen auf +16,8 Mio. $, alle Spot-Krypto-ETFs zusammen auf +54,7 Mio. $; den größten Wochenzufluss hatte der Zcash-Fonds von Grayscale mit 20,5 Mio. $.",
           "source": "The Block (ETF-Wochenbilanz, 19:59 Uhr MEZ), 27.12.",
           "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-          "impact": "Der kleine Wochenzufluss beendet die Abflussserie vorerst, ändert an der klar negativen Jahresbilanz der Fonds aber nichts. Aussagekräftiger werden die Flussdaten ab Montag, wenn der Handel nach der Feiertagspause wieder mit normalem Volumen läuft."
+          "impact": "Der kleine Wochenzufluss beendet die Abflussserie vorerst, ändert an der klar negativen Jahresbilanz der Fonds aber nichts. Aussagekräftiger werden die Flussdaten ab heute, wenn der Handel nach der Feiertagspause wieder mit normalem Volumen läuft."
         },
         {
           "tag": "Sicherheit · Börsen · Stablecoins · Regulierung",
@@ -169,20 +169,20 @@
           "text": "Angreifer nutzten am Weihnachtsmorgen laut Coinbase einen Fehler bei der Verarbeitung von Einzahlungen und stahlen Firmengelder; Kundengelder seien nicht betroffen, die Lücke ist nach Unternehmensangaben geschlossen. Nach einer On-Chain-Auswertung von The Block flossen rund 81,4 Mio. $ in USDC und etwa 5 Mio. $ in cbBTC ab, mehr als das operative Ergebnis von 61,7 Mio. $ im Vorquartal. Das Wall Street Journal berichtet, nordkoreanische Hacker hätten Rechner von Binance-Führungskräften kompromittiert; Binance sieht keine Hinweise auf Verluste. Das US-Finanzministerium hat die Standards für die Aufsicht der Bundesstaaten über Zahlungs-Stablecoins fertiggestellt; der GENIUS Act tritt am 18. Januar in Kraft. China schlägt laut TradingView vor, die Mining-Beschränkungen auf Hardware, Pools und Software auszuweiten.",
           "source": "The Block (Coinbase, On-Chain-Auswertung), 26.12.",
           "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-          "impact": "Betroffen sind bei Coinbase nach Unternehmensangaben Firmen- und keine Kundengelder; für den Gesamtmarkt ist der Betrag klein. Die fertigen Aufsichtsstandards schaffen vor dem Start des GENIUS Act mehr Klarheit für Stablecoin-Emittenten. Die Coinbase-Aktie wird erst am Montag wieder gehandelt."
+          "impact": "Betroffen sind bei Coinbase nach Unternehmensangaben Firmen- und keine Kundengelder; für den Gesamtmarkt ist der Betrag klein. Die fertigen Aufsichtsstandards schaffen vor dem Start des GENIUS Act mehr Klarheit für Stablecoin-Emittenten. Die Coinbase-Aktie wird heute erstmals wieder gehandelt."
         },
         {
           "tag": "Makro · Wall Street · Fed · Öl",
-          "title": "Vor dem Handelsstart am Montag: Zinserhöhung im Januar bleibt eingepreist – weitere Eskalation am Golf",
-          "text": "Im verkürzten Handel am Donnerstag schloss der Dow Jones bei 50.539,15 Punkten (+0,86 %), der S&P 500 bei 7.430,92 (+0,71 %) und der Nasdaq Composite bei 25.187,15 (+0,63 %). Laut CME FedWatch ist eine Zinserhöhung um 0,25 Punkte am 27. Januar weitgehend eingepreist, nachdem die PCE-Inflation mit 3,8 % über den Erwartungen lag; Anleger rechnen laut Investing.com 2027 mit zwei bis drei weiteren Schritten. Brent schloss am Donnerstag bei 90,80 $. Am Sonntagabend meldete Iran den Abschuss einer US-Drohne nahe der Straße von Hormus, die Huthi reklamierten Angriffe auf Riad und den Hafen von Dschidda; der Ölhandel startet erst am Montag wieder. Der nächste große Konjunkturtermin ist der US-Arbeitsmarktbericht am 8. Januar.",
+          "title": "Vor dem Handelsstart heute: Zinserhöhung im Januar bleibt eingepreist – Tanker in der Straße von Hormus getroffen, Chip-Exportkontrollen gegen China kommen",
+          "text": "Im verkürzten Handel am Donnerstag schloss der Dow Jones bei 50.539,15 Punkten (+0,86 %), der S&P 500 bei 7.430,92 (+0,71 %) und der Nasdaq Composite bei 25.187,15 (+0,63 %). Laut CME FedWatch ist eine Zinserhöhung um 0,25 Punkte am 27. Januar weitgehend eingepreist, nachdem die PCE-Inflation mit 3,8 % über den Erwartungen lag; Anleger rechnen laut Investing.com 2027 mit zwei bis drei weiteren Schritten. Brent schloss am Donnerstag bei 90,80 $. Am späten Sonntagabend meldete die britische Seefahrtsbehörde UKMTO einen Geschosstreffer auf einen Tanker in der Straße von Hormus, Iran zuvor den Abschuss einer US-Drohne. US-Präsident Trump will das Gesetz für schärfere Exportkontrollen bei KI-Chips gegen China ohne Unterschrift in Kraft treten lassen. Der nächste große Konjunkturtermin ist der US-Arbeitsmarktbericht am 8. Januar.",
           "source": "Reuters via Spokesman-Review (US-Börsenschluss), 24.12.",
           "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
-          "impact": "Die Inflation liegt klar über dem Fed-Ziel von 2 %, die erwartete Zinserhöhung im Januar bleibt eine Belastung für Risikoanlagen. Ein höherer Ölpreis nach den Vorfällen am Golf würde den Inflationsdruck verstärken; ob es dazu kommt, zeigt sich erst zum Handelsstart am Montag."
+          "impact": "Die Inflation liegt klar über dem Fed-Ziel von 2 %, die erwartete Zinserhöhung im Januar bleibt eine Belastung für Risikoanlagen. Ein höherer Ölpreis nach den Vorfällen am Golf würde den Inflationsdruck verstärken, die Exportkontrollen betreffen die Chip- und Tech-Werte im Nasdaq; wie die Märkte beides bewerten, zeigt sich erst zum Handelsstart heute."
         },
         {
           "tag": "Termin",
-          "title": "Mo 28.12.: Börsenstart nach der Feiertagspause",
-          "text": "Die US-Börsen, der Ölhandel und die Spot-ETFs öffnen wieder; dann gibt es die ersten ETF-Flussdaten seit Heiligabend, und die Coinbase-Aktie wird erstmals nach dem bestätigten Diebstahl gehandelt. In Serbien wird das amtliche Ergebnis der Präsidentenwahl erwartet, in Bangladesch die Rückkehr von Ex-Regierungschefin Hasina. In Berlin und Brandenburg rechnet der Wetterdienst mit Schauern und teils frischem Wind.",
+          "title": "Mo 28.12.: Heute: Börsenstart nach der Feiertagspause",
+          "text": "Die US-Börsen (ab 15:30 Uhr MEZ), der Ölhandel und die Spot-ETFs öffnen wieder; dann gibt es die ersten ETF-Flussdaten seit Heiligabend, und die Coinbase-Aktie wird erstmals nach dem bestätigten Diebstahl gehandelt. In Serbien wird das amtliche vorläufige Ergebnis der Präsidentenwahl erwartet, in Bangladesch die Rückkehr von Ex-Regierungschefin Hasina. Die Berliner S-Bahn fährt bis 30. Dezember nach Ferienfahrplan; in Berlin und Brandenburg rechnet der Wetterdienst mit Schauern und teils frischem Wind.",
           "source": "",
           "url": ""
         },

@@ -1,24 +1,24 @@
 {
-  "date": "Montag, 28. Dezember 2026",
-  "stand": "21:44",
+  "date": "Dienstag, 29. Dezember 2026",
+  "stand": "01:44",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "48.611 $",
-      "change": "−3,1 % in 24 h (Stand 28.12., abgerufen ca. 21:38 MEZ · CoinGecko (48.610,55 $) · +8,4 % in 7 Tagen · Tagestief am Morgen bei rund 47.720 $ nach dem US-Angriff auf Kuba · um 16:38 MEZ: 48.704 $ · rund 61 % unter dem Rekord von 126.080 $)",
+      "value": "49.008 $",
+      "change": "−0,4 % in 24 h (Stand 29.12., 01:41 MEZ · CoinDesk (49.007,69 $) · CoinGecko zeitgleich 49.109 $, +8,6 % in 7 Tagen · 24-h-Spanne 47.720 bis 49.371 $ · am 28.12. um 21:38 MEZ: 48.611 $ · rund 61 % unter dem Rekord von 126.080 $)",
       "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.552 $",
-      "change": "−3,4 % in 24 h (Stand 28.12., abgerufen ca. 21:38 MEZ · CoinGecko (1.551,87 $) · +5,1 % in 7 Tagen · um 16:38 MEZ: 1.543 $)",
+      "value": "1.573 $",
+      "change": "−0,2 % in 24 h (Stand 29.12., 01:40 MEZ · CoinDesk (1.573,46 $) · Coinbase zeitgleich 1.571 $ · am 28.12. um 21:38 MEZ: 1.552 $)",
       "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "4,00–4,25 %",
-      "change": "+0,25 Punkte am 9.12. (Weitere Erhöhung im Januar laut Marktpreisen zu 85 % erwartet (Stand 28.12. morgens) · Sitzungsprotokoll am 30.12., 20:00 MEZ · US-Rendite 10 Jahre 5,03 % am 28.12., 20:16 MEZ · EZB-Einlagensatz seit 17.12. bei 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
+      "change": "+0,25 Punkte am 9.12. (Beschluss einstimmig (12 Stimmen) · Sitzungsprotokoll am 30.12., 20:00 MEZ · US-Rendite 10 Jahre 5,04 % zum US-Börsenschluss am 28.12. · EZB-Einlagensatz seit 17.12. bei 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Deutschland und Berlin: In Leverkusen suchen die Einsatzkräfte auch in der Nacht weiter: Stand Abend sind zwei Menschen tot geborgen, vier haben überlebt, zehn werden vermisst; die Ursache des Hauseinsturzes ist offen. Der Dax schloss trotz des US-Angriffs auf Kuba 0,57 Prozent im Plus bei 26.454,58 Punkten, dem höchsten Stand seit Mitte November. In Berlin protestierten laut Polizei rund 1.200 Menschen friedlich vor der US-Botschaft; die Straße des 17. Juni ist ab Dienstag gesperrt, der Feuerwerksverkauf beginnt.",
-    "Welt: Nach dem US-Luftschlag auf Havanna kündigt Trump für Montag und Dienstag Gespräche von Außenminister Rubio mit Kubas Führung an und droht andernfalls mit weiteren Angriffen. Kubas Präsident Díaz-Canel schließt einen Gegenangriff aus, Havanna verlangt Sitzungen von UN-Sicherheitsrat und Generalversammlung; UN-Generalsekretär Guterres spricht von einem Völkerrechtsverstoß. Putin räumte laut Finnlands Präsident Stubb ein, dass ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen ist; Russland und die Ukraine wollen am Mittwoch je 700 Gefangene austauschen.",
-    "Krypto und Märkte: Bitcoin stand gegen 21:38 Uhr MEZ bei 48.611 $ (−3,1 % in 24 Stunden), Ether bei 1.552 $ (−3,4 %). Die Wall Street hat ihre Verluste im Handelsverlauf verringert: Am Abend lag der S&P 500 rund 0,1 bis 0,2 Prozent im Minus, der Nasdaq 0,4 bis 0,5 Prozent, belastet von Chipwerten. Mit Mt. Gox verbundene Wallets haben 34.358 BTC (rund 1,66 Mrd. $) verschoben, ein Verkauf ist nicht belegt; nach US-Börsenschluss kommen die ersten ETF-Flussdaten seit Heiligabend, am Mittwoch das Fed-Protokoll."
+    "Deutschland und Berlin: In Leverkusen läuft die Suche nach den Vermissten die zweite Nacht durch; letzter offizieller Stand sind zwei Tote, vier Überlebende und etwa zehn Vermisste, der Krisenstab tritt um 7 Uhr wieder zusammen, die Ursache ist offen. Seit heute darf Silvesterfeuerwerk verkauft werden, in Berlin ist die Straße des 17. Juni bis Neujahr gesperrt. Der Dax hatte am Montag 0,57 Prozent höher bei 26.454,58 Punkten geschlossen.",
+    "Welt: Der UN-Sicherheitsrat berät heute um 16 Uhr MEZ in einer von Russland und China beantragten Sondersitzung über den US-Luftschlag auf Havanna. Kubas Präsident Díaz-Canel lehnt Gespräche unter Druck ab und bestreitet, dass es einen Dialog mit Washington gibt; Trump hatte für Montag und Dienstag Kontakte von Außenminister Rubio angekündigt und mit weiteren Angriffen gedroht. Russland und die Ukraine wollen am Mittwoch je 700 Gefangene austauschen, Kiew rechnet bis dahin mit einem russischen Großangriff.",
+    "Krypto und Märkte: Bitcoin stand um 01:41 Uhr MEZ bei 49.008 $ (−0,4 % in 24 Stunden), Ether bei 1.573 $ (−0,2 %); der Kuba-Schock vom Montagmorgen ist damit weitgehend aufgeholt. Die Wall Street schloss leicht im Minus (S&P 500 −0,16 %, Nasdaq −0,38 %), Kryptoaktien wie Coinbase und Strategy verloren rund 3,5 Prozent. Die ETF-Flussdaten für Montag sind noch unvollständig; am Mittwoch um 20 Uhr MEZ kommt das Fed-Protokoll."
   ],
   "sections": [
     {
@@ -40,24 +40,24 @@
       "items": [
         {
           "tag": "Nordrhein-Westfalen · Unglück",
-          "title": "Hauseinsturz in Leverkusen: Zwei Tote, zehn Vermisste – Suche geht die ganze Nacht weiter, Ursache offen",
-          "text": "Rund 16 Stunden nach dem Einsturz eines viergeschossigen Mehrfamilienhauses mit acht Wohnungen in Leverkusen-Alkenrath ist die Lage am Abend unverändert: Zwei Menschen wurden tot geborgen, drei gerettet und ins Krankenhaus gebracht, eine weitere Person befreite sich selbst, zehn werden vermisst. Das bestätigten Feuerwehr und Oberbürgermeister Stefan Hebbel (CDU) übereinstimmend. Für Aussagen zur Ursache ist es laut Feuerwehrsprecher Nico Blum zu früh, ermittelt werde nach den Bergungsarbeiten; einen Gasanschluss hatte das Haus nach Angaben der Feuerwehr nicht. Die Einsatzkräfte arbeiten mit Hunden, schwerem Räumgerät, Drohnen und Sonden und wollen die Nacht ohne Pause durcharbeiten. Am Vormittag hatte die Feuerwehr gewarnt, die Zeit laufe davon, der Einsatz sei wegen abrutschender Trümmer gefährlich.",
-          "source": "dpa via Yahoo Nachrichten (Stand am Abend, 19:40 Uhr), 28.12.",
-          "url": "https://de.nachrichten.yahoo.com/leverkusener-hauseinsturz-noch-kein-hinweis-184033669.html"
+          "title": "Hauseinsturz in Leverkusen: Suche läuft die zweite Nacht durch – weiter zwei Tote und etwa zehn Vermisste, Krisenstab tagt um 7 Uhr",
+          "text": "Knapp einen Tag nach dem Einsturz des viergeschossigen Mehrfamilienhauses in der Maria-Terwiel-Straße in Leverkusen-Alkenrath gehen die Rettungs- und Bergungsarbeiten in der Nacht zum Dienstag weiter. Nach dem letzten offiziellen Stand wurden zwei Menschen tot geborgen, drei lebend gerettet und ins Krankenhaus gebracht, eine weitere Person befreite sich selbst; die Feuerwehr geht von etwa zehn Vermissten aus. Rund 300 Einsatzkräfte arbeiten mit Rettungshunden, drei Baggern und einem Kran, drei Nachbarhäuser sind evakuiert. Die Ursache ist ungeklärt: Die Kriminalpolizei ermittelt und befragt Anwohner, einen Gasanschluss hatte das Haus mit acht Wohnungen laut Feuerwehr nicht. Der Krisenstab der Stadt tritt um 7 Uhr wieder zusammen, die Angehörigenauskunft (0214 20 60 10) ist ab 8 Uhr wieder besetzt.",
+          "source": "polizei.news (Mitteilungen von Stadt und Feuerwehr, Stand Nacht), 29.12.",
+          "url": "https://polizei.news/2026/12/29/zwei-tote-nach-hauseinsturz-stadt-nennt-hilfsangebote-fuer-betroffene-und-angehoerige/"
         },
         {
           "tag": "Bundespolitik · Außenpolitik · Kuba",
           "title": "Bundesregierung sieht keine völkerrechtliche Rechtfertigung für US-Angriff auf Kuba – Auswärtiges Amt warnt, DIHK erwartet überschaubare Folgen",
-          "text": "Regierungssprecher Stefan Kornelius erklärte, hinreichende Erkenntnisse, die das militärische Eingreifen der USA völkerrechtlich rechtfertigen würden, lägen nicht vor; Maßstab sei die UN-Charta, zugleich rief er zu Deeskalation auf. Das Auswärtige Amt hält weitere Militäroperationen und Einschränkungen im Flugverkehr für möglich und rät Deutschen auf Kuba, Militäreinrichtungen zu meiden und nur mit Flugbestätigung zum Flughafen zu fahren; die Botschaft in Havanna arbeitet weiter. Der DIHK erwartet nur überschaubare direkte Folgen für die deutsche Wirtschaft, weil Kuba als Handelspartner eine untergeordnete Rolle spielt. Dem Deutschen Reiseverband sind keine deutschen Veranstalter mit Kuba-Reisen bekannt. SPD-Außenpolitiker Adis Ahmetović, Grüne und Linke sprechen von Völkerrechtsbruch, CDU-Außenpolitiker Jürgen Hardt äußerte Verständnis für die Sicherheitsbedenken der USA.",
+          "text": "Regierungssprecher Stefan Kornelius erklärte, hinreichende Erkenntnisse, die das militärische Eingreifen der USA völkerrechtlich rechtfertigen würden, lägen nicht vor; Maßstab sei die UN-Charta, zugleich rief er zu Deeskalation auf. Das Auswärtige Amt hält weitere Militäroperationen und Einschränkungen im Flugverkehr für möglich und warnt vor Reisen nach Kuba; die Botschaft in Havanna arbeitet weiter. Der DIHK erwartet nur überschaubare direkte Folgen für die deutsche Wirtschaft, weil Kuba als Handelspartner eine untergeordnete Rolle spielt. SPD-Außenpolitiker Adis Ahmetović, Grüne und Linke sprechen von Völkerrechtsbruch, CDU-Außenpolitiker Jürgen Hardt äußerte Verständnis für die Sicherheitsbedenken der USA. Neben Deutschland pochten laut ORF auch Frankreich, Großbritannien, Spanien, Italien und Österreich auf die Einhaltung des Völkerrechts.",
           "source": "Tagesspiegel (Liveblog Kuba: Auswärtiges Amt, DIHK), 28.12.",
-          "url": "https://tagesspiegel.de/internationales/liveblog/nach-us-angriff-auf-havanna-rubio-spricht-offenbar-noch-am-montag-mit-kubas-fuhrung-16456344.html"
+          "url": "https://www.tagesspiegel.de/internationales/liveblog/nach-us-luftschlag-in-havannaun-sicherheitsrat-setzt-sondersitzung-an--kubas-prasident-schwort-landsleute-auf-widerstand-ein-16456344.html"
         },
         {
-          "tag": "Wirtschaft · Börse · Unternehmen",
-          "title": "Dax schließt 0,57 Prozent im Plus auf höchstem Stand seit Mitte November – Bund verdoppelt Zuschuss für Start-up-Investoren",
-          "text": "Der Dax hat am ersten Handelstag nach Weihnachten 0,57 Prozent auf 26.454,58 Punkte zugelegt und damit den höchsten Stand seit Mitte November erreicht, obwohl der US-Angriff auf Kuba und schärfere US-Exportregeln für Chips zunächst belastet hatten; der MDax stieg um 0,32 Prozent auf 31.318,85 Zähler. Das Bundeswirtschaftsministerium verlängert das Förderprogramm „Invest“ für private Start-up-Investoren bis 2030 und hebt den maximalen Zuschuss ab 2027 von 100.000 auf 200.000 Euro an; es bleibt bei 15 Prozent des investierten Kapitals, steuerfrei. Die Lufthansa-Flugbegleiter haben die Tarifeinigung abgelehnt (33,78 Prozent Zustimmung in der Gewerkschaft Ufo), der Spritpreisdeckel gilt laut Bundeskartellamt ab 6. Januar, 12 Uhr. Die Verbraucherzentrale Niedersachsen hat Meta wegen der Nutzungsbedingungen des KI-Assistenten „Muse“ und eines fehlenden Impressums abgemahnt.",
-          "source": "ad-hoc-news (Dax-Schluss), 28.12.",
-          "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-montag-0-57-prozent-hoeher-bei-26-454-58-punkten/70706903"
+          "tag": "Wirtschaft · Börse · Handel",
+          "title": "Feuerwerksverkauf startet heute – Dax schloss auf höchstem Stand seit Mitte November, Bund verdoppelt Zuschuss für Start-up-Investoren",
+          "text": "Ab Dienstagmorgen ist Silvesterfeuerwerk im Handel erhältlich; der Handelsverband Deutschland warnt vor Käufen auf dem Schwarzmarkt, der Verband der pyrotechnischen Industrie rechnet mit einem Umsatz auf hohem Niveau. Der Dax hatte am Montag 0,57 Prozent auf 26.454,58 Punkte zugelegt, den höchsten Stand seit Mitte November; der MDax stieg um 0,32 Prozent auf 31.318,85 Zähler. Das Bundeswirtschaftsministerium verlängert das Förderprogramm „Invest“ für private Start-up-Investoren bis 2030 und hebt den maximalen Zuschuss ab 2027 von 100.000 auf 200.000 Euro an. Die Lufthansa-Flugbegleiter haben die Tarifeinigung abgelehnt (33,78 Prozent Zustimmung in der Gewerkschaft Ufo), der Spritpreisdeckel gilt laut Bundeskartellamt ab 6. Januar, 12 Uhr. Die Verbraucherzentrale Niedersachsen hat Meta wegen der Nutzungsbedingungen des KI-Assistenten „Muse“ und eines fehlenden Impressums abgemahnt.",
+          "source": "ZDFheute (Newsticker: Feuerwerksverkauf 21:41 Uhr, Meta 20:04 Uhr, Invest, Lufthansa), 28.12.",
+          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
           "tag": "Bundespolitik · Rüstung · Energie",
@@ -73,32 +73,32 @@
       "title": "Berlin",
       "items": [
         {
-          "tag": "Demonstration · Mitte",
-          "title": "„Hände weg von Kuba“: Rund 1.200 Menschen protestieren friedlich vor der US-Botschaft am Pariser Platz",
-          "text": "Nach dem US-Angriff auf Kuba haben am Montagabend nach Angaben eines Polizeisprechers etwa 1.200 Menschen vor der US-Botschaft am Pariser Platz demonstriert; die Stimmung sei friedlich gewesen. Aufgerufen hatte unter anderem der Verein Freundschaftsgesellschaft Berlin-Kuba, der den Angriff als Bruch des Völkerrechts bezeichnet. Auch in Hamburg und weiteren deutschen Städten gab es laut taz Proteste.",
-          "source": "dpa via Tagesspiegel (Protest vor US-Botschaft, 19:55 Uhr), 28.12.",
-          "url": "https://www.tagesspiegel.de/berlin/dpa-mehr-als-tausend-menschen-protestieren-vor-us-botschaft-in-berlin-16460625.html"
-        },
-        {
           "tag": "Silvester · Verkehr · BVG · Feuerwehr",
-          "title": "Straße des 17. Juni ab Dienstag gesperrt – Feuerwehr verdoppelt Personal, BVG verstärkt mehr als 30 Linien",
-          "text": "Wegen der Veranstaltungen am Brandenburger Tor ist die Straße des 17. Juni von Dienstag bis Freitag, 1. Januar, 18 Uhr, zwischen Yitzhak-Rabin-Straße und Brandenburger Tor voll gesperrt, ebenso die Ebertstraße zwischen Behren- und Scheidemannstraße; ab Mittwoch folgt der östliche Kreisverkehr am Großen Stern. In der Silvesternacht sind von 18 bis 4 Uhr weitere Straßen wie Unter den Linden und Karl-Liebknecht-Straße dicht, der S-Bahnhof Brandenburger Tor sowie die U-Bahnhöfe Bundestag und Unter den Linden werden geschlossen. Die Feuerwehr verdoppelt ihr Personal gegenüber einem normalen Nachtdienst auf 1.500 Einsatzkräfte, darunter mehr als 500 Ehrenamtliche, und setzt flächendeckend Bodycams ein; im Vorjahr zählte sie zwischen 19 und 6 Uhr 1.830 Einsätze und acht Übergriffe auf Einsatzkräfte. Die BVG fährt mit U-Bahnen und Metrolinien die Nacht durch und verdichtet U1, U2, U5 und U8 bis 3 Uhr; der Alexanderplatz wird ab 18 Uhr von der Tram nicht mehr angefahren. Feuerwerk darf ab Dienstag verkauft, aber erst am 31. Dezember gezündet werden.",
+          "title": "Straße des 17. Juni ab heute gesperrt, Feuerwerksverkauf beginnt – Feuerwehr verdoppelt Personal, BVG verstärkt U-Bahn und Tram",
+          "text": "Wegen der Veranstaltungen am Brandenburger Tor ist die Straße des 17. Juni von Dienstag bis Freitag, 1. Januar, 18 Uhr, zwischen Yitzhak-Rabin-Straße und Brandenburger Tor voll gesperrt, ebenso die Ebertstraße zwischen Behren- und Scheidemannstraße; ab Mittwoch folgt der östliche Kreisverkehr am Großen Stern. In der Silvesternacht sind von 18 bis 4 Uhr weitere Straßen wie Unter den Linden und Karl-Liebknecht-Straße dicht, der S-Bahnhof Brandenburger Tor sowie die U-Bahnhöfe Bundestag und Unter den Linden werden geschlossen. Die Feuerwehr verdoppelt ihr Personal auf 1.500 Einsatzkräfte, darunter mehr als 500 Ehrenamtliche, und setzt flächendeckend Bodycams ein. Die BVG fährt mit U-Bahnen und Trams die Nacht durch, verdichtet U1, U2, U5 und U8 in der Innenstadt bis 3 Uhr sowie die Linien M2, M4 und M6 und setzt rund 4.000 Beschäftigte ein; der Alexanderplatz wird ab dem Abend von der Tram nicht mehr angefahren. Feuerwerk darf ab heute verkauft, aber erst am 31. Dezember gezündet werden.",
           "source": "rbb24 (Silvester-Newsblog, Stand 20:11 Uhr), 28.12.",
           "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-newsblog-ticker.html"
         },
         {
+          "tag": "Demonstration · Mitte",
+          "title": "„Hände weg von Kuba“: Rund 1.200 Menschen protestierten friedlich vor der US-Botschaft am Pariser Platz",
+          "text": "Nach dem US-Angriff auf Kuba haben am Montagabend nach Angaben eines Polizeisprechers etwa 1.200 Menschen vor der US-Botschaft am Pariser Platz demonstriert; die Stimmung sei friedlich gewesen. Aufgerufen hatte unter anderem der Verein Freundschaftsgesellschaft Berlin-Kuba, der den Angriff als Bruch des Völkerrechts bezeichnet. Kundgebungen gab es laut ORF auch in Wien (150 Teilnehmer), Paris, Rom und Athen; in Miami feierten Unterstützer des Angriffs.",
+          "source": "dpa via Tagesspiegel (Protest vor US-Botschaft, 19:55 Uhr), 28.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-mehr-als-tausend-menschen-protestieren-vor-us-botschaft-in-berlin-16460625.html"
+        },
+        {
           "tag": "Polizei · Justiz · Silvester",
           "title": "43 Kugelbomben in Weddinger Wohnung mit Baby – drei Böllerverbotszonen, Bewährungsstrafe für Polizisten",
-          "text": "Die Polizei hat in einer Wohnung in Wedding 43 Kugelbomben und weitere verbotene Pyrotechnik mit zusammen 132 Kilogramm Sprengstoff sichergestellt; dort lebten auch die Freundin und das acht Monate alte Kind des 23-jährigen Verdächtigen, weitere Durchsuchungen gab es in Brandenburg und Sachsen-Anhalt. An Silvester gelten von 18 bis 6 Uhr drei Böller- und Waffenverbotszonen: Alexanderplatz, Teile der Sonnenallee und – neu – des Märkischen Viertels; Steinmetzkiez und Admiralbrücke entfallen. In einer Civey-Umfrage für den Tagesspiegel halten mehr als drei Viertel der Berliner privates Böllern für eher oder sehr unwichtig. Das Amtsgericht Tiergarten verurteilte einen Polizisten wegen Körperverletzung im Amt zu sechs Monaten auf Bewährung, weil er einer Demonstrantin im August 2025 zweimal mit der Faust ins Gesicht geschlagen hatte. In Hellersdorf wurde am Sonntagabend ein 17-Jähriger an einer Tramhaltestelle durch einen Messerstich verletzt; Lebensgefahr besteht laut Polizei nicht.",
+          "text": "Die Polizei hat in einer Wohnung in Wedding 43 Kugelbomben und weitere verbotene Pyrotechnik mit zusammen 132 Kilogramm Sprengstoff sichergestellt; dort lebten auch die Freundin und das acht Monate alte Kind des 23-jährigen Verdächtigen. An Silvester gelten von 18 bis 6 Uhr drei Böller- und Waffenverbotszonen: Alexanderplatz, Teile der Sonnenallee und – neu – des Märkischen Viertels; Steinmetzkiez und Admiralbrücke entfallen. In einer Civey-Umfrage für den Tagesspiegel (1.000 Befragte) halten mehr als drei Viertel der Berliner privates Böllern für eher oder sehr unwichtig, 17 Prozent für wichtig. Das Amtsgericht Tiergarten verurteilte einen Polizisten wegen Körperverletzung im Amt zu sechs Monaten auf Bewährung. In Hellersdorf wurde am Sonntagabend ein 17-Jähriger an einer Tramhaltestelle durch einen Messerstich verletzt; Lebensgefahr besteht laut Polizei nicht. Neue Polizeimeldungen aus der Nacht lagen bis Redaktionsschluss nicht vor.",
           "source": "rbb24 (Kugelbomben in Wedding), 28.12.",
           "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-wedding-kugelbomben-silvester-polizei-sprengstoff.html"
         },
         {
           "tag": "Landespolitik · Krisenvorsorge · Regierungsbildung",
-          "title": "Giffey schlägt Krisen-Lagezentrum im ICC vor – Rot-Grün-Rot will Koalitionsvertrag am 4. Januar vorstellen",
-          "text": "Knapp ein Jahr nach dem tagelangen Stromausfall im Südwesten fordert die noch amtierende Wirtschaftssenatorin Franziska Giffey (SPD) ein rund um die Uhr besetztes, energieautarkes und abhörsicheres Lagezentrum und bringt dafür das Untergeschoss des stillgelegten ICC ins Gespräch. Linke, Grüne und SPD wollen ihre Koalitionsverhandlungen nach den Feiertagen abschließen und den Vertrag am 4. Januar vorstellen; beim Haushalt steht eine Einigung noch aus, die designierte Regierende Bürgermeisterin Elif Eralp (Linke) hat höhere Steuern oder Gebühren angekündigt. Das Abgeordnetenhaus soll voraussichtlich am 21. Januar wählen. In der Debatte um ein Böllerverbot will Innensenatorin Iris Spranger (SPD) eine Öffnungsklausel für die Länder, der Regierende Bürgermeister Kai Wegner (CDU) dagegen ein bundesweites Verkaufsverbot.",
-          "source": "rbb24 (Giffey, Lagezentrum im ICC), 28.12.",
-          "url": "https://www.rbb24.de/panorama/beitrag/2026/12/berlin-icc-giffey-vorschlag-lagezentrum.html"
+          "title": "Ein Jahr nach dem Blackout: Senat rät zu Vorräten für zehn Tage, Giffey will Lagezentrum im ICC – Koalitionsvertrag am 4. Januar",
+          "text": "Knapp ein Jahr nach dem tagelangen Stromausfall im Südwesten, von dem rund 100.000 Menschen in 45.000 Haushalten betroffen waren, rät die Innenverwaltung zu eigener Vorsorge für etwa zehn Tage und verweist auf die Katastrophenschutz-Leuchttürme sowie die Warn-Apps Nina und Katwarn. Mehr als 70 Umspannwerke wurden mit 2,40 Meter hohen Zäunen und Videoüberwachung gesichert, 2027 sollen 24 mobile Notstromaggregate für eine Million Euro aus Bundesmitteln folgen. Die noch amtierende Wirtschaftssenatorin Franziska Giffey (SPD) schlägt ein zentrales Lagezentrum im Untergeschoss des stillgelegten ICC vor, der Regierende Bürgermeister Kai Wegner (CDU) unterstützt ein solches Sicherheitszentrum. Linke, Grüne und SPD wollen ihren Koalitionsvertrag am 4. Januar vorstellen; das Abgeordnetenhaus soll voraussichtlich am 21. Januar die designierte Regierende Bürgermeisterin Elif Eralp (Linke) wählen.",
+          "source": "dpa via Tagesspiegel (Notfallvorsorge, Senat), 28.12.",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-notfallvorsorge-ein-jahr-nach-dem-blackout-berliner-senat-rat-zur-vorsorge-16456290.html"
         }
       ]
     },
@@ -107,23 +107,23 @@
       "title": "Welt",
       "items": [
         {
-          "tag": "USA · Kuba · Militärschlag",
-          "title": "Trump kündigt Gespräche Rubios mit Kubas Führung an und droht mit weiteren Schlägen – Havanna schließt Gegenangriff aus und ruft die UN an",
-          "text": "Nach dem US-Luftschlag auf den Hafen von Havanna sagte Präsident Trump in Mar-a-Lago, Außenminister Marco Rubio werde am Montag und Dienstag mit der kubanischen Führung sprechen; falle das Ergebnis nicht zufriedenstellend aus, sei man „noch nicht fertig“. Kubas Präsident Miguel Díaz-Canel schließt einen Gegenangriff aus, will aber das Recht auf Selbstverteidigung nicht aufgeben; Vizeaußenminister Fernández de Cossío nannte die US-Begründung eine Lüge. Kuba hatte zuvor die diplomatischen Beziehungen abgebrochen und meldet einen Verletzten. Außenminister Bruno Rodríguez verlangt dringende Sitzungen von UN-Sicherheitsrat und Generalversammlung, ein Termin ist bislang nicht bestätigt. UN-Generalsekretär Guterres nannte den Angriff einen Verstoß gegen das Völkerrecht, EU-Kommissionspräsidentin von der Leyen und Ratspräsident Costa riefen zur Deeskalation auf. Laut US-Generalstabschef Caine galt der Einsatz unbemannten Waffensystemen, auf US-Flugzeuge oder -Schiffe sei nicht geschossen worden; Experten bezweifeln, dass die veröffentlichten Fotos fortschrittliche Waffen zeigen. Der demokratische Senator Chris Coons kündigte laut taz eine Resolution gegen weitere Militäreinsätze an. Die europäische Flugsicherheitsbehörde EASA warnt EU-Airlines bis 4. Januar.",
-          "source": "Tagesspiegel (Liveblog, Stand 19:42 Uhr), 28.12.",
-          "url": "https://tagesspiegel.de/internationales/liveblog/nach-us-angriff-auf-havanna-rubio-spricht-offenbar-noch-am-montag-mit-kubas-fuhrung-16456344.html"
+          "tag": "USA · Kuba · Vereinte Nationen",
+          "title": "UN-Sicherheitsrat berät heute um 16 Uhr MEZ über US-Angriff auf Kuba – Díaz-Canel lehnt Gespräche unter Druck ab",
+          "text": "Auf Antrag Russlands und Chinas kommt der UN-Sicherheitsrat am Dienstag um 10 Uhr New Yorker Zeit (16 Uhr MEZ) zu einer Sondersitzung zum US-Luftschlag auf den Hafen von Havanna zusammen. Kubas Präsident Miguel Díaz-Canel rief am Montagabend vor der US-Botschaft in Havanna zum Widerstand auf, schloss Zugeständnisse aus und bestritt, dass Kuba den Dialog mit Washington wieder aufgenommen habe; Außenminister Bruno Rodríguez erklärte, es habe weder vor noch nach dem Angriff Gespräche gegeben. US-Präsident Trump hatte dagegen für Montag und Dienstag Telefonate oder Treffen von Außenminister Marco Rubio mit der kubanischen Führung angekündigt und mit weiteren Schlägen gedroht, falls das Ergebnis nicht zufriedenstelle. Nach Trumps Angaben wurden 32 präzisionsgelenkte Bomben eingesetzt; Kuba meldet einen Verletzten, hat die diplomatischen Beziehungen abgebrochen und Abschiebeflüge aus den USA ausgesetzt. Von der New York Times befragte unabhängige Experten halten die kubanischen Drohnen nicht für eine unmittelbare Gefahr für das US-Festland. Mexikos Präsidentin Claudia Sheinbaum lehnte den Angriff nach einem Telefonat mit Díaz-Canel ab, UN-Generalsekretär Guterres sprach von einem Völkerrechtsverstoß; Argentinien und Kolumbiens Präsident stellten sich hinter Washington.",
+          "source": "Tagesspiegel (Liveblog, Stand 22:38 Uhr), 28.12.",
+          "url": "https://www.tagesspiegel.de/internationales/liveblog/nach-us-luftschlag-in-havannaun-sicherheitsrat-setzt-sondersitzung-an--kubas-prasident-schwort-landsleute-auf-widerstand-ein-16456344.html"
         },
         {
           "tag": "Russland · Finnland · Ukraine",
-          "title": "Putin räumt laut Stubb Luftraumverletzung über Finnland ein – Gefangenenaustausch für Mittwoch geplant",
-          "text": "Der über Finnland abgeschossene russische Marschflugkörper ist nach Moskauer Darstellung wegen einer technischen Fehlfunktion in den finnischen Luftraum geraten; das habe ihm Präsident Putin in einem von Moskau angeregten Telefonat gesagt, erklärte Finnlands Präsident Alexander Stubb, der die Schwere des Vorfalls betonte. Russland und die Ukraine wollen am Mittwoch erneut Gefangene austauschen, nach ukrainischen Angaben jeweils 700. Der slowakische Regierungschef Robert Fico kritisierte bei Putin im Kreml die EU-Sanktionen und das ab Ende 2027 geplante Importverbot für russisches Gas. Präsident Selenskyj warnt unter Berufung auf Geheimdienstinformationen vor einem massiven russischen Angriff in den letzten Tagen des Jahres; für den 31. Dezember und 1. Januar ist eine Feuerpause geplant.",
-          "source": "ZDFheute (Newsticker: Stubb/Putin, Gefangenenaustausch, Fico), 28.12.",
-          "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+          "title": "Kiew rechnet bis Mittwochabend mit russischem Großangriff – Putin räumt laut Stubb Luftraumverletzung über Finnland ein",
+          "text": "Präsident Selenskyj warnt unter Berufung auf Geheimdienstinformationen vor einem massiven russischen Angriff kurz vor dem Jahreswechsel; laut der Agentur UNIAN gilt die Gefahr eines Raketenangriffs bis zum Abend des 30. Dezember als hoch. In Barwinkowe in der Region Charkiw wurden nach Angaben der ukrainischen Staatsanwaltschaft am Montag vier Menschen in Autos getötet. Russland und die Ukraine wollen am Mittwoch je 700 Gefangene austauschen, für den 31. Dezember und 1. Januar ist eine zweitägige Feuerpause vereinbart. Der über Finnland abgeschossene russische Marschflugkörper ist nach Moskauer Darstellung wegen eines technischen Fehlers in den finnischen Luftraum geraten; das habe Präsident Putin ihm am Telefon gesagt, erklärte Finnlands Präsident Alexander Stubb. Der slowakische Regierungschef Robert Fico warb bei Putin im Kreml für häufigere Feuerpausen und sofortige Gespräche der EU mit Russland.",
+          "source": "Tagesspiegel (Ukraine-Liveblog: Barwinkowe, Austausch, Stubb, Fico), 28.12.",
+          "url": "https://www.tagesspiegel.de/internationales/liveblog/ursache-angeblich-technischer-fehlerputin-raumt-eindringen-russischer-rakete-in-finnischen-luftraum-ein-16206302.html"
         },
         {
           "tag": "Iran · Golf · Öl",
           "title": "Iran lehnt Gespräche mit den USA unter Sanktionen und Seeblockade ab – vier inhaftierte Europäer bitten um Hilfe",
-          "text": "Irans Außenamtssprecher Baghaei erklärte, Teheran verhandle nicht, solange Sanktionen und US-Seeblockade bestehen; Washington habe direkte Gespräche angeboten, beide Punkte aber ausgeklammert. Trump nannte den Krieg weitgehend beendet und sagte, die USA kontrollierten die Straße von Hormus. Vier im Teheraner Evin-Gefängnis inhaftierte Europäer, darunter der deutsche Dokumentarfilmer Bastian Brüsecke und der Helfer Serkan Eren, baten in einem Brief die internationale Gemeinschaft um Hilfe. Irans Marine hatte am Morgen laut der Agentur Mehr drei nach Minentreffern brennende Tanker östlich von Hormus gemeldet; unabhängig bestätigt ist das nicht. Brent kostete im US-Handel laut AP 87,56 $ je Barrel (−0,7 %) und liegt weiter über den rund 72 $ von vor Kriegsbeginn im Februar.",
+          "text": "Irans Außenamtssprecher Baghaei erklärte, Teheran verhandle nicht, solange Sanktionen und US-Seeblockade bestehen; Washington habe direkte Gespräche angeboten, beide Punkte aber ausgeklammert. Vier im Teheraner Evin-Gefängnis inhaftierte Europäer, darunter der deutsche Dokumentarfilmer Bastian Brüsecke und der Helfer Serkan Eren, baten in einem Brief um Hilfe bei ihrer Freilassung; Kritiker werfen Teheran „Geiseldiplomatie“ vor. Irans Marine hatte am Montagmorgen laut der Agentur Mehr drei nach Minentreffern brennende Tanker östlich von Hormus gemeldet; unabhängig bestätigt ist das nicht. US-Rohöl zur Lieferung im Februar kostete zum New Yorker Börsenschluss rund 80,23 $ je Barrel (−0,9 %), Brent laut AP 87,56 $ (−0,7 %).",
           "source": "ZDFheute (Liveblog Iran-Krieg), 28.12.",
           "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html"
         },
@@ -135,9 +135,9 @@
           "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
         },
         {
-          "tag": "Kurz gemeldet · Bangladesch · Serbien · Griechenland · China · Singapur",
-          "title": "Kurz gemeldet: Hasina an Bangladeschs Grenze abgewiesen – Saičić gewinnt in Serbien – Erdbebenserie bei Kreta",
-          "text": "Die in Abwesenheit zum Tode verurteilte frühere Regierungschefin Sheikh Hasina wurde nach eigenen Angaben am Grenzübergang Petrapole an der Einreise nach Bangladesch gehindert; es war ihr erster öffentlicher Auftritt seit mehr als zwei Jahren. In Serbien gewann der von der Studentenliste nominierte Radomir Saičić die Präsidentenwahl in der ersten Runde. Eine Erdbebenserie erschütterte in der Nacht Kasos und Kreta (stärkstes Beben 5,2), Schäden wurden nicht gemeldet. China berät in erster Lesung ein umfassendes KI-Gesetz, Singapur hat Megaspeed International wegen 576 Servern mit Nvidia-Chips im Wert von 161,8 Mio. $ angeklagt.",
+          "tag": "Kurz gemeldet · Bangladesch · Serbien · Asien",
+          "title": "Kurz gemeldet: Hasina an Bangladeschs Grenze abgewiesen – Saičić gewinnt in Serbien – Chipwerte belasten Asiens Börsen",
+          "text": "Die in Abwesenheit zum Tode verurteilte frühere Regierungschefin Sheikh Hasina wurde nach eigenen Angaben am Grenzübergang Petrapole an der Einreise nach Bangladesch gehindert. In Serbien gewann der von der Studentenliste nominierte Radomir Saičić die Präsidentenwahl in der ersten Runde. In Asien hatten am Montag vor allem Chipwerte nachgegeben, weil das US-Gesetz zu Exportkontrollen ohne Trumps Unterschrift in Kraft tritt: Der Nikkei fiel zeitweise unter 60.000 Punkte, der Kospi eröffnete 1,4 Prozent tiefer; die Börse in Hongkong öffnet nach der Feiertagspause heute wieder. Singapur hat Megaspeed International wegen 576 Servern mit Nvidia-Chips im Wert von 161,8 Mio. $ angeklagt.",
           "source": "APA via Salzburger Nachrichten (Hasina), 28.12.",
           "url": "https://www.sn.at/politik/weltpolitik/ex-ministerpraesidentin-will-nach-bangladesch-zurueckkehren-art-691320"
         }
@@ -149,47 +149,40 @@
       "items": [
         {
           "tag": "Markt · Kurse · Geopolitik",
-          "title": "Bitcoin am Abend bei rund 48.600 $ – nach dem Kuba-Schock kaum Erholung, Wochenbilanz bleibt positiv",
-          "text": "CoinGecko zeigte gegen 21:38 Uhr MEZ 48.611 $ für Bitcoin (−3,1 % in 24 Stunden) und 1.552 $ für Ether (−3,4 %). Am Morgen war Bitcoin nach Trumps Bestätigung des Angriffs auf Kuba bis auf rund 47.720 $ gefallen; seither pendelt der Kurs zwischen etwa 48.400 und 48.700 $. Auf Sicht von sieben Tagen liegt Bitcoin 8,4 Prozent im Plus, Ether 5,1 Prozent. Bitcoin notiert rund 45 Prozent unter dem Stand vom Jahresanfang und etwa 61 Prozent unter dem Rekord von 126.080 $.",
-          "source": "CoinGecko (Bitcoin-Kurs, abgerufen ca. 21:38 Uhr MEZ), 28.12.",
-          "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Markt hat den Schock vom Morgen verdaut, aber nicht aufgeholt. Im dünnen Feiertagshandel können Nachrichten aus Havanna oder Washington den Kurs in beide Richtungen stärker bewegen als üblich."
+          "title": "Bitcoin in der Nacht wieder bei rund 49.000 $ – Kuba-Schock weitgehend aufgeholt, 50.000 $ bleiben die Hürde",
+          "text": "CoinDesk nannte um 01:41 Uhr MEZ 49.008 $ für Bitcoin (−0,4 % in 24 Stunden) und 1.573 $ für Ether (−0,2 %); CoinGecko zeigte zeitgleich 49.109 $ und eine 24-Stunden-Spanne von 47.720 bis 49.371 $. Am Montagmorgen war Bitcoin nach Trumps Bestätigung des Angriffs auf Kuba bis auf rund 47.720 $ gefallen, am Abend lag der Kurs noch bei 48.611 $. Der Gesamtmarkt war am Montagnachmittag laut crypto.news um 4,15 Prozent auf 1,79 Billionen $ geschrumpft. Über Weihnachten war Bitcoin zweimal an der Marke von 50.000 $ gescheitert; Analysten nennen dort den Widerstand und bei 47.000 $ die Unterstützung. Der Fear-and-Greed-Index stand zu Wochenbeginn bei 13 („extreme Angst“), die Orderbuchtiefe ist laut Kaiko im Dezember um rund 29 Prozent gesunken.",
+          "source": "CoinDesk (Bitcoin-Kurs, Stand 01:41 Uhr MEZ), 29.12.",
+          "url": "https://www.coindesk.com/price/bitcoin/",
+          "impact": "Der Kurs hat den geopolitischen Schock binnen eines Tages fast ausgeglichen, bleibt aber unter der Marke von 50.000 $. Bei dünnen Orderbüchern im Feiertagshandel können Nachrichten aus Havanna, Washington oder von der UN-Sitzung den Kurs stärker bewegen als üblich."
         },
         {
           "tag": "Makro · Börsen · Tech",
-          "title": "Wall Street verringert Verluste: S&P 500 am Abend nur noch leicht im Minus, Chipwerte bleiben schwach",
-          "text": "Um 20:16 Uhr MEZ stand der S&P 500 laut Yahoo Finance bei 7.413 Punkten (−0,24 %), der Dow Jones bei 50.507 (−0,06 %) und der Nasdaq Composite bei 25.052 (−0,54 %); CBS meldete eine Viertelstunde später −0,1 Prozent für den S&P 500 und −0,4 Prozent für den Nasdaq. Zum Handelsstart hatten die Indizes noch bis zu 0,9 Prozent verloren. Chipwerte wie Nvidia und Micron geben nach, weil das Gesetz für schärfere Exportkontrollen gegen China am Freitag in Kraft tritt; Kreuzfahrt- und Fluggesellschaften verlieren nach dem Angriff auf Kuba, Einzelhändler wie Dollar Tree und Target legen zu. Die Rendite zehnjähriger US-Anleihen lag bei 5,03 Prozent, Gold fiel um 1,2 Prozent auf rund 3.602 $, der VIX stieg auf 15,8. Der Dax schloss 0,57 Prozent im Plus.",
-          "source": "Yahoo Finance (Liveblog US-Börsen, Kurse 20:16 Uhr MEZ), 28.12.",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-          "impact": "Dass die US-Börsen die Verluste eingrenzen, nimmt kurzfristig Druck von Risikoanlagen wie Bitcoin. Die hohe US-Rendite um 5 Prozent bleibt Gegenwind, und die Schwäche der Chipwerte belastet den Tech-Sektor, mit dem Krypto häufig im Gleichlauf handelt."
+          "title": "Wall Street schließt leicht im Minus: S&P 500 −0,16 %, Nasdaq −0,38 % – Chipindex dreht ins Plus, Kryptoaktien verlieren",
+          "text": "Der S&P 500 schloss am Montag bei 7.418,97 Punkten (−0,16 %), der Dow Jones bei 50.481,92 (−0,11 %) und der Nasdaq Composite bei 25.090,63 (−0,38 %); zum Handelsstart hatten die Indizes noch deutlich mehr verloren. Der Halbleiterindex der Börse Philadelphia drehte nach einem Minus von 0,71 Prozent am Mittag auf plus 0,84 Prozent, Micron verlor dennoch 1,8 Prozent, Apple und Microsoft je rund 0,6 Prozent. Coinbase (−3,6 %), Strategy (−3,5 %) und Robinhood (−3,7 %) gaben deutlich nach, ebenso Kreuzfahrtaktien nach dem Angriff auf Kuba. Die Rendite zehnjähriger US-Anleihen blieb bei 5,04 Prozent, Gold fiel um rund 1,1 Prozent auf etwa 3.606 $, der VIX stieg auf rund 15,6.",
+          "source": "AP via Yahoo Finance (Schlussstände), 28.12.",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+          "impact": "Die begrenzten Verluste an der Wall Street nehmen Druck von Risikoanlagen wie Bitcoin. Die US-Rendite über 5 Prozent bleibt Gegenwind, und die Schwäche der Kryptoaktien zeigt, dass Anleger im Sektor vorsichtig bleiben."
         },
         {
           "tag": "On-Chain · Mt. Gox · Unternehmen",
-          "title": "Mt.-Gox-Wallets verschieben 34.358 BTC – Fidelity-Fonds erhält 2.607 BTC, Strategy pausiert Käufe",
-          "text": "Der insolventen Börse Mt. Gox zugeordnete Wallets haben am frühen Montagmorgen in zwei Transfers (24.052 und 10.306 BTC) zusammen 34.358 BTC im Wert von rund 1,66 Mrd. $ auf neue Adressen übertragen, die erste Bewegung seit 2. Juni; an Börsen ging nichts, ein Verkauf oder Auszahlungen an Gläubiger sind nicht bestätigt. Adressen von Fidelitys Bitcoin-Fonds FBTC erhielten laut Onchain Lens rund 2.607 BTC (etwa 126,5 Mio. $) von Coinbase; nach Einschätzung von Arkham sind das Verwahrbewegungen, die nicht zwingend Käufe einzelner Anleger abbilden. Strategy hat vom 21. bis 27. Dezember keine Bitcoin gekauft oder verkauft und hält 855.000 BTC; Nomura verkauft seine Kryptotochter Laser Digital an Marex. Vietnam hat am 24. Dezember die erste Lizenz für eine Kryptobörse vergeben.",
-          "source": "The Crypto Basic (Tagesüberblick: Mt. Gox, Strategy, Nomura, Vietnam), 28.12.",
-          "url": "https://thecryptobasic.com/2026/12/28/tcb-daily-edition-what-happened-in-crypto-on-december-28-2026",
-          "impact": "Bewegungen der Mt.-Gox-Bestände gelten am Markt als mögliches Verkaufssignal, bisher ist aber nur eine Umschichtung zwischen Wallets zu sehen. Erst Transfers an Börsen würden auf tatsächlichen Verkaufsdruck hindeuten."
+          "title": "Mt.-Gox-Wallets verschieben 34.358 BTC – Strategy kauft keine Bitcoin und zahlt 243 Mio. $ für Aktienrückkauf",
+          "text": "Der insolventen Börse Mt. Gox zugeordnete Wallets haben am frühen Montagmorgen zusammen 34.358 BTC im Wert von rund 1,66 Mrd. $ auf neue Adressen übertragen, die erste größere Bewegung seit knapp sieben Monaten; ein Verkauf oder Auszahlungen an Gläubiger sind nicht bestätigt. Strategy hat in der Weihnachtswoche keine Bitcoin gekauft und stattdessen 243 Mio. $ für den Rückkauf seiner STRC-Vorzugsaktien ausgegeben, Strive stockte um 94 BTC auf. Nomura will seine Kryptotochter Laser Digital wegen geringer Profitabilität an ein britisches Unternehmen verkaufen. Vietnam hat der Börse SCEX die erste Kryptolizenz erteilt, Südkorea legte Pläne für quantensichere Verschlüsselung im Finanz- und Kryptosektor vor. Coinbase hatte an Weihnachten den Diebstahl von rund 80 Mio. $ aus Firmenbeständen über eine inzwischen geschlossene Schwachstelle bestätigt; Kundengelder sind nach Unternehmensangaben nicht betroffen.",
+          "source": "The Block (Mt.-Gox-Transfers), 28.12.",
+          "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+          "impact": "Bewegungen der Mt.-Gox-Bestände gelten am Markt als mögliches Verkaufssignal, bisher ist aber nur eine Umschichtung zwischen Wallets zu sehen. Dass Strategy als größter börsennotierter Halter pausiert, nimmt dem Markt vorerst einen regelmäßigen Käufer."
         },
         {
-          "tag": "ETF-Flüsse · Prognosen",
-          "title": "Bitcoin-ETFs: Erste Flussdaten seit Heiligabend kommen nach US-Handelsschluss – 2026 steuert auf ersten Jahresabfluss zu",
-          "text": "Die US-Spot-Bitcoin-ETFs verbuchten am 24. Dezember Zuflüsse von rund 281,7 Mio. $, davon 140,8 Mio. $ bei Fidelitys FBTC und 135,7 Mio. $ bei BlackRock; über die verkürzte Weihnachtswoche blieb netto ein Plus von rund 7,6 Mio. $. Vom 1. bis 24. Dezember flossen laut Farside bei BlackRock 1,42 Mrd. $ ab, Fidelity kam auf rund 53 Mio. $ Zufluss. Im Gesamtjahr summieren sich die Abflüsse auf etwa 7,5 Mrd. $ – es wäre der erste Jahresabfluss seit dem Start der Fonds im Januar 2024. Die Zahlen für Montag folgen nach Börsenschluss um 22 Uhr MEZ. Standard Chartered hat sein Jahresendziel für Bitcoin auf 60.000 $ gesenkt, die Bank of America nennt für 2027 ein Ziel von 65.000 $.",
-          "source": "Crypto Economy (ETF-Flüsse nach Anbieter), 28.12.",
-          "url": "https://crypto-economy.com/7-9t-giant-fidelity-adds-2607-bitcoin-during-pullback",
-          "impact": "Die heutigen ETF-Daten zeigen erstmals, wie institutionelle Anleger auf den Kuba-Angriff und die Mt.-Gox-Transfers reagieren. Zum Jahresende können steuerlich motivierte Verkäufe die Abflüsse zusätzlich erhöhen."
-        },
-        {
-          "tag": "Termin",
-          "title": "Mo 28.12.: Heute Abend: US-Börsenschluss und ETF-Flussdaten",
-          "text": "Die US-Börsen schließen um 22:00 Uhr MEZ, danach kommen die ersten Bitcoin-ETF-Flussdaten seit Heiligabend. Für Montag und Dienstag hat Trump Gespräche von Außenminister Rubio mit der kubanischen Führung angekündigt. In Leverkusen läuft die Suche nach den Vermissten die Nacht durch. Ab Mitternacht beginnen erste Händler mit dem Feuerwerksverkauf.",
-          "source": "",
-          "url": ""
+          "tag": "ETF-Flüsse · Regulierung",
+          "title": "Bitcoin-ETFs: Daten für Montag noch unvollständig – Dezember bislang mit 1,7 Mrd. $ Abfluss",
+          "text": "Für Montag, 28. Dezember, weist Farside bisher nur den Grayscale Bitcoin Mini Trust mit einem Zufluss von 2,1 Mio. $ aus; die Zahlen von BlackRock, Fidelity und den übrigen Anbietern standen in der Nacht noch aus. Am 24. Dezember hatten die US-Spot-Bitcoin-ETFs 281,7 Mio. $ eingesammelt (Fidelity 140,8 Mio. $, BlackRock 135,7 Mio. $), die verkürzte Weihnachtswoche endete mit einem Plus von rund 7,6 Mio. $. Im Dezember summieren sich die Abflüsse über 18 Handelstage auf etwa 1,7 Mrd. $, mit elf Abfluss- und sieben Zuflusstagen. Spot-Ether-ETFs kamen in der Weihnachtswoche auf 16,8 Mio. $ Zufluss. In Washington treibt die SEC zum Jahresende drei Reformen zur Verzahnung von Aktien- und Blockchain-Märkten voran.",
+          "source": "Farside Investors (ETF-Flüsse, Stand Nacht), 29.12.",
+          "url": "https://farside.co.uk/btc/",
+          "impact": "Die vollständigen Montagsdaten zeigen erstmals, wie institutionelle Anleger auf den Kuba-Angriff und die Mt.-Gox-Transfers reagiert haben. Der Dezember bleibt trotz des Zuflusses an Heiligabend klar negativ."
         },
         {
           "tag": "Termin",
-          "title": "Di 29.12.: Feuerwerksverkauf, Sperrung am Brandenburger Tor",
-          "text": "Feuerwerk der Kategorie F2 darf ab Dienstag verkauft werden. In Berlin ist die Straße des 17. Juni zwischen Yitzhak-Rabin-Straße und Brandenburger Tor bis 1. Januar, 18 Uhr, gesperrt.",
+          "title": "Di 29.12.: Heute: UN-Sicherheitsrat, Feuerwerksverkauf, Leverkusen",
+          "text": "Der UN-Sicherheitsrat berät um 16:00 Uhr MEZ über den US-Angriff auf Kuba; für Dienstag hat Trump weitere Kontakte von Außenminister Rubio mit Havanna angekündigt. In Leverkusen tritt der Krisenstab um 7 Uhr zusammen. Feuerwerk der Kategorie F2 darf ab heute verkauft werden. In Berlin ist die Straße des 17. Juni zwischen Yitzhak-Rabin-Straße und Brandenburger Tor bis 1. Januar, 18 Uhr, gesperrt. Im Tagesverlauf werden die vollständigen Bitcoin-ETF-Flussdaten für Montag erwartet.",
           "source": "",
           "url": ""
         },
@@ -203,14 +196,21 @@
         {
           "tag": "Termin",
           "title": "Do 31.12.: Silvester, Feuerpause in der Ukraine",
-          "text": "In Berlin gelten von 18 Uhr bis 6 Uhr am Neujahrsmorgen drei Böllerverbotszonen, rund um das Brandenburger Tor sind von 18 bis 4 Uhr Straßen und drei Bahnhöfe gesperrt. Tankrabatt und 12-Uhr-Regel laufen aus. In der Ukraine ist für den 31. Dezember und 1. Januar eine 48-stündige Feuerpause geplant. In den USA kommen die wöchentlichen Erstanträge auf Arbeitslosenhilfe.",
+          "text": "In Berlin gelten von 18 Uhr bis 6 Uhr am Neujahrsmorgen drei Böllerverbotszonen, rund um das Brandenburger Tor sind von 18 bis 4 Uhr Straßen und drei Bahnhöfe gesperrt. Tankrabatt und 12-Uhr-Regel laufen aus. In der Ukraine ist für den 31. Dezember und 1. Januar eine zweitägige Feuerpause vereinbart. In den USA kommen die wöchentlichen Erstanträge auf Arbeitslosenhilfe.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "ab 1.1.: Deutschlandticket, Energiepreise, Chip-Gesetz, Spritpreisdeckel, Berliner Koalitionsvertrag, US-Arbeitsmarkt, Notenbanken",
-          "text": "Ab 1. Januar kostet das Deutschlandticket 66,80 Euro, Gas in der Grundversorgung wird im Schnitt knapp 9 Prozent teurer; die US-Börsen bleiben an Neujahr geschlossen. Das US-Gesetz zu Chip-Exportkontrollen tritt Anfang Januar ohne Unterschrift des Präsidenten in Kraft (je nach Quelle am 1. oder 2. Januar). Die EASA-Warnung für Flüge im kubanischen Luftraum gilt bis 4. Januar. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, die Wahl der Regierenden Bürgermeisterin ist voraussichtlich am 21. Januar. Am 5. Januar werden die Höchstpreise für Kraftstoffe erstmals veröffentlicht, ab 6. Januar, 12 Uhr, gilt der Spritpreisdeckel; am 6. und 7. Januar ist eine weitere Feuerpause in der Ukraine geplant. Am 8. Januar kommt der US-Arbeitsmarktbericht, am 18. Januar tritt in den USA der GENIUS Act in Kraft. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar.",
+          "title": "Fr 1.1.: Neujahr: Deutschlandticket, Energiepreise",
+          "text": "Ab 1. Januar kostet das Deutschlandticket 66,80 Euro, Gas in der Grundversorgung wird im Schnitt knapp 9 Prozent teurer. Die US-Börsen bleiben an Neujahr geschlossen. Die Sperrung der Straße des 17. Juni endet um 18 Uhr.",
+          "source": "",
+          "url": ""
+        },
+        {
+          "tag": "Termin",
+          "title": "ab 2.1.: Chip-Gesetz, Spritpreisdeckel, Berliner Koalitionsvertrag, US-Arbeitsmarkt, Notenbanken",
+          "text": "Das US-Gesetz zu Chip-Exportkontrollen tritt Anfang Januar ohne Unterschrift des Präsidenten in Kraft (je nach Quelle am 1. oder 2. Januar). Am 3. Januar tritt der neue US-Kongress zusammen. Die EASA-Warnung für Flüge im kubanischen Luftraum gilt bis 4. Januar. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, die Wahl der Regierenden Bürgermeisterin ist voraussichtlich am 21. Januar. Am 5. Januar werden die Höchstpreise für Kraftstoffe erstmals veröffentlicht, ab 6. Januar, 12 Uhr, gilt der Spritpreisdeckel; am 6. und 7. Januar ist eine weitere Feuerpause in der Ukraine geplant. Am 8. Januar kommt der US-Arbeitsmarktbericht, am 18. Januar tritt in den USA der GENIUS Act in Kraft. Die Bank of Japan entscheidet am 22. Januar, die Fed am 27. Januar, EZB und Bank of England am 4. Februar.",
           "source": "",
           "url": ""
         }

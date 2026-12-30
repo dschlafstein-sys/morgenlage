@@ -1,24 +1,24 @@
 {
   "date": "Mittwoch, 30. Dezember 2026",
-  "stand": "01:40",
+  "stand": "06:50",
   "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
   "tiles": [
     {
       "label": "Bitcoin",
-      "value": "48.045 $",
-      "change": "−2,0 % in 24 h (Stand 30.12., ca. 01:36 MEZ · CoinGecko (48.044,92 $) · 24-h-Spanne 47.720 bis 49.237 $ · am 29.12. um 21:40 MEZ: 47.894 $ · Marktwert rund 967 Mrd. $)",
+      "value": "48.575 $",
+      "change": "−1,3 % in 24 h (Stand 30.12., ca. 06:41 MEZ · CoinGecko (48.574,54 $) · 24-h-Spanne 47.678 bis 49.226 $ · um 01:36 MEZ: 48.045 $ · Marktwert rund 978 Mrd. $)",
       "dir": "down"
     },
     {
       "label": "Ether",
-      "value": "1.539 $",
-      "change": "−2,2 % in 24 h (Stand 30.12., ca. 01:36 MEZ · CoinGecko (1.539,50 $) · 24-h-Spanne 1.524 bis 1.584 $ · am 29.12. um 21:40 MEZ: 1.533 $)",
+      "value": "1.570 $",
+      "change": "−0,9 % in 24 h (Stand 30.12., ca. 06:41 MEZ · CoinGecko (1.570,17 $) · 24-h-Spanne 1.524 bis 1.584 $ · um 01:36 MEZ: 1.539 $)",
       "dir": "down"
     },
     {
       "label": "US-Leitzins (Fed)",
       "value": "4,00–4,25 %",
-      "change": "+0,25 Punkte am 9.12. (Sitzungsprotokoll heute, 30.12., 20:00 MEZ · US-Rendite 10 Jahre am 29.12.: Tageshoch 5,105 %, Schluss rund 5,06 % · Auktion 7 Jahre: 4,985 % · EZB-Einlagensatz 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
+      "change": "+0,25 Punkte am 9.12. (Sitzungsprotokoll heute, 30.12., 20:00 MEZ · US-Renditen am 29.12.: 10 Jahre Tageshoch 5,105 %, Schluss 5,06 %; 2 Jahre 4,86 %; 30 Jahre 5,457 % · EZB-Einlagensatz 2,75 % · nächste Fed-Entscheidung 27.1.2027)",
       "dir": "warn"
     },
     {
@@ -29,9 +29,9 @@
     }
   ],
   "brief": [
-    "Deutschland und Berlin: In Leverkusen sind nach dem Hauseinsturz weiter vier Tote geborgen und vier Menschen vermisst; gegen einen 56-jährigen Bewohner wird wegen des Verdachts einer Sprengstoffexplosion mit Todesfolge ermittelt, ein gesichertes Motiv gibt es laut Staatsanwaltschaft nicht. In Berlin-Lichtenrade ist ein Mann nach Schüssen von Polizisten im Krankenhaus gestorben, eine Mordkommission ermittelt. Die Polizei geht mit rund 4.000 Kräften in die Silvesternacht; konkrete Hinweise auf geplante Angriffe nach Gewaltaufrufen aus der linksextremen Szene hat sie nach eigenen Angaben nicht.",
-    "Welt: Der UN-Sicherheitsrat beendete seine Dringlichkeitssitzung zu Kuba ohne Beschluss. Laut Reuters sehen US-Geheimdienstmitarbeiter keine Fähigkeit Kubas zu einem Drohnenangriff auf die USA; UN-Botschafter Waltz hält weitere Angriffe für möglich. Russland griff Kiew in der Nacht mit ballistischen Raketen an, Selenskyj warnt vor einem Großangriff vor der Feuerpause zu Neujahr. Im Gazastreifen hat die Zahl der Toten laut dem dortigen Gesundheitsministerium 75.000 überschritten.",
-    "Krypto und Märkte: Bitcoin stand gegen 01:36 Uhr MEZ bei 48.045 $ (−2,0 % in 24 Stunden), Ether bei 1.539 $ (−2,2 %). Die Wall Street schloss den zweiten Tag in Folge im Minus (S&P 500 −0,3 %, Nasdaq −0,6 %), die zehnjährige US-Rendite stieg zeitweise auf 5,105 %. Heute um 20 Uhr MEZ kommt das Fed-Protokoll, der Xetra-Handel endet um 14 Uhr."
+    "Deutschland und Berlin: In Leverkusen ist die Zahl der Toten nach dem Hauseinsturz auf sechs gestiegen, zwei Menschen werden noch vermisst; gegen einen 56-jährigen Bewohner wird wegen des Verdachts einer Sprengstoffexplosion mit Todesfolge ermittelt. Wirtschaftsministerin Reiche dämpft die Erwartungen an den Spritpreisdeckel ab 6. Januar, der Tankrabatt endet morgen; laut einer Forsa-Umfrage für die BDA sind nur noch 9 Prozent der Unternehmen mit der Bundesregierung zufrieden. In Berlin ermittelt nach dem Tod eines Mannes durch Polizeischüsse in Lichtenrade eine Mordkommission, heute gegen 18 Uhr wird der Große Stern gesperrt.",
+    "Welt: Russland hat die Ukraine in der Nacht vor der Neujahrs-Feuerpause mit Raketen und Drohnen angegriffen: ein Toter in Browary, drei Verletzte in Kiew, Krywyj Rih ist ohne Strom, mehr als 200 Bergleute sitzen unter Tage fest. US-Außenminister Rubio sprach laut Bloomberg mit einem Enkel von Raúl Castro und drohte mit weiteren Angriffen auf Kuba; Havanna bestreitet Gespräche. Laut Axios erwägt Trump, die Kampfhandlungen gegen den Iran in den kommenden Wochen wieder aufzunehmen.",
+    "Krypto und Märkte: Bitcoin stand gegen 06:41 Uhr MEZ bei 48.575 $ (−1,3 % in 24 Stunden), Ether bei 1.570 $ (−0,9 %) – beide etwas höher als in der Nacht. In Asien fiel der Kospi um 1,5 Prozent, der Nikkei legte 0,4 Prozent zu; die zehnjährige US-Rendite hatte am Dienstag zeitweise 5,105 % erreicht. Heute um 20 Uhr MEZ kommt das Fed-Protokoll, der Xetra-Handel endet um 14 Uhr."
   ],
   "sections": [
     {
@@ -40,29 +40,29 @@
       "items": [
         {
           "tag": "Nordrhein-Westfalen · Unglück · Ermittlungen",
-          "title": "Hauseinsturz in Leverkusen: Weiter vier Tote und vier Vermisste – Suche mit Kernbohrungen, Verdächtiger nicht vernehmungsfähig",
-          "text": "Nach dem Einsturz des Mehrfamilienhauses in Leverkusen-Alkenrath am Montag gegen 3:33 Uhr sind vier Tote geborgen, vier Menschen werden weiter im Schutt vermutet; drei Verletzte wurden gerettet, eine weitere Person konnte sich selbst befreien. Gegen einen 56-jährigen Bewohner wird wegen des Anfangsverdachts des Herbeiführens einer Sprengstoffexplosion mit Todesfolge ermittelt; er liegt schwer verletzt im Krankenhaus und kann nicht befragt werden. Ermittlerkreise vermuten laut dpa eine Beziehungstat – eine am Montag tot geborgene 46-Jährige soll seine frühere Partnerin gewesen sein, der Mann soll der Polizei bereits bekannt gewesen sein; die Staatsanwaltschaft bestätigt das nicht und nennt das Motiv nicht gesichert. Die Feuerwehr spricht weiter von einem Rettungseinsatz und arbeitet sich mit Kernbohrungen zu Hohlräumen vor, rund 250 Kräfte sind im Einsatz, wegen asbesthaltigen Materials mit Schutzmasken. Neue Angaben aus der Nacht lagen bis zum Stand dieser Ausgabe nicht vor.",
-          "source": "dpa via Tagesspiegel (Stand 19:43 Uhr), 29.12.",
-          "url": "https://www.tagesspiegel.de/gesellschaft/panorama/dpa-vier-tote-nach-hauseinsturz-in-leverkusen-ermittler-vermuten-beziehungstat--ermittlungen-gegen-56-jahrigen-bewohner-16464008.html"
+          "title": "Hauseinsturz in Leverkusen: Sechs Tote geborgen, zwei Menschen weiter vermisst",
+          "text": "In der Nacht zum Mittwoch haben die Einsatzkräfte zwei weitere Leichen aus den Trümmern des am Montagmorgen eingestürzten Mehrfamilienhauses geborgen; damit sind sechs Tote bestätigt, zwei Menschen werden laut Feuerwehr noch vermisst. Drei Verletzte wurden gerettet, eine weitere Person konnte sich selbst befreien. Gegen einen 56-jährigen Bewohner wird wegen des Anfangsverdachts des Herbeiführens einer Sprengstoffexplosion mit Todesfolge ermittelt; er liegt schwer verletzt im Krankenhaus und konnte bisher nicht befragt werden. Ermittlerkreise vermuten Medienberichten zufolge eine Beziehungstat, die Staatsanwaltschaft hat sich auf kein Motiv festgelegt; es gilt die Unschuldsvermutung. Die Ermittler werten Videoaufnahmen aus, die kurz vor dem Einsturz einen Feuerschein im Gebäude zeigen sollen. Asbesthaltiges Material erschwert die Arbeiten.",
+          "source": "dpa via Yahoo Nachrichten (sechste Leiche, 04:38 Uhr), 30.12.",
+          "url": "https://de.nachrichten.yahoo.com/hauseinsturz-sechste-leiche-leverkusen-geborgen-033812166.html"
         },
         {
-          "tag": "Bundespolitik · Außenpolitik · Kuba",
-          "title": "Kuba: Bundesregierung bleibt bei vorsichtiger Linie – Grüne verlangen deutlichere Position",
-          "text": "Regierungssprecher Stefan Kornelius hatte am Montag offengelassen, ob das Vorgehen der USA mit dem Völkerrecht vereinbar ist, und erklärt, die Bundesregierung erwarte von Washington eine Begründung gegenüber den Partnern; Vizekanzler Lars Klingbeil (SPD) äußerte sich deutlicher und kritisierte US-Präsident Trump. Der Grünen-Politiker Omid Nouripour bemängelte, weder Kanzler Friedrich Merz (CDU) noch Außenminister Johann Wadephul hätten sich öffentlich geäußert, und erwartet eine klarere Positionierung; auch die Linke verlangt eine Stellungnahme. Das Auswärtige Amt hat für Kuba eine Reisewarnung ausgesprochen. Die EU-Erklärung mit dem Aufruf zur Deeskalation tragen 26 der 27 Mitgliedstaaten, die Slowakei nicht.",
-          "source": "Deutschlandfunk (EU-Erklärung, Nouripour), 29.12.",
-          "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html"
+          "tag": "Wirtschaft · Energie · Für Unternehmer",
+          "title": "Spritpreisdeckel ab 6. Januar: Reiche dämpft Erwartungen – Tankrabatt endet an Silvester",
+          "text": "Bundeswirtschaftsministerin Katherina Reiche (CDU) erwartet vom Spritpreisdeckel, der ab 6. Januar gilt, keine sinkenden Preise: Das Instrument könne höchstens Margen begrenzen und bringe viel Bürokratie mit sich, sagte sie der dpa. Der bundesweite Höchstpreis soll sich aus dem Großhandelspreis, einer festen Marge je Kraftstoffsorte und der Mehrwertsteuer ergeben; steigende Weltmarktpreise fließen also ein. Am 31. Dezember läuft der dreimonatige Tankrabatt aus, zusätzlich steigt zum Jahreswechsel der vorgeschriebene Biokraftstoff-Anteil. Eine Übergewinnsteuer für Mineralölkonzerne, wie sie die SPD fordert, lehnt Reiche ab; für weitere Energiesteuersenkungen sieht sie im Haushalt keinen Spielraum.",
+          "source": "dpa via Nordkurier (05:00 Uhr), 30.12.",
+          "url": "https://www.nordkurier.de/wirtschaft/ministerin-reiche-daempft-erwartungen-an-spritpreisdeckel-5117314"
         },
         {
-          "tag": "Bundespolitik · Haushalt · Steuern",
-          "title": "Merz lässt höhere Mehrwertsteuer offen – SPD-Politiker lehnen ab",
-          "text": "Bundeskanzler Friedrich Merz (CDU) hat eine Erhöhung der Mehrwertsteuer angesichts der Haushaltslücke für 2028 nicht ausgeschlossen; er wisse nicht, was im nächsten Jahr noch auf die Regierung zukomme, sagte er im Podcast „Machtwechsel“. Im Haushalt 2028 fehlen laut Tagesspiegel mindestens 26 Mrd. Euro, über den Finanzplanungszeitraum mehr als 100 Mrd. Euro. Der wirtschaftspolitische Sprecher der SPD-Fraktion, Sebastian Roloff, nannte eine Erhöhung das falsche Signal, auch der SPD-Finanzpolitiker Parsa Marvi lehnt sie ab. Die staatliche Förderbank KfW stellt laut dpa-AFX für 2027 bis 2029 bis zu 1 Mrd. Euro zusätzlich für Förderaufgaben bereit und entlastet damit den Bundeshaushalt.",
-          "source": "Tagesspiegel (Mehrwertsteuer), 29.12.",
-          "url": "https://tagesspiegel.de/politik/letzter-ausweg-angesichts-des-haushaltslochs-merz-lasst-hohere-mehrwertsteuer-offen--widerstand-aus-der-spd-16459600.html"
+          "tag": "Bundespolitik · Wirtschaft · Haushalt",
+          "title": "Forsa für BDA: Nur 9 Prozent der Unternehmen mit der Bundesregierung zufrieden – Merz lässt höhere Mehrwertsteuer offen",
+          "text": "Im Arbeitgeberbarometer der BDA geben neun von zehn Unternehmen an, mit der Bundesregierung weniger oder gar nicht zufrieden zu sein; der Anteil der Zufriedenen sank binnen etwa eines Jahres von 21 auf 9 Prozent, der schwächste Wert der seit November 2025 erhobenen Reihe. Forsa befragte dafür vom 10. November bis 7. Dezember 1.003 Unternehmen der Privatwirtschaft mit mindestens zehn Beschäftigten; als größte Probleme nennen sie Bürokratie und Unsicherheit über politische Richtungsentscheidungen. Bundeskanzler Friedrich Merz (CDU) hatte zuvor eine Erhöhung der Mehrwertsteuer angesichts der Haushaltslücke für 2028 nicht ausgeschlossen; SPD-Politiker lehnen das ab. Laut einer YouGov-Umfrage für die dpa erwarten 64 Prozent der Befragten, dass die AfD 2027 in bundesweiten Umfragen weiter zulegt.",
+          "source": "dpa via news.de (BDA-Arbeitgeberbarometer, 05:05 Uhr), 30.12.",
+          "url": "https://news.de/wirtschaft/860304259/90-prozent-der-unternehmer-unzufrieden-mit-bundesregierung-umfrage-news-der-dpa-aktuell-zu-bundesregierung-und-umfrage/1"
         },
         {
-          "tag": "Wirtschaft · Börse · Für Unternehmer",
-          "title": "Letzter Xetra-Handelstag endet heute um 14 Uhr – 26.200 Firmenpleiten 2026, Mindestlohn steigt auf 14,60 Euro",
-          "text": "Der Dax schloss am Dienstag laut aktiencheck.de 0,15 Prozent höher bei 26.493,64 Punkten; am heutigen Mittwoch endet der Xetra-Handel bereits um 14 Uhr und beginnt erst im neuen Jahr wieder. Creditreform rechnet für 2026 mit 26.200 Unternehmensinsolvenzen, 9 Prozent mehr als im Vorjahr und der höchste Stand seit 2012, mit rund 305.000 betroffenen Beschäftigten; Wirtschaftsministerin Katherina Reiche verwies dagegen auf eine Rekordzahl an Gründungen. Zum 1. Januar steigt der gesetzliche Mindestlohn von 13,90 auf 14,60 Euro je Stunde, für Haus- und Fachärzte gelten dann Vergütungsobergrenzen aus dem Kassen-Sparpaket. Der Naturschutzbund NABU vergab seinen Negativpreis „Dinosaurier des Jahres“ für die Energiepolitik der Bundesregierung, stellvertretend an Reiche.",
+          "tag": "Börse · Justiz · Für Unternehmer",
+          "title": "Letzter Xetra-Handelstag endet heute um 14 Uhr – Karlsruhe entscheidet um 9:30 Uhr zu Asyl-Grenzverfahren",
+          "text": "Der Dax schloss am Dienstag 0,15 Prozent höher bei 26.493,64 Punkten; am heutigen Mittwoch endet der Xetra-Handel bereits um 14 Uhr und beginnt erst im neuen Jahr wieder. Das Bundesverfassungsgericht will um 9:30 Uhr seine Entscheidung zu zwei Klagen somalischer Frauen veröffentlichen, deren Asylanträge im Grenzverfahren am Frankfurter Flughafen abgelehnt wurden; es geht um die gerichtliche Kontrolle nach den neuen EU-Asylregeln. Creditreform rechnet für 2026 mit 26.200 Unternehmensinsolvenzen, 9 Prozent mehr als im Vorjahr und der höchste Stand seit 2012. Zum 1. Januar steigt der gesetzliche Mindestlohn von 13,90 auf 14,60 Euro je Stunde. Der Deutsche Wetterdienst legt heute seine Jahresbilanz vor: 2026 gehört vorläufig zu den zehn wärmsten Jahren seit 1881.",
           "source": "aktiencheck.de (Dax-Schluss), 29.12.",
           "url": "https://aktiencheck.de/artikel/kuba-un-sicherheitsrat-ergebnis"
         }
@@ -75,28 +75,28 @@
         {
           "tag": "Polizei · Lichtenrade",
           "title": "Lichtenrade: Mann stirbt nach Schüssen von Polizisten – Mordkommission ermittelt",
-          "text": "Ein Mann, auf den Polizisten am Dienstagnachmittag vor einem Mehrfamilienhaus in Lichtenrade geschossen hatten, ist im Krankenhaus gestorben; das teilte die Polizei am späten Abend mit. Nach ihren Angaben war er mit einer mutmaßlichen Stichwaffe auf die Beamten zugegangen und hatte mehrere Aufforderungen, sie abzulegen, nicht befolgt; von mehreren Schüssen trafen ihn zwei. Die Einsatzkräfte waren gegen 15 Uhr zur Unterstützung des sozialpsychiatrischen Dienstes gerufen worden. Wie bei Schusswaffengebrauch durch Polizisten üblich, ermittelt eine Mordkommission wegen des Verdachts eines Tötungsdelikts.",
-          "source": "dpa via n-tv (22:48 Uhr), 29.12.",
-          "url": "https://www.n-tv.de/regionales/berlin-und-brandenburg/Mann-wird-nach-Polizei-Schuessen-notoperiert-id31687761.html"
+          "text": "Ein Mann, auf den Polizisten am Dienstag kurz vor 15 Uhr im Simpsonweg in Lichtenrade geschossen hatten, ist nach einer Notoperation im Krankenhaus gestorben. Nach Angaben der Polizei war er vor einem Mehrfamilienhaus mit einer mutmaßlichen Stichwaffe auf die Beamten zugegangen und hatte mehrere Aufforderungen, sie abzulegen, nicht befolgt; er wurde von zwei Schüssen getroffen. Die Einsatzkräfte waren zur Unterstützung des sozialpsychiatrischen Dienstes gerufen worden. Wie bei Schusswaffengebrauch durch Polizisten üblich, wird wegen des Verdachts eines Tötungsdelikts gegen die beteiligten Beamten ermittelt. Neue Angaben aus der Nacht lagen bis zum Stand dieser Ausgabe nicht vor.",
+          "source": "Tagesspiegel (Stand 22:43 Uhr), 29.12.",
+          "url": "https://tagesspiegel.de/berlin/er-soll-einsatzkrafte-bedroht-haben-mann-stirbt-nach-polizeischussen-in-berlin-im-krankenhaus-16464476.html"
         },
         {
           "tag": "Silvester · Polizei · Verkehr",
-          "title": "Silvester: 4.000 Polizisten, Drohnenabwehr und drei Verbotszonen – Gewaltaufrufe nach Rigaer-Räumung, Sperrungen am Brandenburger Tor",
-          "text": "Die Berliner Polizei setzt in der Silvesternacht rund 4.000 Kräfte ein, unterstützt von Bundespolizei und anderen Ländern; laut Morgenpost kommt auch Drohnenabwehr zum Einsatz, für bekannte islamistische Gefährder gelten Aufenthaltsverbote bei den Veranstaltungen im Tiergarten. Nach der Teilräumung der Rigaer Straße 94 kursieren laut B.Z. Gewaltaufrufe aus der linksextremen Szene samt einer älteren Karte mit 541 Berliner Adressen; die Polizei kennt die Karte, hat nach eigenen Angaben aber keine konkreten Hinweise auf geplante Angriffe. In Friedrichshain sind zwei Demonstrationen angemeldet, von 18 bis 22 Uhr ab Frankfurter Tor mit rund 400 angemeldeten Teilnehmern und ab 22 Uhr eine weitere. Am Alexanderplatz, in Teilen der Sonnenallee und des Märkischen Viertels gilt von Donnerstag, 18 Uhr, bis Freitag, 6 Uhr, ein Böller-, Waffen- und Messerverbot. Die Straße des 17. Juni und die Ebertstraße sind gesperrt, laut Tagesspiegel bis Samstag, 18 Uhr; der östliche Kreisverkehr am Großen Stern folgt heute gegen 18 Uhr. Die BVG verstärkt U1, U2, U5, U8 sowie die Trams M2, M4 und M6.",
-          "source": "B.Z. (Gewaltaufrufe, Demos; 21:26 Uhr), 29.12.",
-          "url": "https://www.bz-berlin.de/berlin/berlin-gewaltaufrufe-nach-rigaer-raeumung-vor-silvester-6b340f6a5a25007e0a37085e"
+          "title": "Silvester: Großer Stern ab heute Abend gesperrt – 4.000 Polizisten, drei Verbotszonen, mehr als 100 Kugelbomben beschlagnahmt",
+          "text": "Die Straße des 17. Juni ist bereits voll gesperrt, laut Tagesspiegel bis Samstag, 18 Uhr; der östliche Kreisverkehr am Großen Stern folgt heute Abend und bleibt bis Freitag, 10 Uhr, zu. In der Silvesternacht sind mehrere Straßen in der Innenstadt von 18 bis 4 Uhr gesperrt. Die Polizei setzt rund 4.000 Kräfte ein, unterstützt von Bundespolizei und anderen Ländern; in diesem Jahr hat sie bereits mehr als 100 illegale Kugelbomben beschlagnahmt, 43 davon in einer Wohnung in Wedding. Am Alexanderplatz, in Teilen der Sonnenallee und im Märkischen Viertel gilt von Donnerstag, 18 Uhr, bis Freitag, 6 Uhr, ein Böller-, Waffen- und Messerverbot. Nach der Teilräumung der Rigaer Straße 94 kursieren laut B.Z. Gewaltaufrufe aus der linksextremen Szene; konkrete Hinweise auf geplante Angriffe hat die Polizei nach eigenen Angaben nicht. U-Bahnen und Straßenbahnen der BVG fahren die ganze Nacht, auf mehreren Linien bis 3 Uhr im dichteren Takt; Bahnhöfe am Brandenburger Tor und am Alexanderplatz können zeitweise geschlossen werden.",
+          "source": "Tagesspiegel (Silvester-Liveblog), 29.12.",
+          "url": "https://tagesspiegel.de/berlin/liveblog/silvester-in-berlin-2026-mehrheit-der-berliner-will-nicht-privat-bollern-16459350.html"
         },
         {
           "tag": "Polizei · Dahlem · Kreuzberg · Marzahn · Neukölln",
           "title": "Schuss auf Haustür in Dahlem – neun Autos bei Bränden beschädigt, Abgeordnetenbüro in Neukölln beschmiert",
-          "text": "In der Buchsweilerstraße in Dahlem wurde auf die Haustür eines Mehrfamilienhauses geschossen; ein 21-jähriger Bewohner bemerkte den Schaden am Dienstag gegen 13:45 Uhr, die Polizei sicherte unter anderem eine Patronenhülse, verletzt wurde nach bisherigen Angaben niemand. Die Ermittlungen führt die Sondereinheit BAO Ferrum. In der Nacht zum Dienstag brannten in Kreuzberg und Marzahn insgesamt neun Autos, ein Brandkommissariat ermittelt wegen des Verdachts der Brandstiftung. An einem Abgeordnetenbüro in der Schierker Straße in Neukölln wurde ein Schriftzug entdeckt, der Staatsschutz ermittelt; in Gesundbrunnen wurde ein 13-Jähriger auf einem gestohlenen Motorroller von einem Auto erfasst und schwer verletzt.",
+          "text": "In der Buchsweilerstraße in Dahlem wurde auf die Haustür eines Mehrfamilienhauses geschossen; ein 21-jähriger Bewohner bemerkte den Schaden am Dienstag gegen 13:45 Uhr, die Polizei sicherte unter anderem eine Patronenhülse, verletzt wurde nach bisherigen Angaben niemand. Die Ermittlungen führt die Sondereinheit BAO Ferrum. In der Nacht zum Dienstag brannten in Kreuzberg und Marzahn insgesamt neun Autos, ein Brandkommissariat ermittelt wegen des Verdachts der Brandstiftung. An einem Abgeordnetenbüro in der Schierker Straße in Neukölln wurde ein Schriftzug entdeckt, der Staatsschutz ermittelt.",
           "source": "Polizei Berlin (Schuss auf Haustür), 29.12.",
           "url": "https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1756941.php"
         },
         {
           "tag": "Landespolitik · Regierungsbildung · Rigaer Straße",
-          "title": "Besetztes Linken-Büro: Partei verlangt freien Zugang, Besetzer wollen bleiben – SPD-Politiker kritisieren Giffey",
-          "text": "Die Berliner Linke fordert laut einer internen Mail der Landesspitze sofortigen und uneingeschränkten Zugang zum Kreuzberger Wahlkreisbüro ihrer Spitzenkandidatin Elif Eralp, das Unterstützer der teilgeräumten Rigaer Straße 94 seit rund einer Woche besetzt halten. Die Besetzer wollen bleiben, bis sich die Partei öffentlich solidarisiert; inzwischen gehe es ihnen faktisch auch um einen Abbruch der Koalitionsverhandlungen mit SPD und Grünen. Über einen Koalitionsvertrag entscheide allein die Mitgliedschaft, hält die Landesspitze dagegen. Anwohner der Rigaer Straße haben Eilanträge gegen die Polizeiabsperrungen gestellt. In der SPD kritisieren mehrere Politiker Wirtschaftssenatorin Franziska Giffey für ihre Kampagne gegen Rot-Grün-Rot; der Koalitionsvertrag soll am 4. Januar vorgestellt werden.",
+          "title": "Besetztes Linken-Büro: Partei verlangt freien Zugang, Besetzer wollen bleiben – Koalitionsvertrag soll am 4. Januar kommen",
+          "text": "Die Berliner Linke fordert laut einer internen Mail der Landesspitze sofortigen und uneingeschränkten Zugang zum Kreuzberger Wahlkreisbüro ihrer Spitzenkandidatin Elif Eralp, das Unterstützer der teilgeräumten Rigaer Straße 94 seit rund einer Woche besetzt halten. Die Besetzer wollen bleiben, bis sich die Partei öffentlich solidarisiert. Anwohner der Rigaer Straße haben Eilanträge gegen die Polizeiabsperrungen gestellt. In der SPD kritisieren mehrere Politiker Wirtschaftssenatorin Franziska Giffey für ihre Kampagne gegen Rot-Grün-Rot; der Koalitionsvertrag von SPD, Grünen und Linken soll am 4. Januar vorgestellt werden.",
           "source": "Berliner Zeitung (Besetzung), 29.12.",
           "url": "https://www.berliner-zeitung.de/article/berliner-linke-buero-besetzt-rigaer-94-10744109"
         }
@@ -107,30 +107,30 @@
       "title": "Welt",
       "items": [
         {
-          "tag": "USA · Kuba · Vereinte Nationen",
-          "title": "Kuba: Sicherheitsrat ohne Beschluss – US-Geheimdienstler sehen laut Reuters keine Angriffsfähigkeit, Waltz hält weitere Schläge für möglich",
-          "text": "Der UN-Sicherheitsrat beendete seine Dringlichkeitssitzung zum US-Angriff auf eine Marinewerft in Havanna ohne Beschluss; mehrere Mitglieder nannten den Angriff völkerrechtswidrig, die USA haben ein Vetorecht. Zwei US-Regierungsvertreter sagten Reuters, die Geheimdiensterkenntnisse belegten keine Fähigkeit Kubas zu einem Drohnenangriff auf die USA, die Technik gelte als veraltet. UN-Botschafter Mike Waltz sagte bei Fox News, alle Optionen lägen auf dem Tisch. Trump kündigte Gespräche von Außenminister Rubio mit kubanischen Vertretern an; Kubas UN-Botschafter Ernesto Soberón Guzmán sagte der AP, es habe weder vor noch nach dem Angriff Gespräche gegeben. Kuba hat die diplomatischen Beziehungen abgebrochen, die Diplomaten beider Seiten sind laut AP aber noch im Dienst. Brasilien, Kanada und Mexiko forderten gemeinsam den Verzicht auf weitere Militäraktionen, der britische Premier Andy Burnham verweigerte Unterstützung. Die Demokraten im Repräsentantenhaus wollen nächste Woche eine War-Powers-Resolution einbringen. Die US-Luftfahrtbehörde beschränkt das Überflugverbot nun auf den Osten Kubas, vorerst bis Mittwoch, 20 Uhr MEZ.",
-          "source": "Reuters (Stand ca. 01:00 Uhr MEZ), 30.12.",
-          "url": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/"
+          "tag": "Ukraine · Russland",
+          "title": "Angriffe vor der Feuerpause: Ein Toter bei Kiew, Krywyj Rih ohne Strom – mehr als 200 Bergleute unter Tage eingeschlossen",
+          "text": "Russland hat die Ukraine in der Nacht zum Mittwoch mit Raketen und Drohnen angegriffen. In Browary östlich von Kiew starb nach Angaben der Regionalverwaltung ein Mensch, ein weiterer wurde verletzt; in Kiew meldete die Militärverwaltung drei Verletzte, getroffen wurde unter anderem das Gebäude einer sozialen Einrichtung, zeitweise fiel der Strom aus. Krywyj Rih ist laut der Stadtverwaltung vollständig ohne Strom, in den Schächten sitzen mehr als 200 Bergleute fest, eine Rettungsaktion läuft. Wie viele Raketen eingesetzt wurden, war zunächst nicht bekannt; der Militärgeheimdienst hatte mit bis zu 70 gerechnet. Die für Silvester und Neujahr vereinbarte Feuerpause beginnt laut APA heute um 22:01 Uhr MEZ und gilt bis Freitagabend; heute und morgen sollen Kriegsgefangene ausgetauscht werden.",
+          "source": "APA/dpa via Salzburger Nachrichten (05:24 Uhr), 30.12.",
+          "url": "https://www.sn.at/politik/weltpolitik/explosionen-in-kiew-nach-warnung-vor-russischem-angriff-art-691697"
         },
         {
-          "tag": "Ukraine · Russland",
-          "title": "Russland greift Kiew in der Nacht mit ballistischen Raketen an – Selenskyj warnt vor Großangriff vor der Neujahrs-Feuerpause",
-          "text": "In der Nacht zum Mittwoch waren in Kiew Explosionen zu hören; laut Bürgermeister Vitali Klitschko wurde im Bezirk Dnipro das Gebäude einer sozialen Einrichtung getroffen, im Bezirk Darnyzja fielen Trümmer auf ein Garagengelände. Angaben zu Opfern lagen zunächst nicht vor. Präsident Wolodymyr Selenskyj hatte am Abend vor einem Großangriff gewarnt; der Militärgeheimdienst rechnet mit bis zu 70 Raketen vor der für Neujahr vereinbarten Feuerpause. In Saporischschja starben am Dienstag mindestens drei Menschen, mindestens zehn wurden verletzt; in den russisch besetzten Gebieten südlich davon meldete der von Moskau eingesetzte Gouverneur zwei Tote und zwölf Verletzte durch ukrainische Drohnen. Laut Außenminister Andrij Sybiha haben mehrere Länder die Lieferung von Abfangraketen zugesagt. Heute und morgen sollen je 700 Kriegsgefangene ausgetauscht werden.",
-          "source": "Ukrajinska Prawda via Ukraine-Nachrichten (Angriff auf Kiew), 30.12.",
-          "url": "https://ukraine-nachrichten.de/russland-kiew-ballistischen-raketen-angegriffen-eine-einrichtung-sozialwesens-wurde-getroffen_34577"
+          "tag": "USA · Kuba · Vereinte Nationen",
+          "title": "Kuba: Rubio sprach laut Bloomberg mit Castro-Enkel und drohte mit weiteren Angriffen – Havanna bestreitet Gespräche",
+          "text": "US-Außenminister Marco Rubio hat laut Bloomberg am Montag mit Raúl Guillermo Rodríguez Castro telefoniert, einem Enkel des früheren Staatschefs Raúl Castro; er habe das Interesse an einer politischen Einigung bekräftigt und vor weiteren Angriffen gewarnt, falls Kuba die US-Forderungen nicht erfüllt. Das Außenministerium kommentierte das nicht, Kubas UN-Botschafter Ernesto Soberón Guzmán bestreitet Gespräche vor oder nach dem Angriff auf die Marinewerft in Havanna. Rubio sagte in Washington, die USA strebten keine Kontrolle über Kuba an. Laut t-online-Newsblog erhielt Trump 2025 israelische Geheimdiensthinweise auf iranische Drohnenlieferungen nach Kuba, die US-Dienste nicht bestätigten. UN-Generalsekretär António Guterres nannte die Angriffe einen Verstoß gegen das Völkerrecht, der Sicherheitsrat beendete seine Sitzung ohne Beschluss. In einer Umfrage von Washington Post und Ipsos lehnen etwa doppelt so viele Befragte den Angriff ab wie ihn befürworten. Die US-Luftfahrtbehörde hat den kubanischen Luftraum bis auf den Südosten wieder freigegeben, die Einschränkung gilt vorerst bis heute, 20 Uhr MEZ.",
+          "source": "Investing.com via Yahoo News (Bloomberg-Bericht, 03:39 Uhr MEZ), 30.12.",
+          "url": "https://www.yahoo.com/news/politics/articles/rubio-spoke-castro-grandson-cuba-023946712.html"
         },
         {
           "tag": "Iran · Golf · Öl",
-          "title": "Straße von Hormus: Südkorea weitet Marineeinsatz aus, Iran droht mit Konsequenzen – Brent schließt bei 89,37 $",
-          "text": "Südkoreas Parlament hat mit 215 zu 14 Stimmen beschlossen, den Einsatz der Marineeinheit Cheonghae bis Ende 2027 zu verlängern und das Einsatzgebiet auf Gewässer südlich von Oman auszudehnen; hinzu kommen ein Seefernaufklärer und unbemannte Minenabwehrtechnik. Irans Außenamtssprecher Esmail Baghai nannte den Schritt völkerrechtswidrig und erklärte, Seoul trage die Verantwortung für die Folgen. Am Dienstag hatte die Revolutionsgarde gemeldet, drei Tanker seien in der Meerenge auf Seeminen gelaufen; unabhängig bestätigt ist das nicht. Die Ölpreise gaben ihre Gewinne vom Morgen ab: Brent schloss 0,87 Prozent tiefer bei 89,37 $ je Barrel, WTI 1,20 Prozent tiefer bei 78,93 $.",
-          "source": "Al Jazeera (Südkorea, Iran), 29.12.",
-          "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz"
+          "title": "Axios: Trump erwägt neue Kampfhandlungen gegen den Iran – Brent am Morgen bei 88,5 $",
+          "text": "US-Präsident Trump erwägt laut Axios weiterhin, die großangelegten Militäroperationen gegen den Iran in den kommenden Wochen wieder aufzunehmen; das Portal beruft sich auf zwei US-Quellen, eine offizielle Bestätigung gibt es nicht. Vizepräsident JD Vance traf dazu Israels Sicherheitsberater Nitzan Alon. Südkoreas Parlament hat den Einsatz seiner Marineeinheit Cheonghae bis Ende 2027 verlängert und auf Gewässer südlich von Oman ausgeweitet, der Iran drohte Seoul mit Konsequenzen. Der Ölpreis gab im frühen asiatischen Handel weiter nach: Brent fiel um 0,9 Prozent auf 88,5 $ je Barrel, WTI um 0,8 Prozent auf 78,3 $; als Grund werden gestiegene US-Lagerbestände genannt.",
+          "source": "APA Aserbaidschan (Axios-Bericht), 29.12.",
+          "url": "https://en.apa.az/america/axios-trump-may-resume-large-scale-military-operations-against-iran-in-coming-weeks-545266"
         },
         {
           "tag": "Nahost · Gaza · Jemen",
           "title": "Gaza: Gesundheitsministerium meldet mehr als 75.000 Tote seit Kriegsbeginn – Huthi: 28 Tote in Mocha",
-          "text": "Die Zahl der im Gazastreifen getöteten Palästinenser hat nach Angaben des von der Hamas geführten Gesundheitsministeriums 75.000 überschritten, fast 180.000 Menschen wurden verletzt; seit Beginn der Waffenruhe im Oktober 2025 zählt das Ministerium mehr als 1.850 Tote. Es unterscheidet nicht zwischen Zivilisten und Kämpfern, seine Zahlen werden von den Vereinten Nationen weithin als verlässlich angesehen. Israels Ministerpräsident Gadi Eisenkot unterstützt nach eigenen Worten den Friedensplan von US-Präsident Trump, droht aber mit einer neuen Offensive, falls die Hamas sich nicht entwaffnet. Im Jemen meldet die Huthi-Miliz 28 Tote nach einem saudischen Luftangriff auf die Hafenstadt Mocha; unabhängig bestätigt ist das nicht. Israels Sicherheitsberater Nitzan Alon traf laut Axios US-Vizepräsident JD Vance zu Gesprächen über den Iran.",
+          "text": "Die Zahl der im Gazastreifen getöteten Palästinenser hat nach Angaben des von der Hamas geführten Gesundheitsministeriums 75.000 überschritten, fast 180.000 Menschen wurden verletzt; seit Beginn der Waffenruhe im Oktober 2025 zählt das Ministerium mehr als 1.850 Tote. Es unterscheidet nicht zwischen Zivilisten und Kämpfern. Israels Ministerpräsident Gadi Eisenkot unterstützt nach eigenen Worten den Friedensplan von US-Präsident Trump, droht aber mit einer neuen Offensive, falls die Hamas sich nicht entwaffnet. Im Jemen meldet die Huthi-Miliz 28 Tote nach einem saudischen Luftangriff auf die Hafenstadt Mocha; unabhängig bestätigt ist das nicht.",
           "source": "Washington Post (Gaza), 29.12.",
           "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
         },
@@ -149,25 +149,25 @@
       "items": [
         {
           "tag": "Markt · Kurse",
-          "title": "Bitcoin knapp über 48.000 $ – 2 Prozent Minus in 24 Stunden, Ether bei 1.539 $",
-          "text": "CoinGecko nannte gegen 01:36 Uhr MEZ 48.045 $ für Bitcoin, 2,0 Prozent weniger als 24 Stunden zuvor; die Spanne der vergangenen 24 Stunden reicht von 47.720 bis 49.237 $, das Tief fiel in den US-Handel am Dienstagabend. Ether stand bei 1.539 $ (−2,2 %, Spanne 1.524 bis 1.584 $). Das Bitcoin-Handelsvolumen lag bei rund 20,6 Mrd. $, der Marktwert bei rund 967 Mrd. $. Laut Glassnode entfällt inzwischen etwa die Hälfte des offenen Volumens an Bitcoin-Optionen auf Optionen auf BlackRocks IBIT. Der Fear-&-Greed-Index stand laut finanzen.net am Dienstag bei 12 („extreme Angst“).",
-          "source": "CoinGecko (Bitcoin-Kurs, Stand ca. 01:36 Uhr MEZ), 30.12.",
+          "title": "Bitcoin erholt sich auf 48.575 $ – noch 1,3 Prozent im Minus, Ether bei 1.570 $",
+          "text": "CoinGecko nannte gegen 06:41 Uhr MEZ 48.575 $ für Bitcoin, 1,3 Prozent weniger als 24 Stunden zuvor und rund 530 $ mehr als gegen 01:36 Uhr; die Spanne der vergangenen 24 Stunden reicht von 47.678 bis 49.226 $. Ether stand bei 1.570 $ (−0,9 %, Spanne 1.524 bis 1.584 $). Das Bitcoin-Handelsvolumen lag bei rund 21,6 Mrd. $, der Marktwert bei rund 978 Mrd. $. Laut Coinglass wurden binnen eines Tages Positionen im Wert von mehr als 225 Mio. $ zwangsweise aufgelöst, davon 143 Mio. $ auf der Käuferseite, wie Benzinga am Dienstagabend (US-Zeit) berichtete; der Fear-&-Greed-Index steht weiter auf „extreme Angst“.",
+          "source": "CoinGecko (Bitcoin-Kurs, Stand ca. 06:41 Uhr MEZ), 30.12.",
           "url": "https://www.coingecko.com/en/coins/bitcoin",
-          "impact": "Der Kurs hält sich nach dem Rutsch unter 48.000 $ am Dienstagabend knapp über dieser Marke, bleibt aber nahe dem Montagstief von etwa 47.650 $. Bei dünnem Feiertagshandel können einzelne Nachrichten – etwa das Fed-Protokoll am Abend – überdurchschnittliche Ausschläge auslösen."
+          "impact": "Die Erholung bleibt innerhalb der Spanne von 47.700 bis 49.300 $, in der Bitcoin seit Montag pendelt. Bei dünnem Feiertagshandel können einzelne Nachrichten – etwa das Fed-Protokoll am Abend – überdurchschnittliche Ausschläge auslösen."
         },
         {
           "tag": "Makro · Börsen · Zinsen",
-          "title": "Wall Street schließt zum zweiten Mal in Folge im Minus – Zehnjahresrendite zeitweise bei 5,105 %",
-          "text": "Der S&P 500 verlor am Dienstag 0,3 Prozent auf 7.393,40 Punkte, der Dow Jones 0,1 Prozent auf 50.455,94 und der Nasdaq Composite 0,6 Prozent auf 24.936,33 Punkte. Die Rendite zehnjähriger US-Staatsanleihen stieg im Handelsverlauf bis auf 5,105 Prozent, den höchsten Stand seit dem 4. Dezember, und lag zum Schluss bei rund 5,06 Prozent. Bei der Auktion siebenjähriger Anleihen über 44 Mrd. $ kamen auf jeden angebotenen Dollar Gebote über 2,30 $, nach 2,43 $ bei der vorigen Auktion. Micron fiel um 4,54 Prozent, Alphabet um 1,59 Prozent, nachdem Google den Diebstahl von Code zweier KI-Modelle offengelegt hatte. Gold gab 1,38 Prozent auf 3.553,50 $ nach, der Dollar legte laut Kitco zu. Die US-Hauspreise stiegen im Oktober laut S&P um 1,9 Prozent zum Vorjahr.",
-          "source": "AP via WTOP (Schlussstände), 29.12.",
-          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/",
-          "impact": "Steigende Renditen und ein fester Dollar belasten zinslose Anlagen wie Bitcoin, dazu kommt der Gegenwind von den Technologiewerten. Das Fed-Protokoll heute um 20 Uhr MEZ zeigt, wie geschlossen die Notenbank hinter der Zinserhöhung vom 9. Dezember stand und ob weitere Schritte erwogen wurden."
+          "title": "Asien uneinheitlich vor dem Fed-Protokoll: Kospi −1,5 %, Nikkei +0,4 % – US-Verbrauchervertrauen bricht ein",
+          "text": "Im frühen asiatischen Handel verlor der MSCI-Index für Asien-Pazifik ohne Japan 0,4 Prozent, Südkoreas Kospi 1,5 Prozent, belastet von Technologiewerten; der Nikkei legte 0,4 Prozent zu, die Nasdaq-Futures 0,2 Prozent. Die Wall Street hatte am Dienstag den zweiten Tag in Folge im Minus geschlossen (S&P 500 −0,3 % auf 7.393,40, Nasdaq Composite −0,6 % auf 24.936,33 Punkte). Die Rendite zehnjähriger US-Staatsanleihen stieg zeitweise auf 5,105 Prozent, den höchsten Stand seit dem 4. Dezember, und schloss bei 5,06 Prozent; zweijährige rentierten bei 4,86 Prozent. Der Verbrauchervertrauensindex des Conference Board fiel im Dezember um 10,2 Punkte auf 92,2. Der Euro notierte bei 1,0626 $, Gold um 3.540 $ je Unze. Als Belastung gelten Zweifel an der KI-Rally, nachdem Google den Diebstahl von Code zweier Gemini-Modelle gemeldet hatte.",
+          "source": "HDFC Sky (Asien, Futures; 04:35 Uhr MEZ), 30.12.",
+          "url": "https://hdfcsky.com/news/global-markets-today-december-30-2026-asia-mostly-declines-as-ai-jitters-weigh-oil-prices-ease-sensex-nifty-may-open-higher",
+          "impact": "Hohe Renditen und schwache Technologiewerte bleiben Gegenwind für zinslose und riskante Anlagen wie Bitcoin. Das Fed-Protokoll heute um 20 Uhr MEZ zeigt, wie geschlossen die Notenbank hinter der Zinserhöhung vom 9. Dezember stand und ob weitere Schritte erwogen wurden."
         },
         {
           "tag": "ETF-Flüsse",
-          "title": "Bitcoin-ETFs: Nach 147,8 Mio. $ Zufluss am Montag liegen für Dienstag erst Teildaten vor",
-          "text": "Die US-Spot-Bitcoin-ETFs nahmen am Montag laut Farside netto 147,8 Mio. $ ein (IBIT 78,1 Mio. $, FBTC 67,6 Mio. $), der dritte Zuflusstag in Folge mit zusammen 449,3 Mio. $. Für Dienstag, 29. Dezember, wies die Farside-Tabelle gegen 01:36 Uhr MEZ erst einen Teil der Fonds aus: gemeldet war ein Abfluss von 12,1 Mio. $ beim Fonds TBIT, die Werte für IBIT und FBTC fehlten noch. Bis 24. Dezember summierten sich die Nettoabflüsse der Bitcoin-ETFs 2026 auf 7,45 Mrd. $; es wäre das erste Jahr mit Nettoabflüssen seit dem Start im Januar 2024.",
-          "source": "Farside Investors (Tabelle, Abruf ca. 01:36 Uhr MEZ), 30.12.",
+          "title": "Bitcoin-ETFs: Nach 147,8 Mio. $ Zufluss am Montag fehlen für Dienstag weiter die Zahlen der großen Fonds",
+          "text": "Die US-Spot-Bitcoin-ETFs nahmen am Montag laut Farside netto 147,8 Mio. $ ein (IBIT 78,1 Mio. $, FBTC 67,6 Mio. $), der dritte Zuflusstag in Folge. Für Dienstag, 29. Dezember, lagen beim letzten Abruf der Farside-Tabelle gegen 01:36 Uhr MEZ nur Teildaten vor: gemeldet war ein Abfluss von 12,1 Mio. $ beim Fonds TBIT, die Werte für IBIT und FBTC fehlten; neuere Angaben waren bis zum Stand dieser Ausgabe nicht abrufbar. Bis 24. Dezember summierten sich die Nettoabflüsse der Bitcoin-ETFs 2026 auf 7,45 Mrd. $; es wäre das erste Jahr mit Nettoabflüssen seit dem Start im Januar 2024.",
+          "source": "Farside Investors (Tabelle, letzter Abruf ca. 01:36 Uhr MEZ), 30.12.",
           "url": "https://farside.co.uk/btc/",
           "impact": "Ob die Zuflussserie den Kursrückgang vom Dienstag überstanden hat, entscheidet sich erst mit den Zahlen der beiden größten Fonds. Am negativen Jahressaldo ändern einzelne Tage wenig."
         },
@@ -181,29 +181,29 @@
         },
         {
           "tag": "Termin",
-          "title": "Mi 30.12.: Heute: Fed-Protokoll, Gefangenenaustausch, verkürzter Börsenhandel",
-          "text": "Die US-Notenbank veröffentlicht um 20:00 Uhr MEZ das Protokoll der Sitzung vom 8./9. Dezember, in der sie den Leitzins auf 4,00–4,25 % angehoben hat. Der Xetra-Handel endet um 14 Uhr und beginnt erst im neuen Jahr wieder. Russland und die Ukraine wollen heute und morgen je 700 Kriegsgefangene austauschen. Das eingeschränkte US-Überflugverbot für den Osten Kubas gilt vorerst bis 20 Uhr MEZ; 18 US-Senatoren verlangen bis heute einen Bericht zum Kuba-Einsatz. Nach US-Börsenschluss folgen die vollständigen ETF-Flussdaten. In Berlin wird gegen 18 Uhr der östliche Kreisverkehr am Großen Stern gesperrt.",
+          "title": "Mi 30.12.: Heute: Verfassungsgericht, Fed-Protokoll, Feuerpause, verkürzter Börsenhandel",
+          "text": "Das Bundesverfassungsgericht veröffentlicht um 9:30 Uhr seine Entscheidung zu Asyl-Grenzverfahren am Flughafen. Der Xetra-Handel endet um 14 Uhr und beginnt erst im neuen Jahr wieder. Die US-Notenbank veröffentlicht um 20:00 Uhr MEZ das Protokoll der Sitzung vom 8./9. Dezember, in der sie den Leitzins auf 4,00–4,25 % angehoben hat. Das eingeschränkte US-Überflugverbot für den Südosten Kubas gilt vorerst bis 20 Uhr MEZ. In der Ukraine beginnt laut APA um 22:01 Uhr MEZ die Feuerpause zum Jahreswechsel; heute und morgen sollen Kriegsgefangene ausgetauscht werden. Nach US-Börsenschluss folgen die vollständigen ETF-Flussdaten. In Berlin wird am Abend der östliche Kreisverkehr am Großen Stern gesperrt.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "Do 31.12.: Silvester, Feuerpause in der Ukraine",
-          "text": "In Berlin gelten von 18 Uhr bis 6 Uhr am Neujahrsmorgen drei Verbotszonen für Feuerwerk, Waffen und Messer; an der Siegessäule beginnt um 18 Uhr die Kundgebung „We Are Berlin“, in Friedrichshain sind Demonstrationen ab 18 und ab 22 Uhr angemeldet. In der Ukraine ist für den 31. Dezember und 1. Januar eine zweitägige Feuerpause vereinbart. Die Amtszeit von UN-Generalsekretär Guterres endet. In den USA kommen die wöchentlichen Erstanträge auf Arbeitslosenhilfe.",
+          "title": "Do 31.12.: Silvester: Tankrabatt endet, Feuerpause in der Ukraine",
+          "text": "Der dreimonatige Tankrabatt läuft aus. In Berlin gelten von 18 Uhr bis 6 Uhr am Neujahrsmorgen drei Verbotszonen für Feuerwerk, Waffen und Messer, mehrere Straßen in der Innenstadt sind von 18 bis 4 Uhr gesperrt; an der Siegessäule beginnt um 18 Uhr die Kundgebung „We Are Berlin“, in Friedrichshain sind Demonstrationen ab 18 und ab 22 Uhr angemeldet. Die Amtszeit von UN-Generalsekretär Guterres endet. In den USA kommen die wöchentlichen Erstanträge auf Arbeitslosenhilfe.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
           "title": "Fr 1.1.: Neujahr: Mindestlohn, Vergütungsgrenzen für Ärzte, US-Chipregeln",
-          "text": "Ab 1. Januar gilt ein Mindestlohn von 14,60 Euro, für Haus- und Fachärzte greifen Vergütungsobergrenzen aus dem Kassen-Sparpaket. Die US-Exportbeschränkungen für KI-Chips nach China sollen zum 1. Januar wirksam werden. Mike Waltz wechselt laut Reuters vom Posten des UN-Botschafters zum Sprecher des Weißen Hauses. Die US-Börsen bleiben an Neujahr geschlossen. Die Sperrung am Großen Stern endet um 10 Uhr.",
+          "text": "Ab 1. Januar gilt ein Mindestlohn von 14,60 Euro, für Haus- und Fachärzte greifen Vergütungsobergrenzen aus dem Kassen-Sparpaket. Die US-Exportbeschränkungen für KI-Chips nach China sollen zum 1. Januar wirksam werden. Die Feuerpause in der Ukraine endet am Abend. Die US-Börsen bleiben an Neujahr geschlossen. Die Sperrung am Großen Stern endet um 10 Uhr.",
           "source": "",
           "url": ""
         },
         {
           "tag": "Termin",
-          "title": "ab 2.1.: Kuba im US-Kongress, Berliner Koalitionsvertrag, EU-Kryptosperre, US-Arbeitsmarkt, Notenbanken",
-          "text": "Am Samstag, 2. Januar, endet laut Tagesspiegel um 18 Uhr die Sperrung der Straße des 17. Juni. Am 3. Januar tritt der neue US-Kongress zusammen, in dem die Demokraten beide Kammern führen; sie wollen in der Woche darauf eine War-Powers-Resolution zu Kuba einbringen, bis 4. Januar verlangen 18 Senatoren schriftliche Antworten zur Rechtsgrundlage des Angriffs. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, die Wahl der Regierenden Bürgermeisterin ist voraussichtlich am 21. Januar. Ab 7. Januar dürfen EU-Unternehmen keine Geschäfte mehr mit Krypto-Anbietern aus Kirgisistan machen; um das orthodoxe Weihnachtsfest am selben Tag ist eine weitere Feuerpause in der Ukraine geplant. Am 8. Januar kommt der US-Arbeitsmarktbericht. Die Fed entscheidet am 27. Januar – am selben Tag soll US-Außenminister Rubio im Senat zu Kuba aussagen. Am 4. Februar entscheidet die EZB.",
+          "title": "ab 2.1.: Kuba im US-Kongress, Berliner Koalitionsvertrag, Spritpreisdeckel, US-Arbeitsmarkt, Notenbanken",
+          "text": "Am Samstag, 2. Januar, endet laut Tagesspiegel um 18 Uhr die Sperrung der Straße des 17. Juni. Am 3. Januar tritt der neue US-Kongress zusammen; die Demokraten wollen in der Woche darauf eine War-Powers-Resolution zu Kuba einbringen. Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, bis dahin gilt auch die Warnung der EU-Flugsicherheitsagentur für den kubanischen Luftraum. Ab 6. Januar gilt in Deutschland der Spritpreisdeckel. Ab 7. Januar dürfen EU-Unternehmen keine Geschäfte mehr mit Krypto-Anbietern aus Kirgisistan machen; um das orthodoxe Weihnachtsfest ist eine weitere Feuerpause in der Ukraine geplant. Am 8. Januar kommt der US-Arbeitsmarktbericht. Die Fed entscheidet am 27. Januar, die EZB am 4. Februar.",
           "source": "",
           "url": ""
         }

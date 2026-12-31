@@ -1,24 +1,24 @@
 {
  "date": "Donnerstag, 31. Dezember 2026",
- "stand": "16:43",
+ "stand": "21:40",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "50.151 $",
-   "change": "+2,8 % in 24 Stunden (Stand 31.12., 16:39 MEZ · CoinGecko · Nachthoch rund 51.691 $ · gegenüber dem Jahresschluss 2025 (87.498 $) rund −43 %)",
+   "value": "49.211 $",
+   "change": "+1,9 % in 24 Stunden (Stand 31.12., 21:36 MEZ · CoinGecko · 24-Stunden-Spanne 48.194 bis 51.577 $ · gegenüber dem Jahresschluss 2025 (87.498 $) rund −44 %)",
    "dir": "up"
   },
   {
    "label": "Ether",
-   "value": "1.621 $",
-   "change": "+3,0 % in 24 Stunden (Stand 31.12., 16:39 MEZ · CoinGecko (1.621,49 $) · um 12:31 MEZ laut finanzen.at 1.637,41 $)",
+   "value": "1.586 $",
+   "change": "+1,5 % in 24 Stunden (Stand 31.12., 21:36 MEZ · CoinGecko (1.585,81 $) · 24-Stunden-Spanne 1.555 bis 1.655 $)",
    "dir": "up"
   },
   {
    "label": "US-Leitzins (Fed)",
    "value": "4,00–4,25 %",
-   "change": "+0,25 Punkte am 9.12. (Protokoll vom 30.12.: Beschluss einstimmig, fast alle Teilnehmer halten weitere Erhöhungen für wahrscheinlich angemessen · Rendite zehnjähriger US-Anleihen 5,13 % (31.12., ca. 16:20 MEZ) · nächste Fed-Entscheidung 27.1.2027)",
+   "change": "+0,25 Punkte am 9.12. (Protokoll vom 30.12.: Beschluss einstimmig, fast alle Teilnehmer halten weitere Erhöhungen für wahrscheinlich angemessen · Rendite zehnjähriger US-Anleihen rund 5,19 % (31.12., ca. 21:30 MEZ; Vortag 5,056 %) · nächste Fed-Entscheidung 27.1.2027)",
    "dir": "warn"
   },
   {
@@ -29,9 +29,9 @@
   }
  ],
  "brief": [
-  "Deutschland und Berlin: An den Tankstellen herrscht vor dem Ende des Tankrabatts um Mitternacht nach Angaben des Verbands Freier Tankstellen teils Chaos; Super E10 kostete nach der 12-Uhr-Erhöhung laut ADAC 1,969 Euro, Diesel 2,167 Euro je Liter. In Berlin blieb der Silvestertag bis zum Nachmittag ruhig, im Unfallkrankenhaus wurden bislang vier Menschen mit Böllerverletzungen behandelt. Ab 18 Uhr gelten drei Böllerverbotszonen, 4.000 Polizisten und mehr als 1.500 Feuerwehrkräfte sind im Einsatz.",
-  "Welt: Irans Außenminister Araghtschi erklärt sein Land für kriegsbereit und warnt, ein neuer US-Angriff bedrohe die ganze Region; Präsident Trump hat über neue Angriffe laut Berichten noch nicht entschieden. Brent verteuerte sich um 5,7 Prozent auf 89,14 $. Russland und die Ukraine haben den bislang größten Gefangenenaustausch mit je 350 weiteren Gefangenen vorerst abgeschlossen; Moskau wirft Kiew 420 Verstöße gegen die Feuerpause vor.",
-  "Krypto und Märkte: Bitcoin hat einen Teil des nächtlichen Anstiegs abgegeben und stand um 16:39 MEZ bei 50.151 $ (+2,8 % in 24 Stunden), Ether bei 1.621 $ (+3,0 %). Die Wall Street ist mit Verlusten in den letzten Handelstag gestartet, der S&P 500 lag zuletzt rund 0,7 Prozent im Minus, die Rendite zehnjähriger US-Anleihen bei 5,13 Prozent. Die US-Erstanträge auf Arbeitslosenhilfe fielen mit 188.000 etwas niedriger aus als erwartet."
+  "Deutschland und Berlin: Kurz vor dem Ende des Tankrabatts um Mitternacht ist einigen Berliner Tankstellen nach Angaben der Feuerwehr der Sprit ausgegangen; die Feuerwehr greift auf eigene Reserven und Notlösungen zurück. Die Polizei meldete um 20:15 Uhr einen Abend „ohne besondere Vorkommnisse“, an der Demonstration am Frankfurter Tor nahmen rund 300 Menschen teil. Um 22 Uhr beginnt die „Knastdemo“ an der Rigaer Straße; 4.000 Polizisten und mehr als 1.500 Feuerwehrkräfte sind im Einsatz.",
+  "Welt: Präsident Trump hat nach eigenen Worten gegenüber Axios noch nicht über neue Angriffe auf den Iran entschieden; Irans Marine meldet neun Tanker, die östlich der Straße von Hormus auf Minen gelaufen seien, unabhängig bestätigt ist das nicht. Brent schloss 7,1 Prozent höher bei 90,33 $. Russland und die Ukraine haben den bislang größten Gefangenenaustausch vorerst abgeschlossen, für den 7. Januar sind nach Angaben aus Kiew je 500 weitere Freilassungen vereinbart.",
+  "Krypto und Märkte: Bitcoin ist unter 50.000 $ zurückgefallen und stand um 21:36 MEZ bei 49.211 $ (+1,9 % in 24 Stunden), Ether bei 1.586 $ (+1,5 %). Die Wall Street lag eine halbe Stunde vor Handelsschluss rund ein Prozent im Minus, die Rendite zehnjähriger US-Anleihen stieg auf rund 5,19 Prozent. Der S&P 500 steuert damit auf ein Jahresplus von knapp sechs Prozent zu, Bitcoin auf ein Jahresminus von rund 44 Prozent."
  ],
  "sections": [
   {
@@ -40,31 +40,31 @@
    "items": [
     {
      "tag": "Wirtschaft · Jahreswechsel · Für Unternehmer",
-     "title": "Tankrabatt endet um Mitternacht: Verband spricht von „Chaos“ an Tankstellen – E10 mittags bei 1,969 Euro",
-     "text": "Vor dem Auslaufen des Tankrabatts bilden sich lange Schlangen; der Bundesverband Freier Tankstellen berichtet von drohenden Leerständen, mancherorts habe die Polizei den Verkehr regeln müssen. Bei der letzten 12-Uhr-Erhöhung stieg Super E10 laut ADAC um rund 14 Cent auf 1,969 Euro je Liter, Diesel um rund 12 Cent auf 2,167 Euro; der ADAC sieht darin erste Hinweise auf vorgezogene Preiserhöhungen. Ab Neujahr steigt die Steuerlast um knapp 17 Cent je Liter, der Verband Fuels und Energie hält bis zu 30 Cent Aufschlag für möglich, und Tankstellen dürfen die Preise wieder jederzeit anheben. Der Spritpreisdeckel greift ab 6. Januar; er begrenze Margen, senke aber keine Preise, sagte Wirtschaftsministerin Reiche (CDU). Der Mindestlohn steigt zum 1. Januar von 13,90 auf 14,60 Euro je Stunde.",
-     "source": "dpa via Handelsblatt (15:08 Uhr), 31.12.",
-     "url": "https://www.handelsblatt.com/politik/deutschland/benzin-und-diesel-tankrabatt-endet-chaos-an-tankstellen/100281268.html"
+     "title": "Tankrabatt endet um Mitternacht: Erste Tankstellen leer – ab Neujahr knapp 17 Cent mehr Steuer je Liter",
+     "text": "Nach dem Ansturm des Tages haben in Berlin laut Feuerwehr einige Tankstellen geschlossen, weil ihnen der Kraftstoff ausgegangen ist; der Bundesverband Freier Tankstellen sprach bundesweit von „Chaos“. Bei der letzten 12-Uhr-Erhöhung stieg Super E10 laut ADAC um rund 14 Cent auf 1,969 Euro je Liter, Diesel um rund 12 Cent auf 2,167 Euro. Ab Neujahr steigt die Steuerlast um knapp 17 Cent je Liter, zudem erhöht sich nach EU-Vorgaben der Biokraftstoffanteil, und Händler können einen etwas höheren CO2-Preis weitergeben; Tankstellen dürfen die Preise wieder jederzeit anheben. Der Spritpreisdeckel greift erst ab 6. Januar. Der Mindestlohn steigt zum 1. Januar von 13,90 auf 14,60 Euro je Stunde.",
+     "source": "dpa via Tagesspiegel (20:40 Uhr), 31.12.",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-probleme-zu-silvester-spritprobleme-bei-feuerwehr-engpasse-an-tankstellen-16471907.html"
     },
     {
      "tag": "Bundespolitik · Kanzler",
      "title": "Merz wirbt in Neujahrsansprache für Geduld und kündigt Fortsetzung des Reformkurses an",
-     "text": "In der vorab veröffentlichten Ansprache ruft Bundeskanzler Friedrich Merz (CDU) zu Zuversicht und Zusammenhalt auf und bittet um Verständnis dafür, dass Reformen schrittweise kommen. Für 2027 kündigt er weitere Erleichterungen für die Wirtschaft sowie Reformen bei Gesundheit, Pflege und Rente an; die Rentenreform ist zwischen CDU, CSU und SPD noch nicht ausverhandelt. Der Politikwissenschaftler Karl-Rudolf Korte erwartet laut ZDF keinen Bruch der schwarz-roten Koalition. Die Rede ist ab 18 Uhr online und ab 19:15 Uhr im ZDF zu sehen.",
+     "text": "In seiner Ansprache zum Jahreswechsel ruft Bundeskanzler Friedrich Merz (CDU) zu Zuversicht und Zusammenhalt auf und bittet um Verständnis dafür, dass Reformen schrittweise kommen. Für 2027 kündigt er weitere Erleichterungen für die Wirtschaft sowie Reformen bei Gesundheit, Pflege und Rente an; die Rentenreform ist zwischen CDU, CSU und SPD noch nicht ausverhandelt. Der Politikwissenschaftler Karl-Rudolf Korte erwartet laut ZDF keinen Bruch der schwarz-roten Koalition. Die Rede ist seit 18 Uhr online abrufbar und stand für 19:15 Uhr im ZDF-Programm.",
      "source": "ZDFheute, 30.12.",
      "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html"
     },
     {
-     "tag": "Verkehr · Verbraucher · Jahreswechsel",
-     "title": "Deutschlandticket kostet ab Neujahr 66,80 Euro – Bahn will weniger Durchsagen an Bahnhöfen",
-     "text": "Das Monatsabo des Deutschlandtickets verteuert sich zum 1. Januar von 63 auf 66,80 Euro. Bahnchefin Evelyn Palla kündigte an, die Zahl der Durchsagen an Bahnhöfen zu verringern; bei Großstörungen soll künftig KI Fahrgästen individuelle Alternativen vorschlagen. Für den Neujahrsnachmittag sagt der Wetterdienst mit Tief Lotta Sturm und kräftigen Niederschlag voraus, im Bergland sind 10 bis 20 Zentimeter Neuschnee möglich.",
-     "source": "ZDFheute (Newsticker, 09:13–14:12 Uhr), 31.12.",
+     "tag": "Steuern · Vorsorge · Verbraucher",
+     "title": "Ab Neujahr: Altersvorsorgedepot startet, Deutschlandticket kostet 66,80 Euro – DIW-Chef warnt vor höherer Mehrwertsteuer",
+     "text": "Am 1. Januar startet das Altersvorsorgedepot mit einer staatlichen Grundzulage von bis zu 540 Euro im Jahr und bis zu 300 Euro je Kind bei mindestens 120 Euro Einzahlung jährlich; laut Bankenverband wissen nur 41 Prozent der Befragten ungefähr, was damit gemeint ist. DIW-Präsident Marcel Fratzscher nannte eine Erhöhung der Mehrwertsteuer wirtschaftlich und sozial falsch, weil sie geringe und mittlere Einkommen besonders belaste und den Aufschwung gefährden könne. Das Deutschlandticket verteuert sich von 63 auf 66,80 Euro im Monat. Für den Neujahrsnachmittag sagt der Wetterdienst mit Tief Lotta Sturm und kräftigen Niederschlag voraus.",
+     "source": "ZDFheute (Newsticker, 17:32 und 17:46 Uhr), 31.12.",
      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     },
     {
-     "tag": "Nordrhein-Westfalen · Justiz · Ermittlungen",
-     "title": "Hauseinsturz in Leverkusen: Trauerfeier am Montagabend – Haftbefehl wegen achtfachen Mordes",
-     "text": "Für die acht Todesopfer, darunter ein siebenjähriges Mädchen, ist am Montagabend eine Trauerfeier geplant, an der NRW-Ministerpräsident Hendrik Wüst teilnehmen soll. Gegen einen 56-jährigen Hausbewohner besteht seit Mittwoch Haftbefehl unter anderem wegen achtfachen Mordes; er soll in seiner Wohnung Feuer gelegt haben, das nach Darstellung der Staatsanwaltschaft zu Explosion und Einsturz führte. Der Mann liegt schwer verletzt im Koma, es gilt die Unschuldsvermutung. Rund um die Unglücksstelle im Stadtteil Alkenrath gilt bis Neujahr, 24 Uhr, ein Feuerwerksverbot.",
-     "source": "ZDFheute (Newsticker, 13:48 Uhr), 31.12.",
-     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+     "tag": "Silvester · Polizei · Bundesweit",
+     "title": "Silvesterabend bundesweit: Pyrotechnik bei „Gen Z“-Protest in Hamburg, erste Schwerverletzte durch Raketen",
+     "text": "In Hamburg zogen laut Polizei etwa 1.000 Demonstranten mit Böllern und Raketen durch die Stadt, dabei wurden auch Polizisten getroffen; in Leipzig blieb ein Zug mit mehreren Hundert Teilnehmenden friedlich, die nächste bundesweite Aktion ist für den 16. Januar angekündigt. In Vellahn in Mecklenburg-Vorpommern verletzte sich ein 25-Jähriger beim Zünden einer Rakete schwer an der Hand. In Stade beschlagnahmte die Polizei rund vier Kubikmeter Pyrotechnik samt mehr als einem Dutzend Kugelbomben. Die Gewerkschaft der Polizei warnte vor Angriffen auf Einsatzkräfte; in Leverkusen gilt rund um das eingestürzte Haus bis Neujahr, 24 Uhr, ein Feuerwerksverbot.",
+     "source": "t-online (Newsblog, Stand 20:38 Uhr), 31.12.",
+     "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101587706/silvester-2026-in-deutschland-feuerwehr-geht-sprit-aus-raketenunfaelle.html"
     }
    ]
   },
@@ -73,30 +73,30 @@
    "title": "Berlin",
    "items": [
     {
-     "tag": "Silvester · Polizei · Feuerwehr",
-     "title": "Silvestertag bis zum Nachmittag ruhig – Polizei erwartet „eine der herausforderndsten Nächte des Jahres“",
-     "text": "Nach der ruhigen Nacht zum Donnerstag blieb laut dpa auch der Silvestertag bis zum Nachmittag ohne größere Vorfälle. Im Unfallkrankenhaus Berlin wurden bislang vier Menschen mit Böllerverletzungen behandelt. Die Polizei setzt rund 4.000 Kräfte ein, etwa 3.000 mehr als in normalen Nächten, unterstützt von der Bundespolizei und sechs Bundesländern; die Feuerwehr bietet mehr als 1.500 Helfer auf. Die rund fünf Tonnen Pyrotechnik aus der Lichtenberger Lagerhalle liegen auf dem Sprengplatz Grunewald, ein Termin für die Vernichtung ist nicht bekannt.",
-     "source": "dpa via Tagesspiegel (15:15 Uhr), 31.12.",
-     "url": "https://www.tagesspiegel.de/berlin/dpa-jahreswechsel-ruhe-vor-dem-sturm-berlin-rustet-sich-fur-silvester-16471126.html"
+     "tag": "Silvester · Polizei · Demonstrationen",
+     "title": "Polizei um 20:15 Uhr: Abend „ohne besondere Vorkommnisse“ – rund 300 bei Demo am Frankfurter Tor, „Knastdemo“ ab 22 Uhr",
+     "text": "An der Demonstration „Gen Z regelt“ am Frankfurter Tor nahmen laut Polizei rund 300 Menschen teil, begleitet von einem größeren Aufgebot; der Zug sollte später Richtung Rigaer Straße ziehen, wo um 22 Uhr die „Knastdemo“ beginnt. Seit 18 Uhr gilt am Alexanderplatz, in Teilen der Sonnenallee und im Märkischen Viertel bis 6 Uhr ein Böllerverbot. Am Brandenburger Tor zählte die Polizei um 20:15 Uhr rund 600 Besucher, die Party „Yeah 27“ ist mit 27.000 Gratistickets ausgebucht; an der Siegessäule begann die Feier wegen Platzregens eine Stunde später, erwartet werden dort 30.000 Menschen. Das Unfallkrankenhaus Berlin öffnete zusätzliche OP-Säle, im Tagesverlauf kamen zwei weitere Böllerverletzte hinzu. Im Einsatz sind rund 4.000 Polizisten; nach Angaben von Innensenatorin Spranger wurden in den vergangenen Monaten bei 288 Kontrollen 51.400 pyrotechnische Erzeugnisse beschlagnahmt.",
+     "source": "Berliner Zeitung (Liveticker, 20:15 Uhr), 31.12.",
+     "url": "https://berliner-zeitung.de/article/party-boeller-krawalle-unser-liveticker-zu-silvester-in-berlin-10742669"
     },
     {
-     "tag": "Silvester · Demonstrationen · Verbotszonen",
-     "title": "Ab 18 Uhr Böllerverbot an drei Orten – Demonstrationen am Frankfurter Tor und an der Rigaer Straße",
-     "text": "Am Alexanderplatz, in Teilen der Sonnenallee und erstmals im Märkischen Viertel gilt von 18 bis 6 Uhr ein Böllerverbot. Um 18 Uhr ist am Frankfurter Tor eine Demonstration mit 400 Teilnehmenden angemeldet, um 22 Uhr an der Rigaer Straße eine „Knastdemo“ mit 300 Teilnehmenden zur JVA Moabit; nach der Teilräumung der Rigaer Straße 94 rechnet die Polizei dort mit Konfrontationen. Sie erwartet zudem, dass sich Gruppen aus dem Umfeld von „Gen Z regelt“ mit propalästinensischen und linken Gruppen mischen. Am Brandenburger Tor steigt die Party „Yeah 27“, am Großen Stern eine als Demonstration angemeldete Feier; dazwischen liegt eine Pufferzone.",
-     "source": "dpa via Tagesspiegel (15:15 Uhr), 31.12.",
-     "url": "https://www.tagesspiegel.de/berlin/dpa-jahreswechsel-ruhe-vor-dem-sturm-berlin-rustet-sich-fur-silvester-16471126.html"
+     "tag": "Feuerwehr · Tankrabatt",
+     "title": "Feuerwehr meldet Spritprobleme: Partnertankstellen nach Ansturm teils leer",
+     "text": "Wegen des Andrangs vor dem Ende des Tankrabatts haben nach Angaben von Feuerwehrsprecher Vinzenz Kasch einige Berliner Tankstellen geschlossen, weil ihnen der Kraftstoff ausgegangen ist. Einsatzfahrzeuge müssen dadurch längere Wege zum Tanken fahren und sind in dieser Zeit nicht verfügbar. Die Feuerwehr verfügt über eigene Reserven und hat nach eigenen Angaben Notlösungen geschaffen; die Silvesternacht gilt als abgesichert. Im Einsatz sind mehr als 1.500 Kräfte, darunter 500 Ehrenamtliche.",
+     "source": "dpa via Tagesspiegel (20:40 Uhr), 31.12.",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-probleme-zu-silvester-spritprobleme-bei-feuerwehr-engpasse-an-tankstellen-16471907.html"
     },
     {
      "tag": "Silvester · Verkehr · BVG · S-Bahn",
-     "title": "Verkehr am Abend: Bahnhöfe in Mitte schließen, Tram umfährt Alexanderplatz, U-Bahn fährt durch",
-     "text": "Der S- und U-Bahnhof Brandenburger Tor sollte nach Ankündigung ab 16 Uhr schließen, die U-Bahnhöfe Bundestag und Unter den Linden folgen ab 19 Uhr; je nach Lage können weitere Stationen hinzukommen. Straße des 17. Juni und Ebertstraße sind gesperrt, am Abend auch Großer Stern, Tiergartenstraße und Teile von Unter den Linden. Straßenbahnen umfahren ab etwa 18 Uhr den Alexanderplatz; zwischen 21:30 und 2 Uhr rechnet die BVG wegen der Demonstration mit Einschränkungen in Moabit, unter anderem auf M5, M8, M10, M27 und 245. U-Bahnen, Metrobusse und Metrotrams fahren die Nacht durch; die S-Bahn fährt bis etwa 21 Uhr nach Samstagsfahrplan, danach im 20-Minuten-Takt, die Ringbahn alle zehn Minuten.",
-     "source": "Berliner Zeitung (19:14 Uhr), 30.12.",
-     "url": "https://www.berliner-zeitung.de/article/die-bvg-verstaerkt-an-silvester-mehr-als-30-linien-wo-fahrgaeste-mit-einschraenkungen-rechnen-muessen-10747366"
+     "title": "Verkehr in der Nacht: Bahnhöfe rund ums Brandenburger Tor geschlossen, Einschränkungen in Moabit ab 21:30 Uhr",
+     "text": "Der S- und U-Bahnhof Brandenburger Tor ist seit 16 Uhr geschlossen, die U-Bahnhöfe Bundestag und Unter den Linden seit 19 Uhr; Tiergarten, Hansaplatz und Museumsinsel können je nach Lage folgen. Straße des 17. Juni, Ebertstraße, Großer Stern, Tiergartenstraße und Teile von Unter den Linden sind gesperrt, Straßenbahnen umfahren den Alexanderplatz. Zwischen 21:30 und 2 Uhr rechnet die BVG wegen der Demonstration mit Einschränkungen in Moabit, unter anderem auf M5, M8, M10, M27 und 245. U-Bahnen, Metrobusse und Metrotrams fahren die Nacht durch; die S-Bahn fährt im 20-Minuten-Takt, die Ringbahn alle zehn Minuten.",
+     "source": "Berliner Zeitung (Liveticker, 18:15 Uhr), 31.12.",
+     "url": "https://berliner-zeitung.de/article/party-boeller-krawalle-unser-liveticker-zu-silvester-in-berlin-10742669"
     },
     {
      "tag": "Landespolitik · Regierungsbildung",
      "title": "Rot-Grün-Rot: Finanzen bleiben der schwierigste Punkt – Koalitionsvertrag soll am 4. Januar vorliegen",
-     "text": "SPD, Grüne und Linke haben viele Punkte geeint, offen sind laut dpa vor allem die Finanzen und Details etwa bei der inneren Sicherheit; neue Ergebnisse wurden bis zum Nachmittag nicht gemeldet. Die letzte inhaltliche Runde ist für Sonntag, 3. Januar, geplant, am 4. Januar soll der Vertrag vorgestellt werden. Dann starten die Mitgliederbefragungen bei Linken und SPD, die Grünen entscheiden auf einem Parteitag am 16. Januar. Elif Eralp (Linke) könnte am 21. Januar zur Regierenden Bürgermeisterin gewählt werden, Ausweichtermin ist der 28. Januar.",
+     "text": "SPD, Grüne und Linke haben viele Punkte geeint, offen sind laut dpa vor allem die Finanzen und Details etwa bei der inneren Sicherheit; neue Ergebnisse wurden am Silvestertag nicht gemeldet. Die letzte inhaltliche Runde ist für Sonntag, 3. Januar, geplant, am 4. Januar soll der Vertrag vorgestellt werden. Dann starten die Mitgliederbefragungen bei Linken und SPD, die Grünen entscheiden auf einem Parteitag am 16. Januar. Elif Eralp (Linke) könnte am 21. Januar zur Regierenden Bürgermeisterin gewählt werden, Ausweichtermin ist der 28. Januar.",
      "source": "dpa via Tagesspiegel, 30.12.",
      "url": "https://www.tagesspiegel.de/berlin/dpa-16464892.html"
     }
@@ -107,39 +107,39 @@
    "title": "Welt",
    "items": [
     {
-     "tag": "Iran · USA · Israel",
-     "title": "Iran erklärt sich kriegsbereit – Trump hat über neue Angriffe laut Berichten noch nicht entschieden",
-     "text": "Außenminister Abbas Araghtschi sagte in Minab, der Iran lasse sich nicht drohen und sei bereiter für einen Krieg als je zuvor; ein neuer US-Angriff bedrohe die gesamte Region. Präsident Trump hatte am Mittwochabend in Mar-a-Lago mit seinem Sicherheitsteam über militärische Optionen beraten, laut New York Times und Axios ohne Entscheidung; die Meinungen der Berater gingen dem Guardian zufolge auseinander. Iranische Stellen melden sieben Tanker, die seit Mittwochabend in der Straße von Hormus auf Minen gelaufen und in Brand geraten seien; solche Angaben wurden von US-Seite in der Vergangenheit bestritten. Brent verteuerte sich bis zum Mittag um 5,7 Prozent auf 89,14 $ je Barrel, WTI auf 80,74 $.",
-     "source": "Guardian via Irish Times (12:49 Uhr), 31.12.",
-     "url": "https://www.irishtimes.com/world/middle-east/2026/12/31/iran-says-it-is-locked-and-loaded-after-reports-trump-is-planning-large-scale-attack/"
+     "tag": "Iran · USA · Golfregion",
+     "title": "Trump: Noch keine Entscheidung über Iran-Angriffe – Teheran meldet neun Tanker auf Minen, Brent schließt über 90 $",
+     "text": "Präsident Trump sagte dem Portal Axios am Donnerstag, er habe über neue Angriffe noch nicht entschieden; US-Beamte erklärten dort, er erwäge eine neue Kampagne in den kommenden Tagen. Irans Marine meldet neun Tanker, die seit Mittwochabend östlich der Straße von Hormus auf Minen gelaufen seien, die Revolutionsgarden sprachen am Abend von vier brennenden Tankern; Reuters konnte die Angaben nicht überprüfen. Außenminister Araghtschi erklärte sein Land für kriegsbereit, ein Armeesprecher kündigte für den Fall eines Angriffs eine sofortige Antwort an. Die saudisch geführte Koalition wirft den Huthi vor, im südlichen Roten Meer Seeminen gelegt zu haben, und meldet 26 geräumte Minen; eine unabhängige Bestätigung fehlt. Brent schloss 7,1 Prozent höher bei 90,33 $ je Barrel, WTI bei 80,87 $.",
+     "source": "Global Oil Shock (Stand 21:00 Uhr), 31.12.",
+     "url": "https://globaloilshock.com/de/news/brent-oelpreis-trump-iran-angriffe-seeminen-rotes-meer-31-dezember-2026/"
     },
     {
      "tag": "Ukraine · Russland",
-     "title": "Ukraine: Größter Gefangenenaustausch vorerst abgeschlossen – Moskau meldet 420 Verstöße gegen die Feuerpause",
-     "text": "In Belarus haben Russland und die Ukraine am Donnerstag je 350 weitere Gefangene übergeben; damit ist die vorerst letzte Etappe des bislang größten Austauschs abgeschlossen, insgesamt waren laut ZDF 3.404 Freilassungen vereinbart. Für Januar sind nach Angaben aus Kiew je 500 weitere geplant, Moskau hat das nicht bestätigt. Die von den USA vermittelte Feuerpause gilt seit Mittwoch, 22:01 Uhr MEZ, für 48 Stunden; das russische Verteidigungsministerium wirft der Ukraine 420 Verstöße vor, die Intensität der Angriffe an der Front ging laut Agenturbericht insgesamt zurück. Eine weitere Feuerpause ist rund um das orthodoxe Weihnachtsfest Anfang Januar geplant.",
-     "source": "ZDFheute (Newsticker, 13:07 Uhr), 31.12.",
-     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+     "title": "Ukraine: Größter Gefangenenaustausch vorerst abgeschlossen – weitere je 500 für den 7. Januar vereinbart",
+     "text": "In Belarus haben Russland und die Ukraine am Donnerstag je 350 weitere Gefangene übergeben; damit ist die letzte Etappe des Austauschs von insgesamt 3.404 Gefangenen abgeschlossen. Nach Angaben des ukrainischen Menschenrechtsbeauftragten Lubinez wurde für den 7. Januar eine Erweiterung um je 500 Gefangene vereinbart, Moskau hat das nicht bestätigt. Die von den USA vermittelte Feuerpause gilt bis Neujahr, 22:01 Uhr MEZ; Russland meldet Verstöße, das Kampfgeschehen ging laut Agenturbericht insgesamt zurück, der BR-Newsticker berichtet von einem Angriff in Charkiw, bei dem ein Kind starb. Putins Berater Uschakow stellte eine neue Verhandlungsrunde in Abu Dhabi im Januar in Aussicht; eine weitere Feuerpause ist rund um das orthodoxe Weihnachtsfest geplant.",
+     "source": "Watson (16:02 Uhr), 31.12.",
+     "url": "https://www.watson.ch/international/russland/118913351-die-waffen-ruhen-in-der-ukraine-das-wichtigste-in-5-punkten"
     },
     {
      "tag": "USA · Handel · China",
-     "title": "US-Kupferzoll ab Neujahr: Peking protestiert gegen Autoverbot – Kupferpreis gibt Teil des Sprungs ab",
-     "text": "Präsident Trump hat per Proklamation einen Einfuhrzoll von 15 Prozent auf raffiniertes Kupfer verhängt, der ab 1. Januar gilt und ein Jahr später auf 30 Prozent steigen soll. An der Londoner Metallbörse lag Dreimonatskupfer am Mittag noch 2,6 Prozent im Plus bei 12.321,50 $ je Tonne, nach zeitweise bis zu neun Prozent; US-Kupferfutures legten elf Prozent zu. China protestierte gegen das am Mittwoch unterzeichnete US-Gesetz, das Hersteller mit mindestens 25 Prozent chinesischem Eigentumsanteil weitgehend vom US-Automarkt ausschließt.",
-     "source": "klamm.de (13:35 Uhr), 31.12.",
-     "url": "https://www.klamm.de/news/maerkte-schliessen-2026-mit-hawkischer-fed-kupferzoellen-und-oelschock-durch-den-iran-64N20261231133547.html"
-    },
-    {
-     "tag": "Serbien · Unglück",
-     "title": "Serbien: Zahl der Toten nach Explosionsserie in Barič steigt auf 21",
-     "text": "Nach den Explosionen in Barič bei Belgrad ist die Zahl der Todesopfer auf 21 gestiegen; rund 1.800 Menschen wurden verletzt, fast 200 Häuser zerstört. Mindestens 13 serbische Städte haben ihre Silvesterfeuerwerke abgesagt. Im indischen Teil Kaschmirs starben bei einer Lawine mindestens 28 Menschen, etwa 60 weitere könnten verschüttet sein; in der Türkei kamen bei einem Busunglück auf Glatteis im Bezirk Tortum mindestens 23 Menschen ums Leben.",
-     "source": "ZDFheute (Newsticker, 08:54–14:31 Uhr), 31.12.",
+     "title": "US-Kupferzoll ab Neujahr: Peking protestiert gegen Autoverbot – Xi hebt in Neujahrsrede KI-Fortschritte hervor",
+     "text": "Präsident Trump hat per Proklamation einen Einfuhrzoll von 15 Prozent auf raffiniertes Kupfer verhängt, der ab 1. Januar gilt und Anfang 2028 auf 30 Prozent steigen soll. Der Kupferpreis in London stieg laut Reuters zeitweise um bis zu neun Prozent, US-Futures legten über Nacht um bis zu 18 Prozent zu. China protestierte gegen das am Mittwoch unterzeichnete US-Gesetz, das Hersteller mit mindestens 25 Prozent chinesischem Eigentumsanteil weitgehend vom US-Automarkt ausschließt. Staatschef Xi Jinping hob in seiner Neujahrsansprache den Ausbau der Rechenkapazitäten mit heimischer Technik hervor; ein neues US-Gesetz soll China ab Januar den Zugang zu leistungsstarken KI-Chips weiter erschweren.",
+     "source": "ZDFheute (Newsticker, 15:21 und 15:55 Uhr), 31.12.",
      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     },
     {
-     "tag": "USA · Kuba",
-     "title": "Kuba bestreitet Verhandlungen mit Washington – Berichte über Festnahmen von Oppositionellen",
-     "text": "Vizeaußenminister Carlos Fernández de Cossío bekräftigte, es gebe derzeit weder Verhandlungen noch einen strukturierten Dialog mit den USA; Präsident Trump hatte von sehr guten Gesprächen seines Außenministers Rubio gesprochen. Nach Angaben von Menschenrechtsgruppen wurden seit dem US-Angriff vom Montag mindestens sieben Oppositionelle festgenommen, darunter der Dissident Manuel Cuesta Morúa; Amnesty International fordert ihre Freilassung. Trump begründet den Angriff damit, Kuba entwickle Drohnen und Waffen, möglicherweise mit Technik aus dem Iran; Belege legte er nicht vor.",
-     "source": "L'essentiel (Ticker, 10:20 Uhr), 31.12.",
-     "url": "https://lessentiel.lu/de/story/us-militaerschlag-auf-kuba-kuba-bestreitet-formellen-dialog-mit-washington-103692540"
+     "tag": "Serbien · Mosambik · Ungarn",
+     "title": "Serbien: Zahl der Toten nach Explosionsserie steigt auf 21 – Weltkirchenrat verurteilt Morde in Mosambik",
+     "text": "Nach den Explosionen im Sprengstoffwerk Prva Iskra bei Belgrad ist die Zahl der Todesopfer laut Innenminister Dačić auf 21 gestiegen; rund 1.800 Menschen wurden verletzt, mindestens 13 Städte sagten ihre Silvesterfeuerwerke ab. In Mosambik wurden 34 vor Weihnachten aus Kirchen entführte Männer enthauptet aufgefunden, der Weltkirchenrat verurteilte die Tat scharf. In Ungarn soll ein 56-Jähriger ein neunjähriges Roma-Mädchen erschossen haben; Ministerpräsident Magyar zufolge hatte der Mann zuvor rassistische Drohungen verbreitet.",
+     "source": "ZDFheute (Newsticker, 14:31–16:17 Uhr), 31.12.",
+     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+    },
+    {
+     "tag": "USA · Kuba · EU",
+     "title": "Kuba bestreitet Verhandlungen mit Washington – EU verteidigt ihre Projektförderung",
+     "text": "Vizeaußenminister Carlos Fernández de Cossío bekräftigte, es gebe derzeit weder Verhandlungen noch einen strukturierten Dialog mit den USA; Präsident Trump hatte von sehr guten Gesprächen seines Außenministers Rubio gesprochen. Nach Angaben von Menschenrechtsgruppen wurden seit dem US-Angriff vom Montag mindestens sieben Oppositionelle festgenommen. Die EU hat für 2021 bis 2027 Projekte in Kuba im Umfang von 125 Mio. Euro vorgesehen; eine Sprecherin betonte, die Mittel würden nicht über die Regierung geleitet.",
+     "source": "ZDFheute (Newsticker, 18:04 Uhr), 31.12.",
+     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     }
    ]
   },
@@ -149,19 +149,19 @@
    "items": [
     {
      "tag": "Markt · Kurse",
-     "title": "Bitcoin fällt vom Nachthoch zurück auf rund 50.150 $ – Jahresminus von gut 40 Prozent",
-     "text": "CoinGecko nannte um 16:39 MEZ 50.151 $ für Bitcoin (+2,8 % in 24 Stunden) und 1.621,49 $ für Ether (+3,0 %); am Mittag hatte Bitcoin noch bei 50.991 $ gelegen, das Nachthoch lag bei rund 51.691 $. Der Anstieg seit Mittwochabend ging mit der Liquidation von fast 350 Mio. $ an Wetten auf fallende Kurse einher; als Auslöser gelten Fortschritte beim Schutz vor Quantencomputern, belegt ist der Zusammenhang nicht. Auf Jahressicht liegt Bitcoin gut 40 Prozent im Minus, Ether rund 45 Prozent. Der Sieben-Tage-Schnitt der aktiven Bitcoin-Adressen fiel laut einem Marktbericht auf 573.500, den niedrigsten Wert seit Januar 2019.",
-     "source": "CoinGecko (Kursabfrage 16:39 MEZ), 31.12.",
+     "title": "Bitcoin fällt unter 50.000 $ zurück – Jahresminus von rund 44 Prozent",
+     "text": "CoinGecko nannte um 21:36 MEZ 49.211 $ für Bitcoin (+1,9 % in 24 Stunden) und 1.585,81 $ für Ether (+1,5 %); am Nachmittag hatte Bitcoin noch bei 50.151 $ gelegen, das 24-Stunden-Hoch lag bei 51.577 $. Gegen 18:10 MEZ notierte Bitcoin an der Börse Bitstamp bei rund 49.003 $ und damit nahe am sogenannten Realized Price, dem durchschnittlichen Einstandskurs aller Coins, den CryptoQuant zuletzt mit 49.528 $ angab. Der nächtliche Anstieg ging laut CoinGlass mit der Liquidation von rund 350 Mio. $ an Wetten auf fallende Kurse einher. Gegenüber dem Jahresschluss 2025 liegt Bitcoin rund 44 Prozent im Minus.",
+     "source": "CoinGecko (Kursabfrage 21:36 MEZ), 31.12.",
      "url": "https://www.coingecko.com/en/coins/bitcoin",
-     "impact": "Mit dem Start des US-Handels hat Bitcoin einen Teil des Anstiegs wieder abgegeben, hält aber die Marke von 50.000 $. Ein von Liquidationen getriebener Anstieg bei dünnem Feiertagshandel und geringer Netzwerkaktivität sagt wenig darüber, ob neue Käufer nachkommen."
+     "impact": "Der von Liquidationen getriebene Anstieg ist im US-Handel weitgehend wieder abgegeben worden; die Marke von 50.000 $ hielt nicht. Ob der Kurs zum Jahreswechsel über oder unter dem Realized Price steht, gilt Marktbeobachtern als Stimmungsindikator, eine Prognose ist das nicht."
     },
     {
-     "tag": "Makro · Börsen · Öl · Dollar",
-     "title": "Wall Street startet schwächer in den letzten Handelstag – Öl fünf bis sechs Prozent teurer, Rendite bei 5,13 Prozent",
-     "text": "Der Dow Jones eröffnete 0,24 Prozent tiefer und lag gegen 16:30 MEZ 0,70 Prozent im Minus bei 49.613,95 Punkten; Yahoo Finance führte den S&P 500 zuletzt bei 7.281,25 Punkten (−0,68 %) und den Nasdaq Composite bei 24.516,41 (−0,86 %). Brent stieg nach den Iran-Berichten um 5,7 Prozent auf 89,14 $, die Rendite zehnjähriger US-Anleihen lag bei 5,13 Prozent, der Euro bei 1,0575 $, Gold bei 3.573 $ je Unze. Gefragt waren Ölwerte wie ExxonMobil und der Kupferproduzent Freeport-McMoRan (fast +12 %), Fluggesellschaften gaben nach. Bis Mittwochabend lag der S&P 500 für 2026 rund sieben Prozent im Plus; Brent steuert auf ein Jahresplus von 44 Prozent zu. An Neujahr bleiben die US-Börsen geschlossen.",
+     "tag": "Makro · Börsen · Öl · Renditen",
+     "title": "Wall Street vor Handelsschluss rund ein Prozent im Minus – Brent schließt bei 90,33 $, Rendite bei 5,19 Prozent",
+     "text": "Eine halbe Stunde vor Handelsschluss lagen Dow, S&P 500 und Nasdaq jeweils rund ein Prozent im Minus; Yahoo Finance führte den S&P 500 am Abend bei 7.241,60 Punkten (−1,23 %), den Dow bei 49.374,35 (−1,18 %) und den Nasdaq Composite bei 24.381,65 (−1,41 %). Die Rendite zehnjähriger US-Anleihen stieg von 5,056 auf rund 5,19 Prozent, der Volatilitätsindex VIX auf gut 19 Punkte. Brent schloss nach den Iran-Berichten 7,1 Prozent höher bei 90,33 $, WTI 5,9 Prozent höher bei 80,87 $. Für das Gesamtjahr steuerte der S&P 500 auf ein Plus von etwa 5,9 Prozent zu, der Nasdaq auf 5,1 und der Dow auf 2,9 Prozent. An Neujahr bleiben die US-Börsen geschlossen, der Brent-Handel startet wieder am Montag.",
      "source": "Yahoo Finance (Liveblog), 31.12.",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
-     "impact": "Steigende Renditen, teureres Öl und schwächere Tech-Werte sind das Umfeld, in dem Bitcoin 2026 meist nachgab; der Rücksetzer vom Nachthoch fällt mit dem schwachen US-Handelsstart zusammen. Eine Eskalation am Golf würde über Ölpreis und Dollar auch auf Krypto wirken."
+     "impact": "Steigende Renditen, teureres Öl und schwächere Tech-Werte sind das Umfeld, in dem Bitcoin 2026 meist nachgab; der Rückfall unter 50.000 $ fällt mit den Tagesverlusten an der Wall Street zusammen. Eine Eskalation am Golf würde über Ölpreis und Dollar auch auf Krypto wirken."
     },
     {
      "tag": "Fed · Zinsen · Arbeitsmarkt",
@@ -172,24 +172,24 @@
      "impact": "Niedrige Erstanträge geben der Fed keinen Anlass, vom straffen Kurs abzurücken; hohe Renditen und ein starker Dollar sind für zinslose Anlagen wie Bitcoin üblicherweise Gegenwind. Der nächste größere Datenpunkt ist der Arbeitsmarktbericht am 8. Januar."
     },
     {
-     "tag": "ETF-Flüsse · Regulierung",
-     "title": "Bitcoin-ETFs am Mittwoch mit 53 Mio. $ Zufluss – 2026 trotzdem erstes Jahr mit Nettoabflüssen",
-     "text": "Die US-Spot-Bitcoin-ETFs verzeichneten am Mittwoch einen Nettozufluss von rund 53 Mio. $; über das Jahr summieren sich die Abflüsse laut SoSoValue auf 7,34 Mrd. $, das erste negative Jahr seit dem Start der Fonds im Januar 2024. Bis 24. Dezember hatten laut Farside vor allem Grayscales GBTC (−3,29 Mrd. $), BlackRocks IBIT (−2,43 Mrd. $) und Fidelitys FBTC (−2,16 Mrd. $) Mittel verloren; aus Ether-ETFs flossen bis dahin 1,71 Mrd. $ ab. Regulatorisch stehen an: ab 1. Januar eine verpflichtende 24-Stunden-Verzögerung für Krypto-Transfers in Brasilien und ab 18. Januar neue Stablecoin-Regeln in New York.",
+     "tag": "ETF-Flüsse · Sicherheit · Regulierung",
+     "title": "Bitcoin-ETFs: 2026 erstes Jahr mit Nettoabflüssen – Bittensor stoppt Netzwerk nach Diebstahl von rund 39 Mio. $",
+     "text": "Die US-Spot-Bitcoin-ETFs verzeichneten am Mittwoch laut SoSoValue einen Nettozufluss von rund 53 Mio. $; Farside nennt 61,9 Mio. $, allerdings ohne den Wert von BlackRock. Über das Jahr summieren sich die Abflüsse auf 7,34 Mrd. $, das erste negative Jahr seit dem Start der Fonds im Januar 2024. Das KI-Krypto-Projekt Bittensor hielt am Mittwoch sein Netzwerk an, nachdem TAO im Wert von rund 39 Mio. $ aus fremden Konten abgezogen worden waren; Mitgründer Jacob Steeves kündigte eine Erstattung an. Regulatorisch stehen an: ab 1. Januar eine verpflichtende 24-Stunden-Verzögerung für Krypto-Transfers in Brasilien und ab 18. Januar neue Stablecoin-Regeln in New York.",
      "source": "The Company Chronicle (SoSoValue), 31.12.",
      "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-31-2026",
-     "impact": "Der Tageszufluss ist klein und stammt aus der Zeit vor dem nächtlichen Kursanstieg; er erklärt ihn nicht. Aussagekräftiger werden die Zahlen für heute und die erste Januarwoche."
+     "impact": "Die ETF-Zuflüsse vom Mittwoch sind klein und stammen aus der Zeit vor dem nächtlichen Kursanstieg; aussagekräftiger werden die Zahlen für heute und die erste Januarwoche. Der Bittensor-Vorfall betrifft ein einzelnes Netzwerk, erinnert aber an die technischen Risiken kleinerer Projekte."
     },
     {
      "tag": "Termin",
-     "title": "Do 31.12.: Silvesterabend: Tankrabatt endet, Böllerverbotszonen und Demonstrationen in Berlin, US-Handelsschluss",
-     "text": "Der Tankrabatt läuft um Mitternacht aus. In Berlin gelten von 18 bis 6 Uhr drei Böllerverbotszonen, mehrere Straßen und Bahnhöfe in Mitte sind gesperrt. Demonstrationen sind um 18 Uhr am Frankfurter Tor und um 22 Uhr an der Rigaer Straße angemeldet. Die Neujahrsansprache des Kanzlers ist ab 18 Uhr online und läuft ab 19:15 Uhr im ZDF. Die Wall Street handelt bis 22 Uhr MEZ. In der Ukraine gilt die Feuerpause. Die Amtszeit von UN-Generalsekretär Guterres endet.",
+     "title": "Do 31.12.: Silvesternacht: Tankrabatt endet, „Knastdemo“ in Berlin, US-Handelsschluss",
+     "text": "Die Wall Street schließt um 22 Uhr MEZ. Um 22 Uhr beginnt an der Rigaer Straße die „Knastdemo“ zur JVA Moabit; die Böllerverbotszonen gelten bis 6 Uhr, mehrere Straßen und Bahnhöfe in Mitte sind gesperrt. Um Mitternacht läuft der Tankrabatt aus. In der Ukraine gilt die Feuerpause. Die Amtszeit von UN-Generalsekretär Guterres endet.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
-     "title": "Fr 1.1.: Neujahr: höhere Spritsteuern, Mindestlohn 14,60 Euro, Deutschlandticket 66,80 Euro, US-Kupferzoll, Ende der Feuerpause",
-     "text": "Die Steuerlast auf Benzin und Diesel steigt um knapp 17 Cent je Liter, der Mindestlohn auf 14,60 Euro, das Deutschlandticket auf 66,80 Euro. In den USA gilt der Zoll von 15 Prozent auf raffiniertes Kupfer. Die Börsen in den USA und in Frankfurt bleiben geschlossen. Am Nachmittag bringt Tief Lotta Sturm und kräftigen Niederschlag. Die Sperrung am Großen Stern in Berlin endet um 10 Uhr. Die Feuerpause in der Ukraine läuft um 22:01 Uhr MEZ aus. In Brasilien gilt eine 24-Stunden-Verzögerung für Krypto-Transfers; bei den Vereinten Nationen übernimmt Catherine Pollard vorübergehend die Leitung.",
+     "title": "Fr 1.1.: Neujahr: höhere Spritsteuern, Mindestlohn 14,60 Euro, Altersvorsorgedepot, US-Kupferzoll, Ende der Feuerpause",
+     "text": "Die Steuerlast auf Benzin und Diesel steigt um knapp 17 Cent je Liter, der Mindestlohn auf 14,60 Euro, das Deutschlandticket auf 66,80 Euro; das Altersvorsorgedepot startet. In den USA gilt der Zoll von 15 Prozent auf raffiniertes Kupfer. Die Börsen in den USA und in Frankfurt bleiben geschlossen, auch der Ölhandel an der ICE ruht. Am Nachmittag bringt Tief Lotta Sturm und kräftigen Niederschlag. Die Sperrung am Großen Stern in Berlin endet um 10 Uhr. Die Feuerpause in der Ukraine läuft um 22:01 Uhr MEZ aus. In Brasilien gilt eine 24-Stunden-Verzögerung für Krypto-Transfers; bei den Vereinten Nationen übernimmt Catherine Pollard vorübergehend die Leitung.",
      "source": "",
      "url": ""
     },
@@ -203,7 +203,7 @@
     {
      "tag": "Termin",
      "title": "ab 4.1.: Berliner Koalitionsvertrag, Spritpreisdeckel, US-Arbeitsmarkt, Notenbanken",
-     "text": "Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, Xetra nimmt den Handel wieder auf; am Abend ist in Leverkusen die Trauerfeier für die Opfer des Hauseinsturzes. Am 5. Januar legt das Kartellamt den ersten Höchstpreis fest, der Spritpreisdeckel gilt ab 6. Januar, 12 Uhr; vom 6. bis 8. Januar ist die dritte Feuerpause in der Ukraine geplant. Am 5. Januar kommen die offenen Stellen in den USA (JOLTS), am 8. Januar der US-Arbeitsmarktbericht, am 13. Januar die US-Verbraucherpreise. Ab 18. Januar gelten in New York neue Stablecoin-Regeln. Am 21. Januar könnte in Berlin die Regierende Bürgermeisterin gewählt werden. Die Fed entscheidet am 27. Januar, die EZB am 4. Februar.",
+     "text": "Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, Xetra und der Brent-Handel starten wieder; am Abend ist in Leverkusen die Trauerfeier für die Opfer des Hauseinsturzes. Am 5. Januar legt das Kartellamt den ersten Höchstpreis fest, der Spritpreisdeckel gilt ab 6. Januar, 12 Uhr. Vom 6. bis 8. Januar ist die dritte Feuerpause in der Ukraine geplant, für den 7. Januar nach Angaben aus Kiew ein weiterer Gefangenenaustausch. Am 5. Januar kommen die offenen Stellen in den USA (JOLTS), am 8. Januar der US-Arbeitsmarktbericht, am 13. Januar die US-Verbraucherpreise. Am 16. Januar ist die nächste bundesweite „Gen Z“-Aktion angekündigt, ab 18. Januar gelten in New York neue Stablecoin-Regeln. Am 21. Januar könnte in Berlin die Regierende Bürgermeisterin gewählt werden. Die Fed entscheidet am 27. Januar, die EZB am 4. Februar.",
      "source": "",
      "url": ""
     }

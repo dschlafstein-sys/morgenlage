@@ -1,19 +1,19 @@
 {
  "date": "Freitag, 1. Januar 2027",
- "stand": "01:54",
+ "stand": "06:45",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "49.356 $",
-   "change": "+2,6 % in 24 Stunden (Stand 1.1., ca. 01:45 MEZ · CoinGecko (49.355,74 $) · 24-Stunden-Spanne 48.948 bis 51.577 $ · gegenüber dem Jahresschluss 2025 (87.498 $) rund −44 %)",
-   "dir": "up"
+   "value": "49.094 $",
+   "change": "−4,2 % in 24 Stunden (Stand 1.1., ca. 06:45 MEZ · CoinGecko (49.093,61 $) · 24-Stunden-Spanne 48.948 bis 51.365 $ · auf Jahressicht −44 %)",
+   "dir": "down"
   },
   {
    "label": "Ether",
-   "value": "1.598 $",
-   "change": "+1,3 % in 24 Stunden (Stand 1.1., ca. 01:45 MEZ · CoinGecko (1.598,46 $) · 24-Stunden-Spanne 1.577 bis 1.655 $)",
-   "dir": "up"
+   "value": "1.592 $",
+   "change": "−3,5 % in 24 Stunden (Stand 1.1., ca. 06:45 MEZ · CoinGecko (1.591,59 $) · 24-Stunden-Spanne 1.577 bis 1.653 $)",
+   "dir": "down"
   },
   {
    "label": "US-Leitzins (Fed)",
@@ -29,9 +29,9 @@
   }
  ],
  "brief": [
-  "Deutschland und Berlin: Der Tankrabatt ist um Mitternacht ausgelaufen, Tankstellen dürfen die Preise wieder jederzeit anheben; der Verband Fuels und Energie rechnet mit bis zu 30 Cent mehr je Liter. Die Berliner Silvesternacht verlief laut Liveticker der Berliner Zeitung vergleichsweise friedlich: Die Polizei meldete bis 23:50 Uhr rund 200 Festnahmen, am Brandenburger Tor feierten etwa 20.000 Menschen. In Adlershof erfasste ein Auto kurz nach Mitternacht zwei Passanten, die Polizei geht von einem Unfall aus.",
-  "Welt: Präsident Trump hat nach eigenen Worten noch nicht über neue Angriffe auf den Iran entschieden; Teheran erklärt sich kriegsbereit und kündigt zugleich ein Treffen mit Regionalstaaten an, das laut Axios am Sonntag stattfinden soll. Kiew wirft Russland fast 4.000 Verstöße gegen die Neujahrs-Waffenruhe mit drei Toten vor, Moskau zählt 420 ukrainische Verstöße. Trump hat zudem die Zölle auf Pkw aus Kanada von 25 auf 35 Prozent angehoben.",
-  "Krypto und Märkte: Bitcoin stand gegen 01:45 MEZ bei 49.356 $ (+2,6 % in 24 Stunden), Ether bei 1.598 $ (+1,3 %). Die Wall Street schloss das Jahr mit Tagesverlusten von rund 0,9 bis 1,0 Prozent; der S&P 500 beendete 2026 bei 7.265,61 Punkten mit einem Jahresplus von 6,1 Prozent, Bitcoin liegt gegenüber dem Vorjahresschluss rund 44 Prozent im Minus. Die Rendite zehnjähriger US-Anleihen schloss bei 5,21 Prozent, Brent bei 90,33 $."
+  "Deutschland und Berlin: Nach dem Ende des Tankrabatts stiegen Benzin und Diesel laut Daten des Portals Tankerkönig binnen einer Stunde nach Mitternacht um etwa 12 Cent je Liter. Die Silvesternacht verlief bundesweit überwiegend friedlich, in Niedersachsen starb ein 39-Jähriger bei einem Feuerwerksunfall. In Berlin meldete die Polizei mehr als 200 Festnahmen und beendete den Großeinsatz gegen 3:30 Uhr; an der Frankfurter Allee wurde ein Mann von einer Straßenbahn tödlich verletzt.",
+  "Welt: Präsident Trump sagte, neue Angriffe auf den Iran stünden nicht unmittelbar bevor, Teheran „benehme sich“ aber daneben. Staatsmedien meldeten Explosionen in Bandar Abbas und auf Qeschm, das US-Militär bestreitet eigene Angriffe. Die Neujahrs-Waffenruhe in der Ukraine hält laut AFP und dem US-Europakommando weitgehend, trotz gegenseitiger Vorwürfe und drei Toten nach Kiewer Angaben.",
+  "Krypto und Märkte: Bitcoin stand gegen 06:45 MEZ bei 49.094 $ (−4,2 % in 24 Stunden), Ether bei 1.592 $ (−3,5 %); der Gesamtmarkt verlor laut TokenPost binnen 24 Stunden 5,65 Prozent auf 1,81 Billionen $. Die US-Börsen bleiben heute geschlossen; sie beendeten 2026 mit Tagesverlusten von rund einem Prozent, die Rendite zehnjähriger US-Anleihen schloss bei 5,21 Prozent, Brent bei 90,33 $."
  ],
  "sections": [
   {
@@ -40,29 +40,29 @@
    "items": [
     {
      "tag": "Wirtschaft · Jahreswechsel · Für Unternehmer",
-     "title": "Tankrabatt ausgelaufen: Steuer auf Sprit seit Mitternacht knapp 17 Cent höher – Verband erwartet bis zu 30 Cent Aufschlag",
-     "text": "Seit Mitternacht gilt wieder der volle Steuersatz auf Benzin und Diesel, knapp 17 Cent je Liter mehr als seit Oktober. Zugleich entfällt die Regel, nach der Tankstellen nur einmal täglich um 12 Uhr erhöhen durften, und nach EU-Vorgaben steigt der Biokraftstoffanteil; der Wirtschaftsverband Fuels und Energie rechnet durch das Zusammenwirken mit einer Verteuerung um bis zu 30 Cent je Liter. An Silvester bildeten sich lange Schlangen, der Bundesverband Freier Tankstellen sprach von „Chaos“, in Berlin ging laut Feuerwehr einigen Stationen der Kraftstoff aus. Der Spritpreisdeckel gilt ab 6. Januar, ist zunächst bis Ende April befristet und sieht Bußgelder bis 100.000 Euro vor. Ebenfalls seit heute: Mindestlohn 14,60 statt 13,90 Euro je Stunde.",
-     "source": "dpa-AFX via onvista (00:03 Uhr), 1.1.",
-     "url": "https://www.onvista.de/news/2027/01-01-tankrabatt-vorbei-preissprung-an-den-zapfsaeulen-erwartet-0-10-26598732"
+     "title": "Nach dem Tankrabatt: Sprit binnen einer Stunde rund 12 Cent teurer – Anstieg bleibt vorerst unter dem Steuereffekt",
+     "text": "Kurz nach Mitternacht sprangen die Preise an vielen Tankstellen nach oben: Daten des Portals Tankerkönig deuten laut dpa darauf hin, dass Super und Diesel binnen einer Stunde um etwa 12 Cent je Liter teurer wurden; gegenüber dem Stand 24 Stunden zuvor sind es rund 15 Cent bei Benzin und gut 14 Cent bei Diesel. Der Tankrabatt hatte die Steuerlast drei Monate lang um 16,7 Cent gesenkt, zugleich entfiel die Regel, die nur eine Erhöhung täglich um 12 Uhr erlaubte. Die Nachtdaten gelten als eingeschränkt aussagekräftig, weil nur ein Teil der Tankstellen geöffnet hat; ob die verschärfte Treibhausgasquote zusätzlich durchschlägt, ist offen. Der Verband Fuels und Energie hatte bis zu 30 Cent Aufschlag erwartet, der ADAC keinen starken Zusatzeffekt. Der Spritpreisdeckel gilt ab 6. Januar. Ebenfalls seit heute: Mindestlohn 14,60 statt 13,90 Euro je Stunde.",
+     "source": "dpa via Welt (Stand 02:24 Uhr), 1.1.",
+     "url": "https://www.welt.de/wirtschaft/article6b36f7495a25007e0a3732eb/tankstellen-12-cent-in-einer-stunde-spritpreise-steigen-zum-jahreswechsel.html"
     },
     {
      "tag": "Silvester · Polizei · Bundesweit",
-     "title": "Silvesternacht bundesweit: Ein Toter bei Hagel-Unfällen auf der A31, Brände in Hamburg, Rakete explodiert in Gelsenkirchener Kirche",
-     "text": "Auf der A31 im Emsland führten Hagel und Glätte am Silvesterabend zu mehreren schweren Unfällen; ein 44-Jähriger starb, zwei Menschen wurden lebensgefährlich verletzt. In Gelsenkirchen durchschlug eine Rakete ein Fenster der Propsteikirche und explodierte während eines Gottesdienstes mit rund 150 Besuchern, verletzt wurde niemand. In Hamburg rückte die Feuerwehr nach Mitternacht zu mehreren Bränden aus, in Frankfurt sperrte die Polizei den Eisernen Steg wegen Überfüllung, in Oberneisen in Rheinland-Pfalz brannte eine Firmenhalle. An den „Gen Z regelt“-Protesten beteiligten sich laut Polizei in Leipzig knapp 1.000 und in Berlin rund 350 Menschen; aus Schleswig-Holstein und Mecklenburg-Vorpommern wurden bis kurz vor Mitternacht keine größeren Zwischenfälle gemeldet. Eine bundesweite Bilanz liegt noch nicht vor.",
-     "source": "t-online (Newsblog, Stand 00:07 Uhr), 1.1.",
-     "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101587706/silvester-2026-tausende-feiern-jahreswechsel-randale-und-festnahmen.html"
+     "title": "Silvesterbilanz: Überwiegend friedlich – ein Toter durch Feuerwerk in Niedersachsen, Barrikaden in Leipzig-Connewitz",
+     "text": "Im Saterland im Landkreis Cloppenburg starb ein 39-Jähriger an Kopfverletzungen nach einem Feuerwerksunfall; Hinweise auf Fremdverschulden gibt es laut Polizei nicht. In Leipzig-Connewitz wurden Einsatzkräfte gegen Mitternacht mit Flaschen und Steinen beworfen und Barrikaden angezündet, mehrere Menschen wurden verletzt. Hamburgs Feuerwehr zählte zwischen 18 und 2 Uhr 866 Einsätze, was dem Durchschnitt der Vorjahre entspricht. In Köln und Leverkusen sprach die Polizei bis 3 Uhr mehr als 30 Platzverweise aus, in Düsseldorf wurden Böller von einer Brücke in eine Menschenmenge geworfen, München meldete eine normale Nacht. Bereits am Silvesterabend war auf der A31 im Emsland ein 44-Jähriger bei Unfällen nach Hagel und Glätte ums Leben gekommen. Eine bundesweite Gesamtbilanz liegt noch nicht vor.",
+     "source": "SZ/dpa (05:01 Uhr), 1.1.",
+     "url": "https://www.sueddeutsche.de/panorama/silvester-berlin-feuerwehr-li.3603424"
     },
     {
      "tag": "Steuern · Vorsorge · Verbraucher",
-     "title": "Seit heute: Altersvorsorgedepot gestartet, Deutschlandticket kostet 66,80 Euro – DIW-Chef warnt vor höherer Mehrwertsteuer",
-     "text": "Mit dem Jahreswechsel ist das Altersvorsorgedepot gestartet, das der Staat mit einer Grundzulage von bis zu 540 Euro im Jahr und bis zu 300 Euro je Kind bei mindestens 120 Euro Einzahlung jährlich fördert; laut Bankenverband wissen nur 41 Prozent der Befragten ungefähr, was damit gemeint ist. Das Deutschlandticket kostet nun 66,80 statt 63 Euro im Monat. DIW-Präsident Marcel Fratzscher nannte eine Erhöhung der Mehrwertsteuer wirtschaftlich und sozial falsch, weil sie geringe und mittlere Einkommen besonders belaste. Für den Neujahrsnachmittag sagt der Wetterdienst mit Tief Lotta Sturm und kräftigen Niederschlag voraus.",
+     "title": "Seit heute: Altersvorsorgedepot gestartet, Deutschlandticket kostet 66,80 Euro – Sturmtief Lotta am Nachmittag",
+     "text": "Mit dem Jahreswechsel ist das Altersvorsorgedepot gestartet, das der Staat mit einer Grundzulage von bis zu 540 Euro im Jahr und bis zu 300 Euro je Kind bei mindestens 120 Euro Einzahlung jährlich fördert; laut Bankenverband wissen nur 41 Prozent der Befragten ungefähr, was damit gemeint ist. Das Deutschlandticket kostet nun 66,80 statt 63 Euro im Monat. DIW-Präsident Marcel Fratzscher nannte eine Erhöhung der Mehrwertsteuer wirtschaftlich und sozial falsch. Der Deutsche Wetterdienst warnt vor Sturm und kräftigem Niederschlag durch Tief Lotta am Nachmittag, in Teilen des Südens und Südwestens vor orkanartigen Böen.",
      "source": "ZDFheute (Newsticker), 31.12.",
      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     },
     {
      "tag": "Bundespolitik · Kanzler · Parteien",
-     "title": "Merz wirbt in Neujahrsansprache für Geduld – Großspenden an Parteien 2026 stark gesunken",
-     "text": "Bundeskanzler Friedrich Merz (CDU) rief in seiner am Silvesterabend ausgestrahlten Ansprache zu Zuversicht und Zusammenhalt auf und bat um Verständnis dafür, dass Reformen schrittweise kommen. Für 2027 kündigte er weitere Erleichterungen für die Wirtschaft sowie Reformen bei Gesundheit, Pflege und Rente an; die Rentenreform ist zwischen CDU, CSU und SPD noch nicht ausverhandelt. Die Einnahmen der Bundestagsparteien und des BSW aus Großspenden sanken 2026 auf rund 5,5 Mio. Euro nach rund 22 Mio. Euro im Wahljahr 2025; die CDU lag erneut vorn.",
+     "title": "Merz wirbt in Neujahrsansprache für Geduld – Rentenreform soll erst 2027 ins Kabinett",
+     "text": "Bundeskanzler Friedrich Merz (CDU) rief in seiner am Silvesterabend ausgestrahlten Ansprache zu Zuversicht und Zusammenhalt auf und kündigte für 2027 weitere Erleichterungen für die Wirtschaft sowie Reformen bei Gesundheit, Pflege und Rente an. Die große Rentenreform, die ursprünglich vor Weihnachten beschlossen werden sollte, soll laut NZZ erst 2027 ins Kabinett; der Zeitung zufolge rechnet in einer Umfrage fast jeder zweite Deutsche damit, dass 2027 Merz’ letztes Jahr im Amt wird. Die Einnahmen der Bundestagsparteien und des BSW aus Großspenden sanken 2026 auf rund 5,5 Mio. Euro nach rund 22 Mio. Euro im Wahljahr 2025.",
      "source": "ZDFheute (Neujahrsansprache), 30.12.",
      "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html"
     }
@@ -73,30 +73,30 @@
    "title": "Berlin",
    "items": [
     {
-     "tag": "Silvester · Polizei · Demonstrationen",
-     "title": "Silvesternacht: Rund 200 Festnahmen bis kurz vor Mitternacht – 20.000 feiern am Brandenburger Tor, Nacht laut Liveticker vergleichsweise friedlich",
-     "text": "Die Polizei meldete um 23:50 Uhr berlinweit etwa 200 Festnahmen; an der Sonnenallee wurden Einsatzkräfte mit Pyrotechnik beschossen, nach Böller-Angriffen auf Feiernde nahm die Polizei dort acht Männer fest. Bei der Demonstration an der Rigaer Straße, die mit rund 70 Teilnehmern begann, kam es nach dem Zünden von Pyrotechnik mehrfach zu Auseinandersetzungen mit der Polizei, zum Ende hin entspannte sich die Lage. Kurz vor 1 Uhr gab es bei Ausschreitungen rund um die Brunnenstraße in Mitte mehrere Festnahmen. Am Brandenburger Tor feierten laut Veranstalter rund 20.000 Menschen, die Polizei sprach von bis zu 22.000; am Großen Stern nannte der Veranstalter etwa 15.000 Teilnehmer, die Polizei zählte dort um 23:50 Uhr etwa 5.000. Größere Zwischenfälle blieben laut Berliner Zeitung bis 1 Uhr aus; eine Bilanz der Polizei mit Verletztenzahlen steht noch aus.",
-     "source": "Berliner Zeitung (Liveticker, Stand 01:27 Uhr), 1.1.",
+     "tag": "Silvester · Polizei · Feuerwehr",
+     "title": "Silvesternacht: Mehr als 200 Festnahmen vor Mitternacht – Polizei beendet Großeinsatz gegen 3:30 Uhr",
+     "text": "Die Polizei nahm nach eigenen Angaben noch vor Mitternacht mehr als 200 Menschen fest, unter anderem wegen Böller-Angriffen auf Menschen und auf Einsatzkräfte; kein Polizist wurde so verletzt, dass er den Dienst beenden musste. Gegen 3:30 Uhr fuhr die Polizei den Großeinsatz mit rund 4.000 Kräften herunter, Zahlen zu Festnahmen nach Mitternacht lagen zunächst nicht vor. In Alt-Moabit wurden Kugelbomben aus einer Dachgeschosswohnung abgeschossen, dort und in Schöneberg stellte die Polizei Kugelbomben und eine Schreckschusswaffe sicher. Die Feuerwehr zählte in der ersten halben Stunde des Jahres mehr als 160 Alarmierungen und war laut ihrer Webseite bis 1:48 Uhr zu mehr als 240 Bränden ausgerückt. Am Brandenburger Tor feierten rund 20.000 Menschen. Eine Gesamtbilanz von Polizei und Feuerwehr steht noch aus.",
+     "source": "rbb24 (Ticker, Stand 04:34 Uhr), 1.1.",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html"
+    },
+    {
+     "tag": "Polizei · Unfälle · Brände",
+     "title": "Mann stirbt bei Tram-Unfall an der Frankfurter Allee – Wohnung in Neukölln ausgebrannt, Passant in Adlershof schwer verletzt",
+     "text": "Gegen 3:15 Uhr geriet ein Mann an der Haltestelle Frankfurter Allee gegen eine Straßenbahn der Linie M13, wurde laut Polizei mehrere Meter mitgeschleift und starb trotz Reanimation am Unfallort; der Fahrer bemerkte den Unfall zunächst nicht, die Ermittlungen dauern an. In Neukölln brannte eine Wohnung vollständig aus, neun Menschen wurden in Sicherheit gebracht, vier davon – darunter ein Kleinkind – über eine Drehleiter; die Feuerwehr geht nach erster Einschätzung von einer Explosion als Ursache aus. In Adlershof erfasste kurz nach Mitternacht ein Auto auf einem Marktplatz zwei Passanten, laut Tagesspiegel wurde einer lebensgefährlich verletzt; die Polizei geht von einem Unfall aus und schließt ein terroristisches Motiv aus. In Tempelhof brannte ein früheres Supermarktgebäude aus, in Friedrichshain standen fünf Autos in Flammen.",
+     "source": "Berliner Zeitung (Liveticker, 06:15 Uhr), 1.1.",
      "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669"
     },
     {
-     "tag": "Polizei · Feuerwehr",
-     "title": "Adlershof: Auto fährt auf Marktplatz und erfasst zwei Passanten – Brand in früherem Supermarkt in Tempelhof",
-     "text": "Kurz nach Mitternacht kam ein Autofahrer in Adlershof von der Dörpfeldstraße ab, fuhr auf einen Marktplatz und erfasste einen Mann und eine Frau, die in Krankenhäuser gebracht wurden. Der ebenfalls verletzte Fahrer wurde festgenommen; die Polizei geht nach bisherigen Erkenntnissen von einem Unfall aus, die Ursache ist unklar. In der Manteuffelstraße in Tempelhof brennt seit kurz nach Mitternacht ein ehemaliges Supermarktgebäude, rund 60 Feuerwehrkräfte sind im Einsatz, Verletzte gibt es nach bisherigem Stand nicht. In der Gropiusstadt brannte am Abend laut einem Medienbericht eine Wohnung im 13. Stock. Die Feuerwehr ist mit rund 1.500 Kräften im Dienst und hatte am Abend Engpässe an Tankstellen gemeldet.",
-     "source": "Berliner Zeitung (Liveticker, 01:03 und 01:27 Uhr), 1.1.",
-     "url": "https://www.berliner-zeitung.de/article/etwa-200-festnahmen-feiernde-mit-boellern-beschossen-gaspistolen-sichergestellt-der-liveticker-zu-silvester-in-berlin-10742669"
-    },
-    {
-     "tag": "Silvester · Verkehr · BVG · S-Bahn",
-     "title": "Verkehr am Neujahrsmorgen: Böllerverbot bis 6 Uhr, Sperrung am Großen Stern bis 10 Uhr, Straße des 17. Juni bis Samstagabend",
-     "text": "Die Böllerverbotszonen am Alexanderplatz, in Teilen der Sonnenallee und im Märkischen Viertel gelten bis 6 Uhr. U-Bahnen, Metrobusse und Metrotrams fahren die Nacht durch, die S-Bahn im 20-Minuten-Takt, die Ringbahn alle zehn Minuten. Rund um das Brandenburger Tor waren am Abend mehrere Bahnhöfe geschlossen, die S-Bahn-Linien S1, S2, S25 und S26 sowie die U5 hielten dort nicht. Die Sperrung am Großen Stern soll um 10 Uhr enden, die der Straße des 17. Juni laut Tagesspiegel am Samstag um 18 Uhr.",
-     "source": "Berliner Zeitung (BVG-Fahrplan), 30.12.",
-     "url": "https://www.berliner-zeitung.de/article/die-bvg-verstaerkt-an-silvester-mehr-als-30-linien-wo-fahrgaeste-mit-einschraenkungen-rechnen-muessen-10747366"
+     "tag": "Verkehr · Sperrungen · Stadtreinigung",
+     "title": "Neujahr in der Stadt: BSR räumt mit 400 Beschäftigten auf – Großer Stern bis 10 Uhr, Straße des 17. Juni bis Samstagabend gesperrt",
+     "text": "Die Stadtreinigung ist heute mit rund 400 Beschäftigten und 180 Fahrzeugen im Einsatz, zunächst an Schwerpunkten wie der Neujahrslauf-Strecke Unter den Linden, dem Kurfürstendamm, der Schönhauser Allee und dem Hermannplatz; das übrige Stadtgebiet folgt ab Samstag. Die Sperrung am Großen Stern soll um 10 Uhr enden, die der Straße des 17. Juni laut Tagesspiegel am Samstag um 18 Uhr. Die Böllerverbotszonen am Alexanderplatz, in Teilen der Sonnenallee und im Märkischen Viertel sind seit 6 Uhr aufgehoben. Am Mehringdamm Ecke Bergmannstraße wurde laut rbb ein Blitzer durch Feuerwerk zerstört. Die Sperrung des Bahnhofs Ostkreuz am Donnerstagmorgen ging laut rbb offenbar auf eine vorgetäuschte Bombendrohung gegen einen Streamer zurück.",
+     "source": "rbb24 (Ticker, 04:31 Uhr), 1.1.",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html"
     },
     {
      "tag": "Landespolitik · Regierungsbildung",
-     "title": "Rot-Grün-Rot: Finanzen bleiben der schwierigste Punkt – Koalitionsvertrag soll am 4. Januar vorliegen",
-     "text": "SPD, Grüne und Linke haben viele Punkte geeint, offen sind laut dpa vor allem die Finanzen und Details etwa bei der inneren Sicherheit; neue Ergebnisse wurden über den Jahreswechsel nicht gemeldet. Die letzte inhaltliche Runde ist für Sonntag, 3. Januar, geplant, am 4. Januar soll der Vertrag vorgestellt werden. Dann starten die Mitgliederbefragungen bei Linken und SPD, die Grünen entscheiden auf einem Parteitag am 16. Januar. Elif Eralp (Linke) könnte am 21. Januar zur Regierenden Bürgermeisterin gewählt werden, Ausweichtermin ist der 28. Januar.",
+     "title": "Rot-Grün-Rot: Koalitionsvertrag soll am 4. Januar vorliegen – Mehrheit der Berliner blickt pessimistisch auf 2027",
+     "text": "SPD, Grüne und Linke haben viele Punkte geeint, offen sind laut dpa vor allem die Finanzen; die letzte inhaltliche Runde ist für Sonntag geplant, am Montag soll der Vertrag vorgestellt werden. Danach folgen Mitgliederbefragungen bei Linken und SPD und ein Grünen-Parteitag am 16. Januar; Elif Eralp (Linke) könnte am 21. Januar zur Regierenden Bürgermeisterin gewählt werden. Laut einer vom Tagesspiegel veröffentlichten Umfrage erwarten fast zwei Drittel der Befragten, dass sich ihre Lebensqualität 2027 verschlechtert, nur jeder Siebte rechnet mit einer Verbesserung. Das Wahlkreisbüro von Innensenatorin Iris Spranger (SPD) steht nach der Teilräumung der Rigaer Straße 94 unter Polizeischutz.",
      "source": "dpa via Tagesspiegel, 30.12.",
      "url": "https://www.tagesspiegel.de/berlin/dpa-16464892.html"
     }
@@ -108,36 +108,36 @@
    "items": [
     {
      "tag": "Iran · USA · Golfregion",
-     "title": "Trump: Noch keine Entscheidung über Iran-Angriffe – Teheran kündigt Treffen mit Regionalstaaten an",
-     "text": "Präsident Trump sagte dem Portal Axios, über neue Angriffe sei noch nicht entschieden; am Mittwoch hatte er in Mar-a-Lago mit Sicherheitsberatern Optionen besprochen. Außenminister Araghtschi erklärte, der Iran sei kriegsbereiter als je zuvor, zugleich kündigte das Außenministerium ein Treffen mit Staaten der Region an; laut Axios soll es am Sonntag mit den Außenministern von Katar, der Türkei, Saudi-Arabien, Ägypten und Pakistan stattfinden. Der Emir von Katar telefonierte am Donnerstag mit Trump über eine Deeskalation. Irans Militär meldet neun Tanker, die in der Straße von Hormus auf Minen gelaufen und in Brand geraten seien; Reuters konnte das nicht überprüfen, das US-Regionalkommando hat ähnliche Angaben früher bestritten. Die saudisch geführte Koalition wirft den Huthi vor, im südlichen Roten Meer Treibminen auszulegen. Brent schloss 7,1 Prozent höher bei 90,33 $ je Barrel.",
-     "source": "Reuters via CBC, 31.12.",
-     "url": "https://www.cbc.ca/news/world/iran-war-trump-strikes-9.7477890"
+     "title": "Trump: Angriffe auf den Iran „nicht unmittelbar“ geplant – Explosionen in Bandar Abbas gemeldet, USA dementieren",
+     "text": "Präsident Trump sagte vor seiner Silvesterfeier in Mar-a-Lago, neue Angriffe stünden nicht unmittelbar bevor, der Iran benehme sich aber daneben; zuvor hatte er dem Portal Axios gesagt, er habe noch nicht entschieden. Iranische Staatsmedien meldeten in der Nacht Explosionen in Bandar Abbas und auf der Insel Qeschm; das US-Regionalkommando Centcom bestritt eigene Angriffe. Laut Fox News landeten mehrere US-Tankflugzeuge in Tel Aviv, Israel ist nach einem Bericht des Senders Kan in erhöhter Alarmbereitschaft. Im Golf von Oman wurde nahe Sohar ein Tanker von einem unbekannten Geschoss getroffen, Verletzte gab es laut der britischen Seefahrtsbehörde UKMTO nicht. Am Sonntag wollen laut Axios die Außenminister von Katar, der Türkei, Saudi-Arabien, Ägypten und Pakistan nach Teheran reisen. Brent hatte am Donnerstag 7,1 Prozent höher bei 90,33 $ geschlossen.",
+     "source": "Iran International (Liveblog), 1.1.",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802"
     },
     {
      "tag": "Ukraine · Russland",
-     "title": "Neujahrs-Waffenruhe: Kiew meldet fast 4.000 Verstöße und drei Tote, Moskau zählt 420 – weiterer Austausch für 7. Januar geplant",
-     "text": "Der ukrainische Generalstab wirft Russland 3.940 Verstöße gegen die Feuerpause vor, überwiegend Drohnenangriffe; drei Menschen seien getötet und elf verletzt worden. Das russische Verteidigungsministerium spricht von 420 ukrainischen Verstößen; unabhängig überprüfen lassen sich die Angaben nicht. Am Donnerstag übergaben beide Seiten unter Vermittlung der USA und der Emirate je 350 Gefangene, nach Angaben des ukrainischen Menschenrechtsbeauftragten Lubinez kehrten seit dem 15. Dezember 1.702 Ukrainer zurück. Für den 7. Januar gibt es eine vorläufige Vereinbarung über einen weiteren Austausch mit rund 500 Ukrainern; eine weitere Feuerpause ist vom 6. bis 8. Januar geplant. Präsident Selenskyj stellte in seiner Neujahrsbotschaft die Menschen im Land in den Mittelpunkt.",
-     "source": "ABC News Australia, 1.1.",
-     "url": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294"
+     "title": "Neujahrs-Waffenruhe hält weitgehend – Kiew meldet 3.940 Verstöße und drei Tote, Moskau 420",
+     "text": "Die zweite von drei durch die USA vermittelten Feiertags-Feuerpausen gilt bis 2. Januar. Das US-Europakommando, das sie überwacht, meldete Aktivität an der Front, aber keine weitreichenden Angriffe. Der ukrainische Generalstab wirft Russland 3.940 Verstöße mit drei Toten und elf Verletzten vor, in Charkiw starb laut Bürgermeister ein Kind bei einem Drohnenangriff auf ein Auto; Moskau zählt 420 ukrainische Verstöße und sagte zu, die Waffenruhe weiter einzuhalten. Unabhängig prüfen lassen sich die Angaben nicht. Am Donnerstag tauschten beide Seiten je 350 Gefangene aus; für den 7. Januar gibt es eine vorläufige Vereinbarung über die Rückkehr von 500 Ukrainern, eine weitere Feuerpause ist vom 6. bis 8. Januar geplant. Kreml-Berater Uschakow hält eine neue Gesprächsrunde unter US-Vermittlung schon im Januar für möglich.",
+     "source": "Reuters (Stand 03:45 Uhr), 1.1.",
+     "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/"
     },
     {
      "tag": "USA · Handel · Vereinte Nationen",
-     "title": "Trump hebt Zölle auf Autos aus Kanada auf 35 Prozent an – Kupferzoll gilt seit heute, Zeldin wird geschäftsführender UN-Botschafter",
-     "text": "Nach Angaben des Weißen Hauses steigen die US-Zölle auf Pkw und wichtige Autoteile aus Kanada von 25 auf 35 Prozent; bei Fahrzeugen, die unter das Abkommen USMCA fallen, wird nur der nicht aus den USA stammende Wertanteil belastet. Seit heute gilt zudem der Einfuhrzoll von 15 Prozent auf raffiniertes Kupfer; der Kupferpreis an der Comex schloss am Donnerstag rund zehn Prozent höher bei 6,031 $ je Pfund. Trump ernannte EPA-Chef Lee Zeldin zusätzlich zum geschäftsführenden Botschafter bei den Vereinten Nationen, weil Mike Waltz Pressesprecher des Weißen Hauses wird. Bei den UN endete mit dem Jahreswechsel die Amtszeit von Generalsekretär Guterres.",
-     "source": "ZDFheute (Newsticker), 31.12.",
-     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+     "title": "USA erhöhen Zölle auf Autos aus Kanada auf 35 Prozent – Kupferzoll gilt seit heute",
+     "text": "Nach Angaben des Weißen Hauses steigen die US-Zölle auf Pkw und wichtige Autoteile aus Kanada von 25 auf 35 Prozent; bei Fahrzeugen, die unter das Abkommen USMCA fallen, wird nur der nicht aus den USA stammende Wertanteil belastet. Eine zuvor angedrohte Verdopplung blieb laut Guardian aus. Seit heute gilt zudem der Einfuhrzoll von 15 Prozent auf raffiniertes Kupfer, der Anfang 2028 auf 30 Prozent steigen soll. Trump ernannte EPA-Chef Lee Zeldin zusätzlich zum geschäftsführenden Botschafter bei den Vereinten Nationen; dort endete mit dem Jahreswechsel die Amtszeit von Generalsekretär Guterres.",
+     "source": "Reuters, 31.12.",
+     "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/"
     },
     {
-     "tag": "Pakistan · Kongo · Serbien",
-     "title": "Pakistan: 18 Soldaten bei Angriff in Baluchistan getötet – einmonatige Feuerpause im Ostkongo vereinbart",
-     "text": "Bei einem Angriff bewaffneter Kämpfer auf einen Sicherheitsposten nahe dem Bezirk Nushki in der Provinz Baluchistan wurden nach Angaben des pakistanischen Militärs 18 Soldaten getötet. Die Regierung der Demokratischen Republik Kongo und ein Rebellenbündnis vereinbarten in Doha eine einmonatige humanitäre Feuerpause, die am Silvesterabend beginnen sollte. In Serbien war die Zahl der Toten nach den Explosionen im Sprengstoffwerk Prva Iskra bei Belgrad laut Innenminister Dačić am Donnerstag auf 21 gestiegen.",
-     "source": "ZDFheute (Newsticker), 31.12.",
-     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
+     "tag": "Frankreich · Westeuropa · Schweiz",
+     "title": "Frankreich: 20 Verletzte bei Explosion von Silvesterfeuerwerk – Atlantiksturm zieht auf Westeuropa zu",
+     "text": "In der Kleinstadt Montataire nördlich von Paris kam es an Silvester um 23:55 Uhr beim Zünden von Feuerwerk zu einer Explosion; sechs Menschen wurden schwer, 14 leicht verletzt, teilte die Präfektur des Départements Oise mit. Die Ursache ist unklar, der Ort wurde abgeriegelt. Behörden in Großbritannien und Frankreich warnen vor einem Atlantiksturm mit starkem Wind und Regen, in Genf waren die öffentlichen Silvesterfeiern wegen einer Sturmwarnung abgesagt worden. Im Schweizer Crans-Montana jährt sich heute der Brand in der Bar Le Constellation mit 41 Toten.",
+     "source": "t-online (Newsblog, Stand 04:43 Uhr), 1.1.",
+     "url": "https://www.t-online.de/nachrichten/panorama/gesellschaft/id_101587706/silvester-2026-tausende-feiern-randale-boellerei-und-festnahmen.html"
     },
     {
-     "tag": "USA · Kuba · EU",
-     "title": "Kuba: Dissident Cuesta Morúa nach 57 Stunden in Hausarrest entlassen – Havanna bestreitet Verhandlungen mit Washington",
-     "text": "Der Regierungskritiker Manuel Cuesta Morúa, der wenige Stunden nach dem US-Angriff vom Montag festgenommen worden war, wurde nach Angaben seines Oppositionsbündnisses aus dem Polizeigewahrsam in den Hausarrest entlassen. Vizeaußenminister Carlos Fernández de Cossío hatte zuvor bekräftigt, es gebe weder Verhandlungen noch einen strukturierten Dialog mit den USA; Präsident Trump hatte von sehr guten Gesprächen gesprochen. Die EU hat für 2021 bis 2027 Projekte in Kuba im Umfang von 125 Mio. Euro vorgesehen; eine Sprecherin betonte, die Mittel würden nicht über die Regierung geleitet.",
+     "tag": "Pakistan · Indien · Kongo",
+     "title": "Pakistan: 18 Soldaten bei Angriff in Baluchistan getötet – mindestens 28 Tote bei Lawine in Kaschmir",
+     "text": "Bei einem Angriff bewaffneter Kämpfer auf einen Sicherheitsposten nahe dem Bezirk Nushki in der Provinz Baluchistan wurden nach Angaben des pakistanischen Militärs 18 Soldaten getötet. Im indischen Teil Kaschmirs verschüttete eine Lawine das Dorf Gund Gul Sheikh; mindestens 28 Menschen starben, etwa 60 weitere könnten laut Behörden noch unter dem Schnee liegen. Die Regierung der Demokratischen Republik Kongo und ein Rebellenbündnis vereinbarten in Doha eine einmonatige humanitäre Feuerpause, die am Silvesterabend beginnen sollte.",
      "source": "ZDFheute (Newsticker), 31.12.",
      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     }
@@ -149,16 +149,16 @@
    "items": [
     {
      "tag": "Markt · Kurse",
-     "title": "Bitcoin startet bei rund 49.400 $ ins neue Jahr – Jahresminus 2026 von rund 44 Prozent",
-     "text": "CoinGecko nannte gegen 01:45 MEZ 49.355,74 $ für Bitcoin (+2,6 % in 24 Stunden) und 1.598,46 $ für Ether (+1,3 %); die 24-Stunden-Spanne von Bitcoin reicht von 48.948 bis 51.577 $, die Marktkapitalisierung liegt bei rund 993 Mrd. $. Auslöser des Anstiegs über 51.000 $ in der Nacht zum Donnerstag war laut CryptoSlate eine Einigung der Entwickler beim Quantenschutz-Vorschlag „Waystone“: Die Autoren strichen die Vorgabe, dass heutige Signaturen allein nicht mehr ausreichen sollen. Etwa zwei Drittel des Anstiegs gab Bitcoin am Donnerstag wieder ab. Gegenüber dem Jahresschluss 2025 (87.498 $) liegt der Kurs rund 44 Prozent im Minus.",
-     "source": "CoinGecko (Kursabfrage ca. 01:45 MEZ), 1.1.",
+     "title": "Bitcoin rutscht am Neujahrsmorgen auf rund 49.100 $ – Gesamtmarkt verliert binnen 24 Stunden 5,65 Prozent",
+     "text": "CoinGecko nannte gegen 06:45 MEZ 49.093,61 $ für Bitcoin (−4,2 % in 24 Stunden) und 1.591,59 $ für Ether (−3,5 %); die 24-Stunden-Spanne von Bitcoin reicht von 48.948 bis 51.365 $, der Kurs liegt damit nahe dem Tagestief. Der Wert des Gesamtmarkts sank laut TokenPost bis 06:06 MEZ um 5,65 Prozent auf 1,81 Billionen $; auf Binance, Bybit und OKX wurden binnen 24 Stunden Positionen über 162 Mio. $ liquidiert, davon 121,1 Mio. $ Long-Positionen. Der Anstieg über 51.000 $ vom Donnerstag nach der Einigung der Entwickler beim Quantenschutz-Vorschlag „Waystone“ ist damit vollständig abgegeben. Auf Jahressicht liegt Bitcoin laut CoinGecko 44 Prozent im Minus.",
+     "source": "CoinGecko (Kursabfrage ca. 06:45 MEZ), 1.1.",
      "url": "https://www.coingecko.com/en/coins/bitcoin",
-     "impact": "Die Marke von 50.000 $ hielt zum Jahreswechsel nicht; der Kurs liegt knapp unter dem von CryptoQuant zuletzt mit 49.528 $ angegebenen Realized Price. Am Feiertag ist der Handel üblicherweise dünn, Bewegungen können dadurch stärker ausfallen; eine Prognose ist das nicht."
+     "impact": "Der Kurs liegt wieder unter 50.000 $ und unter dem von CryptoQuant zuletzt mit 49.528 $ angegebenen Realized Price. Am Feiertag ist der Handel üblicherweise dünn, Bewegungen können dadurch stärker ausfallen; eine Prognose ist das nicht."
     },
     {
      "tag": "Makro · Börsen · Öl · Renditen",
-     "title": "Wall Street beendet 2026 mit Verlusten: S&P 500 schließt bei 7.265,61 – Rendite bei 5,21 Prozent, Brent bei 90,33 $",
-     "text": "Der S&P 500 verlor am letzten Handelstag 0,9 Prozent auf 7.265,61 Punkte, der Dow 0,9 Prozent auf 49.520,78 und der Nasdaq Composite 1,0 Prozent auf 24.493,17. Im Gesamtjahr legte der S&P 500 um 6,1 Prozent zu, der Nasdaq um 5,4 und der Dow um 3,0 Prozent; der Dezember war für den S&P 500 der vierte Verlustmonat in Folge, laut AP die längste Serie seit 2011. Die Rendite zehnjähriger US-Anleihen stieg von 5,06 auf 5,21 Prozent, den höchsten Jahresschluss seit 1999. Brent schloss 7,1 Prozent höher bei 90,33 $ und gewann 2026 rund 48 Prozent, WTI schloss bei 80,87 $. An Neujahr bleiben die US-Börsen geschlossen.",
+     "title": "Wall Street beendete 2026 mit Verlusten: S&P 500 bei 7.265,61 – Rendite bei 5,21 Prozent, Brent bei 90,33 $",
+     "text": "Der S&P 500 verlor am letzten Handelstag 0,9 Prozent auf 7.265,61 Punkte, der Dow 0,9 Prozent auf 49.520,78 und der Nasdaq Composite 1,0 Prozent auf 24.493,17. Im Gesamtjahr legte der S&P 500 um 6,1 Prozent zu, der Nasdaq um 5,4 und der Dow um 3,0 Prozent; der Dezember war für den S&P 500 der vierte Verlustmonat in Folge. Die Rendite zehnjähriger US-Anleihen stieg von 5,06 auf 5,21 Prozent, den höchsten Jahresschluss seit 1999. Brent schloss 7,1 Prozent höher bei 90,33 $, WTI bei 80,87 $. Heute bleiben die US-Börsen und der Handel in Frankfurt geschlossen.",
      "source": "AP via Yahoo Finance (Schlussstände), 31.12.",
      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
      "impact": "Steigende Renditen, teureres Öl und schwächere Tech-Werte sind das Umfeld, in dem Bitcoin 2026 meist nachgab. Bis Montag fehlen Impulse von den Aktien- und Ölmärkten; eine Eskalation am Golf würde über Ölpreis und Dollar auch auf Krypto wirken."
@@ -166,30 +166,30 @@
     {
      "tag": "Fed · Zinsen · Arbeitsmarkt",
      "title": "US-Erstanträge bei 188.000 – robuster Arbeitsmarkt stützt Erwartung weiterer Zinserhöhungen",
-     "text": "In der Woche bis 26. Dezember wurden in den USA 188.000 Erstanträge auf Arbeitslosenhilfe gestellt, 6.000 mehr als in der Vorwoche (revidiert 182.000), aber weniger als die erwarteten 190.000; die Zahl der fortgesetzten Anträge lag bei 1,637 Millionen. Das am Mittwoch veröffentlichte Fed-Protokoll zeigt, dass die Anhebung des Leitzinses auf 4,00–4,25 % einstimmig fiel und fast alle Teilnehmer weitere Erhöhungen erwarten; einige plädierten für einen Schritt um einen halben Punkt. Eine weitere Erhöhung um 25 Basispunkte im Januar war laut CME-Daten vom Mittwoch zu 85 Prozent eingepreist. Die nächste Sitzung ist am 26. und 27. Januar.",
+     "text": "In der Woche bis 26. Dezember wurden in den USA 188.000 Erstanträge auf Arbeitslosenhilfe gestellt, 6.000 mehr als in der Vorwoche (revidiert 182.000); die Zahl der fortgesetzten Anträge lag bei 1,637 Millionen. Das am Mittwoch veröffentlichte Fed-Protokoll zeigt, dass die Anhebung des Leitzinses auf 4,00–4,25 % einstimmig fiel und fast alle Teilnehmer weitere Erhöhungen erwarten. Eine weitere Erhöhung um 25 Basispunkte im Januar war laut CME-Daten vom Mittwoch zu 85 Prozent eingepreist. Die nächste Sitzung ist am 26. und 27. Januar.",
      "source": "investingLive, 31.12.",
      "url": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
      "impact": "Niedrige Erstanträge geben der Fed keinen Anlass, vom straffen Kurs abzurücken; hohe Renditen und ein starker Dollar sind für zinslose Anlagen wie Bitcoin üblicherweise Gegenwind. Der nächste größere Datenpunkt ist der Arbeitsmarktbericht am 8. Januar."
     },
     {
-     "tag": "ETF-Flüsse · Regulierung · Sicherheit",
-     "title": "Bitcoin-ETFs: 2026 erstes Jahr mit Nettoabflüssen – USA beschlagnahmen weitere 125 Mio. $ Krypto-Vermögen mit Iran-Bezug",
-     "text": "Die US-Spot-Bitcoin-ETFs verzeichneten am Mittwoch laut SoSoValue einen Nettozufluss von rund 53 Mio. $; über das Jahr summierten sich die Abflüsse bis dahin auf 7,34 Mrd. $, das erste negative Jahr seit dem Start der Fonds im Januar 2024. Zahlen für den letzten Handelstag liegen noch nicht vor. Das US-Regionalkommando Centcom teilte mit, zu den im Oktober gemeldeten 350 Mio. $ seien weitere 125 Mio. $ an Krypto-Vermögen mit Verbindung zur iranischen Zentralbank beschlagnahmt worden. Seit heute gilt in Brasilien eine verpflichtende 24-Stunden-Verzögerung für Krypto-Transfers, ab 18. Januar gelten in New York neue Stablecoin-Regeln. Das Projekt Bittensor hatte am Mittwoch nach dem Diebstahl von TAO im Wert von rund 39 Mio. $ sein Netzwerk angehalten.",
-     "source": "Cointelegraph (ETF-Flüsse), 31.12.",
-     "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026",
-     "impact": "Die Jahresbilanz der ETFs zeigt, dass institutionelle Nachfrage 2026 als Kursstütze ausfiel; aussagekräftig werden die Zuflüsse der ersten Januarwoche. Beschlagnahmen und neue Transferregeln betreffen den Gesamtmarkt nicht direkt, zeigen aber den zunehmenden staatlichen Zugriff."
+     "tag": "ETF-Flüsse · Regulierung",
+     "title": "Bitcoin-ETFs: 2026 erstes Jahr mit Nettoabflüssen von rund 7,4 Mrd. $ – Russland macht Börsen zu Steueragenten",
+     "text": "Die US-Spot-Bitcoin-ETFs verzeichneten am Mittwoch laut SoSoValue einen Nettozufluss von rund 53 Mio. $; über das Jahr summierten sich die Abflüsse auf rund 7,4 Mrd. $, das erste negative Jahr seit dem Start der Fonds im Januar 2024. Zahlen für den letzten Handelstag liegen noch nicht vor. Russland verpflichtet Betreiber von Kryptobörsen, als Steueragenten die Einkommensteuer auf Krypto-Erträge ihrer Kunden abzuführen. Centcom meldete die Beschlagnahme weiterer 125 Mio. $ an Krypto-Vermögen mit Verbindung zur iranischen Zentralbank. Seit heute gilt in Brasilien eine 24-Stunden-Verzögerung für Krypto-Transfers, ab 18. Januar gelten in New York neue Stablecoin-Regeln.",
+     "source": "BeInCrypto (ETF-Jahresbilanz), 31.12.",
+     "url": "https://beincrypto.com/wall-street-bitcoin-etf-outflows-2026/",
+     "impact": "Die Jahresbilanz der ETFs zeigt, dass institutionelle Nachfrage 2026 als Kursstütze ausfiel; aussagekräftig werden die Zuflüsse der ersten Januarwoche. Steuer- und Transferregeln betreffen den Gesamtmarkt nicht direkt, zeigen aber den zunehmenden staatlichen Zugriff."
     },
     {
      "tag": "Termin",
-     "title": "Fr 1.1.: Neujahr: höhere Spritsteuern, Mindestlohn 14,60 Euro, Altersvorsorgedepot, US-Kupferzoll, Ende der Feuerpause",
-     "text": "Die Steuerlast auf Benzin und Diesel ist um knapp 17 Cent je Liter gestiegen, der Mindestlohn auf 14,60 Euro, das Deutschlandticket auf 66,80 Euro; das Altersvorsorgedepot ist gestartet. In den USA gilt der Zoll von 15 Prozent auf raffiniertes Kupfer, in Brasilien eine 24-Stunden-Verzögerung für Krypto-Transfers. Die Börsen in den USA und in Frankfurt bleiben geschlossen, auch der Ölhandel an der ICE ruht. Die Berliner Böllerverbotszonen gelten bis 6 Uhr, die Sperrung am Großen Stern endet um 10 Uhr. Am Nachmittag bringt Tief Lotta Sturm und kräftigen Niederschlag. Die Feuerpause in der Ukraine läuft nach früheren Angaben um 22:01 Uhr MEZ aus.",
+     "title": "Fr 1.1.: Neujahr: Börsen geschlossen, Sturmtief Lotta, Sperrungen in Berlin-Tiergarten",
+     "text": "Die Börsen in den USA und in Frankfurt bleiben geschlossen, auch der Ölhandel an der ICE ruht. Seit heute gelten die höhere Spritsteuer, der Mindestlohn von 14,60 Euro, das Deutschlandticket für 66,80 Euro, das Altersvorsorgedepot und der US-Zoll von 15 Prozent auf raffiniertes Kupfer. Die Sperrung am Großen Stern endet um 10 Uhr. Am Nachmittag bringt Tief Lotta Sturm und kräftigen Niederschlag.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
-     "title": "2.–3.1.: Wochenende: Sperrung am 17. Juni endet, Iran-Treffen mit Regionalstaaten, letzte Berliner Koalitionsrunde, neuer US-Kongress",
-     "text": "Am Samstag endet laut Tagesspiegel um 18 Uhr die Sperrung der Straße des 17. Juni. Am Sonntag soll laut Axios in Teheran ein Treffen mit den Außenministern von Katar, der Türkei, Saudi-Arabien, Ägypten und Pakistan stattfinden. Ebenfalls am Sonntag ist die letzte inhaltliche Runde von SPD, Grünen und Linken geplant; in Washington tritt der neue Kongress zusammen.",
+     "title": "2.–3.1.: Wochenende: Ende der Feuerpause, Iran-Treffen mit Regionalstaaten, letzte Berliner Koalitionsrunde",
+     "text": "Die Neujahrs-Feuerpause in der Ukraine läuft laut Reuters bis 2. Januar. Am Samstag endet laut Tagesspiegel um 18 Uhr die Sperrung der Straße des 17. Juni, die BSR beginnt mit der Reinigung des übrigen Stadtgebiets. Am Sonntag wollen laut Axios die Außenminister von Katar, der Türkei, Saudi-Arabien, Ägypten und Pakistan nach Teheran reisen; ebenfalls am Sonntag ist die letzte inhaltliche Runde von SPD, Grünen und Linken geplant, in Washington tritt der neue Kongress zusammen.",
      "source": "",
      "url": ""
     },

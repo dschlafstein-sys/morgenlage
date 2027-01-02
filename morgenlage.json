@@ -1,19 +1,19 @@
 {
- "date": "Freitag, 1. Januar 2027",
- "stand": "21:45",
+ "date": "Samstag, 2. Januar 2027",
+ "stand": "01:50",
  "dashboard": "https://claude.ai/artifact/AXSKnJB1sKyv11rMR2LuF1",
  "tiles": [
   {
    "label": "Bitcoin",
-   "value": "48.885 $",
-   "change": "−0,7 % in 24 Stunden (Stand 1.1., 21:41 MEZ · CoinGecko (48.884,81 $) · 24-Stunden-Spanne 48.747,68–49.644,85 $ · Marktwert rund 984 Mrd. $)",
+   "value": "46.665 $",
+   "change": "−5,1 % in 24 Stunden (Stand 2.1., 01:46 MEZ · CoinGecko (46.665,46 $) · 24-Stunden-Spanne 46.494,64–49.598,91 $ · Marktwert rund 939 Mrd. $)",
    "dir": "down"
   },
   {
    "label": "Ether",
-   "value": "1.606 $",
-   "change": "+1,2 % in 24 Stunden (Stand 1.1., 21:41 MEZ · CoinGecko (1.605,96 $) · 24-Stunden-Spanne 1.582,16–1.624,91 $ · Marktwert rund 196 Mrd. $)",
-   "dir": "up"
+   "value": "1.531 $",
+   "change": "−4,1 % in 24 Stunden (Stand 2.1., 01:46 MEZ · CoinGecko (1.531,07 $) · 24-Stunden-Spanne 1.527,72–1.624,91 $ · Marktwert rund 187 Mrd. $)",
+   "dir": "down"
   },
   {
    "label": "US-Leitzins (Fed)",
@@ -29,9 +29,9 @@
   }
  ],
  "brief": [
-  "Deutschland und Berlin: Nach dem Ende des Tankrabatts lagen Super E10 laut ADAC am Morgen bei 2,053 Euro und Diesel bei 2,256 Euro je Liter, knapp 17 Cent über dem Vorabend. Nach dem mutmaßlichen Hackerangriff auf das CDU-Mitgliederportal nahm vorsorglich auch der Brandenburger Landtag Dienste vom Netz, weil ein Dienstleister mehrerer Landtage betroffen sein könnte. Sturmtief Lotta hat den Südwesten erreicht; Berlin bilanziert 409 Festnahmen, 39 verletzte Polizisten und 1.611 Feuerwehreinsätze, am Abend waren S5 und S7 gestört.",
-  "Welt: Irans Marine meldet vier nach Minentreffern explodierte Tanker rund um die Straße von Hormus; Präsident Trump nennt neue Angriffe auf den Iran nicht unmittelbar bevorstehend, erwartet in Kuba den Abgang der Castro-Familie und schließt Bodentruppen dort nicht aus. Die Neujahrs-Waffenruhe in der Ukraine endet um 22:01 Uhr MEZ: Kiew zählt 5.726 russische Verstöße und sechs getötete Zivilisten, Moskau mehr als 4.000 ukrainische.",
-  "Krypto und Märkte: Bitcoin stand um 21:41 MEZ bei 48.885 $ (−0,7 % in 24 Stunden), Ether bei 1.606 $ (+1,2 %); das Handelsvolumen ist am Feiertag gut halb so groß wie am Vortag. Die US-Spot-Bitcoin-ETFs schlossen 2026 am letzten Handelstag mit 32,4 Mio. $ Nettoabfluss. Die US-Börsen waren heute geschlossen; die Rendite zehnjähriger US-Anleihen beendete das Jahr bei 5,21 Prozent, Brent bei 90,33 $."
+  "Welt: Die USA und Israel haben in der Nacht den Iran angegriffen – die ersten größeren Schläge seit Monaten. Präsident Trump bestätigte Raketen-, Luft- und Drohnenangriffe; laut Axios und Wall Street Journal versuchte Israel, den obersten Führer Modschtaba Chamenei in Maschhad zu töten, das Ergebnis ist unklar. Der Iran feuerte Raketen auf Israel, in Tel Aviv und Jerusalem waren Explosionen zu hören; Opferzahlen liegen nicht vor. In der Ukraine gab es kurz nach Ende der Neujahrs-Waffenruhe wieder Luftalarm.",
+  "Deutschland und Berlin: Das Sturmtief hat den Südwesten getroffen: In Freiburg wurde eine Frau unter einem Baum eingeklemmt, die Stadtbahn stellte um 21:30 Uhr den Betrieb ein; DB Regio rechnet in Baden-Württemberg bis etwa 9 Uhr mit Ausfällen. Nach dem Ende des Tankrabatts ist Sprit knapp 17 Cent teurer, der Verfassungsschutz warnt vor KI-gestützten Cyberangriffen. In Berlin haben sich SPD, Grüne und Linke laut Tagesspiegel auf das Innenkapitel ihres Koalitionsvertrags geeinigt; die Straße des 17. Juni bleibt bis 18 Uhr gesperrt.",
+  "Krypto und Märkte: Nach den Angriffsmeldungen fiel Bitcoin auf 46.665 $ (−5,1 % in 24 Stunden, Stand 01:46 MEZ), Ether auf 1.531 $ (−4,1 %). Laut BeInCrypto wurden seit Mitternacht New Yorker Zeit Positionen über 305 Mio. $ zwangsweise aufgelöst, rund 265 Mio. $ davon Wetten auf steigende Kurse. Die US-Spot-Bitcoin-ETFs beendeten 2026 mit 7,29 Mrd. $ Nettoabfluss. Aktien- und Ölmärkte sind bis Montag geschlossen."
  ],
  "sections": [
   {
@@ -39,32 +39,32 @@
    "title": "Deutschland",
    "items": [
     {
+     "tag": "Wetter · Verkehr · Bahn",
+     "title": "Sturmtief über dem Südwesten: Frau in Freiburg unter Baum eingeklemmt, Stadtbahn eingestellt – Bahnstörungen bis in den Vormittag",
+     "text": "In Freiburg rückte die Feuerwehr am Neujahrstag zu mehr als 20 Sturmeinsätzen aus. An der Dreisam wurde eine Frau unter einem umgestürzten Baum eingeklemmt, befreit und in eine Klinik gebracht. Weil Äste Oberleitungen und Weichen beschädigten, stellten die Verkehrsbetriebe den Stadtbahnverkehr um 21:30 Uhr für den Rest der Betriebsnacht ein; mehrere Straßen sind gesperrt, die Stadt riet per Warn-App vom Aufenthalt im Freien ab. Das Tief, in Deutschland Lotta und in Frankreich Eric genannt, hatte dort zuvor rund 50.000 Haushalte vom Strom getrennt. DB Regio rechnet in Baden-Württemberg bis etwa 9 Uhr mit Verspätungen und Ausfällen, für München gilt die Sturmwarnung bis 4 Uhr. Vor Dänemark lief eine Scandlines-Fähre nach Rostock mit rund 290 Menschen an Bord nach einem Maschinenausfall auf Grund und kam nach etwa zwei Stunden aus eigener Kraft frei. Weil in acht Ländern, darunter Berlin und Brandenburg, die Ferien enden, erwartet der ADAC am Samstagnachmittag volle Autobahnen; nachts droht örtlich Glätte.",
+     "source": "Schwarzwälder Bote (22:30 Uhr), 1.1.",
+     "url": "https://www.schwarzwaelder-bote.de/lokales/freiburg/sturmtief-ueber-freiburg-frau-unter-baum-eingeklemmt-stadtbahnverkehr-eingestellt-79912287.html"
+    },
+    {
      "tag": "Wirtschaft · Jahreswechsel · Für Unternehmer",
-     "title": "Nach dem Tankrabatt: Sprit knapp 17 Cent teurer – Tankstellenverband spricht von Abzocke, ADAC hält den Anstieg für ausgereizt",
-     "text": "Um 8:15 Uhr kostete Super E10 laut ADAC im Bundesdurchschnitt 2,053 Euro je Liter und Diesel 2,256 Euro, bei beiden Sorten knapp 17 Cent mehr als am Vorabend; der Verband Fuels und Energie berichtet von 17 bis 20 Cent. Das entspricht etwa der Steuerentlastung von 16,7 Cent, die drei Monate lang galt. Der Sprecher des Tankstellen-Interessenverbands, Herbert Rabl, sprach von Abzocke der Konzerne, weil der Kraftstoff noch mit Rabatt eingekauft worden sei. Der ADAC sieht den durch das Steuerende begründbaren Aufschlag als ausgereizt an; am Feiertagsmorgen meldete allerdings nur etwa die Hälfte der Tankstellen Preise. Der Spritpreisdeckel gilt ab 6. Januar, Fachleute erwarten davon vor allem gekappte Preisspitzen. Ebenfalls seit heute: Mindestlohn 14,60 statt 13,90 Euro, laut DGB profitieren rund sechs Millionen Beschäftigte.",
+     "title": "Nach dem Tankrabatt: Sprit knapp 17 Cent teurer – Mindestlohn, Minijob-Grenze und Deutschlandticket steigen",
+     "text": "Am Neujahrsmorgen kostete Super E10 laut ADAC im Bundesdurchschnitt 2,053 Euro je Liter und Diesel 2,256 Euro, jeweils knapp 17 Cent mehr als am Vorabend; das entspricht etwa der ausgelaufenen Steuerentlastung von 16,7 Cent. Der Tankstellen-Interessenverband sprach von Abzocke der Konzerne, der ADAC hält den Aufschlag für ausgereizt. Der Spritpreisdeckel soll ab 6. Januar greifen. Seit 1. Januar gelten außerdem: Mindestlohn 14,60 statt 13,90 Euro, Minijob-Grenze 633 Euro im Monat, Beitragsbemessungsgrenze der Krankenversicherung 6.375 statt 5.812,50 Euro, Deutschlandticket 66,80 statt 63 Euro und eine niedrigere Stromsteuer. Der Zoll darf Vermögen zweifelhafter Herkunft leichter beschlagnahmen und Kryptowerte sicherstellen.",
      "source": "ZDFheute (13:19 Uhr), 1.1.",
      "url": "https://www.zdfheute.de/wirtschaft/spritpreise-ende-tankrabatt-preisanstieg-100.html"
     },
     {
-     "tag": "Bundespolitik · CDU · IT-Sicherheit",
-     "title": "Hackerangriff auf CDU-Mitgliederportal – Dienstleister mehrerer Landtage möglicherweise ebenfalls betroffen",
-     "text": "Auf dem internen Portal „CDUplus“ erschienen am späten Silvesterabend nicht autorisierte Beiträge im Namen von Kreis- und Bezirksverbänden, die indirekt den Rücktritt von Kanzler und Parteichef Friedrich Merz verlangten. Die Parteizentrale erklärte, sie gehe derzeit von einem Angriff aus, und nahm die Plattform um 22:20 Uhr aus Sicherheitsgründen vom Netz. Die CDU steht nach eigenen Angaben mit den zuständigen Behörden in Kontakt; ob Daten abgeflossen sind und wer dahintersteckt, ist nicht bekannt. Unabhängig davon empfahl der Parlamentsdienstleister Glomas aus Balingen, der nach eigenen Angaben für mehr als zehn Landtage arbeitet, seinen Kunden, ihre Anwendungen vom Netz zu trennen. Der Brandenburger Landtag schaltete vorsorglich Parlamentsdokumentation, Bibliothek und Lobbyregister ab; auch das Berliner Abgeordnetenhaus könnte laut Berliner Zeitung betroffen sein. Hinweise auf abgeflossene Daten gibt es dort bisher nicht; ob beide Fälle zusammenhängen, ist offen.",
-     "source": "Berliner Zeitung (14:52 Uhr), 1.1.",
-     "url": "https://www.berliner-zeitung.de/article/brandenburg-landtag-glomas-cyberangriff-10750569"
+     "tag": "Bundespolitik · IT-Sicherheit · Für Unternehmer",
+     "title": "Verfassungsschutz warnt vor KI-gestützten Cyberangriffen – CDU-Portal und Dienste des Brandenburger Landtags weiter im Blick",
+     "text": "Das Bundesamt für Verfassungsschutz sieht durch Künstliche Intelligenz Cyberangriffe in bisher nicht gekanntem Ausmaß und Tempo auf Unternehmen, Betreiber kritischer Infrastruktur und staatliche Stellen zukommen: Angriffe könnten sich in Echtzeit an Abwehrmaßnahmen anpassen, zugleich sinke die Einstiegshürde für Täter. Die Behörde verweist darauf, dass KI auch der Verteidigung nützt. Hintergrund der Debatte sind zwei Vorfälle vom Jahreswechsel: Auf dem CDU-Mitgliederportal „CDUplus“ erschienen am Silvesterabend gefälschte Beiträge, die indirekt den Rücktritt von Kanzler Friedrich Merz verlangten; die Partei geht von einem Angriff aus und nahm die Plattform vom Netz. Der Brandenburger Landtag schaltete vorsorglich Teile seines Internetangebots ab, weil der Dienstleister Glomas, der für mehrere Landtage arbeitet, betroffen sein könnte. Hinweise auf abgeflossene Daten oder einen Zusammenhang beider Fälle gibt es bislang nicht.",
+     "source": "Tagesspiegel (19:46 Uhr), 1.1.",
+     "url": "https://www.tagesspiegel.de/politik/ki-als-komplize-verfassungsschutz-warnt-vor-cyberangriffen-in-ungekanntem-ausmass-16474034.html"
     },
     {
-     "tag": "Arbeit · Gesundheit · Für Unternehmer",
-     "title": "Kassenärzte kritisieren das geplante Aus der telefonischen Krankschreibung",
-     "text": "Die geplante Abschaffung der telefonischen Krankschreibung würde die Fehlzeiten nach Einschätzung der Kassenärzte kaum verringern. Verbandschef Andreas Gassen sagte, der Weg der Krankschreibung sei nicht das Kernproblem: Der größte Teil der Krankentage gehe auf Langzeiterkrankungen zurück, und die meisten Menschen erschlichen sich keine Bescheinigung. Stark belastet würden vor allem die Hausarztpraxen.",
-     "source": "ZDFheute (Newsticker, 16:13 Uhr), 1.1.",
+     "tag": "Arbeit · Gesundheit · Landespolitik",
+     "title": "Kassenärzte gegen Aus der telefonischen Krankschreibung – NRW-Innenminister Reul warnt vor Radikalisierung der AfD",
+     "text": "Die geplante Abschaffung der telefonischen Krankschreibung würde die Fehlzeiten nach Einschätzung der Kassenärzte kaum senken: Verbandschef Andreas Gassen sagte, der größte Teil der Krankentage gehe auf Langzeiterkrankungen zurück, belastet würden vor allem die Hausarztpraxen. In Nordrhein-Westfalen warnte Innenminister Herbert Reul (CDU) vor einer zunehmenden Radikalisierung der AfD vor der Landtagswahl im April; ob die Landespartei als Verdachtsfall eingestuft werden könnte, ließ er offen. Die CSU fordert vor ihrer Klausur in Seeon (6. bis 8. Januar) einen abgeschwächten EU-Emissionshandel.",
+     "source": "ZDFheute (Newsticker, 16:13 und 19:43 Uhr), 1.1.",
      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
-    },
-    {
-     "tag": "Wetter · Verkehr · Bahn",
-     "title": "Sturmtief Lotta erreicht den Südwesten: umgestürzte Bäume in der Ortenau – bis 160 km/h auf dem Feldberg angekündigt",
-     "text": "Das Tief hat am Nachmittag Baden-Württemberg erreicht: In Offenburg und Umgebung rückte die Feuerwehr zu mehreren Sturmeinsätzen aus, Bäume stürzten auf Straßen und Wege, Angaben zu Verletzten gab es zunächst nicht. Das Tief zieht bis in die Nacht von West nach Ost über Deutschland. Im Süden werden Böen von 80 bis 100 km/h erwartet, in Südbayern bis 110 km/h, auf Gipfeln oberhalb von 1.000 Metern mehr als 140 km/h und am Feldberg sowie in den Hochalpen bis 160 km/h; für München gilt die Warnung von 23 Uhr bis Samstag 4 Uhr. In Rhön und Thüringer Wald sind oberhalb von 600 Metern 10 bis 20 Zentimeter Neuschnee angekündigt, in Kamm- und Staulagen bis 30. DB Regio rechnet in Baden-Württemberg bis etwa Samstag 9 Uhr mit Verspätungen und Ausfällen, unter anderem auf Schwarzwald- und Rheintalbahn. Der Norden bekommt vom Sturm wenig mit. Weil in acht Ländern, darunter Berlin und Brandenburg, die Ferien enden, erwartet der ADAC am Samstagnachmittag volle Autobahnen. Am Samstag sind im Osten anfangs noch stürmische Böen möglich, nachts droht bei bis zu minus 4 Grad örtlich Glätte.",
-     "source": "NonstopNews (17:00 Uhr), 1.1.",
-     "url": "https://www.nonstopnews.de/meldung/50543"
     }
    ]
   },
@@ -73,32 +73,32 @@
    "title": "Berlin",
    "items": [
     {
-     "tag": "Silvester · Polizei · Feuerwehr",
-     "title": "Silvesterbilanz: 409 Festnahmen, 294 Verfahren und 39 verletzte Polizisten – Charité versorgt 19 Kinder und Jugendliche mit Böllerverletzungen",
-     "text": "Die Polizei nennt in ihrer vorläufigen Bilanz 409 Festnahmen und 294 Ermittlungsverfahren; 39 Einsatzkräfte wurden verletzt, 28 davon im Silvestereinsatz und elf im regulären Dienst. Die Feuerwehr zählte zwischen 19 und 6 Uhr 1.611 Einsätze (Vorjahr 1.830), darunter 647 Brände und 915 Rettungsdiensteinsätze, und sprach am Abend von einer vorläufig positiven Bilanz ohne größere Lagen. Die Charité versorgte in der Nacht 259 Menschen, 50 davon nach Feuerwerksunfällen, darunter 19 Kinder und Jugendliche; das Unfallkrankenhaus behandelte 20 Verletzte, zehn von ihnen schwer. In einer Grundschule am Mercatorweg zerstörte gezündete Pyrotechnik die Fensterfront eines Klassenraums, Möbel gerieten in Brand. Innensenatorin Iris Spranger (SPD) fordert eine Länderöffnungsklausel im Sprengstoffrecht.",
-     "source": "Berliner Zeitung (13:45 Uhr), 1.1.",
-     "url": "https://www.berliner-zeitung.de/article/berlin-silvester-polizei-ermittlungsverfahren-pyrotechnik-10750584"
-    },
-    {
-     "tag": "Polizei · Unfälle · Brände",
-     "title": "Mann stirbt bei Tram-Unfall an der Frankfurter Allee – 25-Jähriger in Niederschöneweide durch Stiche schwer verletzt, Autos in Friedrichshain in Flammen",
-     "text": "Gegen 3:15 Uhr wurde ein älterer Mann an der Frankfurter Allee von einer Straßenbahn erfasst und starb am Unfallort; Hinweise auf Fremdverschulden gibt es laut Polizei bislang nicht. In Adlershof erfasste kurz nach Mitternacht ein Auto zwei Menschen, einer wurde lebensbedrohlich, der andere schwer verletzt; der Fahrer wurde festgenommen. In der Kinzigstraße in Friedrichshain brannten fünf Autos, in Tempelhof ein früheres Supermarktgebäude, ein Wohnhaus wurde zeitweise geräumt. Bei einem Wohnungsbrand in der Böhmischen Straße in Neukölln wurden eine Person schwer und zwei leicht verletzt, neun Menschen gerettet. In der Spreestraße in Niederschöneweide erlitt ein 25-Jähriger bei einem Streit zahlreiche Stich- und Schnittverletzungen; die Polizei ermittelt wegen gefährlicher Körperverletzung.",
-     "source": "Tagesspiegel (Liveblog), 1.1.",
-     "url": "https://www.tagesspiegel.de/berlin/liveblog/silvester-in-der-hauptstadt-reinigungsarbeiten-beginnen--toter-in-brandenburg-und-zehn-schwerverletzte-in-berlin-16459350.html"
-    },
-    {
-     "tag": "Verkehr · S-Bahn · Sperrungen",
-     "title": "S5 und S7 am Abend gestört: Polizeieinsatz in Lichtenberg – Straße des 17. Juni bis Samstag 18 Uhr gesperrt, Rückreiseverkehr erwartet",
-     "text": "Wegen Personen an den Gleisen in Lichtenberg meldete die S-Bahn ab 19:26 Uhr Verspätungen und Ausfälle auf den Linien S5 und S7; die Störung war bis etwa 21 Uhr angekündigt. Die Straße des 17. Juni bleibt laut Tagesspiegel bis Samstag, 18 Uhr, gesperrt. Die Stadtreinigung war am Neujahrstag mit rund 400 Beschäftigten und 180 Fahrzeugen unterwegs und beseitigt den restlichen Silvestermüll ab Samstag im normalen Betrieb. Weil die Ferien in Berlin und Brandenburg enden, rechnet der ADAC am Samstagnachmittag mit viel Verkehr auf den Autobahnen.",
-     "source": "marzahn-hellersdorf.com (20:12 Uhr), 1.1.",
-     "url": "https://marzahn-hellersdorf.com/personen-auf-den-gleisen-in-lichtenberg-verspaetungen-und-ausfaelle-bei-s5-und-s7-bis-etwa-21-uhr"
-    },
-    {
      "tag": "Landespolitik · Regierungsbildung",
-     "title": "Rot-Grün-Rot: Koalitionsvertrag soll am 4. Januar vorliegen – Mehrheit der Berliner blickt pessimistisch auf 2027",
-     "text": "SPD, Grüne und Linke haben viele Punkte geeint, offen sind laut dpa vor allem die Finanzen; die letzte inhaltliche Runde ist für Sonntag geplant, am Montag soll der Vertrag vorgestellt werden. Danach folgen Mitgliederbefragungen bei Linken und SPD und ein Grünen-Parteitag am 16. Januar; Elif Eralp (Linke) könnte am 21. Januar zur Regierenden Bürgermeisterin gewählt werden. Laut einer vom Tagesspiegel veröffentlichten Umfrage erwarten fast zwei Drittel der Befragten, dass sich ihre Lebensqualität 2027 verschlechtert, nur jeder Siebte rechnet mit einer Verbesserung.",
-     "source": "dpa via Tagesspiegel, 30.12.",
-     "url": "https://www.tagesspiegel.de/berlin/dpa-regierungsbildung-rot-grun-rote-koalitionsgesprache-vor-der-ziellinie-16464892.html"
+     "title": "Rot-Grün-Rot einigt sich auf Innenpolitik: Messerverbotszonen bleiben weitgehend, Neues bei Videoüberwachung und Gefährdern",
+     "text": "SPD, Grüne und Linke haben laut Tagesspiegel das Kapitel zur inneren Sicherheit ihres Koalitionsvertrags fertig. Bei den Messerverbotszonen ändert sich demnach kaum etwas; zu Videoüberwachung, Gefährdern und Bandenkriminalität sind neue Regelungen geplant. Offen waren zuletzt vor allem die Finanzen: Die letzte inhaltliche Runde ist für Sonntag angesetzt, am Montag soll der Vertrag vorgestellt werden. Danach folgen Mitgliederbefragungen bei Linken und SPD und ein Grünen-Parteitag am 16. Januar; Elif Eralp (Linke) könnte am 21. Januar zur Regierenden Bürgermeisterin gewählt werden.",
+     "source": "Tagesspiegel (23:20 Uhr, Bezahlartikel), 1.1.",
+     "url": "https://www.tagesspiegel.de/berlin/innenpolitik-im-berliner-koalitionsvertrag-videouberwachung-gefahrder-bandenkriminelle--darauf-haben-sich-linke-grune-und-spd-geeinigt-16474158.html"
+    },
+    {
+     "tag": "Silvester · Polizei · Feuerwehr",
+     "title": "Silvesterbilanz: 409 Festnahmen und 39 verletzte Polizisten – acht Kinder mit schwersten Böllerverletzungen, Blitzer am Mehringdamm gesprengt",
+     "text": "Die Polizei nennt in ihrer vorläufigen Bilanz 409 Festnahmen und 294 Ermittlungsverfahren; 39 Einsatzkräfte wurden verletzt. Die Feuerwehr zählte zwischen 19 und 6 Uhr 1.611 Einsätze (Vorjahr 1.830), darunter 647 Brände. Die Charité versorgte 259 Menschen, 50 davon nach Feuerwerksunfällen; laut Tagesspiegel erlitten acht Kinder schwerste Böllerverletzungen. Am Mehringdamm wurde in der Silvesternacht ein Blitzer gesprengt, in sozialen Medien kursieren Videos mutmaßlicher Täter. Innensenatorin Iris Spranger (SPD) fordert eine Länderöffnungsklausel im Sprengstoffrecht.",
+     "source": "Tagesspiegel (Liveblog), 1.1.",
+     "url": "https://www.tagesspiegel.de/berlin/liveblog/409-festnahmen-in-berliner-silvesternacht-acht-kinder-erleiden-schwerste-bollerverletzungen--manner-hantieren-mit-waffen-in-u-bahn-16459350.html"
+    },
+    {
+     "tag": "Feuerwehr · Polizei · Unfälle",
+     "title": "Früheres Wernerbad in Kaulsdorf ausgebrannt: 70 Einsatzkräfte mehr als sechs Stunden im Einsatz – Toter bei Tram-Unfall an der Frankfurter Allee",
+     "text": "Im ehemaligen Freibad Wernerbad in Kaulsdorf stand am Neujahrsmorgen ein Gebäude vollständig in Flammen. Weil Teile einstürzten, löschten rund 70 Feuerwehrleute von außen; es brannte auf etwa 900 Quadratmetern, verletzt wurde niemand, die Polizei ermittelt zur Ursache. In der Silvesternacht war an der Frankfurter Allee ein älterer Mann von einer Straßenbahn erfasst worden und gestorben; Hinweise auf Fremdverschulden gibt es laut Polizei nicht. In Adlershof erfasste ein Auto zwei Menschen, einer wurde lebensbedrohlich verletzt, der Fahrer festgenommen. In Niederschöneweide erlitt ein 25-Jähriger bei einem Streit zahlreiche Stichverletzungen.",
+     "source": "dpa via Tagesspiegel (Kaulsdorf, 20:57 Uhr), 1.1.",
+     "url": "https://www.tagesspiegel.de/berlin/dpa-brande-feuer-in-fruherem-freibad-feuerwehr-stundenlang-vor-ort-16474070.html"
+    },
+    {
+     "tag": "Verkehr · BVG · Sperrungen",
+     "title": "Straße des 17. Juni bis 18 Uhr gesperrt, Rückreiseverkehr am Nachmittag – Fahrpreise bei BVG und S-Bahn seit Jahresbeginn höher",
+     "text": "Die Straße des 17. Juni bleibt laut Tagesspiegel bis Samstag, 18 Uhr, gesperrt. Weil die Ferien in Berlin und Brandenburg enden, rechnet der ADAC am Samstagnachmittag mit viel Verkehr auf den Autobahnen. Seit dem Jahreswechsel kosten Bus und Bahn in Berlin mehr, der Einzelfahrschein bleibt laut Berliner Zeitung unverändert; das Deutschlandticket kostet 66,80 statt 63 Euro. Berliner Taxis dürfen seit Januar am Flughafen BER nicht mehr auf Fahrgäste warten. Die Störung auf S5 und S7 vom Freitagabend (Personen an den Gleisen in Lichtenberg) war bis etwa 21 Uhr angekündigt. Die Stadtreinigung beseitigt den restlichen Silvestermüll ab heute im normalen Betrieb.",
+     "source": "Tagesspiegel (Liveblog, Sperrung), 1.1.",
+     "url": "https://www.tagesspiegel.de/berlin/liveblog/409-festnahmen-in-berliner-silvesternacht-acht-kinder-erleiden-schwerste-bollerverletzungen--manner-hantieren-mit-waffen-in-u-bahn-16459350.html"
     }
    ]
   },
@@ -107,38 +107,38 @@
    "title": "Welt",
    "items": [
     {
-     "tag": "Iran · USA · Golfregion",
-     "title": "Iran meldet vier durch Minen explodierte Tanker bei Hormus – Trump: Angriffe „nicht unmittelbar“ geplant, Emirate bleiben Treffen in Teheran offenbar fern",
-     "text": "Nach Angaben der iranischen Marine sind vier Öltanker nach Minentreffern explodiert, drei östlich der Straße von Hormus und einer nördlich der omanischen Insel Ghanam; Namen, Flaggen und Opferzahlen nannte sie nicht, eine unabhängige Bestätigung liegt in den Berichten nicht vor. Bereits am Donnerstag war der unter liberianischer Flagge fahrende Tanker MT Al Faya getroffen worden, drei Besatzungsmitglieder werden vermisst. Präsident Trump sagte, neue US-Angriffe stünden nicht unmittelbar bevor, der Iran benehme sich aber daneben; Außenminister Abbas Araghtschi warnte, ein neuer Angriff würde die ganze Region gefährden. Berichte über nächtliche Explosionen in Bandar Abbas, auf Qeschm und bei Isfahan wies das US-Regionalkommando als Falschmeldung zurück, auch iranische Behörden sprachen von keinem Angriff. Am Sonntag sollen die Außenminister von Pakistan, der Türkei, Ägypten, Saudi-Arabien und Katar in Teheran zusammenkommen. Die Vereinigten Arabischen Emirate nehmen laut Euronews nicht teil. Nach Darstellung des iranischen Militärs sollen binnen zwei Nächten insgesamt 13 Schiffe östlich der Meerenge auf Minen gelaufen sein; unabhängig bestätigt ist das nicht. Die saudisch geführte Koalition meldete am Freitag den Abschuss eines Marschflugkörpers und von Drohnen der Huthi.",
-     "source": "Al Jazeera (Liveblog), 1.1.",
-     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes"
+     "tag": "Iran · USA · Israel",
+     "title": "USA und Israel greifen den Iran an – Trump bestätigt Raketen- und Drohnenschläge, Israel zielte laut Berichten auf Chamenei",
+     "text": "Kurz vor Mitternacht MEZ meldeten iranische Staatsmedien und Reporter Explosionen in Teheran und Maschhad, später auch in Ghom, Isfahan, Karadsch, Bandar Abbas, Täbris und Ahvaz. Präsident Trump bestätigte auf Truth Social Raketen-, Luft- und Drohnenangriffe der USA – einen Tag, nachdem er neue Schläge als nicht unmittelbar bevorstehend bezeichnet hatte. Er warf dem Iran ohne Belege vor, Chemiewaffen zu entwickeln, und drohte mit der Zerstörung der iranischen Energieinfrastruktur, falls Teheran Energieanlagen in der Region angreift; das Weiße Haus sprach zudem von iranischen Mordplänen gegen US-Amtsträger. Israels Armee nannte den Einsatz eine gemeinsame Operation gegen Kommandeure, Raketenstellungen und Flugabwehr in Zentral- und Westiran. Laut Axios und Wall Street Journal versuchte Israel, den obersten Führer Modschtaba Chamenei in Maschhad zu töten; was daraus wurde, ist nicht bekannt. In Maschhad stürzten nach Angaben des Staatsrundfunks zwei Wohnhäuser ein, es gibt Verletzte; offizielle Opferzahlen liegen von keiner Seite vor. Es sind die ersten größeren Angriffe seit mehr als drei Monaten.",
+     "source": "dpa/AFP via Tagesspiegel (01:12 Uhr), 2.1.",
+     "url": "https://www.tagesspiegel.de/internationales/dpa-krieg-in-nahost-eskaliert-israel-und-usa-greifen-iran-mit-raketen-und-drohnen-an-16474367.html"
     },
     {
-     "tag": "Ukraine · Russland · EU",
-     "title": "Neujahrs-Waffenruhe endet um 22:01 Uhr – Kiew zählt 5.726 Verstöße und sechs tote Zivilisten, EU-Importverbot für russisches Flüssiggas in Kraft",
-     "text": "Der ukrainische Generalstab zählte bis Freitagmorgen 5.726 russische Verstöße, davon 4.681 Drohnen- und 990 Artillerieangriffe; sechs Zivilisten wurden getötet und 15 verletzt. Moskau wirft Kiew mehr als 4.000 Verstöße vor. Die zweitägige Feuerpause läuft um 22:01 Uhr MEZ aus; nach dem Ende der ersten Waffenruhe an Weihnachten hatte Russland nach ukrainischen Angaben umgehend wieder mit Raketen und Drohnen angegriffen. Eine dritte Feuerpause ist für den 6. und 7. Januar vereinbart. Seit heute gilt das EU-Importverbot für russisches Flüssiggas. Nach Zählung des Instituts ISW gewann Russland 2026 nur rund 70 Quadratkilometer hinzu, nach mehr als 4.800 im Jahr davor.",
-     "source": "L’essentiel (Ticker, 14:14 Uhr), 1.1.",
-     "url": "https://www.lessentiel.lu/de/story/ukraine-krieg-neujahrs-waffenruhe-beide-seiten-melden-tausende-verstoesse-240655635662"
+     "tag": "Iran · Israel · Reaktionen",
+     "title": "Iran feuert Raketen auf Israel: Explosionen in Tel Aviv und Jerusalem, Flugverkehr eingestellt – Luftraum über dem Iran gesperrt",
+     "text": "Der Iran begann nach eigenen Angaben mit Vergeltungsangriffen; in Tel Aviv und Jerusalem waren laut AFP und dpa mehrere Explosionen zu hören, die israelische Flugabwehr war im Einsatz. Israel stellte den zivilen Flugverkehr an allen Flughäfen ein und untersagte Unterricht, Versammlungen und nicht lebenswichtige Arbeit vorerst bis Sonntag, 20 Uhr Ortszeit. Der Iran sperrte seinen Luftraum bis Samstag, 8 Uhr Ortszeit, versetzte Krankenhäuser in höchste Alarmbereitschaft und schloss Schulen und Universitäten. Sicherheitsratssekretär Mohsen Resai hatte zuvor mit bisher nicht gezeigten Fähigkeiten gedroht. Der britische Premier Andy Burnham mahnte Trump am Telefon zur Zurückhaltung, Trump sprach auch mit dem saudischen Kronprinzen; der demokratische Fraktionschef Hakeem Jeffries will Anfang der Woche ein bindendes Gesetz zum Ende des Krieges im Repräsentantenhaus voranbringen. Großbritannien hatte sein Botschaftspersonal schon am Freitagabend abgezogen. Für Sonntag war in Teheran ein Treffen von fünf Außenministern der Region geplant; rund um die Straße von Hormus hatte der Iran zuvor mehrere durch Minen beschädigte Tanker gemeldet.",
+     "source": "watson (Liveticker, 01:17 Uhr), 2.1.",
+     "url": "https://www.watson.ch/international/liveticker/162862802-usa-und-israel-greifen-erneut-im-iran-an-liveticker"
     },
     {
-     "tag": "USA · Kuba",
-     "title": "Trump erwartet Abgang der Castro-Familie und schließt Bodentruppen nicht aus – Memorandum zu Gesetz von 1954",
-     "text": "Auf die Frage, ob ein Machtwechsel in Kuba ohne Bodentruppen möglich sei, antwortete Präsident Trump, alle Optionen seien offen; konkrete Pläne nannte er nicht. Anfang der Woche hatte er Angriffe auf das Hafenviertel von Havanna angeordnet, die sich nach seinen Angaben gegen ein Drohnen- und Raketenprogramm richteten. US-Medien berichten von einer CIA-Einschätzung, wonach kubanische Drohnen das US-Festland nicht erreichen könnten. Die US-Botschaft rief Amerikaner zur Ausreise auf, EU-Staaten verurteilten die Angriffe. Raúl Castro (95) erklärte in einer Neujahrsbotschaft, Kuba werde alle Hindernisse überwinden, und erwähnte den Angriff nicht. Trump sagte zudem, er rechne damit, dass die Familie Castro die Macht abgibt. In einem Memorandum forderte er Justiz- und Außenministerium sowie die Geheimdienste auf, das Kommunisten-Kontrollgesetz von 1954 anzuwenden und Ermittlungen einzuleiten; Kritiker sehen darin einen Konflikt mit der Meinungsfreiheit. China sagte Kuba verstärkte Hilfe zu.",
-     "source": "ZDFheute (14:15 Uhr), 1.1.",
-     "url": "https://www.zdfheute.de/politik/ausland/trump-kuba-castro-100.html"
+     "tag": "Ukraine · Russland",
+     "title": "Neujahrs-Waffenruhe beendet: Luftalarm in Kiew kurz nach Ablauf – 4.624 Drohnenangriffe allein am Neujahrstag gezählt",
+     "text": "Die zweitägige Feuerpause lief am Freitag um 22:01 Uhr MEZ aus; kurz darauf warnte die ukrainische Flugabwehr in Kiew sowie im Norden und Zentrum des Landes vor ballistischen Raketen und Kampfdrohnen. Während der Waffenruhe wurden nach Angaben des ukrainischen Generalstabs mindestens sechs Zivilisten getötet und 15 verletzt; für den Neujahrstag meldete er 44 Gefechte, 4.624 Drohnenangriffe und 761 Artillerieüberfälle. Moskau warf Kiew mehr als 5.700 Verstöße vor, auch auf russischer Seite gab es Verletzte; unabhängig prüfen lässt sich das nicht. An Silvester endete der bislang größte Gefangenenaustausch mit insgesamt 3.404 Soldaten. Die dritte zugesagte Feuerpause soll am 6. und 7. Januar gelten.",
+     "source": "dpa via Handelsblatt (22:43 Uhr), 1.1.",
+     "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-neujahrs-waffenruhe-in-der-ukraine-beendet/100281355.html"
     },
     {
-     "tag": "USA · Kanada · Handel",
-     "title": "USA erhöhen Zölle auf Autos aus Kanada auf 35 Prozent – Carney nennt Schritt „völlig ungerechtfertigt“",
-     "text": "Nach Angaben des Weißen Hauses steigen die US-Zölle auf Pkw und Autoteile aus Kanada von 25 auf 35 Prozent; bei Fahrzeugen, die unter das Abkommen USMCA fallen, wird nur der nicht aus den USA stammende Wertanteil belastet. Die Erhöhung greift binnen einer Woche nach der Bekanntmachung im US-Bundesanzeiger. Kanadas Premier Mark Carney sprach von einem Verstoß gegen Handelsverpflichtungen der USA, seine Regierung prüft Schutzmaßnahmen für Unternehmen und Beschäftigte. Seit heute gilt zudem der US-Einfuhrzoll von 15 Prozent auf raffiniertes Kupfer.",
-     "source": "Reuters, 31.12.",
-     "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/"
+     "tag": "USA · Kuba · Lateinamerika",
+     "title": "US-Geheimdienste: Kubas Drohnen keine unmittelbare Bedrohung – Kolumbien meldet rund 29 Tote bei Luftangriff auf Drogenbande",
+     "text": "Die Chefs der US-Geheimdienste schreiben in einem auf Donnerstag datierten Brief, Kuba habe seine Drohnenfähigkeiten im vergangenen Jahr ausgebaut, um sich auf ein mögliches US-Vorgehen vorzubereiten; eine unmittelbare Bedrohung für die USA sei das nicht. Präsident Trump hatte Anfang der Woche Angriffe auf das Hafenviertel von Havanna angeordnet, schließt Bodentruppen nicht aus und erwartet den Abgang der Castro-Familie. In Kolumbien tötete ein Luftangriff der Armee auf eine mutmaßliche Drogenbande in La Guajira nach Angaben von Präsident Abelardo de la Espriella etwa 29 Menschen. In Venezuela rief Oppositionsführerin María Corina Machado für den 23. Januar zu Demonstrationen für einen Wahltermin auf.",
+     "source": "ZDFheute (Newsticker, 20:18, 21:43 und 22:06 Uhr), 1.1.",
+     "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     },
     {
-     "tag": "Taiwan · Kaschmir · Nahost",
-     "title": "Taiwan betont Eigenständigkeit nach Trump-Äußerungen – Lawine in Kaschmir mit mindestens 30 Toten, Tote in Gaza",
-     "text": "Taiwans Präsident Lai Ching-te hob am Neujahrstag in Taipeh die Eigenständigkeit der Insel hervor, nachdem Präsident Trump mehrfach angedeutet hatte, Taiwan sei Teil Chinas; die Beziehungen zu den USA nannte Lai unverändert stark. Nach dem Lawinenabgang im Gurez-Tal im indischen Teil Kaschmirs ist die Zahl der bestätigten Toten auf mindestens 30 gestiegen, 107 Menschen wurden gerettet; die Behörden hatten zuvor deutlich mehr Opfer befürchtet. Im Gazastreifen meldet die palästinensische Agentur Wafa trotz der Waffenruhe mindestens 14 Tote seit der Nacht. Im Libanon warnte die Armee Anhänger der Hisbollah nach Zusammenstößen in der Silvesternacht bei Beirut mit mindestens 24 Verletzten; Hintergrund ist die geplante Entwaffnung der Miliz.",
-     "source": "ZDFheute (Newsticker, 16:48, 15:55 und 13:01 Uhr), 1.1.",
+     "tag": "China · Handel · Europa",
+     "title": "Evergrande-Kerntochter für bankrott erklärt – US-Zölle auf Autos aus Kanada steigen auf 35 Prozent",
+     "text": "Ein Gericht in Guangzhou hat die Hengda Real Estate Group, die wichtigste Immobilientochter des Evergrande-Konzerns, für bankrott erklärt, weil sie fällige Schulden nicht bedienen kann; das Insolvenzverfahren lief seit August. Die USA erhöhen ihre Zölle auf Pkw und Autoteile aus Kanada von 25 auf 35 Prozent, Premier Mark Carney nennt das völlig ungerechtfertigt; seit 1. Januar gilt zudem ein US-Zoll von 15 Prozent auf raffiniertes Kupfer und das EU-Importverbot für russisches Flüssiggas. Über den Ärmelkanal kamen 2026 nach britischen Angaben 25.636 Migranten in kleinen Booten, 38 Prozent weniger als im Vorjahr.",
+     "source": "ZDFheute (Newsticker, 18:30 und 18:46 Uhr), 1.1.",
      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html"
     }
    ]
@@ -148,28 +148,28 @@
    "title": "Krypto & Finanzen",
    "items": [
     {
-     "tag": "Markt · Kurse",
-     "title": "Bitcoin am Abend bei rund 48.900 $ nahe dem Tagestief – Ether hält sich bei 1.606 $",
-     "text": "CoinGecko nannte um 21:41 MEZ 48.884,81 $ für Bitcoin (−0,7 % in 24 Stunden) und 1.605,96 $ für Ether (+1,2 %); am Nachmittag hatten die Kurse bei 49.491 $ und 1.602 $ gelegen. Die 24-Stunden-Spanne von Bitcoin reicht von 48.747,68 bis 49.644,85 $, die von Ether von 1.582,16 bis 1.624,91 $. Der Marktwert von Bitcoin liegt bei rund 984 Mrd. $; das Handelsvolumen von 15,8 Mrd. $ in 24 Stunden ist laut CoinGecko gut halb so groß wie am Vortag. Ins Jahr startete Bitcoin mit 49.331 $ und damit 44,4 Prozent unter dem Stand vom 2. Januar 2026.",
-     "source": "CoinGecko (Bitcoin, 21:41 MEZ), 1.1.",
+     "tag": "Markt · Kurse · Liquidationen",
+     "title": "Bitcoin fällt nach den Iran-Angriffen auf rund 46.700 $ – Positionen über 305 Mio. $ zwangsweise aufgelöst",
+     "text": "CoinGecko nannte um 01:46 MEZ 46.665,46 $ für Bitcoin (−5,1 % in 24 Stunden) und 1.531,07 $ für Ether (−4,1 %); am Freitagabend hatten die Kurse noch bei 48.885 $ und 1.606 $ gelegen. Die 24-Stunden-Spanne von Bitcoin reicht von 46.494,64 bis 49.598,91 $, die von Ether von 1.527,72 bis 1.624,91 $. Der Marktwert von Bitcoin liegt bei rund 939 Mrd. $, das Handelsvolumen stieg auf 19,6 Mrd. $ in 24 Stunden. Laut BeInCrypto wurden seit Mitternacht New Yorker Zeit an 17 Börsen Positionen über 305 Mio. $ liquidiert, etwa 265 Mio. $ davon Wetten auf steigende Kurse; CoinGlass-Daten zufolge entfielen rund 170 Mio. $ auf eine einzige Stunde. Von den 100 größten Kryptowerten lagen am Abend New Yorker Zeit nur noch elf im Plus.",
+     "source": "CoinGecko (Bitcoin, 01:46 MEZ), 2.1.",
      "url": "https://www.coingecko.com/en/coins/bitcoin",
-     "impact": "Bitcoin notiert nahe dem unteren Rand der Tagesspanne und weiter unter 50.000 $, Ether hat sich etwas besser gehalten. Am Feiertag ist der Handel dünn; Bewegungen können dadurch stärker ausfallen. Eine Prognose ist das nicht."
+     "impact": "Der Kursrutsch fällt zeitlich mit den Angriffsmeldungen zusammen und traf vor allem gehebelte Käufer. Bitcoin notiert nahe dem Tief der 24-Stunden-Spanne; am Wochenende ist der Handel dünn, Ausschläge können dadurch größer ausfallen. Eine Prognose ist das nicht."
     },
     {
-     "tag": "ETF-Flüsse · Regulierung · Technik",
-     "title": "Bitcoin-ETFs beenden 2026 mit 32,4 Mio. $ Abfluss am letzten Handelstag – US-Militär meldet Beschlagnahme iranischer Kryptowerte",
-     "text": "Die US-Spot-Bitcoin-ETFs verzeichneten am 31. Dezember laut Farside einen Nettoabfluss von 32,4 Mio. $, davon 25,7 Mio. $ bei Fidelity und 6,7 Mio. $ bei BlackRock; über die letzten vier Handelstage des Jahres ergibt sich dennoch ein Nettozufluss von 155,9 Mio. $. Das US-Regionalkommando Centcom erklärte, es habe Kryptowerte mit Iran-Bezug im Umfang von knapp 475 Mio. $ beschlagnahmt. In Dubai gelten seit heute neue Regeln der Finanzaufsicht DFSA für Stablecoin-Reserven. Die am 30. Dezember veröffentlichten Entwürfe für das Bitcoin-Quantenschutz-Paket „Waystone“ haben am laufenden Netz nichts geändert. An den Terminmärkten wurden laut crypto.news in den 24 Stunden bis zum Neujahrsmorgen Bitcoin-Positionen im Umfang von 102,5 Mio. $ zwangsweise aufgelöst, zu 88 Prozent Wetten auf steigende Kurse.",
-     "source": "The Crypto Basic (Farside-Daten, 15:45 Uhr), 1.1.",
-     "url": "https://thecryptobasic.com/2027/01/01/bitcoin-etfs-end-2026-with-32-4-million-in-outflows-as-fidelity-leads-withdrawals/",
-     "impact": "Die Tagesflüsse zum Jahresende sind klein und ohne klare Richtung; ob institutionelle Nachfrage zurückkehrt, zeigen erst die Zahlen der ersten Januarwoche. Die gemeldete Beschlagnahme unterstreicht, dass Sanktionsdurchsetzung auch On-Chain-Vermögen erfasst."
+     "tag": "ETF-Flüsse · Jahresbilanz",
+     "title": "Bitcoin-ETFs: 2026 erstes Jahr mit Nettoabfluss – 7,29 Mrd. $ abgezogen, am letzten Handelstag 32,4 Mio. $",
+     "text": "Die US-Spot-Bitcoin-ETFs haben 2026 netto 7,29 Mrd. $ verloren, das erste Kalenderjahr mit Abflüssen seit dem Start im Januar 2024. Allein im November flossen demnach 6,2 Mrd. $ ab, im Dezember 1,54 Mrd. $; am stärksten betroffen waren Grayscales Bitcoin Trust (3,29 Mrd. $) und BlackRocks IBIT (2,39 Mrd. $). Am 31. Dezember betrug der Nettoabfluss bei den Bitcoin-ETFs 32,4 Mio. $, bei den Ether-ETFs 19,4 Mio. $. Bitcoin verlor 2026 mehr als 43 Prozent, davon 17,2 Prozent im Dezember; es war das zweite Verlustjahr in Folge.",
+     "source": "Yahoo Finance (Jahresbilanz), 1.1.",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-starts-2027-below-50k-183300481.html",
+     "impact": "Die Jahresbilanz zeigt, dass institutionelle Anleger 2026 per saldo Geld abgezogen haben. Ob sich das dreht, zeigen frühestens die Flussdaten vom Montag, dem ersten US-Handelstag nach den Angriffen."
     },
     {
      "tag": "Makro · Börsen · Öl · Renditen",
-     "title": "Wall Street beendete 2026 mit Verlusten: S&P 500 bei 7.265,61 – Rendite bei 5,21 Prozent, Brent bei 90,33 $",
-     "text": "Der S&P 500 verlor am letzten Handelstag 0,9 Prozent auf 7.265,61 Punkte, der Dow 0,9 Prozent auf 49.520,78 und der Nasdaq Composite 1,0 Prozent auf 24.493,17. Im Gesamtjahr legte der S&P 500 um 6,1 Prozent zu, der Nasdaq um 5,4 und der Dow um 3,0 Prozent. Die Rendite zehnjähriger US-Anleihen stieg von 5,06 auf 5,21 Prozent, den höchsten Jahresschluss seit 1999. Brent schloss 7,1 Prozent höher bei 90,33 $, WTI bei 80,87 $. Heute bleiben die US-Börsen und der Handel in Frankfurt geschlossen.",
+     "title": "Aktien- und Ölmärkte bis Montag geschlossen – Brent ging mit 90,33 $ ins Wochenende, US-Rendite bei 5,21 Prozent",
+     "text": "Die Angriffe auf den Iran fallen in eine Handelspause: Die US-Börsen und Frankfurt waren am Neujahrstag geschlossen und öffnen erst am Montag wieder. Zum Jahresschluss lag Brent nach einem Tagesplus von 7,1 Prozent bei 90,33 $, WTI bei 80,87 $; die Rendite zehnjähriger US-Anleihen stieg auf 5,21 Prozent, den höchsten Jahresschluss seit 1999. Der S&P 500 schloss 2026 bei 7.265,61 Punkten (−0,9 % am letzten Tag), der Nasdaq Composite bei 24.493,17 (−1,0 %). Trump hat dem Iran für den Fall von Angriffen auf Energieanlagen der Region mit der Zerstörung der iranischen Energieinfrastruktur gedroht.",
      "source": "AP via Yahoo Finance (Schlussstände), 31.12.",
      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
-     "impact": "Steigende Renditen, teureres Öl und schwächere Tech-Werte sind das Umfeld, in dem Bitcoin 2026 meist nachgab. Bis Montag fehlen Impulse von den Aktien- und Ölmärkten; die Tankermeldungen vom Golf können sich dann im Ölpreis und im Dollar niederschlagen."
+     "impact": "Krypto ist derzeit der einzige große Markt, der auf die Eskalation reagieren kann; neue Kurse für Öl, Dollar und Aktien gibt es erst zum Wochenstart. Höhere Ölpreise und Renditen waren 2026 meist Gegenwind für Bitcoin."
     },
     {
      "tag": "Fed · Zinsen · Arbeitsmarkt",
@@ -181,22 +181,22 @@
     },
     {
      "tag": "Termin",
-     "title": "Fr 1.1.: Neujahrsabend mit Sturmtief Lotta und Ende der Feuerpause",
-     "text": "Am Abend und in der ersten Nachthälfte bringt Tief Lotta Sturm im Süden und Schnee in den Mittelgebirgen; für München gilt die Warnung von 23 Uhr bis Samstag 4 Uhr. Die Neujahrs-Feuerpause in der Ukraine endet um 22:01 Uhr MEZ. Die Börsen in den USA und in Frankfurt blieben heute geschlossen.",
+     "title": "Sa 2.1.: Iran-Lage, Sturmfolgen, Rückreiseverkehr",
+     "text": "Der iranische Luftraum ist bis 8 Uhr Ortszeit gesperrt. DB Regio rechnet in Baden-Württemberg bis etwa 9 Uhr mit Ausfällen, in Freiburg werden Sturmschäden bei Tageslicht beseitigt. Am Nachmittag erwartet der ADAC volle Autobahnen; um 18 Uhr endet laut Tagesspiegel die Sperrung der Straße des 17. Juni.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
-     "title": "2.–3.1.: Wochenende: Glätte, Rückreiseverkehr, Iran-Treffen in Teheran, letzte Berliner Koalitionsrunde",
-     "text": "In der Nacht zum Samstag droht im Bergland Glätte, DB Regio rechnet in Baden-Württemberg bis etwa 9 Uhr mit Ausfällen; am Samstagnachmittag erwartet der ADAC volle Autobahnen. Um 18 Uhr endet laut Tagesspiegel die Sperrung der Straße des 17. Juni. Am Sonntag werden fünf Außenminister der Region in Teheran erwartet; ebenfalls am Sonntag ist die letzte inhaltliche Runde von SPD, Grünen und Linken geplant.",
+     "title": "So 3.1.: Einschränkungen in Israel, Iran-Treffen in Teheran, letzte Berliner Koalitionsrunde",
+     "text": "In Israel gelten die Einschränkungen für Schulen, Versammlungen und Arbeitsstätten vorerst bis 20 Uhr Ortszeit. Für Sonntag war in Teheran ein Treffen der Außenminister von Pakistan, der Türkei, Ägypten, Saudi-Arabien und Katar angekündigt. In Berlin ist die letzte inhaltliche Runde von SPD, Grünen und Linken geplant.",
      "source": "",
      "url": ""
     },
     {
      "tag": "Termin",
-     "title": "4.–8.1.: Berliner Koalitionsvertrag, Spritpreisdeckel, US-Arbeitsmarkt",
-     "text": "Am 4. Januar soll der Berliner Koalitionsvertrag vorgestellt werden, die Börsen öffnen wieder. Am 5. Januar kommen die offenen Stellen in den USA (JOLTS). Am 6. Januar tritt der Spritpreisdeckel in Kraft, das Bündnis #böllerciao übergibt seine Unterschriften; am 6. und 7. Januar ist eine weitere Feuerpause in der Ukraine vorgesehen. Am 8. Januar folgt der US-Arbeitsmarktbericht.",
+     "title": "4.–8.1.: Börsenstart, Berliner Koalitionsvertrag, Spritpreisdeckel, US-Arbeitsmarkt",
+     "text": "Am 4. Januar öffnen die Börsen wieder, der Berliner Koalitionsvertrag soll vorgestellt werden; die US-Demokraten wollen Anfang der Woche im Repräsentantenhaus ein Gesetz zum Ende des Iran-Kriegs voranbringen. Am 5. Januar kommen die offenen Stellen in den USA (JOLTS). Am 6. Januar tritt der Spritpreisdeckel in Kraft, die CSU beginnt ihre Klausur in Seeon; am 6. und 7. Januar ist eine weitere Feuerpause in der Ukraine vorgesehen. Am 8. Januar folgt der US-Arbeitsmarktbericht.",
      "source": "",
      "url": ""
     },
